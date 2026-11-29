@@ -1,22 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1795901583
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1795901583
-    },
-    {
-      "e": "EDITOR GATE gemini/gemini-3.8-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
-      "t": 1795901584
-    },
-    {
-      "e": "EDITOR GATE gemini/gemini-3.6-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
-      "t": 1795901588
-    },
-    {
       "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
       "t": 1795901593
     },
@@ -159,6 +143,22 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 3x",
       "t": 1795915982
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
+      "t": 1795917775
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
+      "t": 1795917776
+    },
+    {
+      "e": "EDITOR GATE gemini/gemini-3.8-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
+      "t": 1795917776
+    },
+    {
+      "e": "EDITOR GATE gemini/gemini-3.6-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
+      "t": 1795917780
     }
   ],
   "_ai_pace": {
@@ -168,23 +168,23 @@
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-11-28",
-      "n": 221
+      "n": 222
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-11-28",
-      "n": 98
+      "n": 99
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-11-28",
-      "n": 98
+      "n": 99
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-11-29",
-      "n": 10
+      "n": 11
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-11-29",
-      "n": 10
+      "n": 11
     },
     "openrouter:*": {
       "day": "2026-11-28",
@@ -497,23 +497,37 @@
       },
       "gemini:gemini-3.5-flash-lite": {
         "429": 0,
+        "calls": 2,
+        "ok": 2,
+        "other": 0
+      },
+      "gemini:gemini-3.6-flash": {
+        "429": 1,
         "calls": 1,
-        "ok": 1,
+        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
+        "ok": 0,
+        "other": 0
+      },
+      "gemini:gemini-3.8-flash": {
+        "429": 1,
+        "calls": 1,
+        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
+        "ok": 0,
         "other": 0
       },
       "groq:openai/gpt-oss-120b": {
         "429": 0,
-        "calls": 10,
-        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
+        "calls": 11,
+        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"ma",
         "ok": 9,
-        "other": 1
+        "other": 2
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 10,
+        "calls": 11,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
         "ok": 8,
-        "other": 2
+        "other": 3
       },
       "mistral:open-mistral-nemo": {
         "429": 0,
@@ -1459,12 +1473,6 @@
       "topic": "حادثه",
       "until": 1795948448.525562
     },
-    "v5|son of hamas chief and his family survive israeli airstrike, group says": {
-      "ok": true,
-      "reason": "ai groq/openai/gpt-oss-20b batch score=8 happened=True scope=world: Hamas leader's son survived Israeli strike",
-      "topic": "نظامی",
-      "until": 1795915975.1317635
-    },
     "v5|taiwan votes in local elections to choose mayors, other leaders": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Taiwan local elections, limited international impact",
@@ -1572,12 +1580,6 @@
       "score": 7,
       "topic": "سلامت",
       "until": 1795977310.8964524
-    },
-    "v5|آمار شهدای حملات عربستان به یمن به ۵۲۴ نفر رسید": {
-      "ok": true,
-      "reason": "ai groq/openai/gpt-oss-20b batch score=8 happened=True scope=world: Yemen casualties from Saudi attacks reach 524",
-      "topic": "نظامی",
-      "until": 1795915975.1484919
     },
     "v5|آمار مسمومیت الکی در نیشابور به ۲۴۵ نفر رسید": {
       "ok": false,
@@ -2166,12 +2168,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=3 happened=True scope=world: نتایج مسابقات عادی فوتبال لیگ های خارجی برای نبض خبر مهم نیست.",
       "topic": "ورزش",
       "until": 1795971789.6750042
-    },
-    "v5|بیانیه دبیر کل سازمان ملل درباره حمله پهپادی در کویت": {
-      "ok": true,
-      "reason": "ai groq/openai/gpt-oss-20b batch score=8 happened=True scope=world: UN condemns Kuwaiti drone attack",
-      "topic": "سیاست",
-      "until": 1795915975.1401348
     },
     "v5|بیانیه گوترش درباره حمله پهپادی در کویت": {
       "ok": true,
@@ -2872,12 +2868,6 @@
       "topic": "ورزش",
       "until": 1795930435.71669
     },
-    "v5|زرآباد در یک هفته سه بار لرزید/ثبت زلزله ۴.۴ در ارزوئیه": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-20b batch score=2 happened=True scope=iran_national: several small earthquakes recorded",
-      "topic": "حادثه",
-      "until": 1795915975.123359
-    },
     "v5|زلزله پنج ریشتری در لس آنجلس/ آتش و دود در یک پالایشگاه": {
       "ok": true,
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: 5.0 quake, fire near refinery, no casualties reported",
@@ -3045,6 +3035,15 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=True scope=world: Individual senator's opinion does not constitute official US government policy.",
       "topic": "سیاست",
       "until": 1795923201.6274455
+    },
+    "v5|سناتور آمریکایی: کنگره باید به جنگ غیرقانونی علیه ایران پایان دهد": {
+      "happened": true,
+      "ok": false,
+      "reason": "ai gemini/gemini-3.5-flash-lite score=4 happened=True scope=world: اظهارنظر یک سناتور آمریکایی درباره جنگ؛ تصمیم رسمی نیست",
+      "scope": "world",
+      "score": 4,
+      "topic": "سیاست",
+      "until": 1796004185.7406158
     },
     "v5|سناتور سندرز: ترامپ کمک های غذایی را برای ۲ میلیون کودک قطع کرد": {
       "ok": false,
@@ -3303,12 +3302,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=world: تنشی دیپلماتیک و مهم میان رم و کی‌یف پس از حمله",
       "topic": "سیاست",
       "until": 1795934094.568599
-    },
-    "v5|عراق گذرگاه های زمینی و رودخانه ای بین استان الحسکه سوریه و اقلیم کردستان را بست": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=7 happened=True scope=world: بسته شدن مرزهای عراق و سوریه توسط دولت مرکزی",
-      "topic": "سیاست",
-      "until": 1795915973.4170136
     },
     "v5|عراقچی: دریادلان ایران پاسدار این سرزمین اند": {
       "ok": false,
@@ -9785,7 +9778,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1795915878
+    "at": 1795917691
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -9800,13 +9793,13 @@
     "last_status": 402
   },
   "gemini:gemini-3.6-flash": {
-    "disabled_until": 1795907618,
-    "last_failure": 1795907018,
+    "disabled_until": 1795918380,
+    "last_failure": 1795917780,
     "last_status": 429
   },
   "gemini:gemini-3.8-flash": {
-    "disabled_until": 1795907613,
-    "last_failure": 1795907013,
+    "disabled_until": 1795918376,
+    "last_failure": 1795917776,
     "last_status": 429
   },
   "github:openai/gpt-4.1-mini": {
