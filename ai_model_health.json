@@ -1,10 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR GATE gemini/gemini-3.6-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
-      "t": 1795899819
-    },
-    {
       "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
       "t": 1795899824
     },
@@ -159,12 +155,16 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 3x, groq:openai/gpt-oss-20b held 3x",
       "t": 1795908776
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 1x",
+      "t": 1795910570
     }
   ],
   "_ai_pace": {
     "gemini:gemini-3.1-flash-lite": {
       "day": "2026-11-28",
-      "n": 128
+      "n": 129
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-11-28",
@@ -179,12 +179,12 @@
       "n": 98
     },
     "groq:openai/gpt-oss-120b": {
-      "day": "2026-11-28",
-      "n": 90
+      "day": "2026-11-29",
+      "n": 4
     },
     "groq:openai/gpt-oss-20b": {
-      "day": "2026-11-28",
-      "n": 90
+      "day": "2026-11-29",
+      "n": 1
     },
     "openrouter:*": {
       "day": "2026-11-28",
@@ -192,101 +192,6 @@
     }
   },
   "_ai_usage": {
-    "2026-11-25": {
-      "gemini:gemini-3.1-flash-lite": {
-        "429": 0,
-        "calls": 124,
-        "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 92,
-        "other": 32
-      },
-      "gemini:gemini-3.5-flash-lite": {
-        "429": 0,
-        "calls": 247,
-        "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 197,
-        "other": 50
-      },
-      "gemini:gemini-3.6-flash": {
-        "429": 66,
-        "calls": 99,
-        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
-        "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 31,
-        "other": 2
-      },
-      "gemini:gemini-3.8-flash": {
-        "429": 68,
-        "calls": 102,
-        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
-        "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 0,
-        "other": 34
-      },
-      "groq:openai/gpt-oss-120b": {
-        "429": 0,
-        "calls": 90,
-        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 71,
-        "other": 19
-      },
-      "groq:openai/gpt-oss-20b": {
-        "429": 0,
-        "calls": 90,
-        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 58,
-        "other": 32
-      },
-      "mistral:ministral-8b-latest": {
-        "429": 7,
-        "calls": 78,
-        "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "last_error": "HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402}",
-        "ok": 4,
-        "other": 67
-      },
-      "mistral:open-mistral-nemo": {
-        "429": 42,
-        "calls": 551,
-        "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "last_error": "HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402}",
-        "ok": 62,
-        "other": 447
-      },
-      "openrouter:baidu/ernie-5.5-flash-preview:free": {
-        "429": 1,
-        "calls": 2,
-        "last_429": "{\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"baidu/ernie-5.5-flash-preview:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrout",
-        "ok": 1,
-        "other": 0
-      },
-      "openrouter:google/gemma-4-26b-a4b-it:free": {
-        "429": 6,
-        "calls": 6,
-        "last_429": "{\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.a",
-        "ok": 0,
-        "other": 0
-      },
-      "openrouter:google/gemma-4-31b-it:free": {
-        "429": 5,
-        "calls": 5,
-        "last_429": "{\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/wo",
-        "ok": 0,
-        "other": 0
-      },
-      "openrouter:inclusionai/ling-3.2-flash:free": {
-        "429": 0,
-        "calls": 1,
-        "ok": 1,
-        "other": 0
-      },
-      "openrouter:openrouter/free": {
-        "429": 0,
-        "calls": 28,
-        "ok": 28,
-        "other": 0
-      }
-    },
     "2026-11-26": {
       "gemini:gemini-3.1-flash-lite": {
         "429": 0,
@@ -581,6 +486,34 @@
         "calls": 13,
         "ok": 13,
         "other": 0
+      }
+    },
+    "2026-11-29": {
+      "gemini:gemini-3.1-flash-lite": {
+        "429": 0,
+        "calls": 1,
+        "ok": 1,
+        "other": 0
+      },
+      "groq:openai/gpt-oss-120b": {
+        "429": 0,
+        "calls": 4,
+        "ok": 4,
+        "other": 0
+      },
+      "groq:openai/gpt-oss-20b": {
+        "429": 0,
+        "calls": 1,
+        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
+        "ok": 0,
+        "other": 1
+      },
+      "mistral:open-mistral-nemo": {
+        "429": 0,
+        "calls": 1,
+        "last_error": "HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402}",
+        "ok": 0,
+        "other": 1
       }
     }
   },
@@ -1383,12 +1316,6 @@
       "topic": "حادثه",
       "until": 1795959298.165335
     },
-    "v5|france’s bookstores, beloved curators of literature, are in a deep crisis": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.6-flash score=2 happened=False scope=world: گزارش توصیفی از بحران کتاب‌فروشی‌های فرانسه و فاقد ارزش خبری فوری",
-      "topic": "جامعه",
-      "until": 1795908784.116839
-    },
     "v5|gaza strike kills two doctors without borders staff israel links to hamas": {
       "ok": true,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: Confirmed strike resulting in casualties in a major conflict zone.",
@@ -1445,6 +1372,15 @@
       "reason": "ai groq/openai/gpt-oss-20b batch score=8 happened=True scope=world: Israeli strike kills two MSF staff in Gaza clinic.",
       "topic": "حادثه",
       "until": 1795919570.911498
+    },
+    "v5|israeli strike kills 2 workers at gaza clinic, doctors without borders says": {
+      "happened": true,
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-120b score=8 happened=True scope=world: حمله نظامی به مرکز درمانی، دو کشته شد، واقعه بین‌المللی",
+      "scope": "world",
+      "score": 8,
+      "topic": "سلامت",
+      "until": 1795996964.9294097
     },
     "v5|israeli strike on doctors without borders clinic in gaza kills two staff": {
       "happened": true,
@@ -1562,12 +1498,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=world: Air strike at Myanmar wedding with at least 21 dead.",
       "topic": "حادثه",
       "until": 1795970058.111611
-    },
-    "v5|will taiwan vote to revive nuclear power – and why does that matter for ai?": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=3 happened=False scope=world: توضیحی و تحلیل درباره رای‌گیری آینده است و رویداد قطعی نیست.",
-      "topic": "فناوری",
-      "until": 1795908785.025396
     },
     "v5|«جنگ جنگ تا پیروزی» آماده نمایش شد": {
       "ok": false,
@@ -2274,6 +2204,12 @@
       "topic": "اقتصاد",
       "until": 1795961063.1212456
     },
+    "v5|تجلیل از شهدای نیروی دریایی در تجمعات شبانه گنبدکاووس": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: مراسم محلی تجلیل شهدای نیروی دریایی",
+      "topic": "نظامی",
+      "until": 1795996962.3660169
+    },
     "v5|تجلیل از علیرضا بیرانوند مرد سال فوتبال آسیا": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: محلی، مراسم تجلیل از بازیکن، نه رویداد مهم",
@@ -2603,12 +2539,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=3 happened=True scope=world: نتیجه مسابقه فوتبال لیگ برتر انگلیس، فینال نیست.",
       "topic": "ورزش",
       "until": 1795973662.9215183
-    },
-    "v5|حمله سایبری به وزارت کار انگلیس و تعلیق خدمات": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.1-flash-lite score=5 happened=True scope=world: حمله سایبری به نهاد دولتی مهم در یک کشور غربی",
-      "topic": "فناوری",
-      "until": 1795908758.4096491
     },
     "v5|حمله قمه کش مزاحم بانوان به مأموران پلیس در خانی آباد/ متهم مجروح شد": {
       "ok": false,
@@ -3693,6 +3623,12 @@
       "topic": "جامعه",
       "until": 1795977752.2582724
     },
+    "v5|مکتب فاطمی، الگوی تحقق ارزش های قرآنی در زندگی فردی و اجتماعی است": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Religious statement, no concrete national impact",
+      "topic": "جامعه",
+      "until": 1795996963.5480616
+    },
     "v5|میزبانی رویدادهای ملی و بین المللی باید به فرصتی برای تقویت جایگاه یزد تبدیل شود": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=local: اظهارات مقام استانی درباره میزبانی یک مسابقه محلی",
@@ -3818,12 +3754,6 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=False scope=world: هشدار هواشناسی بدون وقوع حادثه یا تلفات گسترده است.",
       "topic": "آب و هوا",
       "until": 1795935855.299091
-    },
-    "v5|هشدار صلیب سرخ و دفاع مدنی غزه درباره فاجعه هوای زمستانی برای فلسطینی ها": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=4 happened=False scope=world: هشدار و پیش‌بینی درباره فاجعه انسانی آینده است، نه رویداد انجام‌شده.",
-      "topic": "جامعه",
-      "until": 1795908785.039176
     },
     "v5|هفته چهاردم لیگ برتر فوتبال ایران؛ سپاهان - نسانجی": {
       "ok": false,
@@ -4085,12 +4015,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=3 happened=False scope=world: تحلیل و بررسی درباره سرنوشت مقاومت عراق و فشارهای سیاسی",
       "topic": "سیاست",
       "until": 1795943007.0691323
-    },
-    "v5|چرا سفر خلیفه حفتر، فرمانده ارتش ملی لیبی، به ترکیه اهمیت دارد؟": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=3 happened=True scope=world: تحلیل دیپلماتیک و سفر مقام خارجی فاقد خبر فوری و کلیدی",
-      "topic": "سیاست",
-      "until": 1795908759.085494
     },
     "v5|چندین کودک در انفجار مدرسه ای در افغانستان کشته یا زخمی شدند": {
       "ok": true,
@@ -4411,6 +4335,10 @@
     "iran points to europe’s war role after italians killed in kuwait strike": {
       "reason": "content_duplicate",
       "until": 1795899942.5199175
+    },
+    "israeli strike kills 2 workers at gaza clinic, doctors without borders says": {
+      "reason": "content_duplicate",
+      "until": 1795932170.882488
     },
     "putin unveils new nuclear submarine": {
       "reason": "content_duplicate",
@@ -5044,20 +4972,6 @@
   ],
   "_importance_rescue_log": [
     {
-      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Minor tournament medal, not top-tier",
-      "rescued": false,
-      "rule": "below-event-threshold",
-      "t": 1795880046,
-      "title": "یک طلا و یک برنز دیگر برای ملی پوشان فوتبال دستی در تورنمنت شانگهای"
-    },
-    {
-      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: Local league match, no national significance.",
-      "rescued": false,
-      "rule": "foreign-local-preselection",
-      "t": 1795880047,
-      "title": "دیدار تیم های استقلال و صنعت نفت آبادان"
-    },
-    {
       "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: دستگیری شکارچیان غیرمجاز در یزد",
       "rescued": false,
       "rule": "no-concrete-event",
@@ -5602,6 +5516,20 @@
       "rule": "foreign-local-preselection",
       "t": 1795908750,
       "title": "رمزارز محبوب ترامپ ها ۵۰ درصد ارزش خود را یک شبه از دست داد"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: مراسم محلی تجلیل شهدای نیروی دریایی",
+      "rescued": false,
+      "rule": "local-routine-low-value",
+      "t": 1795910562,
+      "title": "تجلیل از شهدای نیروی دریایی در تجمعات شبانه گنبدکاووس"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Religious statement, no concrete national impact",
+      "rescued": false,
+      "rule": "below-event-threshold",
+      "t": 1795910563,
+      "title": "مکتب فاطمی، الگوی تحقق ارزش های قرآنی در زندگی فردی و اجتماعی است"
     }
   ],
   "_join_button_cleanup_done": true,
@@ -9943,7 +9871,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1795908671
+    "at": 1795910479
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
