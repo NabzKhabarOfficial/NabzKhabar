@@ -2,14 +2,6 @@
   "_ai_extra_log": [
     {
       "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1795901582
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1795901583
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
       "t": 1795901583
     },
     {
@@ -159,6 +151,14 @@
     {
       "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
       "t": 1795914170
+    },
+    {
+      "e": "EDITOR BATCH: 3/3 via groq/openai/gpt-oss-120b",
+      "t": 1795915967
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 3x",
+      "t": 1795915982
     }
   ],
   "_ai_pace": {
@@ -168,7 +168,7 @@
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-11-28",
-      "n": 220
+      "n": 221
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-11-28",
@@ -180,11 +180,11 @@
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-11-29",
-      "n": 7
+      "n": 10
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-11-29",
-      "n": 7
+      "n": 10
     },
     "openrouter:*": {
       "day": "2026-11-28",
@@ -495,26 +495,32 @@
         "ok": 1,
         "other": 0
       },
+      "gemini:gemini-3.5-flash-lite": {
+        "429": 0,
+        "calls": 1,
+        "ok": 1,
+        "other": 0
+      },
       "groq:openai/gpt-oss-120b": {
         "429": 0,
-        "calls": 7,
+        "calls": 10,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 6,
+        "ok": 9,
         "other": 1
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 7,
+        "calls": 10,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 6,
-        "other": 1
+        "ok": 8,
+        "other": 2
       },
       "mistral:open-mistral-nemo": {
         "429": 0,
-        "calls": 4,
+        "calls": 6,
         "last_error": "HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402}",
         "ok": 0,
-        "other": 4
+        "other": 6
       }
     }
   },
@@ -1264,12 +1270,6 @@
   ],
   "_digest_last_date": "2026-11-28",
   "_editor_gate_cache": {
-    "v5|'poison seller' kenneth law apologises in court to the families of his victims": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Canadian court case, limited impact",
-      "topic": "قضایی",
-      "until": 1795914210.4062157
-    },
     "v5|11 handy ways you can reuse your old ipad": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=local: Tech tip, not a news event",
@@ -1354,12 +1354,6 @@
       "topic": "نظامی",
       "until": 1795964680.2846875
     },
-    "v5|iran war live: italy says drone in deadly kuwait attack was made in iran": {
-      "ok": true,
-      "reason": "ai groq/openai/gpt-oss-120b batch score=8 happened=True scope=world: Official claim linking Iran to Kuwait drone attack",
-      "topic": "سیاست",
-      "until": 1795914211.9754267
-    },
     "v5|iran war live: tanker on fire in hormuz as fighting in yemen continues": {
       "happened": true,
       "ok": true,
@@ -1404,6 +1398,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: Major military escalation and drone warfare between Russia and Ukraine.",
       "topic": "نظامی",
       "until": 1795937669.3804886
+    },
+    "v5|men in vienna rally against violence towards women": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=2 happened=True scope=local: Small protest against gender violence in Vienna",
+      "topic": "جامعه",
+      "until": 1796002367.7157462
     },
     "v5|miraculous rescue of boy from borehole in indonesia": {
       "ok": false,
@@ -2749,6 +2749,12 @@
       "topic": "اقتصاد",
       "until": 1795930458.514959
     },
+    "v5|رئیس هیات نظارت بر رفتار نمایندگان در مورد حفاری گنج توسط یک نماینده مجلس: یک چیزهایی بوده، نه اینکه چیزی نباشد/ فقط در زمان دریافت شکایت ورود می کنیم": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: Parliamentary ethics committee to investigate MP's treasure‑drilling claim",
+      "topic": "سیاست",
+      "until": 1796002365.6256716
+    },
     "v5|رجبی: روی ضد حمله های تیم ذوب آهن بازی را واگذار کردیم": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=0 happened=True scope=local: مصاحبه مربی فوتبال درباره شکست تیم در مسابقه داخلی.",
@@ -2920,12 +2926,6 @@
       "topic": "سلامت",
       "until": 1795932255.1522074
     },
-    "v5|سازمان جهانی بهداشت حملات اسرائیل به بخش سلامت در غزه را محکوم کرد": {
-      "ok": true,
-      "reason": "ai groq/openai/gpt-oss-120b batch score=7 happened=True scope=world: WHO condemns Israeli attack killing MSF staff",
-      "topic": "سلامت",
-      "until": 1795914211.9880588
-    },
     "v5|سازمان ملل: ۱.۴ میلیون فلسطینی در غزه گرفتار ناامنی غذایی هستند": {
       "ok": true,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=world: گزارش رسمی سازمان ملل درباره ناامنی غذایی گسترده در غزه.",
@@ -3075,12 +3075,6 @@
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: تیم سپاهان در لیگ برتر پیروز شد",
       "topic": "ورزش",
       "until": 1795970031.9062355
-    },
-    "v5|سکوهای رمزارزی در آزمون اعتماد/سرمایه مردم چقدر امن است؟": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=False scope=local: Discussion, no concrete event occurred",
-      "topic": "فناوری",
-      "until": 1795915962.6073296
     },
     "v5|سیل، صدها خانه را در مرکز ویتنام زیر آب برد": {
       "ok": false,
@@ -3369,6 +3363,12 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=7 happened=True scope=iran_national: هشدار رسمی فرمانده نیروی دریایی درباره پاسخ نظامی به دشمن",
       "topic": "نظامی",
       "until": 1795921398.419347
+    },
+    "v5|فعال شدن آژیر هشدار در مناطق مختلف عربستان؛ حمله موشکی انصارالله": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=8 happened=True scope=world: Missile attack triggers Saudi alerts",
+      "topic": "نظامی",
+      "until": 1796002367.6889658
     },
     "v5|فیلتر هوشمند ضدعفونی کننده مخترع شیرازی، گامی برای سلامت در فضاهای بسته": {
       "ok": false,
@@ -3877,12 +3877,6 @@
       "topic": "سیاست",
       "until": 1795917798.6962662
     },
-    "v5|وزیر دفاع: نیروی دریایی به سامانه های پیشرفته دفاعی تجهیز می شود": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: Future navy upgrades announced, no concrete implementation yet",
-      "topic": "نظامی",
-      "until": 1795915963.537943
-    },
     "v5|وفاداری پرهزینه به ترامپ؛ رؤیای ریاست جمهوری ونس و روبیو در خطر": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite score=2 happened=False scope=world: تحلیل و گمانه‌زنی رسانه‌ای درباره آینده سیاسی دو چهره آمریکایی است.",
@@ -4174,6 +4168,12 @@
       "topic": "قضایی",
       "until": 1795928661.3721917
     },
+    "v5|گزارش ها از حملات موشکی یمن به شرق عربستان و ریاض": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=8 happened=True scope=world: Yemen missiles hit eastern Saudi and Riyadh",
+      "topic": "نظامی",
+      "until": 1796002367.7028785
+    },
     "v5|گزارش ها از حملات هوایی عربستان به پایتخت و جنوب یمن": {
       "ok": true,
       "reason": "ai groq/openai/gpt-oss-20b batch score=8 happened=True scope=world: Saudi air attacks reported in Sana'a, southern Yemen.",
@@ -4407,6 +4407,10 @@
       "reason": "content_duplicate",
       "until": 1795883698.0049255
     },
+    "فعال شدن آژیر هشدار در مناطق مختلف عربستان؛ حمله موشکی انصارالله": {
+      "reason": "content_duplicate",
+      "until": 1795937582.60986
+    },
     "لهستان: خاک ما برای حملات اوکراین به کشورهای دیگر استفاده نخواهد شد": {
       "reason": "content_duplicate",
       "until": 1795881896.1770525
@@ -4428,6 +4432,10 @@
       "at": 1795860395.5846796,
       "reason": "final_guard:ai-contradiction",
       "until": 1795881995.5846796
+    },
+    "گزارش ها از حملات موشکی یمن به شرق عربستان و ریاض": {
+      "reason": "content_duplicate",
+      "until": 1795937574.2547407
     },
     "۲۲ شهید و زخمی در حملات توپخانه ای عربستان به صعده": {
       "reason": "content_duplicate",
@@ -4970,13 +4978,6 @@
     }
   ],
   "_importance_rescue_log": [
-    {
-      "ai": "ai groq/openai/gpt-oss-20b score=7 happened=True scope=world: IAEA appoints sanctioned Russian official as deputy",
-      "rescued": true,
-      "rule": "strict-source-below-importance(7<10)",
-      "t": 1795881873,
-      "title": "دفاع گروسی از انتصاب مقام روس در آژانس بین المللی انرژی اتمی"
-    },
     {
       "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Domestic league match, not top‑tier national/international event",
       "rescued": false,
@@ -5529,6 +5530,13 @@
       "rule": "no-concrete-event",
       "t": 1795912368,
       "title": "11 handy ways you can reuse your old iPad"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: Parliamentary ethics committee to investigate MP's treasure‑drilling claim",
+      "rescued": false,
+      "rule": "below-event-threshold",
+      "t": 1795915965,
+      "title": "رئیس هیات نظارت بر رفتار نمایندگان در مورد حفاری گنج توسط یک نماینده مجلس: یک چیزهایی بوده، نه اینکه چیزی نباشد/ فقط در "
     }
   ],
   "_join_button_cleanup_done": true,
@@ -9777,7 +9785,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1795914079
+    "at": 1795915878
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -9812,6 +9820,10 @@
     "last_error": "bad body JSONDecodeError: OK\r\n",
     "last_failure": 1791936876,
     "last_status": 599
+  },
+  "groq:openai/gpt-oss-20b": {
+    "last_quality_failure": 1795915979,
+    "last_status": 422
   },
   "groq:qwen/qwen3-32b": {
     "disabled_until": 1792151656.0,
