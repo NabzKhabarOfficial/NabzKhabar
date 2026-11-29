@@ -1,22 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR BATCH groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1795901593
-    },
-    {
-      "e": "EDITOR BATCH: 3/3 via gemini/gemini-3.5-flash-lite",
-      "t": 1795901597
-    },
-    {
-      "e": "AI PACE: groq:openai/gpt-oss-120b held 15x, groq:openai/gpt-oss-20b held 13x",
-      "t": 1795901678
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
-      "t": 1795903418
-    },
-    {
       "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
       "t": 1795903418
     },
@@ -159,12 +143,28 @@
     {
       "e": "EDITOR BATCH: 3/3 via groq/openai/gpt-oss-120b",
       "t": 1795919562
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1795921373
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1795921374
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1795921375
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 5x",
+      "t": 1795921389
     }
   ],
   "_ai_pace": {
     "gemini:gemini-3.1-flash-lite": {
       "day": "2026-11-28",
-      "n": 129
+      "n": 130
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-11-28",
@@ -180,11 +180,11 @@
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-11-29",
-      "n": 13
+      "n": 16
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-11-29",
-      "n": 11
+      "n": 16
     },
     "openrouter:*": {
       "day": "2026-11-28",
@@ -491,8 +491,8 @@
     "2026-11-29": {
       "gemini:gemini-3.1-flash-lite": {
         "429": 0,
-        "calls": 1,
-        "ok": 1,
+        "calls": 2,
+        "ok": 2,
         "other": 0
       },
       "gemini:gemini-3.5-flash-lite": {
@@ -517,24 +517,24 @@
       },
       "groq:openai/gpt-oss-120b": {
         "429": 0,
-        "calls": 13,
+        "calls": 16,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"ma",
-        "ok": 11,
+        "ok": 14,
         "other": 2
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 11,
-        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 8,
-        "other": 3
+        "calls": 16,
+        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"ma",
+        "ok": 12,
+        "other": 4
       },
       "mistral:open-mistral-nemo": {
         "429": 0,
-        "calls": 6,
+        "calls": 7,
         "last_error": "HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402}",
         "ok": 0,
-        "other": 6
+        "other": 7
       }
     }
   },
@@ -1356,12 +1356,6 @@
       "topic": "ورزش",
       "until": 1795993422.674436
     },
-    "v5|hunted beyond borders: allegations of tanzanian repression in kenya": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=3 happened=True scope=world: گزارش پیرامون ناپدید شدن فعال سیاسی، خارج از اولویت اول ایران.",
-      "topic": "جامعه",
-      "until": 1795919859.0518768
-    },
     "v5|iran points to europe’s war role after italians killed in kuwait strike": {
       "ok": true,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=8 happened=True scope=world: موضع‌گیری رسمی ایران درباره درگیری و کشته شدن اتباع اروپایی در کویت.",
@@ -1385,12 +1379,6 @@
       "score": 8,
       "topic": "سیاست",
       "until": 1795997095.5390203
-    },
-    "v5|israel kills two msf staff in targeted strike on gaza clinic": {
-      "ok": true,
-      "reason": "ai groq/openai/gpt-oss-20b batch score=8 happened=True scope=world: Israeli strike kills two MSF staff in Gaza clinic.",
-      "topic": "حادثه",
-      "until": 1795919570.911498
     },
     "v5|israeli strike on doctors without borders clinic in gaza kills two staff": {
       "happened": true,
@@ -1473,12 +1461,6 @@
       "topic": "حادثه",
       "until": 1795948448.525562
     },
-    "v5|taiwan votes in local elections to choose mayors, other leaders": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Taiwan local elections, limited international impact",
-      "topic": "سیاست",
-      "until": 1795919569.4064183
-    },
     "v5|trump’s tariffs have become america’s new normal": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=False scope=world: تحلیل و گمانه‌زنی درباره سیاست‌های تجاری است.",
@@ -1553,6 +1535,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: حمله نظامی منجر به کشته شدن کارکنان سازمان بین‌المللی در غزه.",
       "topic": "حادثه",
       "until": 1795935855.3255649
+    },
+    "v5|«کلاهبردار زنجیره ای» بوی شکست را احساس کرد: حاضرم نخست وزیر اول نباشم / سی ان ان: نتانیاهو در تنگنای گزینه ها به آیزنکوت پیشنهاد تقسیم قدرت داد": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-20b score=8 happened=True scope=world: Netanyahu proposes power‑sharing to Saenzkot",
+      "topic": "سیاست",
+      "until": 1796007774.1421852
     },
     "v5|آتش نشان هایی با چهار پا و اشتهای سیری ناپذیر": {
       "ok": false,
@@ -1640,6 +1628,12 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=3 happened=False scope=world: گمانه‌زنی و احتمال سفر رهبر کره شمالی، رویداد قطعی نیست.",
       "topic": "سیاست",
       "until": 1795948424.2166693
+    },
+    "v5|احداث بیمارستان شرق گرگان با سرمایه گذاری بیش از هزار میلیاردی": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: محلی، سرمایه‌گذاری بیمارستانی، اثر ملی کم",
+      "topic": "سلامت",
+      "until": 1796007771.2108076
     },
     "v5|احمدی: تن دادن به قضا و قدر دور از شئون حکمرانی عقلانی است / گزینه ترامپ علیه ایران کاملا جدی است / ایران از لحاظ حقوقی مجاز است که اقدام نظامی کند": {
       "ok": false,
@@ -1787,12 +1781,6 @@
       "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Domestic league match, not top‑tier national/international event",
       "topic": "ورزش",
       "until": 1795968275.329679
-    },
-    "v5|استقلال به دنبال بازگشت به کورس/ جدال سپاهان برای حفظ صدر": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=False scope=local: Domestic league preview, low national impact",
-      "topic": "ورزش",
-      "until": 1795919568.2862442
     },
     "v5|استقلال در آزمون آبادانی ها؛ تراکتور و سپاهان به دنبال سه امتیاز": {
       "ok": false,
@@ -2205,12 +2193,6 @@
       "topic": "جامعه",
       "until": 1795941255.6620195
     },
-    "v5|تأکید قطر و کانادا بر حمایت از بازسازی سوریه و حقوق فلسطینی ها": {
-      "ok": true,
-      "reason": "ai groq/openai/gpt-oss-20b batch score=8 happened=True scope=world: Qatar, Canada call for Syria reconstruction, Palestinian rights.",
-      "topic": "سیاست",
-      "until": 1795919570.9355206
-    },
     "v5|تازه های «خانواده» در اصفهان": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite score=1 happened=False scope=local: مقاله تحلیلی و کلی درباره نهاد خانواده در اصفهان",
@@ -2330,6 +2312,12 @@
       "reason": "ai groq/openai/gpt-oss-20b score=7 happened=True scope=iran_national: کشتار مولوی در حوادث تروریستی",
       "topic": "نظامی",
       "until": 1795964660.8145509
+    },
+    "v5|تظاهرات حامیان فلسطین در انگلیس و سوئد": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: پروتست‌های محلی در انگلستان و سوئد",
+      "topic": "جامعه",
+      "until": 1796007772.2692773
     },
     "v5|تغییر الگوی ابتلا به hiv در ایران": {
       "ok": false,
@@ -2528,12 +2516,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=3 happened=False scope=iran_national: نظر و پیشنهاد روزنامه نگار، فاقد تصمیم رسمی یا اقدام.",
       "topic": "سیاست",
       "until": 1795932278.180824
-    },
-    "v5|حسین شریعتمداری: حمله ویرانگر ایران به تاسیسات نفت و گاز کشورهای عرب حوزه خلیج فارس، می تواند محاصره امریکا را پایان دهد": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=3 happened=False scope=iran_national: پیشنهاد و نظر شخصی یک مقام غیررسمی، فاقد رویداد عینی.",
-      "topic": "سیاست",
-      "until": 1795919859.0395112
     },
     "v5|حفاظت اضطراری از چهار پل تاریخی لرستان در برابر خطر سیلاب": {
       "ok": false,
@@ -2841,6 +2823,12 @@
       "topic": "فناوری",
       "until": 1795932255.74087
     },
+    "v5|روزنامه اطلاعات: با تغییر قانون اساسی باید مجلس و نظام پارلمانی کشور را از ناکارآمدی کنونی نجات دهیم": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: پیشنهاد دو مجلس، تصمیم رسمی نیست",
+      "topic": "سیاست",
+      "until": 1796007773.4083421
+    },
     "v5|روزنامه های ورزشی شنبه هفتم آذر ۱۴۰۵": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=local: بررسی روزنامه‌های ورزشی و اخبار روتین مطبوعات فاقد اهمیت ملی است.",
@@ -2993,6 +2981,12 @@
       "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Club match early goal, no national significance",
       "topic": "ورزش",
       "until": 1795971787.4255605
+    },
+    "v5|سرنوشت پرونده دنی آلوز در دیوان عالی اسپانیا؛ احتمال بازگشت ستاره سابق بارسلونا به زندان": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: Review of former footballer’s legal case",
+      "topic": "قضایی",
+      "until": 1796007774.758464
     },
     "v5|سفر وزیر ترانسپورت افغانستان به سیستان وبلوچستان با هدف توسعه روابط دوجانبه": {
       "ok": false,
@@ -3645,6 +3639,15 @@
       "topic": "سیاست",
       "until": 1795921401.6830096
     },
+    "v5|نادر انتصار: پیروزی دموکرات ها لزوماً به نفع ایران نیست / اختلاف جمهوری خواهان و دموکرات ها بر سر جنگ نیست": {
+      "happened": false,
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=iran_national: نظر درباره انتخابات آمریکا، بدون رویداد واقعی",
+      "scope": "iran_national",
+      "score": 2,
+      "topic": "سیاست",
+      "until": 1796007776.0119445
+    },
     "v5|نامزد انتخابات فرانسه: هیچ کس نمی تواند چین را شکست دهد": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=True scope=world: Personal opinion of a candidate, not an official state policy.",
@@ -4038,12 +4041,6 @@
       "topic": "سیاست",
       "until": 1795932286.060819
     },
-    "v5|کانادا سفیر روسیه را به دلیل ورود موشک های روسی به لهستان احضار کرد": {
-      "ok": true,
-      "reason": "ai groq/openai/gpt-oss-20b batch score=8 happened=True scope=world: Canada summons Russian ambassador over missiles in Poland.",
-      "topic": "سیاست",
-      "until": 1795919570.9237525
-    },
     "v5|کانادا سفیر روسیه را در پی ادعای حملات موشکی مسکو به لهستان احضار کرد": {
       "ok": true,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=7 happened=True scope=world: اقدام دیپلماتیک رسمی در سطح بین‌المللی میان دو کشور.",
@@ -4160,12 +4157,6 @@
       "reason": "ai groq/openai/gpt-oss-120b batch score=8 happened=True scope=world: Yemen missiles hit eastern Saudi and Riyadh",
       "topic": "نظامی",
       "until": 1796002367.7028785
-    },
-    "v5|گزارش ها از حملات هوایی عربستان به پایتخت و جنوب یمن": {
-      "ok": true,
-      "reason": "ai groq/openai/gpt-oss-20b batch score=8 happened=True scope=world: Saudi air attacks reported in Sana'a, southern Yemen.",
-      "topic": "حادثه",
-      "until": 1795919570.9472435
     },
     "v5|گزارش ها از حمله به مواضع حساس در جازان عربستان": {
       "happened": true,
@@ -4347,6 +4338,10 @@
     "ukraine’s deep strikes grow in scale and scope across russia and beyond": {
       "reason": "content_duplicate",
       "until": 1795884963.5647583
+    },
+    "«کلاهبردار زنجیره ای» بوی شکست را احساس کرد: حاضرم نخست وزیر اول نباشم / سی ان ان: نتانیاهو در تنگنای گزینه ها به آیزنکوت پیشنهاد تقسیم قدرت داد": {
+      "reason": "content_duplicate",
+      "until": 1795942989.7750976
     },
     "ارتش: یک نفتکش متخلف در شرق تنگه هرمز دچار آتش سوزی شد": {
       "reason": "content_duplicate",
@@ -4978,41 +4973,6 @@
   ],
   "_importance_rescue_log": [
     {
-      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: افزایش مسمومیت الکلی در استان",
-      "rescued": false,
-      "rule": "strict-source-below-importance(9<10)",
-      "t": 1795881875,
-      "title": "افزایش مسمومیت های الکلی در کهگیلویه و بویراحمد به ۱۸ نفر"
-    },
-    {
-      "ai": "ai gemini/gemini-3.5-flash-lite score=7 happened=True scope=iran_national: کسب مقام نایب قهرمانی جهان توسط ورزشکار ایرانی",
-      "rescued": true,
-      "rule": "strict-source-below-importance(8<10)",
-      "t": 1795881876,
-      "title": "نایب قهرمانی کیاشا محبوبی در مسابقات شطرنج نوجوانان جهان"
-    },
-    {
-      "ai": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=local: انتشار کتاب یک فرد عادی اهمیت ملی یا بین‌المللی ندارد",
-      "rescued": false,
-      "rule": "below-event-threshold",
-      "t": 1795881880,
-      "title": "کتاب «بو (پدر)» منتشر شد"
-    },
-    {
-      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Domestic league match, not top‑tier national/international event",
-      "rescued": false,
-      "rule": "foreign-local-preselection",
-      "t": 1795883631,
-      "title": "تثبیت صدرنشینی سپاهان با بُردی قاطع؛ سقوط آزاد نساجی ادامه دارد"
-    },
-    {
-      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: تیم سپاهان در لیگ برتر پیروز شد",
-      "rescued": false,
-      "rule": "local-routine-low-value",
-      "t": 1795883631,
-      "title": "سپاهان با جشنواره گل مقابل نساجی به پرسپولیس رسید"
-    },
-    {
       "ai": "ai gemini/gemini-3.5-flash-lite score=2 happened=False scope=local: اظهارات مقام استانی درباره ضرورت صرفه جویی و توسعه محلی",
       "rescued": false,
       "rule": "strict-source-below-importance(9<10)",
@@ -5536,6 +5496,41 @@
       "rule": "foreign-local-preselection",
       "t": 1795919560,
       "title": "۲۵۲ عملیات آتش نشانی در گرگان طی آبان ماه ثبت شد"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: محلی، سرمایه‌گذاری بیمارستانی، اثر ملی کم",
+      "rescued": false,
+      "rule": "strict-source-below-importance(7<10)",
+      "t": 1795921371,
+      "title": "احداث بیمارستان شرق گرگان با سرمایه گذاری بیش از هزار میلیاردی"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: پروتست‌های محلی در انگلستان و سوئد",
+      "rescued": false,
+      "rule": "foreign-local-preselection",
+      "t": 1795921372,
+      "title": "تظاهرات حامیان فلسطین در انگلیس و سوئد"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: پیشنهاد دو مجلس، تصمیم رسمی نیست",
+      "rescued": false,
+      "rule": "strict-source-below-importance(8<10)",
+      "t": 1795921373,
+      "title": "روزنامه اطلاعات: با تغییر قانون اساسی باید مجلس و نظام پارلمانی کشور را از ناکارآمدی کنونی نجات دهیم"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-20b score=8 happened=True scope=world: Netanyahu proposes power‑sharing to Saenzkot",
+      "rescued": true,
+      "rule": "below-event-threshold",
+      "t": 1795921374,
+      "title": "«کلاهبردار زنجیره ای» بوی شکست را احساس کرد: حاضرم نخست وزیر اول نباشم / سی ان ان: نتانیاهو در تنگنای گزینه ها به آیزنکو"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: Review of former footballer’s legal case",
+      "rescued": false,
+      "rule": "foreign-local-preselection",
+      "t": 1795921374,
+      "title": "سرنوشت پرونده دنی آلوز در دیوان عالی اسپانیا؛ احتمال بازگشت ستاره سابق بارسلونا به زندان"
     }
   ],
   "_join_button_cleanup_done": true,
@@ -9784,7 +9779,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1795919474
+    "at": 1795921287
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -9821,7 +9816,7 @@
     "last_status": 599
   },
   "groq:openai/gpt-oss-20b": {
-    "last_quality_failure": 1795915979,
+    "last_quality_failure": 1795921382,
     "last_status": 422
   },
   "groq:qwen/qwen3-32b": {
