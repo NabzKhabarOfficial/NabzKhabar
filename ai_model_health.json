@@ -1,30 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1795907013
-    },
-    {
-      "e": "EDITOR GATE gemini/gemini-3.8-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
-      "t": 1795907013
-    },
-    {
-      "e": "EDITOR GATE gemini/gemini-3.6-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
-      "t": 1795907018
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1795907022
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1795907022
-    },
-    {
-      "e": "AI PACE: groq:openai/gpt-oss-120b held 6x, groq:openai/gpt-oss-20b held 5x",
-      "t": 1795907054
-    },
-    {
       "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
       "t": 1795908749
     },
@@ -159,36 +135,60 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 11x, groq:openai/gpt-oss-20b held 10x",
       "t": 1795923246
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1795926788
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1795926788
+    },
+    {
+      "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1795926789
+    },
+    {
+      "e": "EDITOR BATCH groq/openai/gpt-oss-20b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
+      "t": 1795926791
+    },
+    {
+      "e": "EDITOR BATCH: 4/4 via gemini/gemini-3.1-flash-lite",
+      "t": 1795926793
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 10x, groq:openai/gpt-oss-20b held 7x",
+      "t": 1795926873
     }
   ],
   "_ai_pace": {
     "gemini:gemini-3.1-flash-lite": {
       "day": "2026-11-28",
-      "n": 134
+      "n": 138
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-11-28",
-      "n": 230
+      "n": 235
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-11-28",
-      "n": 103
+      "n": 106
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-11-28",
-      "n": 103
+      "n": 106
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-11-29",
-      "n": 18
+      "n": 21
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-11-29",
-      "n": 18
+      "n": 21
     },
     "openrouter:*": {
-      "day": "2026-11-28",
-      "n": 32
+      "day": "2026-11-29",
+      "n": 1
     }
   },
   "_ai_usage": {
@@ -491,50 +491,64 @@
     "2026-11-29": {
       "gemini:gemini-3.1-flash-lite": {
         "429": 0,
-        "calls": 5,
-        "ok": 5,
+        "calls": 7,
+        "ok": 7,
         "other": 0
       },
       "gemini:gemini-3.5-flash-lite": {
         "429": 0,
-        "calls": 10,
-        "ok": 10,
-        "other": 0
+        "calls": 15,
+        "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
+        "ok": 14,
+        "other": 1
       },
       "gemini:gemini-3.6-flash": {
-        "429": 3,
-        "calls": 5,
+        "429": 6,
+        "calls": 8,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "ok": 2,
         "other": 0
       },
       "gemini:gemini-3.8-flash": {
-        "429": 4,
-        "calls": 4,
+        "429": 7,
+        "calls": 7,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "ok": 0,
         "other": 0
       },
       "groq:openai/gpt-oss-120b": {
         "429": 0,
-        "calls": 18,
+        "calls": 21,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 15,
+        "ok": 18,
         "other": 3
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 18,
-        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"ma",
-        "ok": 12,
-        "other": 6
+        "calls": 21,
+        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
+        "ok": 14,
+        "other": 7
+      },
+      "mistral:ministral-8b-latest": {
+        "429": 0,
+        "calls": 2,
+        "last_error": "HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402}",
+        "ok": 0,
+        "other": 2
       },
       "mistral:open-mistral-nemo": {
         "429": 0,
-        "calls": 11,
+        "calls": 16,
         "last_error": "HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402}",
         "ok": 0,
-        "other": 11
+        "other": 16
+      },
+      "openrouter:openrouter/free": {
+        "429": 0,
+        "calls": 1,
+        "ok": 1,
+        "other": 0
       }
     }
   },
@@ -1273,6 +1287,13 @@
       "t": 1795923234.5128775,
       "title": "فزونی خانه های خالی بر متقاضیان و حاکمیت رکود تورمی بر بازار مسکن",
       "urgent": false
+    },
+    {
+      "label": "موضع‌گیری",
+      "level": 4,
+      "t": 1795926825.845768,
+      "title": "منصور حقیقت پور: جریان تندرو دارای تفکر و اندیشه ای مانند گروهک مسلح فرقان است",
+      "urgent": false
     }
   ],
   "_digest_last_date": "2026-11-28",
@@ -1529,12 +1550,6 @@
       "topic": "جامعه",
       "until": 1795952060.9701085
     },
-    "v5|«پرچم دروغینی» دیگر در کویت؛ آیا برای کشاندن اروپا به جنگ علیه ایران سناریویی در کار است؟": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: Attack on military facility with casualties in the Middle East.",
-      "topic": "نظامی",
-      "until": 1795923201.617215
-    },
     "v5|«پزشکان بدون مرز» حمله رژیم صهیونیستی به درمانگاه غزه را محکوم کرد": {
       "ok": true,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: حمله نظامی منجر به کشته شدن کارکنان سازمان بین‌المللی در غزه.",
@@ -1558,12 +1573,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=3 happened=False scope=world: تحلیل و هشدار رسانه‌ای، فاقد رویداد قطعی",
       "topic": "سیاست",
       "until": 1796009585.9243705
-    },
-    "v5|آخرین وضعیت ادغام دانشگاه های «تهران» و «علوم پزشکی تهران»": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=3 happened=False scope=iran_national: موافقت اولیه ادغام دو دانشگاه و نیازمند پیگیری در سطح ریاست‌جمهوری",
-      "topic": "سلامت",
-      "until": 1795926773.395251
     },
     "v5|آزادسازی ۶۵۲ هکتار از اراضی کیش با ارزش ۷۰۰ هزار میلیارد تومان": {
       "ok": false,
@@ -1787,6 +1796,12 @@
       "topic": "سیاست",
       "until": 1795950265.3281493
     },
+    "v5|استقرار ۱۰۳ پزشک متخصص در لرستان": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: پزشکان متخصص در استان لزوماً خبر ملی نیست",
+      "topic": "سلامت",
+      "until": 1796013188.135009
+    },
     "v5|استقلال - نفت آبادان؛ تقابل دیدنی سرمربیان خوزستانی": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=iran_national: Club match, not a top-tier event",
@@ -1931,12 +1946,6 @@
       "topic": "سیاست",
       "until": 1795944860.5709183
     },
-    "v5|انتقال مهدی طارمی به بایرن مونیخ؛ شایعه جذاب اما دور از ذهن": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=False scope=world: شایعه نقل‌وانتقالات ورزشی و گمانه‌زنی فاقد رویداد قطعی",
-      "topic": "ورزش",
-      "until": 1795924996.708349
-    },
     "v5|انجمن بلاکچین ایران توقف هماهنگ معاملات تتر– تومان را اعلام کرد": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=5 happened=True scope=iran_national: Significant industry-wide restriction affecting crypto-currency trading in Iran.",
@@ -2036,6 +2045,12 @@
       "topic": "جامعه",
       "until": 1795946625.4104626
     },
+    "v5|اینفوگرافیک | هر محله یک تجربه موفق؛ فراخوان ملی ارسال آثار به خراسان شمالی": {
+      "ok": false,
+      "reason": "ai gemini/gemini-3.1-flash-lite batch score=0 happened=False scope=local: Local provincial event and call for submissions, not national news.",
+      "topic": "جامعه",
+      "until": 1796013193.3566086
+    },
     "v5|ایهود باراک: نتانیاهو را باید سرنگون کرد، نه نجات داد": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=world: باراک: نتانیاهو باید سرنگون شود، نه نجات",
@@ -2120,12 +2135,6 @@
       "topic": "ورزش",
       "until": 1795964661.3964918
     },
-    "v5|برآورد ۳۹۵۰۰ مبتلا به hiv در ایران / کاهش انتقال از اعتیاد تزریقی و افزایش سهم زنان مبتلا": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=True scope=iran_national: Routine statistical report on health status, not a major event.",
-      "topic": "سلامت",
-      "until": 1795925015.451537
-    },
     "v5|برخورد خودروها با عابران در وکیل آباد مشهد؛ چند نفر مصدوم شدند": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: حادثه رانندگی در مشهد",
@@ -2149,12 +2158,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=1 happened=False scope=local: جشنواره محلی و استانی، فاقد اهمیت ملی یا بین‌المللی",
       "topic": "جامعه",
       "until": 1795962786.0515437
-    },
-    "v5|بمباران یک محله مسکونی در پایتخت یمن": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: Bombing of a capital city in a regional war zone.",
-      "topic": "نظامی",
-      "until": 1795925015.44135
     },
     "v5|بهترین بازیکن و دروازه بان برای تیم ملی ایران": {
       "ok": true,
@@ -2606,12 +2609,6 @@
       "topic": "جامعه",
       "until": 1795955707.8867426
     },
-    "v5|خنده معنادار فرمانده نیروی دریایی ارتش در واکنش به ادعای ترامپ درباره نابودی نیروی دریایی ایران": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.1-flash-lite score=3 happened=True scope=iran_national: Routine reaction to political rhetoric, lacks strategic policy change or decision.",
-      "topic": "سیاست",
-      "until": 1795924993.5815191
-    },
     "v5|دادستان کل کشور: خسارت های ناشی از تحریم های اقتصادی باید مستندسازی شود": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: بیانیه بدون تصمیم اجرایی، صرفاً فراخوان مستندسازی خسارات تحریم",
@@ -3035,17 +3032,17 @@
       "topic": "اقتصاد",
       "until": 1795937669.365963
     },
+    "v5|سقوط پژوپارس از پل در جاده دامغان - سمنان ۵ مصدوم برجای گذاشت": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Local traffic accident with few injuries, not nationally significant",
+      "topic": "حادثه",
+      "until": 1796013186.6348736
+    },
     "v5|سلامت ۷۳۷ کارگر در ۳۳ واحد تولیدی یزد پایش شد": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: Health monitoring of 737 workers in Yazd",
       "topic": "سلامت",
       "until": 1795953846.6053312
-    },
-    "v5|سناتور آمریکایی خواستار قطع بودجه جنگ علیه ایران شد": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=True scope=world: Individual senator's opinion does not constitute official US government policy.",
-      "topic": "سیاست",
-      "until": 1795923201.6274455
     },
     "v5|سناتور آمریکایی: کنگره باید به جنگ غیرقانونی علیه ایران پایان دهد": {
       "happened": true,
@@ -3248,12 +3245,6 @@
       "topic": "سیاست",
       "until": 1795979010.7502728
     },
-    "v5|ضرب و شتم محیط بان و همیار طبیعت در پارک ملی دنا توسط شکارچیان مسلح": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=3 happened=True scope=local: درگیری محلی با شکارچیان و ضرب‌وشتم محیط‌بان، خبری استانی است",
-      "topic": "جامعه",
-      "until": 1795924988.2276692
-    },
     "v5|ضریب فزاینده از ۸ به ۵.۹ رسید؛ سهم بانک مرکزی در این افت چقدر بود؟": {
       "ok": true,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=7 happened=True scope=iran_national: Official report on significant monetary policy indicators by central bank.",
@@ -3410,6 +3401,12 @@
       "topic": "اقتصاد",
       "until": 1795937663.881634
     },
+    "v5|لحظه هولناک فرود هواپیما همزمان با زلزله": {
+      "ok": false,
+      "reason": "ai gemini/gemini-3.1-flash-lite batch score=5 happened=True scope=world: Earthquake in California is news, but no mass casualties reported.",
+      "topic": "حادثه",
+      "until": 1796013193.3478057
+    },
     "v5|لهستان: خاک ما برای حملات اوکراین به کشورهای دیگر استفاده نخواهد شد": {
       "ok": true,
       "reason": "ai gemini/gemini-3.6-flash batch score=7 happened=True scope=world: اعلام موضع رسمی وزیر خارجه لهستان درباره جنگ اوکراین",
@@ -3439,12 +3436,6 @@
       "reason": "ai gemini/gemini-3.6-flash batch score=2 happened=False scope=iran_national: تحلیل و اظهار نظر کارشناسی حقوقی بدون رویداد جدید",
       "topic": "سیاست",
       "until": 1795946685.386733
-    },
-    "v5|مدرس علوم اقتصاد: سرمایه گذاران باید با نگاه بلندمدت وارد بورس شوند": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=local: توصیه کارشناس اقتصادی درباره بورس، رویداد مهمی نیست.",
-      "topic": "اقتصاد",
-      "until": 1795926785.721885
     },
     "v5|مدل هوش مصنوعی magi-2 معرفی شد؛ قدرتمند در تولید ویدیو و صدا با ۴۸۰ میلیارد پارامتر [تماشا کنید]": {
       "ok": false,
@@ -3515,12 +3506,6 @@
       "topic": "نظامی",
       "until": 1795935855.3425758
     },
-    "v5|مصرف آنتی بیوتیک در ایران بیش از سه برابر میانه جهانی است؛ سهم آنتی بیوتیک های پرخطر، بیش از ۵۰ درصد / زنگ خطر مقاومت میکروبی": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=False scope=iran_national: Statistical report and health warning, not a specific event.",
-      "topic": "سلامت",
-      "until": 1795923201.6566157
-    },
     "v5|مصرف آنتی بیوتیک در ایران تا سه برابر میانگین جهانی است": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=4 happened=True scope=iran_national: هشدار کارشناسی درباره مصرف بالای آنتی‌بیوتیک.",
@@ -3590,6 +3575,12 @@
       "topic": "نظامی",
       "until": 1795991575.8560572
     },
+    "v5|مقاوم سازی مسکن روستایی فارس پنج درصد بالاتر از میانگین کشوری": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: مقاوم سازی مسکن روستایی در فارس",
+      "topic": "سیاست",
+      "until": 1796013189.322899
+    },
     "v5|مقایسه جنگنده سوخو۵۷ با دیگر هواپیماهای روسیه در جنگ اوکراین": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=False scope=world: تحلیل نظامی و گمانه‌زنی درباره کارایی تجهیزات است و نه رویداد.",
@@ -3613,6 +3604,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=7 happened=True scope=world: تغییر استراتژی صادرات نفت در تنگه هرمز دارای اهمیت راهبردی جهانی است.",
       "topic": "اقتصاد",
       "until": 1795944861.754405
+    },
+    "v5|منصور حقیقت پور: تندروها، تفکرشان مانند گروهک تروریستی فرقان است / هم پول دارند، هم رسانه، هم فتوا، هم سازمان": {
+      "ok": true,
+      "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=True scope=iran_national: Routine political opinion by a former official, not a top decision.",
+      "topic": "سیاست",
+      "until": 1796013193.3384795
     },
     "v5|مهاجرت مقامات ارشد دولت ترامپ به پایگاه های نظامی در واشنگتن / گزارش یواس ای تودی از اقامت مقام های آمریکایی در پادگان های نظامی": {
       "ok": false,
@@ -3785,12 +3782,6 @@
       "topic": "فناوری",
       "until": 1795964683.5849817
     },
-    "v5|هوش مصنوعی، تراشه های حافظه را نایاب می کند؟": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=False scope=world: Speculative analysis about market trends, not a concrete event.",
-      "topic": "فناوری",
-      "until": 1795923201.63725
-    },
     "v5|واعظ آشتیانی: حق مردم نیست که قوه مجریه ناتوان عمل کند و مجلس نظاره گر باشد/ مجلس تاکنون توانایی نظارتی خود را از دست داده است": {
       "happened": false,
       "ok": false,
@@ -3884,12 +3875,6 @@
       "topic": "حادثه",
       "until": 1795937663.8324552
     },
-    "v5|وقوع حادثه امنیتی برای یک کشتی باری در دریای عمان": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=8 happened=True scope=world: وقوع حادثه امنیتی برای کشتی در دریای عمان",
-      "topic": "حادثه",
-      "until": 1795923196.2650864
-    },
     "v5|وقوع چند انفجار مهیب در شهر جیزان عربستان": {
       "ok": true,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: Explosions in a Saudi city are significant regional security events.",
@@ -3974,12 +3959,6 @@
       "topic": "سلامت",
       "until": 1795962796.799367
     },
-    "v5|پیرصالحی: افزایش قیمت دارو اجتناب ناپذیر است": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=False scope=iran_national: Routine official remark about future policy, not a finalized decision.",
-      "topic": "اقتصاد",
-      "until": 1795923201.6469889
-    },
     "v5|پیشرفت ۷۰ درصدی کارخانه ریخته گری اسدآباد/افتتاح تصفیه خانه شهرک صنعتی در اوایل سال آینده": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=local: خبر محلی و گزارش پیشرفت پروژه در شهرستان اسدآباد",
@@ -3997,6 +3976,12 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=3 happened=False scope=world: تحلیل و بررسی درباره سرنوشت مقاومت عراق و فشارهای سیاسی",
       "topic": "سیاست",
       "until": 1795943007.0691323
+    },
+    "v5|چرا نباید تغییر کنگره را با تغییر راهبرد واشنگتن اشتباه گرفت؟": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-120b score=8 happened=True scope=world: Midterm elections finished, Congress shift impacts US foreign policy globally",
+      "topic": "سیاست",
+      "until": 1796013187.426998
     },
     "v5|چندین کودک در انفجار مدرسه ای در افغانستان کشته یا زخمی شدند": {
       "ok": true,
@@ -4021,6 +4006,12 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=1 happened=False scope=local: مقاله تحلیلی و تبلیغاتی درباره فرزندآوری و مسائل جمعیتی.",
       "topic": "جامعه",
       "until": 1795926805.2246146
+    },
+    "v5|کابل: سیاست پاکستان در قبال افغانستان «غیرعقلانی» است": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-20b score=7 happened=True scope=world: Official Afghan FM criticizes Pakistan's policy.",
+      "topic": "سیاست",
+      "until": 1796013188.7060509
     },
     "v5|کابینه نتانیاهو تا چهارشنبه سقوط می کند؟": {
       "ok": false,
@@ -4196,6 +4187,12 @@
       "topic": "ورزش",
       "until": 1795966446.823068
     },
+    "v5|یک نفتکش متخلف در شرق تنگه هرمز دچار آتش سوزی شد": {
+      "ok": true,
+      "reason": "ai gemini/gemini-3.1-flash-lite batch score=9 happened=True scope=world: Explosion of a tanker in the Strait of Hormuz is world news.",
+      "topic": "نظامی",
+      "until": 1796013193.3289719
+    },
     "v5|یک هزار و ۲۹۰ کیلوگرم چوب قاچاق بید در سقز کشف شد": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: چوب قاچاق در سقز ضبط شد",
@@ -4318,6 +4315,10 @@
     }
   },
   "_editorial_blocks": {
+    "dozens killed in myanmar military strikes on wedding venue and school": {
+      "reason": "content_duplicate",
+      "until": 1795948473.0058556
+    },
     "gaza strike kills two doctors without borders staff israel links to hamas": {
       "reason": "content_duplicate",
       "until": 1795930376.1364179
@@ -4349,16 +4350,6 @@
     }
   },
   "_event_judge_log": [
-    {
-      "confirm": "gemini/gemini-3.1-flash-lite:repeat",
-      "head": "بمباران محله مسکونی در صنعا توسط جنگنده های سعودی ⚡️ جنگنده های متجاوز سعودی ساعاتی قبل یک محله مسکونی در منطق",
-      "id": "e9928e4557",
-      "match": "افزایش شمار شهدای حملات عربستان به یمن به ۵۲۴ نفر",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "t": 1795838653,
-      "verdict": "repeat",
-      "why": "Reports the same Saudi airstrike on a residential area in Yemen."
-    },
     {
       "head": "افشای حمایت اوکراین از تروریسم در آفریقا ⚡️ عبدالله دیوب وزیر خارجه مالی در نشستی در مراکش از حمایت های تسلیحا",
       "id": "5c9c92e7fe",
@@ -4880,44 +4871,18 @@
       "t": 1795923233,
       "verdict": "new",
       "why": "The post discusses general economic trends in the housing market."
+    },
+    {
+      "head": "منصور حقیقت پور: جریان تندرو دارای تفکر و اندیشه ای مانند گروهک مسلح فرقان است ⚡️ منصور حقیقت پور جریان سیاسی ",
+      "id": "da4e9d20da",
+      "match": "",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "t": 1795926824,
+      "verdict": "new",
+      "why": "این خبر مربوط به اظهارات جدید یک چهره سیاسی است."
     }
   ],
   "_importance_rescue_log": [
-    {
-      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: Injury of Esteghlal player, local sports news.",
-      "rescued": false,
-      "rule": "routine-statement",
-      "t": 1795885388,
-      "title": "واکنش علیرضا کوشکی به کنار گذاشته شدن پزشک استقلال"
-    },
-    {
-      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=iran_national: Policy statement, no concrete event yet",
-      "rescued": false,
-      "rule": "below-event-threshold",
-      "t": 1795885388,
-      "title": "پزشکیان:امنیت پایداردر پهنه های آبی کشورباهم افزایی نیروی دریایی ارتش و سپاه تقویت می شود"
-    },
-    {
-      "ai": "ai gemini/gemini-3.5-flash-lite score=3 happened=True scope=world: نتایج مسابقات عادی فوتبال لیگ های خارجی برای نبض خبر مهم نیست.",
-      "rescued": false,
-      "rule": "final-scope-preselection",
-      "t": 1795885389,
-      "title": "بوندسلیگا؛ فرصت سوزی بایرن مونیخ در شب طوفانی پادربورن"
-    },
-    {
-      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Club match, low national impact",
-      "rescued": false,
-      "rule": "routine-statement",
-      "t": 1795887243,
-      "title": "دیدار تیم های سپاهان و نساجی"
-    },
-    {
-      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: Cultural cooperation lacks major national or international impact",
-      "rescued": false,
-      "rule": "routine-statement",
-      "t": 1795887243,
-      "title": "تأکید ایران و هند بر گسترش همکاری های سینمایی و فرهنگی"
-    },
     {
       "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=iran_national: Club match, local sports event",
       "rescued": false,
@@ -5442,34 +5407,47 @@
       "rule": "no-concrete-event",
       "t": 1795923181,
       "title": "Netanyahu proposes rotational govt as he fights for survival"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Local traffic accident with few injuries, not nationally significant",
+      "rescued": false,
+      "rule": "strict-source-below-importance(9<10)",
+      "t": 1795926786,
+      "title": "سقوط پژوپارس از پل در جاده دامغان - سمنان ۵ مصدوم برجای گذاشت"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=8 happened=True scope=world: Midterm elections finished, Congress shift impacts US foreign policy globally",
+      "rescued": true,
+      "rule": "foreign-local-preselection",
+      "t": 1795926787,
+      "title": "چرا نباید تغییر کنگره را با تغییر راهبرد واشنگتن اشتباه گرفت؟"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: پزشکان متخصص در استان لزوماً خبر ملی نیست",
+      "rescued": false,
+      "rule": "no-concrete-event",
+      "t": 1795926788,
+      "title": "استقرار ۱۰۳ پزشک متخصص در لرستان"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-20b score=7 happened=True scope=world: Official Afghan FM criticizes Pakistan's policy.",
+      "rescued": true,
+      "rule": "below-event-threshold",
+      "t": 1795926788,
+      "title": "کابل: سیاست پاکستان در قبال افغانستان «غیرعقلانی» است"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: مقاوم سازی مسکن روستایی در فارس",
+      "rescued": false,
+      "rule": "no-concrete-event",
+      "t": 1795926789,
+      "title": "مقاوم سازی مسکن روستایی فارس پنج درصد بالاتر از میانگین کشوری"
     }
   ],
   "_join_button_cleanup_done": true,
   "_mistral_nemo_purge_v1": 1792089848,
   "_mistral_nemo_purge_v2": 1792091005,
   "_published_heads": [
-    {
-      "h": [
-        "اس",
-        "برپ",
-        "بز",
-        "بزکن",
-        "تم",
-        "جشن",
-        "جم",
-        "ددر",
-        "دست",
-        "سحل",
-        "طل",
-        "فتبل",
-        "فنل",
-        "قهرمن",
-        "مل",
-        "گرفتن"
-      ],
-      "t": 1795881968.9048288,
-      "title": "جشن قهرمانی ساحلی بازان ایران با جام طلایی آسیا ⚡️ بازیکنان تیم ملی فوتبال ساحلی ایران پس از پیروزی در دیدار فینال، با د"
-    },
     {
       "h": [
         "جهن",
@@ -5834,6 +5812,38 @@
       ],
       "t": 1795923234.5050175,
       "title": "فزونی خانه های خالی بر متقاضیان و حاکمیت رکود تورمی بر بازار مسکن ⚡️ بازار مسکن کشور با بحران رکود تورمی، کمبود زمین و س"
+    },
+    {
+      "h": [
+        "ابزر",
+        "استقلل",
+        "افرد",
+        "اندش",
+        "ترر",
+        "تفکر",
+        "تندر",
+        "جر",
+        "حققت",
+        "در",
+        "دشتن",
+        "شخصت",
+        "فت",
+        "فرق",
+        "مخلف",
+        "مسعد",
+        "مسلح",
+        "منصر",
+        "منند",
+        "نفرق",
+        "نمد",
+        "پر",
+        "پردزد",
+        "پزشک",
+        "پل",
+        "گرهک"
+      ],
+      "t": 1795926825.8371334,
+      "title": "منصور حقیقت پور: جریان تندرو دارای تفکر و اندیشه ای مانند گروهک مسلح فرقان است ⚡️ منصور حقیقت پور جریان سیاسی مخالف دولت"
     }
   ],
   "_published_incidents": [
@@ -6279,66 +6289,6 @@
   ],
   "_published_incidents_v2": true,
   "_published_stories": [
-    {
-      "k": [
-        "اتخذ",
-        "اختلف",
-        "ادر",
-        "اطلع",
-        "اظهر",
-        "اکرن",
-        "برز",
-        "تصمم",
-        "تعلق",
-        "تقف",
-        "حلت",
-        "دررد",
-        "دلل",
-        "دپلمتک",
-        "رس",
-        "سل",
-        "شمل",
-        "مسک",
-        "نظم",
-        "کره",
-        "کمک"
-      ],
-      "t": 1795793748.9228745,
-      "title": "توقف کمک های نظامی کره شمالی به روسیه به دلیل اختلاف دیپلماتیک ⚡️ اداره اطلاعات نظامی اوکراین اعلام کرد کره شمالی کمک ها"
-    },
-    {
-      "k": [
-        "اختصص",
-        "ار",
-        "اسرل",
-        "اسپن",
-        "اقدم",
-        "اکرن",
-        "برشمرد",
-        "تلد",
-        "جنگ",
-        "دخل",
-        "درصد",
-        "دفع",
-        "دلت",
-        "سنچز",
-        "غزه",
-        "مخلفت",
-        "مضع",
-        "نخست",
-        "نخلص",
-        "هزن",
-        "همنند",
-        "وزر",
-        "پدر",
-        "پنج",
-        "کردم",
-        "کشر"
-      ],
-      "s": "نخست وزیر اسپانیا",
-      "t": 1795795548.1583056,
-      "title": "نخست وزیر اسپانیا: با جنگ علیه ایران مخالفت کردیم ⚡️ پدرو سانچز، نخست وزیر اسپانیا، اعلام کرد این کشور همانند جنگ اوکرای"
-    },
     {
       "k": [
         "بر",
@@ -8711,6 +8661,51 @@
       ],
       "t": 1795923234.496221,
       "title": "فزونی خانه های خالی بر متقاضیان و حاکمیت رکود تورمی بر بازار مسکن ⚡️ بازار مسکن کشور با بحران رکود تورمی، کمبود زمین و س"
+    },
+    {
+      "k": [
+        "ابزر",
+        "استقلل",
+        "افرد",
+        "اندش",
+        "برنم",
+        "بلتر",
+        "تبند",
+        "ترر",
+        "تفکر",
+        "تندر",
+        "جر",
+        "حققت",
+        "حلق",
+        "خرج",
+        "در",
+        "دشتن",
+        "دلت",
+        "رسن",
+        "سس",
+        "شخصت",
+        "عمل",
+        "فت",
+        "فرق",
+        "قنن",
+        "مخلف",
+        "مسعد",
+        "مسلح",
+        "منصر",
+        "منند",
+        "نفرق",
+        "نمد",
+        "هچ",
+        "پر",
+        "پردزد",
+        "پزشک",
+        "پل",
+        "گر",
+        "گرهک"
+      ],
+      "s": "منصور حقیقت پور",
+      "t": 1795926825.8280768,
+      "title": "منصور حقیقت پور: جریان تندرو دارای تفکر و اندیشه ای مانند گروهک مسلح فرقان است ⚡️ منصور حقیقت پور جریان سیاسی مخالف دولت"
     }
   ],
   "_telegram_errors": [
@@ -9324,7 +9319,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1795924886
+    "at": 1795926699
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -9343,14 +9338,19 @@
     "last_failure": 1795923172,
     "last_status": 599
   },
+  "gemini:gemini-3.5-flash-lite": {
+    "disabled_until": 1795927131.0,
+    "last_failure": 1795926831,
+    "last_status": 503
+  },
   "gemini:gemini-3.6-flash": {
-    "disabled_until": 1795923752,
-    "last_failure": 1795923152,
+    "disabled_until": 1795927448,
+    "last_failure": 1795926848,
     "last_status": 429
   },
   "gemini:gemini-3.8-flash": {
-    "disabled_until": 1795923748,
-    "last_failure": 1795923148,
+    "disabled_until": 1795927444,
+    "last_failure": 1795926844,
     "last_status": 429
   },
   "github:openai/gpt-4.1-mini": {
@@ -9445,8 +9445,8 @@
     "last_status": 422
   },
   "openrouter:ministral-8b-latest": {
-    "disabled_until": 1795884036,
-    "last_failure": 1795883736,
+    "disabled_until": 1795927150,
+    "last_failure": 1795926850,
     "last_status": 402
   },
   "openrouter:mistral-small-latest": {
@@ -9466,8 +9466,8 @@
     "last_status": 422
   },
   "openrouter:open-mistral-nemo": {
-    "disabled_until": 1795884035,
-    "last_failure": 1795883735,
+    "disabled_until": 1795927148,
+    "last_failure": 1795926848,
     "last_status": 402
   },
   "openrouter:qwen/qwen3.8-27b:free": {
