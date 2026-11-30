@@ -1,22 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1795992403
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1795992403
-    },
-    {
-      "e": "EDITOR GATE gemini/gemini-3.8-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
-      "t": 1795992406
-    },
-    {
-      "e": "EDITOR GATE gemini/gemini-3.6-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
-      "t": 1795992411
-    },
-    {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 10x, groq:openai/gpt-oss-20b held 9x",
       "t": 1795992469
     },
@@ -159,32 +143,48 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 8x, groq:openai/gpt-oss-20b held 4x",
       "t": 1796004266
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1796005977
+    },
+    {
+      "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1796005978
+    },
+    {
+      "e": "EDITOR BATCH: 2/2 via groq/openai/gpt-oss-20b",
+      "t": 1796005979
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 6x, groq:openai/gpt-oss-20b held 4x",
+      "t": 1796006026
     }
   ],
   "_ai_pace": {
     "gemini:gemini-3.1-flash-lite": {
       "day": "2026-11-29",
-      "n": 140
+      "n": 143
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-11-29",
-      "n": 241
+      "n": 244
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-11-29",
-      "n": 107
+      "n": 109
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-11-29",
-      "n": 107
+      "n": 109
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-11-30",
-      "n": 12
+      "n": 14
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-11-30",
-      "n": 12
+      "n": 14
     },
     "openrouter:*": {
       "day": "2026-11-29",
@@ -490,50 +490,51 @@
     "2026-11-30": {
       "gemini:gemini-3.1-flash-lite": {
         "429": 0,
-        "calls": 7,
-        "ok": 7,
-        "other": 0
+        "calls": 10,
+        "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
+        "ok": 8,
+        "other": 2
       },
       "gemini:gemini-3.5-flash-lite": {
         "429": 0,
-        "calls": 14,
-        "ok": 14,
+        "calls": 17,
+        "ok": 17,
         "other": 0
       },
       "gemini:gemini-3.6-flash": {
-        "429": 6,
-        "calls": 6,
+        "429": 8,
+        "calls": 8,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "ok": 0,
         "other": 0
       },
       "gemini:gemini-3.8-flash": {
-        "429": 6,
-        "calls": 6,
+        "429": 8,
+        "calls": 8,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "ok": 0,
         "other": 0
       },
       "groq:openai/gpt-oss-120b": {
         "429": 0,
-        "calls": 12,
+        "calls": 14,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 10,
+        "ok": 12,
         "other": 2
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 12,
+        "calls": 14,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 8,
+        "ok": 10,
         "other": 4
       },
       "mistral:open-mistral-nemo": {
         "429": 0,
-        "calls": 12,
+        "calls": 14,
         "last_error": "HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402}",
         "ok": 0,
-        "other": 12
+        "other": 14
       }
     }
   },
@@ -1297,6 +1298,12 @@
       "topic": "سیاست",
       "until": 1796058284.3272545
     },
+    "v5|north korean leader kim jong un to visit china": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-20b score=7 happened=True scope=world: Kim Jong Un accepts invitation for state visit to China",
+      "topic": "سیاست",
+      "until": 1796092378.4995084
+    },
     "v5|pakistan sends troops to saudi arabia as yemen's houthis threaten red sea ports": {
       "ok": true,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: Military deployment between nations in a regional conflict zone.",
@@ -1987,12 +1994,6 @@
       "topic": "اقتصاد",
       "until": 1796022902.1203568
     },
-    "v5|اپراتورهای هوش مصنوعی به ایران رسیدند/ چه تغییری در زندگی مردم ایجاد می شود؟": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b batch score=3 happened=True scope=iran_national: Regulatory approval, limited national impact",
-      "topic": "فناوری",
-      "until": 1796005962.459777
-    },
     "v5|اپل سیاست تعمیر آیفون تاشو را تغییر داد/ به جای تعویض گوشی، نمایشگر، لولا و باتری ها تعمیر می شوند": {
       "ok": false,
       "reason": "ai gemini/gemini-3.6-flash batch score=3 happened=True scope=world: تغییر جزئی سیاست تعمیرات یک محصول، فاقد اهمیت کلان.",
@@ -2623,12 +2624,6 @@
       "topic": "سیاست",
       "until": 1796018653.7288475
     },
-    "v5|حمله هم زمان مشاور جلیلی به عراقچی و همتی؛ بعید است معنی کلمات را نفهمند/ گویی به مردم می گویند اگر ایستادگی در برابر فشار خارجی نبود، وضعیت این نبود": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b batch score=2 happened=True scope=iran_national: Political comment, no concrete decision",
-      "topic": "سیاست",
-      "until": 1796005962.4466567
-    },
     "v5|حمله هوایی عربستان به شمال یمن همزمان با صدور هشدارهای امنیتی": {
       "ok": true,
       "reason": "ai groq/openai/gpt-oss-120b batch score=8 happened=True scope=world: Saudi airstrike in Yemen reported, regional war",
@@ -3162,6 +3157,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=7 happened=True scope=world: Formal diplomatic complaint to UN Security Council regarding military attack.",
       "topic": "سیاست",
       "until": 1796015029.6290557
+    },
+    "v5|شکست حسین وفایی برابر «ترامپ» در قهرمانی بریتانیا": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: مقابله اسنوکر، نتیجه غیر مهم",
+      "topic": "ورزش",
+      "until": 1796092377.8734343
     },
     "v5|شگفتانه های پدافندی": {
       "ok": false,
@@ -4138,6 +4139,12 @@
       "topic": "فناوری",
       "until": 1796027698.989394
     },
+    "v5|پنتاگون برای درگیری های نظامی احتمالی در فضا آماده می شود": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=3 happened=False scope=world: Pentagon prepares for potential space warfare",
+      "topic": "نظامی",
+      "until": 1796092379.6896114
+    },
     "v5|پنجمین جلسه کمیته سلامت اربعین ۱۴۰۶ برگزار شد": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=local: جلسه اداری و برنامه‌ریزی داخلی برای اربعین اهمیت ملی ندارد.",
@@ -4306,6 +4313,12 @@
       "topic": "جامعه",
       "until": 1796027660.2263296
     },
+    "v5|کیم جونگ اون به دعوت شی جین پینگ به چین سفر می کند": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=False scope=world: برنامهٔ سفر آینده، هنوز رخ نداده",
+      "topic": "سیاست",
+      "until": 1796092376.7882395
+    },
     "v5|گاز ادارات پرمصرف قم قطع می شود/پایش و برخورد با مشترکان بدمصرف ادامه دارد": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=1 happened=True scope=local: اقدام اداری و استانی شرکت گاز قم برای مدیریت مصرف",
@@ -4329,6 +4342,12 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=3 happened=True scope=iran_national: پیام تشریفاتی سفیر عراق درباره سفر مقام این کشور",
       "topic": "سیاست",
       "until": 1796042007.2501721
+    },
+    "v5|گزارشی از حملات موشکی به نجران عربستان": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=8 happened=True scope=world: Missile attack reported in Najran, Saudi Arabia",
+      "topic": "نظامی",
+      "until": 1796092379.675726
     },
     "v5|گلستان دروازه ورود به بازار ۲ میلیارد نفری آسیای میانه و چین می شود": {
       "ok": false,
@@ -4417,12 +4436,6 @@
       "topic": "اقتصاد",
       "until": 1796022932.9049795
     },
-    "v5|۲۵۲ عملیات آتش نشانی در گرگان طی آبان ماه ثبت شد": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Routine fire operations, no significant impact",
-      "topic": "جامعه",
-      "until": 1796005960.7061434
-    },
     "v5|۲۷۴ شب بیعت و دلدادگی سرزمین آفتاب در وفاداری به رهبری": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: مراسم بیعت در شهر اراک",
@@ -4440,12 +4453,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=world: تصادف مرگبار اتوبوس با ۳۷ کشته و زخمی در هندوراس",
       "topic": "حادثه",
       "until": 1796018653.4325018
-    },
-    "v5|۴ عامل خطر مرتبط با ۹۹ درصد حملات قلبی و سکته": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b batch score=1 happened=False scope=local: Health advice article, no event",
-      "topic": "سلامت",
-      "until": 1796005962.472461
     },
     "v5|۵۵ هزار زائر از حج جا ماندند؛ ماجرای پول هایی که با تورم آب رفت": {
       "ok": false,
@@ -4497,9 +4504,10 @@
     }
   },
   "_editorial_blocks": {
-    "saudi-led coalition urges houthis to return to negotiations": {
-      "reason": "content_duplicate",
-      "until": 1796002466.5080504
+    "north korean leader kim jong un to visit china": {
+      "at": 1796006026.7435803,
+      "reason": "final_guard:ai-garbled",
+      "until": 1796027626.7435803
     },
     "spain’s feijoo claims election victory, calls for ‘decisive change’": {
       "reason": "content_duplicate",
@@ -4509,14 +4517,6 @@
       "reason": "content_duplicate",
       "until": 1796025817.6156304
     },
-    "انفجار ناشی از نشت گاز در کرمان ۵ کشته بر جا گذاشت": {
-      "reason": "content_duplicate",
-      "until": 1795995266.339645
-    },
-    "انفجار گاز در ساختمان متروکه در بلوار باستانی پاریزی؛ ۴ فوتی و ۳ مصدوم در گزارش اولیه": {
-      "reason": "content_duplicate",
-      "until": 1795997068.8931391
-    },
     "انفجار گاز در کرمان ۴ فوتی و ٣ مجروح برجای گذاشت": {
       "reason": "content_duplicate",
       "until": 1796025866.6654434
@@ -4525,37 +4525,9 @@
       "reason": "content_duplicate",
       "until": 1796020414.1764219
     },
-    "ایران قهرمان گرندپری قزاقستان شد": {
-      "at": 1795962981.8972702,
-      "reason": "final_guard:ai-contradiction",
-      "until": 1795984581.8972702
-    },
-    "بیانیه روسیه درباره حمله به زیرساخت های نظامی اوکراین": {
-      "reason": "content_duplicate",
-      "until": 1795993511.0245497
-    },
-    "تسلیت بقائی به خانواده های جان باختگان حادثه انفجار در افغانستان": {
-      "at": 1795970101.6308715,
-      "reason": "policy_scope_blocked",
-      "until": 1795991701.6308715
-    },
-    "جزئیات انفجار یک خانه متروکه در کرمان با چند کشته و مجروح": {
-      "reason": "content_duplicate",
-      "until": 1795995317.3649468
-    },
     "حمله هوایی عربستان به شمال یمن همزمان با صدور هشدارهای امنیتی": {
       "reason": "content_duplicate",
       "until": 1796025806.6592934
-    },
-    "دبیرکل اکو: حمله نظامی آمریکا و اسرائیل علیه ایران موجب نگرانی عمیق است": {
-      "at": 1795968289.5201538,
-      "reason": "final_guard:ai-garbled",
-      "until": 1795989889.5201538
-    },
-    "روسیه: تنگه هرمز به وضعیت عادی بازنگشته/ حدود ۴ میلیون بشکه نفت کشور های حاشیه خلیج فارس به بازار نمی رسد": {
-      "at": 1795984551.1328363,
-      "reason": "ai_unavailable_persian_fallback",
-      "until": 1795985751.1328363
     },
     "سانچز شکست انتخاباتی را پذیرفت و به رقیبش تبریک گفت": {
       "reason": "content_duplicate",
@@ -4565,33 +4537,9 @@
       "reason": "content_duplicate",
       "until": 1796006115.070581
     },
-    "عراقچی: آمریکایی ها حتی خرابی یخچال ها در یک کشور را به حمله سایبری ایران نسبت می دهند؛ روز دیگری مدعی تولید بمب شیمیایی در کارخانه های داروسازی می شوند / کاملاً مشخص است که پروژه": {
-      "reason": "content_duplicate",
-      "until": 1795989872.1729097
-    },
-    "عراقچی: ابتکار ایران برای پایان جنگ در نشست اکو حمایت شد": {
-      "reason": "content_duplicate",
-      "until": 1795991046.841222
-    },
     "لاوروف: اروپا درگیری اوکراین را پیچیده کرده است/ مسکو آماده گفت وگو برای حل وفصل است": {
       "reason": "content_duplicate",
       "until": 1796014069.6706846
-    },
-    "مرکز اطلاعات دریایی مشترک: از ابتدای نوامبر ۱۷ نفتکش در تنگه هرمز هدف حمله قرار گرفتند": {
-      "reason": "content_duplicate",
-      "until": 1795989843.5336392
-    },
-    "وزارت دفاع روسیه: ۱۹ پهپاد اوکراینی سرنگونی شد": {
-      "reason": "content_duplicate",
-      "until": 1796000657.2598777
-    },
-    "یمن: شمار حملات هوایی و موشکی عربستان به ۶۲۲۴ مورد رسید": {
-      "reason": "content_duplicate",
-      "until": 1796004297.6194649
-    },
-    "۹۹۳ مسموم و ۴۷ جان باخته در پی مسمومیت های الکلی": {
-      "reason": "content_duplicate",
-      "until": 1795995282.7646914
     }
   },
   "_event_judge_log": [
@@ -5140,27 +5088,6 @@
   ],
   "_importance_rescue_log": [
     {
-      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: Injury of Iranian player in UAE Super Cup",
-      "rescued": false,
-      "rule": "below-event-threshold",
-      "t": 1795971861,
-      "title": "مصدومیت نگران کننده عزت اللهی در سوپرکاپ امارات"
-    },
-    {
-      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: سارقان سیم کابل در شاهرود",
-      "rescued": false,
-      "rule": "no-concrete-event",
-      "t": 1795971861,
-      "title": "اعتراف سارقان سیم و کابل در شاهرود به ۳۴ فقره سرقت"
-    },
-    {
-      "ai": "ai gemini/gemini-3.5-flash-lite score=3 happened=False scope=iran_national: انتقاد و درخواست مقام صنفی از دولت درباره مشکلات صنایع",
-      "rescued": false,
-      "rule": "no-concrete-event",
-      "t": 1795971862,
-      "title": "دولت در زمینه تسهیلات بانکی و جبران خسارات واحدهای صنعتی اقدامات مؤثرتری انجام دهد"
-    },
-    {
       "ai": "ai gemini/gemini-3.1-flash-lite score=2 happened=True scope=local: موضوع محلی و در حد بررسی در اتاق بازرگانی است.",
       "rescued": false,
       "rule": "no-concrete-event",
@@ -5698,6 +5625,27 @@
       "rule": "foreign-local-preselection",
       "t": 1796004195,
       "title": "Spain’s Feijoo claims election victory, calls for ‘decisive change’"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=False scope=world: برنامهٔ سفر آینده، هنوز رخ نداده",
+      "rescued": false,
+      "rule": "routine-statement",
+      "t": 1796005976,
+      "title": "کیم جونگ اون به دعوت شی جین پینگ به چین سفر می کند"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: مقابله اسنوکر، نتیجه غیر مهم",
+      "rescued": false,
+      "rule": "foreign-local-preselection",
+      "t": 1796005977,
+      "title": "شکست حسین وفایی برابر «ترامپ» در قهرمانی بریتانیا"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-20b score=7 happened=True scope=world: Kim Jong Un accepts invitation for state visit to China",
+      "rescued": true,
+      "rule": "no-concrete-event",
+      "t": 1796005978,
+      "title": "North Korean Leader Kim Jong Un to Visit China"
     }
   ],
   "_join_button_cleanup_done": true,
@@ -9415,7 +9363,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1796004080
+    "at": 1796005894
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -9430,17 +9378,19 @@
     "last_status": 402
   },
   "gemini:gemini-3.1-flash-lite": {
+    "disabled_until": 1796006284.0,
+    "last_failure": 1796005984,
     "last_quality_failure": 1796004248,
-    "last_status": 422
+    "last_status": 503
   },
   "gemini:gemini-3.6-flash": {
-    "disabled_until": 1796004830,
-    "last_failure": 1796004230,
+    "disabled_until": 1796006592,
+    "last_failure": 1796005992,
     "last_status": 429
   },
   "gemini:gemini-3.8-flash": {
-    "disabled_until": 1796004826,
-    "last_failure": 1796004226,
+    "disabled_until": 1796006588,
+    "last_failure": 1796005988,
     "last_status": 429
   },
   "github:openai/gpt-4.1-mini": {
