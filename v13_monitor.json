@@ -2,8 +2,10 @@
   "ai_pool": {},
   "all_selected_blocked": false,
   "ambiguous_publications": 0,
-  "checked_at": "2026-11-30T03:03:36.876996+00:00",
+  "checked_at": "2026-11-30T03:33:36.440983+00:00",
   "diagnostics": [
+    "Selected stories did not reach confirmed publication.",
+    "Publication attempts failed or raised exceptions.",
     "Editorial gate blocked one or more candidates."
   ],
   "editorial_blocked": [
@@ -33,14 +35,6 @@
     },
     {
       "error": "",
-      "reason": "editor_gate: cached:ai gemini/gemini-3.1-flash-lite batch score=3 happened=True scope=world: Opinion of a single lawmaker, not an official government policy.",
-      "result": "editorial_blocked",
-      "source": "",
-      "title": "قانونگذار آمریکایی: آمریکا در وضعیت جنگ علیه ایران گرفتار شده است",
-      "url": ""
-    },
-    {
-      "error": "",
       "reason": "editor_gate: cached:ai groq/openai/gpt-oss-120b batch score=2 happened=True scope=world: New US lawmakers voice anti‑Iran stance",
       "result": "editorial_blocked",
       "source": "",
@@ -57,14 +51,6 @@
     },
     {
       "error": "",
-      "reason": "editor_gate: cached:ai gemini/gemini-3.5-flash-lite batch score=2 happened=False scope=world: اظهارنظر کارشناسی و تحلیل اقلیمی است و رویداد مشخصی رخ نداده است.",
-      "result": "editorial_blocked",
-      "source": "",
-      "title": "منشأ ال نینو تغییر اقلیم نیست/ روند رو به افزایش ظرفیت ایران در تولید انرژی بادی و خورشیدی",
-      "url": ""
-    },
-    {
-      "error": "",
       "reason": "editor_gate: cached:ai gemini/gemini-3.1-flash-lite batch score=1 happened=True scope=iran_national: Personal opinion/slogan by a cleric; not an official state policy.",
       "result": "editorial_blocked",
       "source": "",
@@ -72,16 +58,34 @@
       "url": ""
     }
   ],
-  "failed_publication_attempts": [],
-  "failed_publications": 0,
+  "failed_publication_attempts": [
+    {
+      "error": "",
+      "result": "failed",
+      "source": "nytimes.com",
+      "started_at": "2026-11-30T03:33:33.918276+00:00",
+      "title": "North Korean Leader Kim Jong Un to Visit China",
+      "url": "https://nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html"
+    }
+  ],
+  "failed_publications": 1,
   "feed_summary": {},
   "important_missed": [],
-  "missed_selected_stories": [],
+  "missed_selected_stories": [
+    {
+      "intelligence_score": 11,
+      "monitor_reason": "selected-but-not-published",
+      "publication_tier": 4,
+      "source": "nytimes.com",
+      "title": "North Korean Leader Kim Jong Un to Visit China",
+      "url": "https://nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html"
+    }
+  ],
   "no_publication_candidate": false,
   "publication_gap": false,
   "published": 1,
   "run_status": "success",
-  "selected_for_publication": 9,
+  "selected_for_publication": 8,
   "skipped_duplicate": [],
-  "status": "healthy"
+  "status": "publication_failure"
 }
