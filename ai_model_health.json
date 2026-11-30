@@ -2,14 +2,6 @@
   "_ai_extra_log": [
     {
       "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1795992399
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1795992399
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
       "t": 1795992403
     },
     {
@@ -159,32 +151,40 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 5x, groq:openai/gpt-oss-20b held 3x",
       "t": 1796000606
+    },
+    {
+      "e": "EDITOR BATCH: 3/3 via groq/openai/gpt-oss-120b",
+      "t": 1796004197
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 8x, groq:openai/gpt-oss-20b held 4x",
+      "t": 1796004266
     }
   ],
   "_ai_pace": {
     "gemini:gemini-3.1-flash-lite": {
       "day": "2026-11-29",
-      "n": 138
+      "n": 140
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-11-29",
-      "n": 236
+      "n": 241
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-11-29",
-      "n": 105
+      "n": 107
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-11-29",
-      "n": 105
+      "n": 107
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-11-30",
-      "n": 8
+      "n": 12
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-11-30",
-      "n": 8
+      "n": 12
     },
     "openrouter:*": {
       "day": "2026-11-29",
@@ -490,50 +490,50 @@
     "2026-11-30": {
       "gemini:gemini-3.1-flash-lite": {
         "429": 0,
-        "calls": 5,
-        "ok": 5,
+        "calls": 7,
+        "ok": 7,
         "other": 0
       },
       "gemini:gemini-3.5-flash-lite": {
         "429": 0,
-        "calls": 9,
-        "ok": 9,
+        "calls": 14,
+        "ok": 14,
         "other": 0
       },
       "gemini:gemini-3.6-flash": {
-        "429": 4,
-        "calls": 4,
+        "429": 6,
+        "calls": 6,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "ok": 0,
         "other": 0
       },
       "gemini:gemini-3.8-flash": {
-        "429": 4,
-        "calls": 4,
+        "429": 6,
+        "calls": 6,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "ok": 0,
         "other": 0
       },
       "groq:openai/gpt-oss-120b": {
         "429": 0,
-        "calls": 8,
+        "calls": 12,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 6,
+        "ok": 10,
         "other": 2
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 8,
+        "calls": 12,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 5,
-        "other": 3
+        "ok": 8,
+        "other": 4
       },
       "mistral:open-mistral-nemo": {
         "429": 0,
-        "calls": 6,
+        "calls": 12,
         "last_error": "HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402}",
         "ok": 0,
-        "other": 6
+        "other": 12
       }
     }
   },
@@ -1267,12 +1267,6 @@
       "topic": "سیاست",
       "until": 1796076190.3256845
     },
-    "v5|men in vienna rally against violence towards women": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b batch score=2 happened=True scope=local: Small protest against gender violence in Vienna",
-      "topic": "جامعه",
-      "until": 1796002367.7157462
-    },
     "v5|mexico and canada women’s football teams qualify for world cup, la olympics": {
       "ok": false,
       "reason": "ai gemini/gemini-3.6-flash batch score=5 happened=True scope=world: صعود قاطع تیم‌های فوتبال زنان به جام جهانی و المپیک.",
@@ -1375,6 +1369,12 @@
       "topic": "سیاست",
       "until": 1796081579.106609
     },
+    "v5|spain’s feijoo claims election victory, calls for ‘decisive change’": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-120b score=7 happened=True scope=world: Spain's election result, major European political development",
+      "topic": "سیاست",
+      "until": 1796090595.4845932
+    },
     "v5|starlink was reportedly used in iran's drone attacks against the us": {
       "happened": true,
       "ok": true,
@@ -1416,6 +1416,12 @@
       "score": 3,
       "topic": "سیاست",
       "until": 1796069056.279773
+    },
+    "v5|who is alberto núñez feijóo, spain’s presumed new leader?": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=1 happened=False scope=world: Profile article, no concrete event",
+      "topic": "سیاست",
+      "until": 1796090597.4149122
     },
     "v5|why counter-attacks will be crucial for man city against arsenal - pulis": {
       "ok": false,
@@ -1809,6 +1815,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=7 happened=True scope=world: Official military deployment between two nations affecting regional security.",
       "topic": "نظامی",
       "until": 1796027699.0385058
+    },
+    "v5|اعضای جدید دموکرات کنگره آمریکا:پایان دادن به جنگ با ایران و برکناری هگست اولویت اصلی ماست": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=2 happened=True scope=world: New US lawmakers voice anti‑Iran stance",
+      "topic": "سیاست",
+      "until": 1796090597.4020255
     },
     "v5|اعلام آمادگی ۵۵ تیم دانشجویی دانشگاه های فارس برای رقابت در مسابقات ملی مناظره دانشجویی": {
       "ok": false,
@@ -2617,6 +2629,12 @@
       "topic": "سیاست",
       "until": 1796005962.4466567
     },
+    "v5|حمله هوایی عربستان به شمال یمن همزمان با صدور هشدارهای امنیتی": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=8 happened=True scope=world: Saudi airstrike in Yemen reported, regional war",
+      "topic": "نظامی",
+      "until": 1796090597.388845
+    },
     "v5|حمله پهپاد اشغالگران به برجی در شمال غربی غزه": {
       "ok": true,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=world: حمله نظامی و پهپادی در منطقه جنگی غزه.",
@@ -2793,12 +2811,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=5 happened=True scope=iran_national: توضیحات رئیس سازمان انرژی اتمی درباره تاسیسات زیرزمینی.",
       "topic": "سیاست",
       "until": 1796042028.956204
-    },
-    "v5|رئیس هیات نظارت بر رفتار نمایندگان در مورد حفاری گنج توسط یک نماینده مجلس: یک چیزهایی بوده، نه اینکه چیزی نباشد/ فقط در زمان دریافت شکایت ورود می کنیم": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: Parliamentary ethics committee to investigate MP's treasure‑drilling claim",
-      "topic": "سیاست",
-      "until": 1796002365.6256716
     },
     "v5|رئیس کل دادگستری مازندران: سواحل و اراضی ملی متعلق به عموم مردم و نسل های آینده است": {
       "ok": false,
@@ -3084,15 +3096,6 @@
       "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=world: سخن‌ساز سیاسی، بدون تصمیم یا اثر گسترده",
       "topic": "سیاست",
       "until": 1796085190.959955
-    },
-    "v5|سناتور آمریکایی: کنگره باید به جنگ غیرقانونی علیه ایران پایان دهد": {
-      "happened": true,
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=4 happened=True scope=world: اظهارنظر یک سناتور آمریکایی درباره جنگ؛ تصمیم رسمی نیست",
-      "scope": "world",
-      "score": 4,
-      "topic": "سیاست",
-      "until": 1796004185.7406158
     },
     "v5|سهم بانوان از اهدای خون در ایران کمتر از ۵ درصد است/ آغاز پویش «بی نهایت مهر» از ۹ آذر": {
       "ok": false,
@@ -3381,12 +3384,6 @@
       "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=world: Opinion analysis, no concrete event",
       "topic": "سیاست",
       "until": 1796033007.9611967
-    },
-    "v5|فعال شدن آژیر هشدار در مناطق مختلف عربستان؛ حمله موشکی انصارالله": {
-      "ok": true,
-      "reason": "ai groq/openai/gpt-oss-120b batch score=8 happened=True scope=world: Missile attack triggers Saudi alerts",
-      "topic": "نظامی",
-      "until": 1796002367.6889658
     },
     "v5|فعالیت های دریایی در خزر ممنوع شد": {
       "ok": false,
@@ -4333,12 +4330,6 @@
       "topic": "سیاست",
       "until": 1796042007.2501721
     },
-    "v5|گزارش ها از حملات موشکی یمن به شرق عربستان و ریاض": {
-      "ok": true,
-      "reason": "ai groq/openai/gpt-oss-120b batch score=8 happened=True scope=world: Yemen missiles hit eastern Saudi and Riyadh",
-      "topic": "نظامی",
-      "until": 1796002367.7028785
-    },
     "v5|گلستان دروازه ورود به بازار ۲ میلیارد نفری آسیای میانه و چین می شود": {
       "ok": false,
       "reason": "ai gemini/gemini-3.6-flash batch score=2 happened=False scope=local: برنامه‌ریزی استانی برای برگزاری همایش سرمایه‌گذاری در آینده.",
@@ -4510,9 +4501,13 @@
       "reason": "content_duplicate",
       "until": 1796002466.5080504
     },
+    "spain’s feijoo claims election victory, calls for ‘decisive change’": {
+      "reason": "content_duplicate",
+      "until": 1796025843.5698054
+    },
     "انصارالله از ۱۰۰ حمله هوایی عربستان به مراکز غیرنظامی یمن طی یک روز خبر داد": {
       "reason": "content_duplicate",
-      "until": 1796002445.9672272
+      "until": 1796025817.6156304
     },
     "انفجار ناشی از نشت گاز در کرمان ۵ کشته بر جا گذاشت": {
       "reason": "content_duplicate",
@@ -4524,7 +4519,7 @@
     },
     "انفجار گاز در کرمان ۴ فوتی و ٣ مجروح برجای گذاشت": {
       "reason": "content_duplicate",
-      "until": 1795997089.0693948
+      "until": 1796025866.6654434
     },
     "اولین واکنش ترامپ به ادعای استفاده ایران از استارلینک علیه نیروهای آمریکایی": {
       "reason": "content_duplicate",
@@ -4547,6 +4542,10 @@
     "جزئیات انفجار یک خانه متروکه در کرمان با چند کشته و مجروح": {
       "reason": "content_duplicate",
       "until": 1795995317.3649468
+    },
+    "حمله هوایی عربستان به شمال یمن همزمان با صدور هشدارهای امنیتی": {
+      "reason": "content_duplicate",
+      "until": 1796025806.6592934
     },
     "دبیرکل اکو: حمله نظامی آمریکا و اسرائیل علیه ایران موجب نگرانی عمیق است": {
       "at": 1795968289.5201538,
@@ -4596,24 +4595,6 @@
     }
   },
   "_event_judge_log": [
-    {
-      "head": "کشتی نفتی در تنگه هرمز در آتش افتاد ⚡️ نیروی دریایی ایران اعلام کرد که یک کشتی نفتی در شرق تنگه هرمز پس از برخ",
-      "id": "7c5fce7304",
-      "match": "",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "t": 1795912376,
-      "verdict": "new",
-      "why": "This is a specific new incident involving a tanker and mine."
-    },
-    {
-      "head": "فزونی خانه های خالی بر متقاضیان و حاکمیت رکود تورمی بر بازار مسکن ⚡️ بازار مسکن کشور با بحران رکود تورمی، کمبو",
-      "id": "65dd2cc0d6",
-      "match": "",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "t": 1795923233,
-      "verdict": "new",
-      "why": "The post discusses general economic trends in the housing market."
-    },
     {
       "head": "منصور حقیقت پور: جریان تندرو دارای تفکر و اندیشه ای مانند گروهک مسلح فرقان است ⚡️ منصور حقیقت پور جریان سیاسی ",
       "id": "da4e9d20da",
@@ -5137,16 +5118,27 @@
       "t": 1795998861,
       "verdict": "repeat",
       "why": "Both report Pedro Sanchez's defeat in the Spanish elections."
+    },
+    {
+      "head": "پیروزی آلبرتو نونیز فیخو در انتخابات اسپانیا و فراخوان برای تغییر ⚡️ آلبرتو نونیز فیخو، رهبر حزب محافظه کار مر",
+      "id": "e7370abd75",
+      "match": "پیروزی بلوک راست در انتخابات اسپانیا و شکست سانچز",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "t": 1796004239,
+      "verdict": "repeat",
+      "why": "پیروزی آلبرتو نونیز فیخو در انتخابات اسپانیا قبلا منتشر شده است."
+    },
+    {
+      "head": "پیروزی آلبرتو نونیز فیخو در انتخابات اسپانیا و فراخوان برای تغییر ⚡️ آلبرتو نونیز فیخو، رهبر حزب محافظه کار مر",
+      "id": "e7370abd75",
+      "match": "پیروزی بلوک راست در انتخابات اسپانیا و شکست سانچز",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "t": 1796004243,
+      "verdict": "repeat",
+      "why": "خبر پیروزی آلبرتو نونیز فیخو در انتخابات اسپانیا قبلا منتشر شده است."
     }
   ],
   "_importance_rescue_log": [
-    {
-      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Provincial statement, future labor issue, no immediate impact",
-      "rescued": false,
-      "rule": "no-concrete-event",
-      "t": 1795971859,
-      "title": "از چالش تامین نیروی کار تا تقویت شبکه ارتباطی زنان کارآفرین"
-    },
     {
       "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: Injury of Iranian player in UAE Super Cup",
       "rescued": false,
@@ -5699,6 +5691,13 @@
       "rule": "local-routine-low-value",
       "t": 1796000586,
       "title": "کلاله در موج ۲۷۴ تجمعات شبانه؛ حضور پرشور مردم در میدان"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=7 happened=True scope=world: Spain's election result, major European political development",
+      "rescued": true,
+      "rule": "foreign-local-preselection",
+      "t": 1796004195,
+      "title": "Spain’s Feijoo claims election victory, calls for ‘decisive change’"
     }
   ],
   "_join_button_cleanup_done": true,
@@ -9416,7 +9415,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1796002295
+    "at": 1796004080
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -9430,14 +9429,18 @@
     "last_failure": 1791935762,
     "last_status": 402
   },
+  "gemini:gemini-3.1-flash-lite": {
+    "last_quality_failure": 1796004248,
+    "last_status": 422
+  },
   "gemini:gemini-3.6-flash": {
-    "disabled_until": 1796001194,
-    "last_failure": 1796000594,
+    "disabled_until": 1796004830,
+    "last_failure": 1796004230,
     "last_status": 429
   },
   "gemini:gemini-3.8-flash": {
-    "disabled_until": 1796001190,
-    "last_failure": 1796000590,
+    "disabled_until": 1796004826,
+    "last_failure": 1796004226,
     "last_status": 429
   },
   "github:openai/gpt-4.1-mini": {
@@ -9451,6 +9454,10 @@
     "last_error": "bad body JSONDecodeError: OK\r\n",
     "last_failure": 1791936876,
     "last_status": 599
+  },
+  "groq:openai/gpt-oss-20b": {
+    "last_quality_failure": 1796004221,
+    "last_status": 422
   },
   "groq:qwen/qwen3-32b": {
     "disabled_until": 1792151656.0,
