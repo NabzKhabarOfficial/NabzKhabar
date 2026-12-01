@@ -1,26 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR BATCH groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1796076234
-    },
-    {
-      "e": "EDITOR BATCH: 6/6 via gemini/gemini-3.5-flash-lite",
-      "t": 1796076236
-    },
-    {
-      "e": "AI PACE: groq:openai/gpt-oss-120b held 13x, groq:openai/gpt-oss-20b held 11x",
-      "t": 1796076311
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
-      "t": 1796078009
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
-      "t": 1796078010
-    },
-    {
       "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
       "t": 1796078012
     },
@@ -159,12 +139,32 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 3x",
       "t": 1796083408
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1796085193
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
+      "t": 1796085194
+    },
+    {
+      "e": "EDITOR GATE gemini/gemini-3.8-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
+      "t": 1796085194
+    },
+    {
+      "e": "EDITOR GATE gemini/gemini-3.6-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
+      "t": 1796085198
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 3x",
+      "t": 1796085215
     }
   ],
   "_ai_pace": {
     "gemini:gemini-3.1-flash-lite": {
       "day": "2026-11-30",
-      "n": 137
+      "n": 138
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-11-30",
@@ -172,19 +172,19 @@
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-11-30",
-      "n": 104
+      "n": 105
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-11-30",
-      "n": 104
+      "n": 105
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-01",
-      "n": 4
+      "n": 6
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-12-01",
-      "n": 3
+      "n": 6
     },
     "openrouter:*": {
       "day": "2026-11-30",
@@ -487,41 +487,48 @@
       }
     },
     "2026-12-01": {
+      "gemini:gemini-3.1-flash-lite": {
+        "429": 0,
+        "calls": 1,
+        "ok": 1,
+        "other": 0
+      },
+      "gemini:gemini-3.6-flash": {
+        "429": 1,
+        "calls": 1,
+        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
+        "ok": 0,
+        "other": 0
+      },
+      "gemini:gemini-3.8-flash": {
+        "429": 1,
+        "calls": 1,
+        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
+        "ok": 0,
+        "other": 0
+      },
       "groq:openai/gpt-oss-120b": {
         "429": 0,
-        "calls": 4,
-        "ok": 4,
+        "calls": 6,
+        "ok": 6,
         "other": 0
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 3,
-        "ok": 3,
-        "other": 0
+        "calls": 6,
+        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
+        "ok": 5,
+        "other": 1
       },
       "mistral:open-mistral-nemo": {
         "429": 0,
-        "calls": 2,
-        "ok": 2,
+        "calls": 4,
+        "ok": 4,
         "other": 0
       }
     }
   },
   "_daily_items": [
-    {
-      "label": "موضع‌گیری",
-      "level": 3,
-      "t": 1795910702.5105457,
-      "title": "ایران عراق را از تبدیل به ابزار ترامپ در سرکوب مرزی هشدار داد",
-      "urgent": false
-    },
-    {
-      "label": "اقتصاد",
-      "level": 4,
-      "t": 1795912377.388747,
-      "title": "کشتی نفتی در تنگه هرمز در آتش افتاد",
-      "urgent": false
-    },
     {
       "label": "اقتصاد",
       "level": 3,
@@ -1109,6 +1116,13 @@
       "t": 1796083407.0572832,
       "title": "بن بست در رای گیری سازمان ملل برای انتخاب دبیرکل جدید",
       "urgent": false
+    },
+    {
+      "label": "نظامی",
+      "level": 4,
+      "t": 1796085211.2067428,
+      "title": "ترکیه: بازگشت به برنامه جنگنده های اف-۳۵ از اولویت های راهبردی اصلی کشور",
+      "urgent": false
     }
   ],
   "_digest_last_date": "2026-11-30",
@@ -1229,6 +1243,15 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=3 happened=True scope=world: ",
       "topic": "جامعه",
       "until": 1796106899.0609713
+    },
+    "v5|iran war live: gas facility hit in saudi arabia, houthis claim attack": {
+      "happened": true,
+      "ok": true,
+      "reason": "ai gemini/gemini-3.1-flash-lite score=8 happened=True scope=world: Drone attack on Saudi energy facility is a major regional event.",
+      "scope": "world",
+      "score": 8,
+      "topic": "نظامی",
+      "until": 1796171603.4175396
     },
     "v5|iran war live: tehran says no progress in us talks; yemen’s ras isa hit": {
       "happened": true,
@@ -1866,12 +1889,6 @@
       "topic": "اقتصاد",
       "until": 1796124871.2236273
     },
-    "v5|اولین واکنش ترامپ به ادعای استفاده ایران از استارلینک علیه نیروهای آمریکایی": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=8 happened=True scope=world: واکنش دونالد ترامپ درباره استفاده ایران از استارلینک علیه نیروهای آمریکایی",
-      "topic": "نظامی",
-      "until": 1796085189.894913
-    },
     "v5|اگر جنگ ایران باعث کاهش قیمت بنزین برای مصرف کنندگان آمریکایی شده بود، هیچ کس نگران این جنگ نبود / افرادی می خواهند از چیزی که به نظرشان نامحبوب است، فاصله بگیرند، اما در عین حال ه": {
       "ok": false,
       "reason": "ai gemini/gemini-3.6-flash batch score=2 happened=False scope=world: اظهار نظر شخصی جان بولتون فاقد ارزش خبری اول",
@@ -2189,6 +2206,12 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=3 happened=True scope=iran_national: انتصابات داخلی دبیرخانه شورای عالی امنیت ملی و تحلیل سیاسی",
       "topic": "سیاست",
       "until": 1796097812.4300303
+    },
+    "v5|ترکیه: بازگشت به برنامه جنگنده های اف-۳۵ از اولویت های راهبردی اصلی کشور است": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-120b score=8 happened=True scope=world: Turkey announces F‑35 procurement, strategic regional impact",
+      "topic": "نظامی",
+      "until": 1796171592.1165512
     },
     "v5|تریتا پارسی: ترامپ منتظر است تا دموکرات ها به جنگ با ایران پایان دهند": {
       "ok": false,
@@ -2826,18 +2849,6 @@
       "topic": "حادثه",
       "until": 1796139253.646449
     },
-    "v5|سانچز شکست انتخاباتی را پذیرفت و به رقیبش تبریک گفت": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=8 happened=True scope=world: پذیرش شکست در انتخابات اسپانیا توسط نخست وزیر",
-      "topic": "سیاست",
-      "until": 1796085202.3974216
-    },
-    "v5|سانچز شکست در انتخابات را پذیرفت؛ زودتر از آنچه فکر کنید بازمی گردیم": {
-      "ok": true,
-      "reason": "ai groq/openai/gpt-oss-120b score=7 happened=True scope=world: Spanish PM accepts defeat, vows rapid return",
-      "topic": "سیاست",
-      "until": 1796083404.6959028
-    },
     "v5|سخنگوی ارشد نیروهای مسلح: در صورت حمله آمریکا، طرح های راهبردی و شگفتی ساز برای آنها تدارک دیده ایم/دشمنان راهی جز پذیرش شکست و تسلیم ندارند": {
       "ok": true,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=world: هشدار رسمی سخنگوی ارشد نیروهای مسلح درباره جنگ و طرح‌های راهبردی.",
@@ -2918,12 +2929,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=3 happened=True scope=local: تصادف و مرگ فردی محلی، فاقد اهمیت ملی.",
       "topic": "حادثه",
       "until": 1796108667.765662
-    },
-    "v5|سناتور آمریکایی: حرف و عمل ترامپ یکی نیست": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=world: سخن‌ساز سیاسی، بدون تصمیم یا اثر گسترده",
-      "topic": "سیاست",
-      "until": 1796085190.959955
     },
     "v5|سنتکام تصاویر حمله به شناور ایرانی را منتشر کرد": {
       "ok": true,
@@ -3357,11 +3362,11 @@
       "topic": "جامعه",
       "until": 1796108667.806753
     },
-    "v5|مادران و ورزش حرفه ای؛ آیا می توان در دوران بارداری به قهرمانی ادامه داد؟": {
+    "v5|مبارزه با ایدز از نفس افتاد": {
       "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Advisory comment, no significant national impact",
-      "topic": "ورزش",
-      "until": 1796083403.5732052
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=False scope=world: General analysis, no concrete event",
+      "topic": "سلامت",
+      "until": 1796171593.1519845
     },
     "v5|مجتبی زارعی: یکی از گروگانگیران یکشنبه سیاه مجلس درباره برکات ساختار جدید وزارت اطلاعات شیرین زبانی می کند": {
       "ok": false,
@@ -4235,16 +4240,6 @@
       "id": "1d694d77df",
       "match": "گسترش دامنه و ابعاد حملات عمیق اوکراین به روسیه",
       "model": "gemini/gemini-3.1-flash-lite",
-      "t": 1795992448,
-      "verdict": "repeat",
-      "why": "The post discusses the ongoing Ukraine-Russia conflict and diplomatic tensions."
-    },
-    {
-      "confirm": "gemini/gemini-3.5-flash-lite:repeat",
-      "head": "انتقاد لاوروف از نقش اروپا در بحران اوکراین و اعلام آمادگی مسکو برای مذاکره ⚡️ وزیر امور خارجه روسیه کشورهای ا",
-      "id": "1d694d77df",
-      "match": "گسترش دامنه و ابعاد حملات عمیق اوکراین به روسیه",
-      "model": "gemini/gemini-3.1-flash-lite",
       "t": 1795992466,
       "verdict": "repeat",
       "why": "The post discusses the ongoing Ukraine-Russia conflict and diplomatic tensions."
@@ -4780,23 +4775,18 @@
       "t": 1796083405,
       "verdict": "unconfirmed-repeat",
       "why": "بن بست در انتخاب دبیرکل سازمان ملل"
+    },
+    {
+      "head": "ترکیه: بازگشت به برنامه جنگنده های اف-۳۵ از اولویت های راهبردی اصلی کشور ⚡️ وزیر دفاع ملی ترکیه، یاشار گولر، ا",
+      "id": "762de4c630",
+      "match": "",
+      "model": "mistral/open-mistral-nemo",
+      "t": 1796085210,
+      "verdict": "new",
+      "why": "جنگنده اف-۳۵ و برنامه ترکیه، موضوع جدید"
     }
   ],
   "_importance_rescue_log": [
-    {
-      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=world: Minor quake warning caused evacuation, no damage reported",
-      "rescued": false,
-      "rule": "final-scope-preselection",
-      "t": 1796054628,
-      "title": "فعال شدن سامانه هشدار زلزله در نشست خبری رئیس جمهور مکزیک"
-    },
-    {
-      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: بیانیه مربی تیم خیبر درباره عدم خروج بازیکنان",
-      "rescued": false,
-      "rule": "routine-metaphorical-topic",
-      "t": 1796054629,
-      "title": "کمالوند: هیچ بازیکنی در نیم فصل از خیبر جدا نمی شود"
-    },
     {
       "ai": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=local: خبر استانی، غیرمهم و مربوط به مرمت مدارس یزد",
       "rescued": false,
@@ -5342,54 +5332,26 @@
       "rule": "foreign-local-preselection",
       "t": 1796083398,
       "title": "Judge temporarily halts Fort Hood Nidal Hasan's firing squad execution"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=8 happened=True scope=world: Turkey announces F‑35 procurement, strategic regional impact",
+      "rescued": true,
+      "rule": "final-scope-preselection",
+      "t": 1796085192,
+      "title": "ترکیه: بازگشت به برنامه جنگنده های اف-۳۵ از اولویت های راهبردی اصلی کشور است"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=False scope=world: General analysis, no concrete event",
+      "rescued": false,
+      "rule": "strict-source-below-importance(9<10)",
+      "t": 1796085193,
+      "title": "مبارزه با ایدز از نفس افتاد"
     }
   ],
   "_join_button_cleanup_done": true,
   "_mistral_nemo_purge_v1": 1792089848,
   "_mistral_nemo_purge_v2": 1792091005,
   "_published_heads": [
-    {
-      "h": [
-        "اسکندر",
-        "افز",
-        "انرژ",
-        "بهر",
-        "بهن",
-        "جد",
-        "حز",
-        "حکمرن",
-        "سرسر",
-        "شمل",
-        "مدرت",
-        "مشکل",
-        "مصرف",
-        "ممن",
-        "مند",
-        "نترز",
-        "همش",
-        "وژ",
-        "کمل",
-        "کهش",
-        "گز"
-      ],
-      "t": 1796040414.0270178,
-      "title": "وزیر کشور: مشکل ناترازی گاز جدی است با کاهش مصرف، شمال کشور از گاز بهره مند می شود ⚡️ اسکندر مومنی، وزیر کشور در همایش س"
-    },
-    {
-      "h": [
-        "اغز",
-        "دترت",
-        "دشنب",
-        "ردرگ",
-        "فلپن",
-        "له",
-        "محکم",
-        "پشن",
-        "کفر"
-      ],
-      "t": 1796040448.480339,
-      "title": "آغاز محاکمه رودریگو دوترته در دیوان کیفری بین المللی لاهه ⚡️ محاکمه رودریگو دوترته، رئیس جمهور پیشین فیلیپین، روز دوشنبه"
-    },
     {
       "h": [
         "اثر",
@@ -5834,6 +5796,32 @@
       ],
       "t": 1796083407.0450876,
       "title": "بن بست در رای گیری سازمان ملل برای انتخاب دبیرکل جدید ⚡️ نماینده آمریکا در سازمان ملل متحد اعلام کرد که ممکن است سال جدی"
+    },
+    {
+      "h": [
+        "اصل",
+        "ال",
+        "الت",
+        "برنم",
+        "بزگشت",
+        "ترک",
+        "جنگند",
+        "خهد",
+        "دد",
+        "درفت",
+        "دفع",
+        "ردرگرز",
+        "رهبرد",
+        "سفرش",
+        "فرند",
+        "قرردد",
+        "مل",
+        "چرچب",
+        "گلر",
+        "یشر"
+      ],
+      "t": 1796085211.1943374,
+      "title": "ترکیه: بازگشت به برنامه جنگنده های اف-۳۵ از اولویت های راهبردی اصلی کشور ⚡️ وزیر دفاع ملی ترکیه، یاشار گولر، اعلام کرد ک"
     }
   ],
   "_published_incidents": [
@@ -6138,57 +6126,6 @@
   ],
   "_published_incidents_v2": true,
   "_published_stories": [
-    {
-      "k": [
-        "اتم",
-        "اجد",
-        "اجز",
-        "ادع",
-        "ار",
-        "اسرل",
-        "اسلم",
-        "الملل",
-        "امرک",
-        "امک",
-        "انرژ",
-        "اژنس",
-        "بزرس",
-        "تحت",
-        "تدبر",
-        "تسس",
-        "تهجم",
-        "تکد",
-        "جر",
-        "حفظت",
-        "حمل",
-        "دلل",
-        "دنست",
-        "دهه",
-        "رس",
-        "زر",
-        "زمن",
-        "سز",
-        "سزم",
-        "صدر",
-        "صنعت",
-        "محمد",
-        "محکم",
-        "محکمت",
-        "نخهد",
-        "ندرد",
-        "نظرت",
-        "نظم",
-        "نکند",
-        "هست",
-        "وجد",
-        "پست",
-        "پنه",
-        "گذشت"
-      ],
-      "s": "محمد اسلامی",
-      "t": 1795953923.0839386,
-      "title": "محمد اسلامی: تا محکومیت حملات به تاسیسات هسته ای، امکان بازرسی آژانس وجود ندارد ⚡️ رئیس سازمان انرژی اتمی اعلام کرد تا ز"
-    },
     {
       "k": [
         "ادلژ",
@@ -8475,6 +8412,46 @@
       ],
       "t": 1796083407.032386,
       "title": "بن بست در رای گیری سازمان ملل برای انتخاب دبیرکل جدید ⚡️ نماینده آمریکا در سازمان ملل متحد اعلام کرد که ممکن است سال جدی"
+    },
+    {
+      "k": [
+        "اصل",
+        "اقدم",
+        "ال",
+        "الت",
+        "انکر",
+        "برنم",
+        "بزگشت",
+        "ترن",
+        "ترک",
+        "تعهد",
+        "تقت",
+        "جنگند",
+        "خهد",
+        "دد",
+        "درفت",
+        "دفع",
+        "دهند",
+        "ردرگرز",
+        "رهبرد",
+        "سفرش",
+        "فرند",
+        "قرردد",
+        "محسب",
+        "مل",
+        "مهم",
+        "نر",
+        "نشن",
+        "هپم",
+        "وزر",
+        "چرچب",
+        "کشر",
+        "گلر",
+        "یشر"
+      ],
+      "s": "ترکیه",
+      "t": 1796085211.1815643,
+      "title": "ترکیه: بازگشت به برنامه جنگنده های اف-۳۵ از اولویت های راهبردی اصلی کشور ⚡️ وزیر دفاع ملی ترکیه، یاشار گولر، اعلام کرد ک"
     }
   ],
   "_telegram_errors": [
@@ -9088,7 +9065,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1796083289
+    "at": 1796085080
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -9103,13 +9080,13 @@
     "last_status": 402
   },
   "gemini:gemini-3.6-flash": {
-    "disabled_until": 1796080139.0,
-    "last_failure": 1796079839,
-    "last_status": 599
+    "disabled_until": 1796085798,
+    "last_failure": 1796085198,
+    "last_status": 429
   },
   "gemini:gemini-3.8-flash": {
-    "disabled_until": 1796082170,
-    "last_failure": 1796081570,
+    "disabled_until": 1796085794,
+    "last_failure": 1796085194,
     "last_status": 429
   },
   "github:openai/gpt-4.1-mini": {
