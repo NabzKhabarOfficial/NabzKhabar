@@ -1,18 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1796076227
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1796076227
-    },
-    {
-      "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1796076234
-    },
-    {
       "e": "EDITOR BATCH groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
       "t": 1796076234
     },
@@ -159,6 +147,18 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 6x, groq:openai/gpt-oss-20b held 6x",
       "t": 1796081592
+    },
+    {
+      "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1796083398
+    },
+    {
+      "e": "EDITOR BATCH: 2/2 via groq/openai/gpt-oss-20b",
+      "t": 1796083399
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 3x",
+      "t": 1796083408
     }
   ],
   "_ai_pace": {
@@ -179,12 +179,12 @@
       "n": 104
     },
     "groq:openai/gpt-oss-120b": {
-      "day": "2026-11-30",
-      "n": 90
+      "day": "2026-12-01",
+      "n": 4
     },
     "groq:openai/gpt-oss-20b": {
-      "day": "2026-11-30",
-      "n": 90
+      "day": "2026-12-01",
+      "n": 3
     },
     "openrouter:*": {
       "day": "2026-11-30",
@@ -192,105 +192,6 @@
     }
   },
   "_ai_usage": {
-    "2026-11-27": {
-      "gemini:gemini-3.1-flash-lite": {
-        "429": 0,
-        "calls": 141,
-        "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 130,
-        "other": 11
-      },
-      "gemini:gemini-3.5-flash-lite": {
-        "429": 0,
-        "calls": 285,
-        "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 281,
-        "other": 4
-      },
-      "gemini:gemini-3.6-flash": {
-        "429": 77,
-        "calls": 104,
-        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
-        "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 26,
-        "other": 1
-      },
-      "gemini:gemini-3.8-flash": {
-        "429": 81,
-        "calls": 110,
-        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
-        "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 2,
-        "other": 27
-      },
-      "groq:openai/gpt-oss-120b": {
-        "429": 0,
-        "calls": 90,
-        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"ma",
-        "ok": 65,
-        "other": 25
-      },
-      "groq:openai/gpt-oss-20b": {
-        "429": 0,
-        "calls": 90,
-        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 58,
-        "other": 32
-      },
-      "mistral:ministral-8b-latest": {
-        "429": 0,
-        "calls": 33,
-        "last_error": "HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402}",
-        "ok": 0,
-        "other": 33
-      },
-      "mistral:open-mistral-nemo": {
-        "429": 0,
-        "calls": 209,
-        "last_error": "HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402}",
-        "ok": 0,
-        "other": 209
-      },
-      "openrouter:baidu/ernie-5.5-flash-preview:free": {
-        "429": 0,
-        "calls": 3,
-        "ok": 3,
-        "other": 0
-      },
-      "openrouter:google/gemma-4-26b-a4b-it:free": {
-        "429": 4,
-        "calls": 4,
-        "last_429": "{\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.a",
-        "ok": 0,
-        "other": 0
-      },
-      "openrouter:google/gemma-4-31b-it:free": {
-        "429": 4,
-        "calls": 4,
-        "last_429": "{\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/wo",
-        "ok": 0,
-        "other": 0
-      },
-      "openrouter:inclusionai/ling-3.2-flash:free": {
-        "429": 2,
-        "calls": 2,
-        "last_429": "{\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"inclusionai/ling-3.2-flash:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.",
-        "ok": 0,
-        "other": 0
-      },
-      "openrouter:liquid/lfm-3-1.7b:free": {
-        "429": 0,
-        "calls": 2,
-        "ok": 2,
-        "other": 0
-      },
-      "openrouter:openrouter/free": {
-        "429": 0,
-        "calls": 16,
-        "ok": 16,
-        "other": 0
-      }
-    },
     "2026-11-28": {
       "gemini:gemini-3.1-flash-lite": {
         "429": 0,
@@ -582,6 +483,26 @@
         "429": 0,
         "calls": 6,
         "ok": 6,
+        "other": 0
+      }
+    },
+    "2026-12-01": {
+      "groq:openai/gpt-oss-120b": {
+        "429": 0,
+        "calls": 4,
+        "ok": 4,
+        "other": 0
+      },
+      "groq:openai/gpt-oss-20b": {
+        "429": 0,
+        "calls": 3,
+        "ok": 3,
+        "other": 0
+      },
+      "mistral:open-mistral-nemo": {
+        "429": 0,
+        "calls": 2,
+        "ok": 2,
         "other": 0
       }
     }
@@ -1181,6 +1102,13 @@
       "t": 1796079891.1044965,
       "title": "تغییر مسیر صادرات ال ان جی روسیه به سوی آسیا",
       "urgent": false
+    },
+    {
+      "label": "سیاست",
+      "level": 3,
+      "t": 1796083407.0572832,
+      "title": "بن بست در رای گیری سازمان ملل برای انتخاب دبیرکل جدید",
+      "urgent": false
     }
   ],
   "_digest_last_date": "2026-11-30",
@@ -1349,6 +1277,12 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=8 happened=True scope=world: تصویب نیروی خارجی در غزه توسط اسرائیل تصمیمی مهم با پیامدهای بین‌المللی است.",
       "topic": "نظامی",
       "until": 1796142851.014122
+    },
+    "v5|judge temporarily halts fort hood nidal hasan's firing squad execution": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=3 happened=True scope=world: قاضی آمریکا اجرای اعدام حسن را متوقف کرد",
+      "topic": "قضایی",
+      "until": 1796169798.0014722
     },
     "v5|kenyan conservationist arrested after search reveals guns, tusks and skins": {
       "ok": false,
@@ -1992,6 +1926,12 @@
       "topic": "ورزش",
       "until": 1796135887.3476117
     },
+    "v5|بانک سپه در آستانه ورشکستگی؛ وزارت دارایی بریتانیا: شانسی برای احیا نیست": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=3 happened=True scope=world: UK officials announce Sepah bank's bankruptcy request.",
+      "topic": "اقتصاد",
+      "until": 1796169799.727003
+    },
     "v5|باید سریع تر به جنگ بی پروا با ایران پایان دهیم": {
       "ok": true,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=8 happened=True scope=world: موضع‌گیری رسمی رهبر دموکرات‌های مجلس نمایندگان آمریکا درباره ایران.",
@@ -2105,6 +2045,18 @@
       "reason": "ai gemini/gemini-3.1-flash-lite score=8 happened=True scope=world: نشست اوپک پلاس و تصمیم‌گیری درباره سیاست تولید نفت جهانی",
       "topic": "اقتصاد",
       "until": 1796146485.8072925
+    },
+    "v5|بن بست در رای گیری سازمان ملل برای انتخاب دبیرکل جدید": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=8 happened=True scope=world: US rep says UN may start year without SG.",
+      "topic": "سیاست",
+      "until": 1796169799.739914
+    },
+    "v5|به اپلیکیشن های تشخیص سرطان پوست، اعتماد کامل نکنید!": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=False scope=local: هشدار دربارهٔ اپ‌های تشخیص سرطان، رویداد مهم نیست",
+      "topic": "سلامت",
+      "until": 1796169795.1209505
     },
     "v5|بهرمندی ۹۰ شهروند ملایری از خدمات اردوی جهادی سلامت رضوی": {
       "ok": false,
@@ -2315,6 +2267,12 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=1 happened=True scope=local: local border trade news, minor economic significance.",
       "topic": "اقتصاد",
       "until": 1796139310.9041216
+    },
+    "v5|تولید سالانه بیش از ۱۰ میلیون بسته کنسرو در خراسان رضوی": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: خبر اقتصادی محلی درباره تولید کنسرو در خراسان رضوی",
+      "topic": "اقتصاد",
+      "until": 1796169795.890531
     },
     "v5|تکرار آتش سوزی در جنگل های اشکور؛ حریق چمتوکش مهار شد": {
       "ok": false,
@@ -3609,6 +3567,12 @@
       "topic": "جامعه",
       "until": 1796105139.7090447
     },
+    "v5|مکرون خطاب به ترامپ: در انتخابات فرانسه دخالت نکنید": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-120b score=7 happened=True scope=world: Macron's official warning against US election interference",
+      "topic": "سیاست",
+      "until": 1796169796.895849
+    },
     "v5|میرتاج الدینی: به جای آمریکا، خودی ها را هدف نگیریم": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=False scope=iran_national: اظهارات و توصیه های نماینده پیشین مجلس درباره انتقاد",
@@ -4266,15 +4230,6 @@
   },
   "_event_judge_log": [
     {
-      "head": "پیروزی بلوک راست در انتخابات اسپانیا و شکست سانچز ⚡️ پدرو سانچز، نخست وزیر اسپانیا و برجسته ترین رهبر چپ گرای ",
-      "id": "a4622bb4b1",
-      "match": "",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "t": 1795991617,
-      "verdict": "new",
-      "why": "این خبر درباره انتخابات اسپانیا جدید است و در لیست نیست."
-    },
-    {
       "confirm": "gemini/gemini-3.5-flash-lite:repeat",
       "head": "انتقاد لاوروف از نقش اروپا در بحران اوکراین و اعلام آمادگی مسکو برای مذاکره ⚡️ وزیر امور خارجه روسیه کشورهای ا",
       "id": "1d694d77df",
@@ -4815,37 +4770,19 @@
       "t": 1796079890,
       "verdict": "new",
       "why": "طرح جدید شرکت نوواتک برای صادرات ال ان جی به آسیا"
+    },
+    {
+      "confirm": "groq/openai/gpt-oss-20b:new",
+      "head": "بن بست در رای گیری سازمان ملل برای انتخاب دبیرکل جدید ⚡️ نماینده آمریکا در سازمان ملل متحد اعلام کرد که ممکن ا",
+      "id": "10e21eddd4",
+      "match": "بن بست در مذاکرات غیرمستقیم ایران و آمریکا و حملات در یمن",
+      "model": "mistral/open-mistral-nemo",
+      "t": 1796083405,
+      "verdict": "unconfirmed-repeat",
+      "why": "بن بست در انتخاب دبیرکل سازمان ملل"
     }
   ],
   "_importance_rescue_log": [
-    {
-      "ai": "ai groq/openai/gpt-oss-120b score=8 happened=True scope=world: نتیجه انتخابات زودهنگام اسپانیا، تغییر دولت",
-      "rescued": true,
-      "rule": "foreign-local-preselection",
-      "t": 1796052854,
-      "title": "از محبوبیت تا سقوط؛ چرا نخست وزیر اسپانیا قدرت را از دست داد؟"
-    },
-    {
-      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=iran_national: بازارهای بورس فعال، رویداد عادی",
-      "rescued": false,
-      "rule": "no-concrete-event",
-      "t": 1796052854,
-      "title": "چهارشنبه بورس ها فعال هستند"
-    },
-    {
-      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: جشن ازدواج دانشجویی، رویداد محلی، جامعه",
-      "rescued": false,
-      "rule": "no-concrete-event",
-      "t": 1796052855,
-      "title": "جشن ازدواج دانشجویی ۲۵۰ زوج دانشگاه تهران"
-    },
-    {
-      "ai": "ai gemini/gemini-3.1-flash-lite score=2 happened=True scope=iran_national: Routine recommendation by a parliament member regarding food safety standards.",
-      "rescued": false,
-      "rule": "below-event-threshold",
-      "t": 1796052893,
-      "title": "هادیان پور: نظارت بر سلامت گوشت های قرمز و سفید باید تشدید شود"
-    },
     {
       "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=world: Minor quake warning caused evacuation, no damage reported",
       "rescued": false,
@@ -5377,67 +5314,40 @@
       "rule": "no-concrete-event",
       "t": 1796081578,
       "title": "A mystery cybersecurity paper is sowing panic in the AI world"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=False scope=local: هشدار دربارهٔ اپ‌های تشخیص سرطان، رویداد مهم نیست",
+      "rescued": false,
+      "rule": "strict-source-below-importance(7<10)",
+      "t": 1796083395,
+      "title": "به اپلیکیشن های تشخیص سرطان پوست، اعتماد کامل نکنید!"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: خبر اقتصادی محلی درباره تولید کنسرو در خراسان رضوی",
+      "rescued": false,
+      "rule": "strict-source-below-importance(9<10)",
+      "t": 1796083395,
+      "title": "تولید سالانه بیش از ۱۰ میلیون بسته کنسرو در خراسان رضوی"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=7 happened=True scope=world: Macron's official warning against US election interference",
+      "rescued": true,
+      "rule": "no-concrete-event",
+      "t": 1796083396,
+      "title": "مکرون خطاب به ترامپ: در انتخابات فرانسه دخالت نکنید"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=3 happened=True scope=world: قاضی آمریکا اجرای اعدام حسن را متوقف کرد",
+      "rescued": false,
+      "rule": "foreign-local-preselection",
+      "t": 1796083398,
+      "title": "Judge temporarily halts Fort Hood Nidal Hasan's firing squad execution"
     }
   ],
   "_join_button_cleanup_done": true,
   "_mistral_nemo_purge_v1": 1792089848,
   "_mistral_nemo_purge_v2": 1792091005,
   "_published_heads": [
-    {
-      "h": [
-        "انجم",
-        "بنمن",
-        "سبز",
-        "مخلفت",
-        "نتنه",
-        "نخست",
-        "ندد",
-        "نشن",
-        "چرغ"
-      ],
-      "t": 1796036713.350885,
-      "title": "مخالفت ترامپ با چراغ سبز به نتانیاهو برای حمله به ایران ⚡️ دونالد ترامپ اعلام کرد که به بنیامین نتانیاهو، نخست وزیر اسرا"
-    },
-    {
-      "h": [
-        "اصبت",
-        "انگلس",
-        "بدن",
-        "تجرت",
-        "در",
-        "سحل",
-        "سزم",
-        "شرق",
-        "شمل",
-        "عمل",
-        "عمن",
-        "نشنس",
-        "نفتکش",
-        "پرتب",
-        "یدک"
-      ],
-      "t": 1796038535.4854167,
-      "title": "حمله پرتابه ناشناس به نفتکش و یدک کش در سواحل عمان و امارات ⚡️ سازمان عملیات تجارت دریایی انگلیس از اصابت پرتابه ناشناس "
-    },
-    {
-      "h": [
-        "المشط",
-        "تنش",
-        "حث",
-        "شر",
-        "صلح",
-        "عل",
-        "عمن",
-        "منج",
-        "مهد",
-        "هدف",
-        "پشنهد",
-        "کهش",
-        "گر"
-      ],
-      "t": 1796038576.4756222,
-      "title": "ارائه پیشنهاد صلح حوثی ها به عمان برای میانجی گری با عربستان ⚡️ مهدی المشاط، رئیس شورای عالی سیاسی حوثی ها، از ارائه یک "
-    },
     {
       "h": [
         "اسکندر",
@@ -5901,6 +5811,29 @@
       ],
       "t": 1796079891.093652,
       "title": "تغییر مسیر صادرات ال ان جی روسیه به سوی آسیا ⚡️ شرکت نوواتک، بزرگ ترین صادرکننده گاز طبیعی مایع روسیه، در آستانه ممنوعیت"
+    },
+    {
+      "h": [
+        "اخرن",
+        "اغز",
+        "انتخب",
+        "بدن",
+        "بست",
+        "بق",
+        "دبرکل",
+        "در",
+        "زر",
+        "سزم",
+        "متحد",
+        "ملد",
+        "ملل",
+        "ممکن",
+        "مند",
+        "نمند",
+        "گر"
+      ],
+      "t": 1796083407.0450876,
+      "title": "بن بست در رای گیری سازمان ملل برای انتخاب دبیرکل جدید ⚡️ نماینده آمریکا در سازمان ملل متحد اعلام کرد که ممکن است سال جدی"
     }
   ],
   "_published_incidents": [
@@ -6205,98 +6138,6 @@
   ],
   "_published_incidents_v2": true,
   "_published_stories": [
-    {
-      "k": [
-        "اتش",
-        "ارتش",
-        "اعتمد",
-        "امرکست",
-        "تر",
-        "تصر",
-        "تلش",
-        "تنگ",
-        "خصب",
-        "در",
-        "سختن",
-        "سز",
-        "سزد",
-        "سپ",
-        "شهر",
-        "عبر",
-        "عقبت",
-        "عمن",
-        "غرمجز",
-        "متخلف",
-        "مسر",
-        "مسلح",
-        "منتشر",
-        "مهگر",
-        "نر",
-        "نزدک",
-        "نفتکش",
-        "نم",
-        "هدف",
-        "هرمز",
-        "همچن"
-      ],
-      "t": 1795950414.1988456,
-      "title": "ادامه آتش سوزی در نفتکش متخلف در تنگه هرمز پس از ۱۳ روز ⚡️ ماهیگیران تنگه هرمز تصاویری از یک نفتکش متخلف منتشر کرده اند "
-    },
-    {
-      "k": [
-        "اتلف",
-        "اشر",
-        "برسد",
-        "تمل",
-        "تند",
-        "جنگ",
-        "درگر",
-        "سخنگ",
-        "سس",
-        "سعد",
-        "طرق",
-        "عربست",
-        "فرد",
-        "مسر",
-        "کشر",
-        "یمن"
-      ],
-      "t": 1795952112.8811162,
-      "title": "تمایل عربستان برای پایان سیاسی جنگ یمن ⚡️ سخنگوی ائتلاف عربستان سعودی از تمایل این کشور برای پایان درگیری در یمن از طریق"
-    },
-    {
-      "k": [
-        "اتخذ",
-        "امر",
-        "امرک",
-        "انس",
-        "بزرگ",
-        "ترمپ",
-        "تصمم",
-        "تفق",
-        "تنه",
-        "جمهر",
-        "جن",
-        "دخلت",
-        "دنلد",
-        "رس",
-        "رسدند",
-        "ضررت",
-        "مبتن",
-        "محددت",
-        "مصنع",
-        "مقم",
-        "مهم",
-        "نبد",
-        "نظم",
-        "هش",
-        "پنگ",
-        "چن",
-        "گر"
-      ],
-      "t": 1795952179.7006466,
-      "title": "توافق آمریکا و چین بر سر محدودیت تصمیم گیری هوش مصنوعی در امور نظامی ⚡️ دونالد ترامپ، رئیس جمهور آمریکا و شی جین پینگ بر"
-    },
     {
       "k": [
         "اتم",
@@ -8599,6 +8440,41 @@
       ],
       "t": 1796079891.0832908,
       "title": "تغییر مسیر صادرات ال ان جی روسیه به سوی آسیا ⚡️ شرکت نوواتک، بزرگ ترین صادرکننده گاز طبیعی مایع روسیه، در آستانه ممنوعیت"
+    },
+    {
+      "k": [
+        "اخرن",
+        "ادر",
+        "اعض",
+        "اغز",
+        "امرک",
+        "امنت",
+        "انتخب",
+        "بدن",
+        "بررس",
+        "بست",
+        "بق",
+        "جهن",
+        "جگزن",
+        "دبرکل",
+        "در",
+        "رهبر",
+        "زر",
+        "سزم",
+        "شر",
+        "طرح",
+        "متحد",
+        "ملد",
+        "ملل",
+        "ممکن",
+        "مند",
+        "نمند",
+        "نهد",
+        "هستند",
+        "گر"
+      ],
+      "t": 1796083407.032386,
+      "title": "بن بست در رای گیری سازمان ملل برای انتخاب دبیرکل جدید ⚡️ نماینده آمریکا در سازمان ملل متحد اعلام کرد که ممکن است سال جدی"
     }
   ],
   "_telegram_errors": [
@@ -9212,7 +9088,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1796081478
+    "at": 1796083289
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -9250,10 +9126,6 @@
   },
   "groq:openai/gpt-oss-120b": {
     "last_quality_failure": 1796010492,
-    "last_status": 422
-  },
-  "groq:openai/gpt-oss-20b": {
-    "last_quality_failure": 1796010493,
     "last_status": 422
   },
   "groq:qwen/qwen3-32b": {
