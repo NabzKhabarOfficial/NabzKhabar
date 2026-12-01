@@ -1,18 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
-      "t": 1796079809
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
-      "t": 1796079810
-    },
-    {
-      "e": "EDITOR GATE gemini/gemini-3.8-flash: HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"statu",
-      "t": 1796079824
-    },
-    {
       "e": "EDITOR GATE gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=15)",
       "t": 1796079839
     },
@@ -159,32 +147,44 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 7x, groq:openai/gpt-oss-20b held 6x",
       "t": 1796088853
+    },
+    {
+      "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1796090571
+    },
+    {
+      "e": "EDITOR BATCH: 3/3 via groq/openai/gpt-oss-20b",
+      "t": 1796090573
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 5x, groq:openai/gpt-oss-20b held 3x",
+      "t": 1796090605
     }
   ],
   "_ai_pace": {
     "gemini:gemini-3.1-flash-lite": {
       "day": "2026-11-30",
-      "n": 141
+      "n": 142
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-11-30",
-      "n": 241
+      "n": 244
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-11-30",
-      "n": 107
+      "n": 108
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-11-30",
-      "n": 107
+      "n": 108
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-01",
-      "n": 10
+      "n": 12
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-12-01",
-      "n": 10
+      "n": 12
     },
     "openrouter:*": {
       "day": "2026-11-30",
@@ -489,49 +489,49 @@
     "2026-12-01": {
       "gemini:gemini-3.1-flash-lite": {
         "429": 0,
-        "calls": 4,
-        "ok": 4,
+        "calls": 5,
+        "ok": 5,
         "other": 0
       },
       "gemini:gemini-3.5-flash-lite": {
         "429": 0,
-        "calls": 6,
-        "ok": 6,
+        "calls": 9,
+        "ok": 9,
         "other": 0
       },
       "gemini:gemini-3.6-flash": {
-        "429": 3,
-        "calls": 3,
+        "429": 4,
+        "calls": 4,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "ok": 0,
         "other": 0
       },
       "gemini:gemini-3.8-flash": {
-        "429": 3,
-        "calls": 3,
+        "429": 4,
+        "calls": 4,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "ok": 0,
         "other": 0
       },
       "groq:openai/gpt-oss-120b": {
         "429": 0,
-        "calls": 10,
+        "calls": 12,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 8,
+        "ok": 10,
         "other": 2
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 10,
+        "calls": 12,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 7,
-        "other": 3
+        "ok": 8,
+        "other": 4
       },
       "mistral:open-mistral-nemo": {
-        "429": 2,
-        "calls": 13,
+        "429": 3,
+        "calls": 16,
         "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "ok": 11,
+        "ok": 13,
         "other": 0
       }
     }
@@ -1159,6 +1159,13 @@
       "t": 1796088841.1526482,
       "title": "شورای امنیت تحریم های الشباب را تمدید کرد",
       "urgent": false
+    },
+    {
+      "label": "نظامی",
+      "level": 4,
+      "t": 1796090589.6618009,
+      "title": "وعده ایران برای اجرای اقدامات جدید دریایی در برابر محاصره آمریکا",
+      "urgent": false
     }
   ],
   "_digest_last_date": "2026-11-30",
@@ -1288,6 +1295,12 @@
       "score": 8,
       "topic": "نظامی",
       "until": 1796171603.4175396
+    },
+    "v5|iran war live: iran vows new naval steps to counter us blockade ‘soon’": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=8 happened=True scope=world: Iran Navy vows new sea actions against US blockade",
+      "topic": "نظامی",
+      "until": 1796176973.1288674
     },
     "v5|iran war live: us claims to destroy iranian mine-laying drone in hormuz": {
       "ok": true,
@@ -1456,6 +1469,12 @@
       "reason": "ai groq/openai/gpt-oss-120b batch score=1 happened=False scope=world: Profile article, no concrete event",
       "topic": "سیاست",
       "until": 1796090597.4149122
+    },
+    "v5|«اسلوپاگاندا» به عنوان واژه سال ۲۰۲۶ آکسفورد انتخاب شد؛ حتما با آن آشنا هستید": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=2 happened=True scope=local: Oxford picks 'Slopaganda' as 2026 word",
+      "topic": "جامعه",
+      "until": 1796176973.1445343
     },
     "v5|«با هم پیر می شویم»؛ آرزویی که در دل یک مادر همچنان زنده است": {
       "ok": false,
@@ -1669,6 +1688,12 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=8 happened=True scope=world: هشدار مقام‌های آمریکایی درباره احتمال حمله یکجانبه اسرائیل به ایران",
       "topic": "نظامی",
       "until": 1796130247.2787843
+    },
+    "v5|ادعای کاخ سفید درباره پیشرفت شورای صلح در اجرای طرح ترامپ برای غزه": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=world: White House claim, no concrete decision",
+      "topic": "سیاست",
+      "until": 1796176971.3443317
     },
     "v5|اربعین الگویی کم نظیر از حکمرانی مردمی است": {
       "ok": false,
@@ -2269,6 +2294,12 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=3 happened=True scope=iran_national: گزارش عملکرد و اقدامات روتین معاونت علمی ریاست جمهوری.",
       "topic": "فناوری",
       "until": 1796108667.8472183
+    },
+    "v5|تشکیل گروه های پشتیبانی علمی برای ورزشکاران نخبه": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: University program, limited national significance",
+      "topic": "ورزش",
+      "until": 1796176970.2697883
     },
     "v5|تصاویر منتشر نشده از بازگشت حاکمیت ایران بر جزایر سه گانه خلیج فارس؛ آذر ۱۳۵۰": {
       "ok": false,
@@ -3878,6 +3909,12 @@
       "topic": "جامعه",
       "until": 1796135907.0555077
     },
+    "v5|پدافند هوایی یمن ۶ پهپاد عربستان را در آسمان صنعاء سرنگون کرد": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=8 happened=True scope=world: Yemen shoots down 6 Saudi drones over Sana'a",
+      "topic": "نظامی",
+      "until": 1796176973.13682
+    },
     "v5|پزشکیان میلاد حضرت فاطمه زهرا(س) و روز مادر را تبریک گفت": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=iran_national: پیام تبریک رئیس‌جمهور، رویداد فرهنگی",
@@ -4221,7 +4258,7 @@
     },
     "فرمانده انتظامی چابهار: انفجار تله انفجاری در چابهار / به بخشی از اموال و املاک شهروندان خسارت وارد شد ولی به هیچ یک از شهروندان آسیبی وارد نشد": {
       "reason": "content_duplicate",
-      "until": 1796088956.8203723
+      "until": 1796112205.072268
     },
     "مرتس: آلمان و ایتالیا برای توسعه جنگنده نسل ششم همکاری می کنند": {
       "reason": "content_duplicate",
@@ -4259,15 +4296,6 @@
     }
   },
   "_event_judge_log": [
-    {
-      "head": "پیروزی آلبرتو نونیز فیخو در انتخابات اسپانیا و فراخوان برای تغییر ⚡️ آلبرتو نونیز فیخو، رهبر حزب محافظه کار مر",
-      "id": "e7370abd75",
-      "match": "پیروزی بلوک راست در انتخابات اسپانیا و شکست سانچز",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "t": 1796004239,
-      "verdict": "repeat",
-      "why": "پیروزی آلبرتو نونیز فیخو در انتخابات اسپانیا قبلا منتشر شده است."
-    },
     {
       "head": "پیروزی آلبرتو نونیز فیخو در انتخابات اسپانیا و فراخوان برای تغییر ⚡️ آلبرتو نونیز فیخو، رهبر حزب محافظه کار مر",
       "id": "e7370abd75",
@@ -4809,23 +4837,18 @@
       "t": 1796088840,
       "verdict": "new",
       "why": "This is a new UN Security Council decision regarding Al-Shabaab."
+    },
+    {
+      "head": "وعده ایران برای اجرای اقدامات جدید دریایی در برابر محاصره آمریکا ⚡️ شهرام ایرانی، فرمانده نیروی دریایی ایران ا",
+      "id": "b036d6ecde",
+      "match": "",
+      "model": "mistral/open-mistral-nemo",
+      "t": 1796090588,
+      "verdict": "new",
+      "why": "نقد جدید ایران در برابر محاصره دریایی آمریکا"
     }
   ],
   "_importance_rescue_log": [
-    {
-      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=iran_national: دفاعی از نخست وزیر عراق در ایران",
-      "rescued": false,
-      "rule": "routine-statement",
-      "t": 1796054644,
-      "title": "واکنش سفیر عراق در ایران به مطلب روزنامه فرهیختگان در مورد نخست وزیر این کشور"
-    },
-    {
-      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: محلی، توسعه بیمارستان، درخواست حمایت خیران",
-      "rescued": false,
-      "rule": "below-event-threshold",
-      "t": 1796056423,
-      "title": "صمیمیان: ظرفیت خیران و مالیات در مسیر توسعه سلامت سمنان قرار می گیرد"
-    },
     {
       "ai": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=local: Conference, not major event",
       "rescued": false,
@@ -5371,28 +5394,26 @@
       "rule": "foreign-local-preselection",
       "t": 1796088806,
       "title": "Macron tells Trump 'not to interfere' in French presidential election"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: University program, limited national significance",
+      "rescued": false,
+      "rule": "routine-metaphorical-topic",
+      "t": 1796090570,
+      "title": "تشکیل گروه های پشتیبانی علمی برای ورزشکاران نخبه"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=world: White House claim, no concrete decision",
+      "rescued": false,
+      "rule": "below-event-threshold",
+      "t": 1796090571,
+      "title": "ادعای کاخ سفید درباره پیشرفت شورای صلح در اجرای طرح ترامپ برای غزه"
     }
   ],
   "_join_button_cleanup_done": true,
   "_mistral_nemo_purge_v1": 1792089848,
   "_mistral_nemo_purge_v2": 1792091005,
   "_published_heads": [
-    {
-      "h": [
-        "اذر",
-        "اغز",
-        "بهدشت",
-        "رسد",
-        "شمر",
-        "شهد",
-        "فلسطن",
-        "نفر",
-        "هزر",
-        "وزرت"
-      ],
-      "t": 1796045746.9823456,
-      "title": "شمار شهدای غزه به ۷۴ هزار و ۷۹۵ نفر رسید ⚡️ وزارت بهداشت فلسطین در غزه اعلام کرد که شمار شهدای جنگ از آغاز حملات به نوار"
-    },
     {
       "h": [
         "ال",
@@ -5834,6 +5855,27 @@
       ],
       "t": 1796088841.1402664,
       "title": "شورای امنیت تحریم های الشباب را تمدید کرد ⚡️ شورای امنیت سازمان ملل متحد تحریم ها علیه گروه مسلح الشباب در سومالی را به "
+    },
+    {
+      "h": [
+        "اجر",
+        "اقدم",
+        "ال",
+        "انجم",
+        "بربر",
+        "جدد",
+        "خهد",
+        "در",
+        "زد",
+        "شهرم",
+        "فرمند",
+        "متحد",
+        "محصر",
+        "مقبل",
+        "وعد"
+      ],
+      "t": 1796090589.653808,
+      "title": "وعده ایران برای اجرای اقدامات جدید دریایی در برابر محاصره آمریکا ⚡️ شهرام ایرانی، فرمانده نیروی دریایی ایران اعلام کرد ک"
     }
   ],
   "_published_incidents": [
@@ -6138,38 +6180,6 @@
   ],
   "_published_incidents_v2": true,
   "_published_stories": [
-    {
-      "k": [
-        "اسب",
-        "انجم",
-        "اکرن",
-        "تسس",
-        "حمل",
-        "ددند",
-        "رس",
-        "زخم",
-        "سختم",
-        "شدند",
-        "شهر",
-        "شهرک",
-        "لن",
-        "لند",
-        "لهنسک",
-        "مسکن",
-        "منطق",
-        "نر",
-        "نفر",
-        "نم",
-        "وحد",
-        "پسچنک",
-        "پنجر",
-        "پهپد",
-        "کشت",
-        "یب"
-      ],
-      "t": 1795959319.9420059,
-      "title": "۲ کشته و ۱۸ زخمی در حملات پهپادی به لوهانسک ⚡️ لئونید پاسچنیک، رئیس منطقه لوهانسک اعلام کرد که در پی حملات پهپادی نیروها"
-    },
     {
       "k": [
         "افرد",
@@ -8550,6 +8560,32 @@
       ],
       "t": 1796088841.1275039,
       "title": "شورای امنیت تحریم های الشباب را تمدید کرد ⚡️ شورای امنیت سازمان ملل متحد تحریم ها علیه گروه مسلح الشباب در سومالی را به "
+    },
+    {
+      "k": [
+        "اجر",
+        "ار",
+        "ارن",
+        "اقدم",
+        "ال",
+        "امرک",
+        "انجم",
+        "بربر",
+        "تهر",
+        "جدد",
+        "خهد",
+        "در",
+        "زد",
+        "شهرم",
+        "فرمند",
+        "متحد",
+        "محصر",
+        "مقبل",
+        "نر",
+        "وعد"
+      ],
+      "t": 1796090589.6360073,
+      "title": "وعده ایران برای اجرای اقدامات جدید دریایی در برابر محاصره آمریکا ⚡️ شهرام ایرانی، فرمانده نیروی دریایی ایران اعلام کرد ک"
     }
   ],
   "_telegram_errors": [
@@ -9163,7 +9199,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1796088679
+    "at": 1796090473
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -9178,13 +9214,13 @@
     "last_status": 402
   },
   "gemini:gemini-3.6-flash": {
-    "disabled_until": 1796089401,
-    "last_failure": 1796088801,
+    "disabled_until": 1796091181,
+    "last_failure": 1796090581,
     "last_status": 429
   },
   "gemini:gemini-3.8-flash": {
-    "disabled_until": 1796089397,
-    "last_failure": 1796088797,
+    "disabled_until": 1796091177,
+    "last_failure": 1796090577,
     "last_status": 429
   },
   "github:openai/gpt-4.1-mini": {
@@ -9198,6 +9234,10 @@
     "last_error": "bad body JSONDecodeError: OK\r\n",
     "last_failure": 1791936876,
     "last_status": 599
+  },
+  "groq:openai/gpt-oss-20b": {
+    "last_quality_failure": 1796090576,
+    "last_status": 422
   },
   "groq:qwen/qwen3-32b": {
     "disabled_until": 1792151656.0,
