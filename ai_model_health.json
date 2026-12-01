@@ -2,14 +2,6 @@
   "_ai_extra_log": [
     {
       "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1796078012
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
-      "t": 1796078013
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
       "t": 1796078015
     },
     {
@@ -159,6 +151,14 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 3x",
       "t": 1796085215
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
+      "t": 1796086966
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 2x, groq:openai/gpt-oss-20b held 1x",
+      "t": 1796086986
     }
   ],
   "_ai_pace": {
@@ -168,7 +168,7 @@
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-11-30",
-      "n": 235
+      "n": 237
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-11-30",
@@ -180,11 +180,11 @@
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-01",
-      "n": 6
+      "n": 8
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-12-01",
-      "n": 6
+      "n": 8
     },
     "openrouter:*": {
       "day": "2026-11-30",
@@ -493,6 +493,12 @@
         "ok": 1,
         "other": 0
       },
+      "gemini:gemini-3.5-flash-lite": {
+        "429": 0,
+        "calls": 2,
+        "ok": 2,
+        "other": 0
+      },
       "gemini:gemini-3.6-flash": {
         "429": 1,
         "calls": 1,
@@ -509,21 +515,22 @@
       },
       "groq:openai/gpt-oss-120b": {
         "429": 0,
-        "calls": 6,
-        "ok": 6,
-        "other": 0
+        "calls": 8,
+        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"ma",
+        "ok": 7,
+        "other": 1
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 6,
+        "calls": 8,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 5,
-        "other": 1
+        "ok": 6,
+        "other": 2
       },
       "mistral:open-mistral-nemo": {
         "429": 0,
-        "calls": 4,
-        "ok": 4,
+        "calls": 8,
+        "ok": 8,
         "other": 0
       }
     }
@@ -1123,16 +1130,24 @@
       "t": 1796085211.2067428,
       "title": "ترکیه: بازگشت به برنامه جنگنده های اف-۳۵ از اولویت های راهبردی اصلی کشور",
       "urgent": false
+    },
+    {
+      "label": "نظامی",
+      "level": 5,
+      "t": 1796086976.0457544,
+      "title": "حوثی ها مسئولیت حملهٔ پهپادی به مرکز گاز در جنوب عربستان سعودی را اعلام کردند",
+      "urgent": false
+    },
+    {
+      "label": "قضایی",
+      "level": 3,
+      "t": 1796086985.275076,
+      "title": "قاضی آمریکایی اجرای حکم اعدام نضال حسن را متوقف کرد",
+      "urgent": false
     }
   ],
   "_digest_last_date": "2026-11-30",
   "_editor_gate_cache": {
-    "v5|'i am here to win' - o'sullivan targets ninth uk title": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: Second round win, no title yet",
-      "topic": "ورزش",
-      "until": 1796085204.177246
-    },
     "v5|a look back at duterte’s ‘war on drugs’ as icc trial begins": {
       "happened": true,
       "ok": true,
@@ -1252,15 +1267,6 @@
       "score": 8,
       "topic": "نظامی",
       "until": 1796171603.4175396
-    },
-    "v5|iran war live: tehran says no progress in us talks; yemen’s ras isa hit": {
-      "happened": true,
-      "ok": true,
-      "reason": "ai gemini/gemini-3.1-flash-lite score=9 happened=True scope=world: Official statement on US talks and regional military escalation in Yemen.",
-      "scope": "world",
-      "score": 9,
-      "topic": "سیاست",
-      "until": 1796085206.9150324
     },
     "v5|iran war live: us claims to destroy iranian mine-laying drone in hormuz": {
       "ok": true,
@@ -1387,12 +1393,6 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=7 happened=True scope=world: Official denial regarding military use of technology in regional conflict.",
       "topic": "فناوری",
       "until": 1796135906.9465454
-    },
-    "v5|spain's sanchez finally runs out of political lives as latest gamble fails to pay off": {
-      "ok": true,
-      "reason": "ai groq/openai/gpt-oss-120b score=8 happened=True scope=world: Sanchez's defeat reshapes European political landscape",
-      "topic": "سیاست",
-      "until": 1796085203.5822556
     },
     "v5|spain's sanchez resigns as socialist party leader after election loss": {
       "ok": true,
@@ -3284,6 +3284,15 @@
       "topic": "آب و هوا",
       "until": 1796141028.9708192
     },
+    "v5|قاضی آمریکایی اجرای حکم اعدام نضال حسن را متوقف کرد": {
+      "happened": true,
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-20b score=7 happened=True scope=world: Judge halts execution of Fort Hood shooter",
+      "scope": "world",
+      "score": 7,
+      "topic": "قضایی",
+      "until": 1796173367.2092104
+    },
     "v5|قالیباف: تا روز شهادت لاریجانی، هر روز برای هماهنگی میدان دیدار می کردیم": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=3 happened=True scope=iran_national: اظهارنظر روتیت و خاطره‌گویی رئیس مجلس اهمیت درجه یک ندارد.",
@@ -4235,25 +4244,6 @@
   },
   "_event_judge_log": [
     {
-      "confirm": "gemini/gemini-3.5-flash-lite:repeat",
-      "head": "انتقاد لاوروف از نقش اروپا در بحران اوکراین و اعلام آمادگی مسکو برای مذاکره ⚡️ وزیر امور خارجه روسیه کشورهای ا",
-      "id": "1d694d77df",
-      "match": "گسترش دامنه و ابعاد حملات عمیق اوکراین به روسیه",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "t": 1795992466,
-      "verdict": "repeat",
-      "why": "The post discusses the ongoing Ukraine-Russia conflict and diplomatic tensions."
-    },
-    {
-      "head": "بن بست در مذاکرات غیرمستقیم ایران و آمریکا و حملات در یمن ⚡️ عباس عراقچی از عدم پیشرفت در مذاکرات غیرمستقیم با",
-      "id": "04865a343d",
-      "match": "",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "t": 1795998835,
-      "verdict": "new",
-      "why": "مذاکرات غیرمستقیم جدید و وضعیت یمن موضوع متفاوتی است."
-    },
-    {
       "head": "پدرو سانچز شکست در انتخابات را پذیرفت ⚡️ پدرو سانچز با آلبرتو نونز فیجو از حزب راست میانه مردم تماس گرفت و پیر",
       "id": "8938c62c37",
       "match": "پیروزی بلوک راست در انتخابات اسپانیا و شکست سانچز",
@@ -4784,6 +4774,25 @@
       "t": 1796085210,
       "verdict": "new",
       "why": "جنگنده اف-۳۵ و برنامه ترکیه، موضوع جدید"
+    },
+    {
+      "confirm": "gemini/gemini-3.5-flash-lite:update",
+      "head": "حوثی ها مسئولیت حملهٔ پهپادی به مرکز گاز در جنوب عربستان سعودی را اعلام کردند ⚡️ حوثی های یمن مسئولیت حملهٔ په",
+      "id": "ef72aee2e6",
+      "match": "حمله یمن به تأسیسات گاز در خمیس مشیط",
+      "model": "mistral/open-mistral-nemo",
+      "t": 1796086973,
+      "verdict": "unconfirmed-repeat",
+      "why": "same attack on Saudi gas facility"
+    },
+    {
+      "head": "قاضی آمریکایی اجرای حکم اعدام نضال حسن را متوقف کرد ⚡️ یک قاضی فدرال در آمریکا دستور داد اجرای حکم اعدام نضال ",
+      "id": "bffab868b4",
+      "match": "",
+      "model": "mistral/open-mistral-nemo",
+      "t": 1796086984,
+      "verdict": "new",
+      "why": "قاضی فدرال آمریکا حکم اعدام نضال حسن"
     }
   ],
   "_importance_rescue_log": [
@@ -5354,61 +5363,6 @@
   "_published_heads": [
     {
       "h": [
-        "اثر",
-        "استفد",
-        "انهدم",
-        "سخنگ",
-        "ضرب",
-        "غرقبل",
-        "پسدر",
-        "پگ",
-        "کر"
-      ],
-      "t": 1796042236.056922,
-      "title": "انهدام پایگاه های آمریکا در منطقه با ضربات کاری سپاه ⚡️ سخنگوی سپاه پاسداران از غیرقابل استفاده شدن پایگاه های آمریکا در"
-    },
-    {
-      "h": [
-        "اس",
-        "استفد",
-        "تجر",
-        "تنگ",
-        "در",
-        "دست",
-        "رسک",
-        "مرحل",
-        "مشر",
-        "هدف",
-        "هرمز",
-        "چندبر",
-        "گذشت",
-        "گر",
-        "گرپ"
-      ],
-      "t": 1796042270.3416443,
-      "title": "استفاده ایران از حملات مرحله ای به کشتی ها در تنگه هرمز ⚡️ گروه مشاوره امنیت دریایی «ای اواس ریسک گروپ» اعلام کرد که در "
-    },
-    {
-      "h": [
-        "اتش",
-        "انبر",
-        "تسس",
-        "تسنگ",
-        "جزر",
-        "ذخر",
-        "سز",
-        "مهب",
-        "مهر",
-        "نزدک",
-        "هنگ",
-        "کنگ",
-        "گسترد"
-      ],
-      "t": 1796042297.1983907,
-      "title": "آتش سوزی گسترده در نزدیکی تأسیسات نفتی هنگ کنگ مهار شد ⚡️ آتش سوزی مهیبی در یک انبار در جزیره تسینگ یی هنگ کنگ و در نزدی"
-    },
-    {
-      "h": [
         "اجمع",
         "ازنکت",
         "اظهر",
@@ -5822,6 +5776,40 @@
       ],
       "t": 1796085211.1943374,
       "title": "ترکیه: بازگشت به برنامه جنگنده های اف-۳۵ از اولویت های راهبردی اصلی کشور ⚡️ وزیر دفاع ملی ترکیه، یاشار گولر، اعلام کرد ک"
+    },
+    {
+      "h": [
+        "جنب",
+        "حث",
+        "خصص",
+        "سعد",
+        "مرکز",
+        "مسلت",
+        "پهپد",
+        "گز",
+        "یمن"
+      ],
+      "t": 1796086976.0369773,
+      "title": "حوثی ها مسئولیت حملهٔ پهپادی به مرکز گاز در جنوب عربستان سعودی را اعلام کردند ⚡️ حوثی های یمن مسئولیت حملهٔ پهپادی به یک"
+    },
+    {
+      "h": [
+        "اجر",
+        "اعدم",
+        "حسن",
+        "حکم",
+        "درخست",
+        "دستر",
+        "رسدگ",
+        "رنپزشک",
+        "سبق",
+        "فدرل",
+        "قض",
+        "متقف",
+        "نضل"
+      ],
+      "t": 1796086985.2663584,
+      "title": "قاضی آمریکایی اجرای حکم اعدام نضال حسن را متوقف کرد ⚡️ یک قاضی فدرال در آمریکا دستور داد اجرای حکم اعدام نضال حسن، روانپ"
     }
   ],
   "_published_incidents": [
@@ -8452,6 +8440,68 @@
       "s": "ترکیه",
       "t": 1796085211.1815643,
       "title": "ترکیه: بازگشت به برنامه جنگنده های اف-۳۵ از اولویت های راهبردی اصلی کشور ⚡️ وزیر دفاع ملی ترکیه، یاشار گولر، اعلام کرد ک"
+    },
+    {
+      "k": [
+        "اسب",
+        "تسهل",
+        "جنب",
+        "حث",
+        "حمل",
+        "خصص",
+        "سعد",
+        "عربست",
+        "مرکز",
+        "مسلت",
+        "منجر",
+        "پهپد",
+        "گز",
+        "یمن"
+      ],
+      "t": 1796086976.0273468,
+      "title": "حوثی ها مسئولیت حملهٔ پهپادی به مرکز گاز در جنوب عربستان سعودی را اعلام کردند ⚡️ حوثی های یمن مسئولیت حملهٔ پهپادی به یک"
+    },
+    {
+      "k": [
+        "اجر",
+        "احضر",
+        "ار",
+        "ارتش",
+        "اعدم",
+        "ال",
+        "امرک",
+        "بفتد",
+        "ترخ",
+        "ترندز",
+        "تعق",
+        "حدقل",
+        "حسن",
+        "حکم",
+        "ددگ",
+        "درخست",
+        "دستر",
+        "رسدگ",
+        "رنپزشک",
+        "سبق",
+        "سربز",
+        "سزد",
+        "شدند",
+        "غرمسلح",
+        "فدرل",
+        "فرت",
+        "قض",
+        "متحد",
+        "متقف",
+        "متهم",
+        "مشخص",
+        "منطق",
+        "نضل",
+        "هد",
+        "پگ",
+        "کشت"
+      ],
+      "t": 1796086985.2574022,
+      "title": "قاضی آمریکایی اجرای حکم اعدام نضال حسن را متوقف کرد ⚡️ یک قاضی فدرال در آمریکا دستور داد اجرای حکم اعدام نضال حسن، روانپ"
     }
   ],
   "_telegram_errors": [
@@ -9065,7 +9115,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1796085080
+    "at": 1796086887
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -9100,10 +9150,6 @@
     "last_error": "bad body JSONDecodeError: OK\r\n",
     "last_failure": 1791936876,
     "last_status": 599
-  },
-  "groq:openai/gpt-oss-120b": {
-    "last_quality_failure": 1796010492,
-    "last_status": 422
   },
   "groq:qwen/qwen3-32b": {
     "disabled_until": 1792151656.0,
