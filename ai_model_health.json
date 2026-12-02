@@ -1,30 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "AI PACE: groq:openai/gpt-oss-120b held 6x, groq:openai/gpt-oss-20b held 5x",
-      "t": 1796166247
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1796167983
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1796167983
-    },
-    {
-      "e": "EDITOR GATE gemini/gemini-3.8-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
-      "t": 1796167983
-    },
-    {
-      "e": "EDITOR GATE gemini/gemini-3.6-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
-      "t": 1796167987
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1796167992
-    },
-    {
       "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
       "t": 1796167992
     },
@@ -159,6 +135,30 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 2x, groq:openai/gpt-oss-20b held 1x",
       "t": 1796175195
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
+      "t": 1796176994
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
+      "t": 1796176995
+    },
+    {
+      "e": "EDITOR GATE gemini/gemini-3.8-flash: HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"statu",
+      "t": 1796176998
+    },
+    {
+      "e": "EDITOR GATE gemini/gemini-3.6-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
+      "t": 1796176999
+    },
+    {
+      "e": "EDITOR BATCH: 2/2 via groq/openai/gpt-oss-120b",
+      "t": 1796177005
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 4x, groq:openai/gpt-oss-20b held 3x",
+      "t": 1796177040
     }
   ],
   "_ai_pace": {
@@ -168,23 +168,23 @@
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-01",
-      "n": 192
+      "n": 194
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-01",
-      "n": 81
+      "n": 84
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-12-01",
-      "n": 81
+      "n": 85
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-02",
-      "n": 10
+      "n": 12
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-12-02",
-      "n": 10
+      "n": 12
     },
     "openrouter:*": {
       "day": "2026-12-02",
@@ -496,38 +496,38 @@
       },
       "gemini:gemini-3.5-flash-lite": {
         "429": 0,
-        "calls": 9,
-        "ok": 9,
+        "calls": 11,
+        "ok": 11,
         "other": 0
       },
       "gemini:gemini-3.6-flash": {
-        "429": 6,
-        "calls": 6,
+        "429": 7,
+        "calls": 9,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
-        "ok": 0,
+        "ok": 2,
         "other": 0
       },
       "gemini:gemini-3.8-flash": {
-        "429": 4,
-        "calls": 5,
+        "429": 6,
+        "calls": 8,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
         "ok": 0,
-        "other": 1
+        "other": 2
       },
       "groq:openai/gpt-oss-120b": {
         "429": 0,
-        "calls": 10,
-        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"ma",
-        "ok": 8,
-        "other": 2
+        "calls": 12,
+        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
+        "ok": 9,
+        "other": 3
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 10,
+        "calls": 12,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 4,
-        "other": 6
+        "ok": 5,
+        "other": 7
       },
       "mistral:ministral-8b-latest": {
         "429": 2,
@@ -537,10 +537,10 @@
         "other": 0
       },
       "mistral:open-mistral-nemo": {
-        "429": 3,
-        "calls": 10,
+        "429": 5,
+        "calls": 14,
         "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "ok": 7,
+        "ok": 9,
         "other": 0
       },
       "openrouter:google/gemma-4-26b-a4b-it:free": {
@@ -1422,12 +1422,6 @@
       "topic": "قضایی",
       "until": 1796189640.5614233
     },
-    "v5|germany, italy caution ukraine on widening war after libya, baltic strikes": {
-      "ok": true,
-      "reason": "ai groq/openai/gpt-oss-20b batch score=8 happened=True scope=world: European states warn of broader war escalation",
-      "topic": "سیاست",
-      "until": 1796175208.6635783
-    },
     "v5|heavy rain pummels california in us as millions face flood risk": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-20b batch score=2 happened=True scope=local: Heavy rain causes floods in California",
@@ -1451,12 +1445,6 @@
       "reason": "ai mistral/open-mistral-nemo batch score=8 happened=True scope=world: حمله هوثی به ایستگاه گاز سعودی و اختلال در یمن",
       "topic": "نظامی",
       "until": 1796191466.805549
-    },
-    "v5|iran war live: iran vows new naval steps to counter us blockade ‘soon’": {
-      "ok": true,
-      "reason": "ai groq/openai/gpt-oss-20b batch score=8 happened=True scope=world: Iran Navy vows new sea actions against US blockade",
-      "topic": "نظامی",
-      "until": 1796176973.1288674
     },
     "v5|iran war live: saudi arabia, qatar sign defence pact for joint coordination": {
       "happened": true,
@@ -1490,12 +1478,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=world: دیدار زلنسکی با فرمانده نظامی ارشد و هشدار جنگی",
       "topic": "سیاست",
       "until": 1796182390.036989
-    },
-    "v5|macron tells trump 'not to interfere' in french presidential election": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.1-flash-lite score=5 happened=True scope=world: Official diplomatic warning between heads of state regarding election interference.",
-      "topic": "سیاست",
-      "until": 1796175206.7380416
     },
     "v5|mass trial of el salvador ‘gang members’": {
       "ok": false,
@@ -1677,12 +1659,6 @@
       "topic": "سیاست",
       "until": 1796220342.0695744
     },
-    "v5|«اسلوپاگاندا» به عنوان واژه سال ۲۰۲۶ آکسفورد انتخاب شد؛ حتما با آن آشنا هستید": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-20b batch score=2 happened=True scope=local: Oxford picks 'Slopaganda' as 2026 word",
-      "topic": "جامعه",
-      "until": 1796176973.1445343
-    },
     "v5|«اسلوپاگاندا» واژه سال ۲۰۲۶ آکسفورد شد": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: Oxford selects AI-related word of the year",
@@ -1818,6 +1794,12 @@
       "topic": "اقتصاد",
       "until": 1796229229.6068966
     },
+    "v5|اتفاق نظر فراتر از رقابت نتانیاهو و آیزنکوت: اغلب فرماندهان نظامی اسرائیل معتقدند حمله به ایران در نهایت ضروری می شود": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=2 happened=False scope=iran_national: نظر فرماندهان، تصمیمی اتخاذ نشده",
+      "topic": "نظامی",
+      "until": 1796263405.7188458
+    },
     "v5|اتهام جنایت جنگی و جنایت علیه بشریت سازمان ملل علیه اسرائیل در لبنان / کشتار ۳ هزار و ۷۹۸ نفر و نابودی کامل روستاها در گزارش ۱۸۸ صفحه ای": {
       "ok": true,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: گزارش رسمی سازمان ملل درباره جنایات جنگی در لبنان.",
@@ -1889,12 +1871,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=world: حمله به اقامتگاه دیپلماتیک در جنگ اوکراین.",
       "topic": "سیاست",
       "until": 1796216694.3904307
-    },
-    "v5|ادعای کاخ سفید درباره پیشرفت شورای صلح در اجرای طرح ترامپ برای غزه": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=world: White House claim, no concrete decision",
-      "topic": "سیاست",
-      "until": 1796176971.3443317
     },
     "v5|ارتباط کم خوری با کاهش یک سیگنال ایمنی مرتبط با پیری": {
       "ok": false,
@@ -2397,12 +2373,6 @@
       "topic": "سیاست",
       "until": 1796207762.0880706
     },
-    "v5|تجمعات شبانه مردم گالیکش در موج ۲۷۵ ادامه یافت": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: محلی، تجمعات کوچک، تأثیر محدود",
-      "topic": "جامعه",
-      "until": 1796175195.0719874
-    },
     "v5|تجهیزات هوشمند؛ نقاط آسیب پذیر امنیتی در نبود نظام تنظیم گری": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=iran_national: Statement on lack of regulation for smart devices",
@@ -2528,12 +2498,6 @@
       "reason": "ai gemini/gemini-3.6-flash score=1 happened=True scope=iran_national: تشریح محورهای سمپوزیوم و کنفرانس‌ها ارزش خبری فوری ندارد.",
       "topic": "فناوری",
       "until": 1796200454.9424255
-    },
-    "v5|تشکیل گروه های پشتیبانی علمی برای ورزشکاران نخبه": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: University program, limited national significance",
-      "topic": "ورزش",
-      "until": 1796176970.2697883
     },
     "v5|تصادف سه خودرو در محور زنجان ـ بیجار ۲ کشته داشت": {
       "ok": false,
@@ -3117,6 +3081,12 @@
       "topic": "سیاست",
       "until": 1796227476.3448915
     },
+    "v5|روبیو از تصمیم دولت لبنان درباره پرونده ضهر البیدر استقبال کرد": {
+      "ok": true,
+      "reason": "ai gemini/gemini-3.5-flash-lite score=7 happened=True scope=world: استقبال وزیر خارجه آمریکا از تصمیم کلیدی دولت لبنان",
+      "topic": "سیاست",
+      "until": 1796263404.172912
+    },
     "v5|روحانی ای که کابوس خاندان پهلوی شد": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=iran_national: Profile of exiled politician, no concrete event",
@@ -3222,12 +3192,6 @@
       "topic": "سیاست",
       "until": 1796227512.9669693
     },
-    "v5|سقوط آزاد ارزش پول ایران": {
-      "ok": true,
-      "reason": "ai groq/openai/gpt-oss-20b batch score=8 happened=True scope=iran_national: Iranian rial hits record low, central bank intervenes",
-      "topic": "اقتصاد",
-      "until": 1796175208.7044194
-    },
     "v5|سقوط مردی که آسمان اسپانیا را به روی جنگنده ها علیه ایران بست، چه معنایی دارد؟": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=False scope=world: Analysis and commentary on political events rather than a breaking event.",
@@ -3314,12 +3278,6 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=False scope=iran_national: Historical/biographical content, not a current news event.",
       "topic": "جامعه",
       "until": 1796232850.6502662
-    },
-    "v5|شورای امنیت سازمان ملل تحریم ها علیه گروه تروریستی الشباب را تمدید کرد": {
-      "ok": true,
-      "reason": "ai groq/openai/gpt-oss-20b batch score=9 happened=True scope=world: UN extends sanctions on al-Shabab",
-      "topic": "سیاست",
-      "until": 1796175208.691812
     },
     "v5|شکار راکون توسط شیر کوهی زخمی در حیاط خانه ای در ایالت کلرادو": {
       "ok": false,
@@ -3653,6 +3611,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=1 happened=True scope=iran_national: General political rhetoric and opinion, not a concrete policy decision.",
       "topic": "سیاست",
       "until": 1796240151.8596833
+    },
+    "v5|مشاوران ترامپ با سناتورها درباره جنگ اوکراین گفت وگو کردند": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=1 happened=True scope=local: جلسه مشاوران، اثر محدود",
+      "topic": "سیاست",
+      "until": 1796263405.7320704
     },
     "v5|مشاوران ترامپ با سناتورهای آمریکایی درباره جنگ اوکراین گفت وگو کردند": {
       "ok": false,
@@ -4134,12 +4098,6 @@
       "topic": "اقتصاد",
       "until": 1796195065.844262
     },
-    "v5|پدافند هوایی یمن ۶ پهپاد عربستان را در آسمان صنعاء سرنگون کرد": {
-      "ok": true,
-      "reason": "ai groq/openai/gpt-oss-20b batch score=8 happened=True scope=world: Yemen shoots down 6 Saudi drones over Sana'a",
-      "topic": "نظامی",
-      "until": 1796176973.13682
-    },
     "v5|پذیرش طرح های تکراری برای تأسیس شرکت های بیمه متوقف شد": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=3 happened=True scope=iran_national: تصمیم اداری و روتین بیمه مرکزی درباره تاسیس شرکت‌ها.",
@@ -4320,12 +4278,6 @@
       "topic": "قضایی",
       "until": 1796198664.2377343
     },
-    "v5|کوشنر: واشنگتن و کی یف به توافق بر سر امنیت پساجنگ اوکراین نزدیک می شوند": {
-      "ok": true,
-      "reason": "ai groq/openai/gpt-oss-20b batch score=8 happened=True scope=world: US and Ukraine near post-war security agreement",
-      "topic": "سیاست",
-      "until": 1796175208.6786044
-    },
     "v5|کیفیت هوای گرمسار در وضعیت نارنجی؛ شاخص آلودگی به ۱۱۰ رسید": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=2 happened=True scope=local: خبر محلی و استانی درباره آلودگی هوا در یک شهر کوچک.",
@@ -4487,7 +4439,7 @@
     },
     "israel likely committed war crimes in lebanon during war with hezbollah, u.n. investigation says": {
       "reason": "content_duplicate",
-      "until": 1796175448.2593262
+      "until": 1796198640.350178
     },
     "migrant boat from senegal capsizes off mauritania, killing at least 100": {
       "reason": "content_duplicate",
@@ -4524,24 +4476,6 @@
     }
   },
   "_event_judge_log": [
-    {
-      "head": "لحظه وقوع زلزله ۶.۸ ریشتری در مکزیک ⚡️ تصاویر ویدیویی لحظات وقوع زلزله ۶.۸ ریشتری در جنوب مکزیک در امتداد گسل ",
-      "id": "1e44a9c586",
-      "match": "",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "t": 1796101799,
-      "verdict": "new",
-      "why": "The earthquake in Mexico is a distinct event from previous posts."
-    },
-    {
-      "head": "حمله پهپادی به پایگاه نظامی در کلمبیا ⚡️ حمله پهپادی به پایگاه نظامی سن لوکاس در منطقه مونته کریستو واقع در جن",
-      "id": "171cbf74e5",
-      "match": "",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "t": 1796103279,
-      "verdict": "new",
-      "why": "این یک حمله پهپادی جدید در کلمبیا است و در لیست قبلی وجود ندارد."
-    },
     {
       "head": "انفجار ناگهانی آتش در منطقه کوزلوک ترکیه ⚡️ آتش روشن شده برای گرمایش در منطقه کوزلوک استان باتمان ترکیه، ناگها",
       "id": "661170b2d0",
@@ -5066,16 +5000,29 @@
       "t": 1796175193,
       "verdict": "new",
       "why": "موضوع جدید: استقرار مجدد نیروهای نظامی در مرزهای لیتوانی-کالینینگراد"
+    },
+    {
+      "confirm": "gemini/gemini-3.6-flash:repeat",
+      "head": "اسرائیل احتمالاً جرائم جنگی در لبنان انجام داده است ⚡️ سازمان ملل متحد گزارش می کند که در جنگ اسرائیل با حزب ا",
+      "id": "22f366bc0a",
+      "match": "تحقیقات سازمان ملل: اسرائیل در لبنان مرتکب جنایت جنگی شده است",
+      "model": "mistral/open-mistral-nemo",
+      "t": 1796177010,
+      "verdict": "repeat",
+      "why": "گزارش سازمان ملل متحد در مورد جنایت جنگی اسرائیل در لبنان"
+    },
+    {
+      "confirm": "gemini/gemini-3.5-flash-lite:repeat",
+      "head": "اسرائیل احتمالاً جرائم جنگی در لبنان انجام داده است ⚡️ سازمان ملل متحد گزارش می کند که در جنگ اسرائیل با حزب ا",
+      "id": "22f366bc0a",
+      "match": "تحقیقات سازمان ملل: اسرائیل در لبنان مرتکب جنایت جنگی شده است",
+      "model": "gemini/gemini-3.6-flash",
+      "t": 1796177032,
+      "verdict": "repeat",
+      "why": "Same UN report on Israeli war crimes in Lebanon."
     }
   ],
   "_importance_rescue_log": [
-    {
-      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=False scope=world: تحلیل نظری، رویداد ملموس یا تصمیمی وجود ندارد",
-      "rescued": false,
-      "rule": "final-scope-preselection",
-      "t": 1796139243,
-      "title": "واشنگتن به سمت انفجار اجتماعی می رود؟"
-    },
     {
       "ai": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=iran_national: دیدار تشریفاتی سفیر جدید با وزیر خارجه اهمیت ملی ندارد",
       "rescued": false,
@@ -5628,6 +5575,13 @@
       "rule": "no-concrete-event",
       "t": 1796175169,
       "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines"
+    },
+    {
+      "ai": "ai gemini/gemini-3.5-flash-lite score=7 happened=True scope=world: استقبال وزیر خارجه آمریکا از تصمیم کلیدی دولت لبنان",
+      "rescued": true,
+      "rule": "foreign-local-preselection",
+      "t": 1796177004,
+      "title": "روبیو از تصمیم دولت لبنان درباره پرونده ضهر البیدر استقبال کرد"
     }
   ],
   "_join_button_cleanup_done": true,
@@ -9937,7 +9891,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1796175075
+    "at": 1796176883
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -9956,13 +9910,13 @@
     "last_status": 422
   },
   "gemini:gemini-3.6-flash": {
-    "disabled_until": 1796175785,
-    "last_failure": 1796175185,
+    "disabled_until": 1796177599,
+    "last_failure": 1796176999,
     "last_status": 429
   },
   "gemini:gemini-3.8-flash": {
-    "disabled_until": 1796174279.0,
-    "last_failure": 1796173979,
+    "disabled_until": 1796177298.0,
+    "last_failure": 1796176998,
     "last_status": 503
   },
   "github:openai/gpt-4.1-mini": {
@@ -9979,10 +9933,6 @@
   },
   "groq:openai/gpt-oss-120b": {
     "last_quality_failure": 1796173973,
-    "last_status": 422
-  },
-  "groq:openai/gpt-oss-20b": {
-    "last_quality_failure": 1796173975,
     "last_status": 422
   },
   "groq:qwen/qwen3-32b": {
