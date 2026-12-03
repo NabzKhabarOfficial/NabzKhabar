@@ -1,10 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1796250793
-    },
-    {
       "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
       "t": 1796250793
     },
@@ -159,6 +155,10 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 11x, groq:openai/gpt-oss-20b held 11x",
       "t": 1796254477
+    },
+    {
+      "e": "EDITOR BATCH: 4/4 via groq/openai/gpt-oss-120b",
+      "t": 1796256174
     }
   ],
   "_ai_pace": {
@@ -179,8 +179,8 @@
       "n": 91
     },
     "groq:openai/gpt-oss-120b": {
-      "day": "2026-12-02",
-      "n": 90
+      "day": "2026-12-03",
+      "n": 4
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-12-02",
@@ -192,104 +192,6 @@
     }
   },
   "_ai_usage": {
-    "2026-11-29": {
-      "gemini:gemini-3.1-flash-lite": {
-        "429": 0,
-        "calls": 155,
-        "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 136,
-        "other": 19
-      },
-      "gemini:gemini-3.5-flash-lite": {
-        "429": 0,
-        "calls": 305,
-        "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 295,
-        "other": 10
-      },
-      "gemini:gemini-3.6-flash": {
-        "429": 91,
-        "calls": 117,
-        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
-        "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 20,
-        "other": 6
-      },
-      "gemini:gemini-3.8-flash": {
-        "429": 90,
-        "calls": 117,
-        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
-        "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 0,
-        "other": 27
-      },
-      "groq:openai/gpt-oss-120b": {
-        "429": 0,
-        "calls": 90,
-        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 68,
-        "other": 22
-      },
-      "groq:openai/gpt-oss-20b": {
-        "429": 0,
-        "calls": 90,
-        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"ma",
-        "ok": 57,
-        "other": 33
-      },
-      "mistral:ministral-8b-latest": {
-        "429": 0,
-        "calls": 59,
-        "last_error": "HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402}",
-        "ok": 0,
-        "other": 59
-      },
-      "mistral:open-mistral-nemo": {
-        "429": 0,
-        "calls": 270,
-        "last_error": "HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402}",
-        "ok": 0,
-        "other": 270
-      },
-      "openrouter:baidu/ernie-5.5-flash-preview:free": {
-        "429": 0,
-        "calls": 4,
-        "ok": 4,
-        "other": 0
-      },
-      "openrouter:google/gemma-4-26b-a4b-it:free": {
-        "429": 4,
-        "calls": 5,
-        "last_429": "{\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.a",
-        "ok": 1,
-        "other": 0
-      },
-      "openrouter:google/gemma-4-31b-it:free": {
-        "429": 4,
-        "calls": 4,
-        "last_429": "{\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/wo",
-        "ok": 0,
-        "other": 0
-      },
-      "openrouter:liquid/lfm-3-1.7b:free": {
-        "429": 0,
-        "calls": 4,
-        "ok": 4,
-        "other": 0
-      },
-      "openrouter:nvidia/nemotron-3.5-super-vl:free": {
-        "429": 0,
-        "calls": 2,
-        "ok": 2,
-        "other": 0
-      },
-      "openrouter:openrouter/free": {
-        "429": 0,
-        "calls": 19,
-        "ok": 19,
-        "other": 0
-      }
-    },
     "2026-11-30": {
       "gemini:gemini-3.1-flash-lite": {
         "429": 0,
@@ -584,6 +486,14 @@
         "429": 0,
         "calls": 12,
         "ok": 12,
+        "other": 0
+      }
+    },
+    "2026-12-03": {
+      "groq:openai/gpt-oss-120b": {
+        "429": 0,
+        "calls": 4,
+        "ok": 4,
         "other": 0
       }
     }
@@ -1432,11 +1342,11 @@
   ],
   "_digest_last_date": "2026-12-02",
   "_editor_gate_cache": {
-    "v5|'a long way to go in my recovery' - allen wins on return": {
+    "v5|'we have to keep believing' - pochettino urges man utd to 'stay strong'": {
       "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=world: بازگشت مارک آلن به مسابقات اسنوکر اهمیت جهانی ندارد",
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: ordinary league loss, not major event",
       "topic": "ورزش",
-      "until": 1796255045.7505293
+      "until": 1796342572.3256097
     },
     "v5|achraf hakimi, temwa chawinga win 2026 african player of the year awards": {
       "ok": false,
@@ -1564,12 +1474,6 @@
       "topic": "قضایی",
       "until": 1796258000.8369136
     },
-    "v5|migrant boat from senegal capsizes off mauritania, killing at least 100": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: Major disaster with over 100 deaths reported.",
-      "topic": "حادثه",
-      "until": 1796255050.2357
-    },
     "v5|neymar 'never wanted to leave' psg after mbappe fallout": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: Neymar's exit from PSG after Mbappe fallout",
@@ -1686,12 +1590,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=6 happened=True scope=world: تحولات دیپلماتیک بین‌المللی درباره جنگ سودان.",
       "topic": "سیاست",
       "until": 1796306674.1082704
-    },
-    "v5|warren buffett, us investor who built berkshire hathaway, dies at 96": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.1-flash-lite batch score=9 happened=True scope=world: Death of a world-famous billionaire and major global business figure.",
-      "topic": "اقتصاد",
-      "until": 1796255050.225473
     },
     "v5|what happens to warren buffett’s $160bn fortune after his death?": {
       "ok": true,
@@ -1890,6 +1788,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite score=2 happened=True scope=local: اختصاص بودجه استانی یک خبر محلی و روتین اداری محسوب می‌شود.",
       "topic": "اقتصاد",
       "until": 1796321049.1610174
+    },
+    "v5|ادامه فشارهای نتانیاهو بر واشنگتن برای تشدید جنگ علیه ایران": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=2 happened=False scope=world: Unverified pressure claim",
+      "topic": "سیاست",
+      "until": 1796342574.9370754
     },
     "v5|ادامه مداخله آمریکا در لبنان؛ روبیو از ارجاع پرونده ضهر البیدر به شورای قضایی حمایت کرد": {
       "ok": true,
@@ -2103,6 +2007,12 @@
       "reason": "ai gemini/gemini-3.6-flash batch score=3 happened=False scope=iran_national: تحلیل و یادداشت انتقادی روزنامه",
       "topic": "سیاست",
       "until": 1796266999.7419865
+    },
+    "v5|انتقاد عضو دموکرات کنگره از سیاست های جنگ طلبانه ترامپ؛ مردم آمریکا از فساد خسته شده اند": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=2 happened=True scope=world: Criticism, no concrete decision",
+      "topic": "سیاست",
+      "until": 1796342574.9282782
     },
     "v5|انتقام خون شهدا قطعی است؛ به دشمن هیچ امتیازی نباید بدهیم": {
       "ok": false,
@@ -3256,6 +3166,12 @@
       "topic": "فناوری",
       "until": 1796330044.5538344
     },
+    "v5|شنیده شدن صدای انفجارهای شدید در ریاض": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=8 happened=True scope=world: Explosions reported in Riyadh, possible war zone",
+      "topic": "حادثه",
+      "until": 1796342574.9453084
+    },
     "v5|شهباز شریف: جنگ علیه ایران موجب افزایش تورم پاکستان شده است": {
       "ok": true,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=world: موضع رسمی نخست وزیر پاکستان درباره تاثیر جنگ بر اقتصاد",
@@ -3922,6 +3838,12 @@
       "topic": "سیاست",
       "until": 1796303087.5175624
     },
+    "v5|هزینه مقابله با پهپادهای ایران؛ ذخایر موشکی آمریکا در مسیر ته کشیدن": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=3 happened=False scope=world: Unverified claim about US missile depletion",
+      "topic": "نظامی",
+      "until": 1796342574.953575
+    },
     "v5|هشت کارگاه نوآوری و فناوری استان مرکزی با حضور وزیر علوم به بهره برداری رسید": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: افتتاح کارگاه‌های نوآوری در استان مرکزی",
@@ -4434,6 +4356,12 @@
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=local: برگزاری اکسپو در استان گلستان، رویداد محلی",
       "topic": "اقتصاد",
       "until": 1796276006.5218158
+    },
+    "v5|کیوان اسدی پور مدیرکل بنیاد شهید و امور ایثارگران گلستان شد": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: استانی، تاثیر محدود، خبر محلی",
+      "topic": "سیاست",
+      "until": 1796342571.3481183
     },
     "v5|گاز ۱۳۰ ویلای پرمصرف در پردیس قطع شد": {
       "ok": false,
@@ -5176,20 +5104,6 @@
   ],
   "_importance_rescue_log": [
     {
-      "ai": "ai gemini/gemini-3.1-flash-lite score=2 happened=True scope=local: کشف سلاح در یک شهرستان، خبری محلی و فاقد اهمیت ملی است.",
-      "rescued": false,
-      "rule": "strict-source-below-importance(7<10)",
-      "t": 1796223849,
-      "title": "۲۲ قبضه انواع سلاح غیرمجاز در دو عملیات ضربتی پلیس نوشهر"
-    },
-    {
-      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: Routine diplomatic meeting, no major decision announced",
-      "rescued": false,
-      "rule": "routine-statement",
-      "t": 1796227866,
-      "title": "دیدار وزرای امور خارجه ایران و افغانستان"
-    },
-    {
       "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Provincial school shortage, limited national significance",
       "rescued": false,
       "rule": "foreign-local-preselection",
@@ -5734,6 +5648,20 @@
       "rule": "final-scope-preselection",
       "t": 1796254428,
       "title": "Eisenkot ally threatens bid to oust Netanyahu over Arab party support"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: استانی، تاثیر محدود، خبر محلی",
+      "rescued": false,
+      "rule": "local-routine-low-value",
+      "t": 1796256171,
+      "title": "کیوان اسدی پور مدیرکل بنیاد شهید و امور ایثارگران گلستان شد"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: ordinary league loss, not major event",
+      "rescued": false,
+      "rule": "foreign-local-preselection",
+      "t": 1796256172,
+      "title": "'We have to keep believing' - Pochettino urges Man Utd to 'stay strong'"
     }
   ],
   "_join_button_cleanup_done": true,
@@ -10593,7 +10521,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1796254283
+    "at": 1796256078
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
