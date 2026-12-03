@@ -1,14 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR GATE gemini/gemini-3.8-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
-      "t": 1796252606
-    },
-    {
-      "e": "EDITOR GATE gemini/gemini-3.6-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
-      "t": 1796252610
-    },
-    {
       "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
       "t": 1796252615
     },
@@ -159,6 +151,14 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 6x, groq:openai/gpt-oss-20b held 4x",
       "t": 1796265228
+    },
+    {
+      "e": "EDITOR BATCH: 4/4 via groq/openai/gpt-oss-120b",
+      "t": 1796267032
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 3x, groq:openai/gpt-oss-20b held 1x",
+      "t": 1796267056
     }
   ],
   "_ai_pace": {
@@ -168,7 +168,7 @@
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-02",
-      "n": 215
+      "n": 216
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-02",
@@ -180,11 +180,11 @@
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-03",
-      "n": 14
+      "n": 16
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-12-03",
-      "n": 14
+      "n": 16
     },
     "openrouter:*": {
       "day": "2026-12-02",
@@ -498,8 +498,8 @@
       },
       "gemini:gemini-3.5-flash-lite": {
         "429": 0,
-        "calls": 7,
-        "ok": 7,
+        "calls": 8,
+        "ok": 8,
         "other": 0
       },
       "gemini:gemini-3.6-flash": {
@@ -519,35 +519,28 @@
       },
       "groq:openai/gpt-oss-120b": {
         "429": 0,
-        "calls": 14,
+        "calls": 16,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 12,
+        "ok": 14,
         "other": 2
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 14,
+        "calls": 16,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 11,
+        "ok": 13,
         "other": 3
       },
       "mistral:open-mistral-nemo": {
-        "429": 3,
-        "calls": 10,
+        "429": 4,
+        "calls": 13,
         "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "ok": 7,
+        "ok": 9,
         "other": 0
       }
     }
   },
   "_daily_items": [
-    {
-      "label": "فناوری",
-      "level": 5,
-      "t": 1796101782.68334,
-      "title": "حمله سایبری مبتنی بر هوش مصنوعی به زیرساخت ها و سامانه دولتی کانادا",
-      "urgent": false
-    },
     {
       "label": "حادثه",
       "level": 5,
@@ -1380,6 +1373,13 @@
       "t": 1796265211.6483126,
       "title": "حمله عربستان به پایتخت یمن",
       "urgent": false
+    },
+    {
+      "label": "قضایی",
+      "level": 4,
+      "t": 1796267055.3769016,
+      "title": "بازداشت خبرنگار شبکه تلویزیونی روسیه در آمریکا",
+      "urgent": false
     }
   ],
   "_digest_last_date": "2026-12-02",
@@ -1588,18 +1588,6 @@
       "topic": "فناوری",
       "until": 1796337222.6526446
     },
-    "v5|un says israel and hezbollah may have committed war crimes in lebanon conflict": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.6-flash batch score=7 happened=True scope=world: گزارش رسمی سازمان ملل درباره جنایات جنگی در لبنان",
-      "topic": "سیاست",
-      "until": 1796266999.6964037
-    },
-    "v5|us envoy jared kushner reports ‘very positive progress’ in ukraine peace talks": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.6-flash batch score=7 happened=True scope=world: موضع‌گیری فرستاده آمریکا درباره پیشرفت مذاکرات صلح اوکراین",
-      "topic": "سیاست",
-      "until": 1796266999.7313714
-    },
     "v5|us supreme court divided over bans on assault-style rifles used in many mass shootings": {
       "ok": true,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: Landmark US Supreme Court hearing on constitutional gun control measures.",
@@ -1792,6 +1780,12 @@
       "topic": "قضایی",
       "until": 1796323778.8312528
     },
+    "v5|اجلاس اکو؛ فرصتی برای شکستن انزوای منطقه ای ایران در شرایط جنگ و محاصره": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=3 happened=True scope=iran_national: conference, low impact",
+      "topic": "سیاست",
+      "until": 1796353432.5362492
+    },
     "v5|اخبار کوتاه از غرب اصفهان": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite score=1 happened=False scope=local: اخبار محلی و شهرستانی حائز اهمیت ملی نیست",
@@ -1905,12 +1899,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=1 happened=False scope=local: سخنان مدیر میراث فرهنگی استانی و فاقد رویداد ملی",
       "topic": "جامعه",
       "until": 1796304893.9749365
-    },
-    "v5|اعتراف روبیو: در تولید موشک های رهگیر دچار مشکل هستیم": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.6-flash score=7 happened=True scope=world: اذعان رسمی وزیر خارجه آمریکا به کمبود موشک‌های رهگیر",
-      "topic": "نظامی",
-      "until": 1796266987.8044362
     },
     "v5|اعتراف وزیر خارجه آمریکا به بحران کمبود موشک های پدافندی": {
       "ok": true,
@@ -2029,12 +2017,6 @@
       "topic": "اقتصاد",
       "until": 1796276024.976021
     },
-    "v5|انتقاد روزنامه جمهوری اسلامی از اقدامات اخیر نخست وزیر عراق / ایران به کشورهای همسایه خود در بحران ها کمک کرده و حتی موجودیت آنها را حفظ کرده": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.6-flash batch score=3 happened=False scope=iran_national: تحلیل و یادداشت انتقادی روزنامه",
-      "topic": "سیاست",
-      "until": 1796266999.7419865
-    },
     "v5|انتقاد عضو دموکرات کنگره از سیاست های جنگ طلبانه ترامپ؛ مردم آمریکا از فساد خسته شده اند": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-120b batch score=2 happened=True scope=world: Criticism, no concrete decision",
@@ -2122,12 +2104,6 @@
       "topic": "اقتصاد",
       "until": 1796294064.298485
     },
-    "v5|با این حجم نفوذ اطلاعاتی، ساخت پنهانی بمب بالای ۹۰ درصد لو می رود / داشتن یک موشک هسته ای بدون توان ضربه دوم، دعوت به حمله است": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.6-flash batch score=2 happened=False scope=iran_national: اظهار نظر شخصی و تحلیل استاد دانشگاه",
-      "topic": "سیاست",
-      "until": 1796266999.7081914
-    },
     "v5|باران های سیل آسا جنوب کالیفرنیا را به زیر آب برد": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=5 happened=True scope=world: Significant weather event causing infrastructure disruption in major US cities.",
@@ -2151,6 +2127,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite score=2 happened=True scope=local: Local infrastructure damage in Ilam with no major national impact.",
       "topic": "حادثه",
       "until": 1796274239.7162673
+    },
+    "v5|بازداشت خبرنگار یک شبکه تلویزیونی روسیه در آمریکا": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=7 happened=True scope=world: arrest of foreign journalist, diplomatic incident",
+      "topic": "قضایی",
+      "until": 1796353432.575927
     },
     "v5|بازسازی تأسیسات آسیب دیده پارس جنوبی با وجود محدودیت ها ادامه دارد": {
       "ok": false,
@@ -2520,12 +2502,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=1 happened=False scope=local: خبر فرهنگی و رویداد مربوط به جشنواره فرش، فاقد اهمیت ملی.",
       "topic": "جامعه",
       "until": 1796299512.643419
-    },
-    "v5|جزئیات شکست پدافند هوایی آمریکا در عدم شناسایی پهپاد ایرانی در کویت": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.6-flash batch score=8 happened=True scope=world: نتایج تحقیقات حمله پهپادی به نیروهای آمریکایی در منطقه",
-      "topic": "نظامی",
-      "until": 1796266999.6845
     },
     "v5|جزئیات فناوری فوق محرمانه در کیف اتمی پوتین؛ شبکه ارتباطی و فرماندهی پیچیده به نام کازبک": {
       "ok": false,
@@ -3049,6 +3025,12 @@
       "topic": "جامعه",
       "until": 1796270620.592647
     },
+    "v5|زنگ خطر برای گردشگری ایران؛ جنگ، سفرها را نشانه گرفت": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=1 happened=False scope=iran_national: analysis, no concrete event",
+      "topic": "اقتصاد",
+      "until": 1796353432.5630128
+    },
     "v5|زهرا بهروز آذر: زنان در مسیر توسعه ایران نقش آفرین بوده اند": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Deputy president speech, no concrete major event",
@@ -3430,15 +3412,6 @@
       "topic": "ورزش",
       "until": 1796290549.5389411
     },
-    "v5|فراخوان ۱.۸ میلیون خودروی bmw به دلیل خطر آتش سوزی": {
-      "happened": true,
-      "ok": true,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=7 happened=True scope=world: فراخوان جهانی ۱.۸ میلیون خودروی بی‌ام‌و به دلیل خطر آتش‌سوزی",
-      "scope": "world",
-      "score": 7,
-      "topic": "اقتصاد",
-      "until": 1796265202.9147236
-    },
     "v5|فرماندار رودسر: همراهی اصناف با مردم پشتوانه ثبات اقتصادی و انسجام اجتماعی است": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Governor urges merchants to support people amid economic hardship",
@@ -3456,12 +3429,6 @@
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=local: آموزش در خوزستان به صورت غیرحضوری",
       "topic": "جامعه",
       "until": 1796328205.382952
-    },
-    "v5|فولاد - تراکتور؛ بازگشت نکونام به اهواز در جدال حساس بالانشین ها": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=False scope=local: Regular league match, no major national significance",
-      "topic": "ورزش",
-      "until": 1796266988.742584
     },
     "v5|قائم مقام حوزه های علمیه: تقابل حق و باطل در دنیای امروز در بستر جنگ اراده هاست": {
       "ok": false,
@@ -3784,23 +3751,11 @@
       "topic": "سیاست",
       "until": 1796340820.5087981
     },
-    "v5|نظر هواشناسی درباره بارورسازی ابرها همزمان با فعالیت سامانه بارشی": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=local: خبر هواشناسی، تأثیر محدود",
-      "topic": "آب و هوا",
-      "until": 1796265199.7196877
-    },
     "v5|نظری: ۴۸ واحد خوابگاه متأهلی در ۲ بلوک سه طبقه در اراک احداث می شود": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=local: خبر ساخت خوابگاه دانشگاه در اراک",
       "topic": "جامعه",
       "until": 1796290501.518369
-    },
-    "v5|نقشه راه ۵ ماده ای عربستان برای اتحاد غزه و کرانه باختری و پایان دادن به جنگ با اسرائیل": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.6-flash batch score=8 happened=True scope=world: ارائه طرح و موضع رسمی عربستان برای پایان جنگ",
-      "topic": "سیاست",
-      "until": 1796266999.7200253
     },
     "v5|نمایش و نقد ۲ مجموعه عکس خبری از سیل شیراز و خاموشی اینترنت": {
       "ok": false,
@@ -4045,12 +4000,6 @@
       "topic": "آب و هوا",
       "until": 1796281441.1271539
     },
-    "v5|واکنش حزب یشار به تظاهرات تحریک آمیز راست گرایان حامی نتانیاهو": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=3 happened=True scope=world: واکنش حزب اسرائیلی به تظاهرات است و اولویت جهانی ندارد",
-      "topic": "سیاست",
-      "until": 1796265198.921882
-    },
     "v5|واکنش روبیو به کمک نظامی روسیه به ایران : کمک نظامی هیچ کشوری نمی تواند معادلات جنگ ایران را تغییر دهد": {
       "ok": true,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: Official position by US Secretary of State on Iran-Russia military ties.",
@@ -4192,12 +4141,6 @@
       "topic": "حادثه",
       "until": 1796308502.3834002
     },
-    "v5|پشت پرده حواشی قرارداد باکیچ؛ پرسپولیس نیم فصل با او تمدید کرده بود": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: Contract dispute, club-level, not national",
-      "topic": "ورزش",
-      "until": 1796266989.361727
-    },
     "v5|پوتین و پاشینیان درباره پیوستن ارمنستان به اتحادیه اروپا گفت وگو می کنند": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=world: Discussion on Armenia's EU accession, no concrete decision made.",
@@ -4287,6 +4230,12 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=5 happened=True scope=world: ادعای مقام صهیونیستی درباره تحولات داخلی اسرائیل و ایران.",
       "topic": "سیاست",
       "until": 1796306674.0973442
+    },
+    "v5|کاخ سفید گزارش ها درباره احتمال برکناری وزیر جنگ آمریکا را رد کرد": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=2 happened=True scope=world: rumor denial, no decision",
+      "topic": "سیاست",
+      "until": 1796353432.5498488
     },
     "v5|کالابرگ در تعقیب تورم/ افزایش دوباره در راه است": {
       "ok": false,
@@ -4566,7 +4515,7 @@
     },
     "انصارالله از ۱۲۴ حمله هوایی و موشکی عربستان به یمن خبر داد": {
       "reason": "content_duplicate",
-      "until": 1796265270.3996148
+      "until": 1796288644.60196
     },
     "تحریم های جدید انگلیس علیه روسیه": {
       "reason": "content_duplicate",
@@ -4631,16 +4580,6 @@
     }
   },
   "_event_judge_log": [
-    {
-      "confirm": "gemini/gemini-3.1-flash-lite:repeat",
-      "head": "کوشنر: به توافق روسیه با اروپا و اوکراین بسیار نزدیک هستیم ⚡️ جرد کوشنر، داماد و نماینده ویژه دونالد ترامپ، از",
-      "id": "87dc7821ce",
-      "match": "پیشرفت قابل توجه آمریکا در مذاکرات صلح اوکراین و ساختار امنیتی پس از جنگ",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "t": 1796196949,
-      "verdict": "repeat",
-      "why": "Both report Jared Kushner's announcement on US progress in Ukraine peace talks."
-    },
     {
       "head": "کوشنر: به توافق روسیه با اروپا و اوکراین بسیار نزدیک هستیم ⚡️ جرد کوشنر، داماد و نماینده ویژه دونالد ترامپ، از",
       "id": "87dc7821ce",
@@ -5176,6 +5115,15 @@
       "t": 1796265211,
       "verdict": "new",
       "why": "حمله جدید به صنعا با جزئیات متفاوت است."
+    },
+    {
+      "head": "بازداشت خبرنگار شبکه تلویزیونی روسیه در آمریکا ⚡️ سفارت روسیه در واشنگتن اعلام کرد که خبرنگاری که در شبکه تلوی",
+      "id": "0122139673",
+      "match": "",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "t": 1796267054,
+      "verdict": "new",
+      "why": "بازداشت خبرنگار روسیه در آمریکا خبر تازه ای است."
     }
   ],
   "_importance_rescue_log": [
@@ -5746,45 +5694,6 @@
   "_published_heads": [
     {
       "h": [
-        "بلستک",
-        "زمن",
-        "سخت",
-        "غرب",
-        "فنر",
-        "قر",
-        "قطع",
-        "مشک",
-        "هستند",
-        "همکر",
-        "پم",
-        "کرشنس",
-        "کلد",
-        "کمک"
-      ],
-      "t": 1796222154.8357382,
-      "title": "همکاری کارشناسان روس با ایران در زمینه فناوری موشک های بالستیک قاره پیما ⚡️ مقامات غربی اعلام کردند که کارشناسان موشکی ر"
-    },
-    {
-      "h": [
-        "اخر",
-        "اذر",
-        "ارتبط",
-        "تلد",
-        "جهرم",
-        "درصد",
-        "دست",
-        "رحن",
-        "رفت",
-        "طبع",
-        "ظرفت",
-        "محمدجد",
-        "گز"
-      ],
-      "t": 1796222169.1556857,
-      "title": "آذری جهرمی: ۲۵ درصد ظرفیت تولید گاز در جنگ از دست رفت ⚡️ محمدجواد آذری جهرمی وزیر ارتباطات در دولت روحانی اعلام کرد که ۲"
-    },
-    {
-      "h": [
         "اقم",
         "امم",
         "اهل",
@@ -6287,6 +6196,20 @@
       ],
       "t": 1796265211.6222425,
       "title": "حمله عربستان به پایتخت یمن ⚡️ شبکه المسیره خبر داد که عربستان به شهر صنعا، پایتخت یمن حمله کرده است."
+    },
+    {
+      "h": [
+        "بزدشت",
+        "تلزن",
+        "خبرنگر",
+        "سفرت",
+        "شبک",
+        "فعلت",
+        "وشنگتن",
+        "کنل"
+      ],
+      "t": 1796267055.36414,
+      "title": "بازداشت خبرنگار شبکه تلویزیونی روسیه در آمریکا ⚡️ سفارت روسیه در واشنگتن اعلام کرد که خبرنگاری که در شبکه تلویزیونی «کان"
     }
   ],
   "_published_incidents": [
@@ -6680,41 +6603,6 @@
   ],
   "_published_incidents_v2": true,
   "_published_stories": [
-    {
-      "k": [
-        "اتش",
-        "اجر",
-        "اضع",
-        "بختر",
-        "تدم",
-        "تشدد",
-        "تفق",
-        "تکد",
-        "حفظت",
-        "حمل",
-        "خستر",
-        "خشنت",
-        "رسن",
-        "رفع",
-        "سزم",
-        "شدند",
-        "شهرک",
-        "غرنظم",
-        "غزه",
-        "لزم",
-        "مقم",
-        "ملل",
-        "منع",
-        "نشن",
-        "هشدر",
-        "وخمت",
-        "کرن",
-        "کمل",
-        "کمک"
-      ],
-      "t": 1796135765.8988452,
-      "title": "هشدار سازمان ملل درباره وخامت اوضاع غزه و کرانه باختری ⚡️ مقام های سازمان ملل با هشدار درباره تداوم حملات در غزه و تشدید"
-    },
     {
       "k": [
         "اتهم",
@@ -9656,6 +9544,22 @@
       ],
       "t": 1796265211.608916,
       "title": "حمله عربستان به پایتخت یمن ⚡️ شبکه المسیره خبر داد که عربستان به شهر صنعا، پایتخت یمن حمله کرده است."
+    },
+    {
+      "k": [
+        "امرک",
+        "بزدشت",
+        "تلزن",
+        "خبرنگر",
+        "رس",
+        "سفرت",
+        "شبک",
+        "فعلت",
+        "وشنگتن",
+        "کنل"
+      ],
+      "t": 1796267055.3507547,
+      "title": "بازداشت خبرنگار شبکه تلویزیونی روسیه در آمریکا ⚡️ سفارت روسیه در واشنگتن اعلام کرد که خبرنگاری که در شبکه تلویزیونی «کان"
     }
   ],
   "_telegram_errors": [
@@ -10269,7 +10173,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1796265080
+    "at": 1796266893
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -10304,6 +10208,10 @@
     "last_error": "bad body JSONDecodeError: OK\r\n",
     "last_failure": 1791936876,
     "last_status": 599
+  },
+  "groq:openai/gpt-oss-120b": {
+    "last_quality_failure": 1796267040,
+    "last_status": 422
   },
   "groq:qwen/qwen3-32b": {
     "disabled_until": 1792151656.0,
