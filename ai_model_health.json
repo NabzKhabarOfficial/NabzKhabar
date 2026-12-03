@@ -1,30 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1796331845
-    },
-    {
-      "e": "EDITOR BATCH groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1796331845
-    },
-    {
-      "e": "EDITOR BATCH gemini/gemini-3.5-flash-lite: no usable verdict",
-      "t": 1796331848
-    },
-    {
-      "e": "EDITOR BATCH mistral/open-mistral-nemo: no usable verdict",
-      "t": 1796331852
-    },
-    {
-      "e": "EDITOR BATCH openrouter/openrouter/free: no usable verdict",
-      "t": 1796331869
-    },
-    {
-      "e": "EDITOR BATCH openrouter/google/gemma-4-26b-a4b-it:free: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1796331869
-    },
-    {
       "e": "EDITOR BATCH openrouter/google/gemma-4-31b-it:free: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
       "t": 1796331869
     },
@@ -159,32 +135,56 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 7x, groq:openai/gpt-oss-20b held 5x",
       "t": 1796335515
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
+      "t": 1796337194
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
+      "t": 1796337195
+    },
+    {
+      "e": "EDITOR GATE gemini/gemini-3.8-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
+      "t": 1796337195
+    },
+    {
+      "e": "EDITOR GATE gemini/gemini-3.6-flash: HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"statu",
+      "t": 1796337200
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1796337208
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 2x, groq:openai/gpt-oss-20b held 1x",
+      "t": 1796337217
     }
   ],
   "_ai_pace": {
     "gemini:gemini-3.1-flash-lite": {
       "day": "2026-12-03",
-      "n": 105
+      "n": 106
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-03",
-      "n": 180
+      "n": 181
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-03",
-      "n": 76
+      "n": 77
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-12-03",
-      "n": 76
+      "n": 77
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-03",
-      "n": 87
+      "n": 89
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-12-03",
-      "n": 87
+      "n": 89
     },
     "openrouter:*": {
       "day": "2026-12-03",
@@ -492,29 +492,29 @@
     "2026-12-03": {
       "gemini:gemini-3.1-flash-lite": {
         "429": 0,
-        "calls": 127,
+        "calls": 128,
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 74,
+        "ok": 75,
         "other": 53
       },
       "gemini:gemini-3.5-flash-lite": {
         "429": 0,
-        "calls": 226,
+        "calls": 227,
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 206,
+        "ok": 207,
         "other": 20
       },
       "gemini:gemini-3.6-flash": {
         "429": 54,
-        "calls": 82,
+        "calls": 83,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
         "ok": 3,
-        "other": 25
+        "other": 26
       },
       "gemini:gemini-3.8-flash": {
-        "429": 54,
-        "calls": 90,
+        "429": 55,
+        "calls": 91,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
         "ok": 1,
@@ -522,17 +522,17 @@
       },
       "groq:openai/gpt-oss-120b": {
         "429": 0,
-        "calls": 87,
-        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"ma",
-        "ok": 70,
-        "other": 17
+        "calls": 89,
+        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
+        "ok": 71,
+        "other": 18
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 87,
+        "calls": 89,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 58,
-        "other": 29
+        "ok": 59,
+        "other": 30
       },
       "mistral:ministral-8b-latest": {
         "429": 20,
@@ -543,9 +543,9 @@
       },
       "mistral:open-mistral-nemo": {
         "429": 128,
-        "calls": 275,
+        "calls": 276,
         "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "ok": 147,
+        "ok": 148,
         "other": 0
       },
       "openrouter:baidu/ernie-5.5-flash-preview:free": {
@@ -1370,6 +1370,12 @@
   ],
   "_digest_last_date": "2026-12-03",
   "_editor_gate_cache": {
+    "v5|'i was racing' - woods shoots 77 on tour comeback": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=world: Tiger Woods returns to PGA Tour after 2 years",
+      "topic": "ورزش",
+      "until": 1796423609.1285942
+    },
     "v5|'we have to keep believing' - pochettino urges man utd to 'stay strong'": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: ordinary league loss, not major event",
@@ -2021,12 +2027,6 @@
       "topic": "سیاست",
       "until": 1796342574.9282782
     },
-    "v5|انتقام خون شهدا قطعی است؛ به دشمن هیچ امتیازی نباید بدهیم": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=local: اظهارنظر نماینده مجلس درباره انتقام و عدم امتیازدهی",
-      "topic": "سیاست",
-      "until": 1796337192.1371443
-    },
     "v5|اندیشمند برجسته آمریکایی: واشنگتن در هر چهار هدف جنگ علیه ایران شکست خورد!": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=False scope=world: Speculative political commentary and opinion by an individual.",
@@ -2552,6 +2552,12 @@
       "topic": "جامعه",
       "until": 1796394885.173709
     },
+    "v5|جنبش نجباء عراق: سلاح مقاومت را هرگز زمین نخواهیم گذاشت": {
+      "ok": false,
+      "reason": "ai gemini/gemini-3.5-flash-lite score=3 happened=True scope=world: بیانیه گروه شبه‌نظامی درباره سلاح، مواضع تکراری و کم‌اهمیت.",
+      "topic": "نظامی",
+      "until": 1796423608.5999172
+    },
     "v5|جنگ علیه ایران، حربه سیاسی نتانیاهو و اعتراض ارتش اسرائیل": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=3 happened=False scope=world: تحلیل و ادعای رسانه‌ای درباره جنگ و اظهارات مقام اسرائیلی بدون رخداد عینی.",
@@ -3041,6 +3047,12 @@
       "topic": "ورزش",
       "until": 1796411045.9391649
     },
+    "v5|سهم تولیدات داخلی در بازار اسباب بازی کشور به ۴۰ درصد رسید": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=3 happened=True scope=iran_national: Domestic toy share rise, limited economic significance",
+      "topic": "اقتصاد",
+      "until": 1796423593.5663095
+    },
     "v5|سهم ۱۰ درصدی ورزشکاران کرمانی در کاروان بازی های آسیایی ناگویا": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Provincial sports achievement, not top‑tier national news",
@@ -3226,18 +3238,6 @@
       "score": 5,
       "topic": "سیاست",
       "until": 1796412854.4159508
-    },
-    "v5|عضو کمیسیون امنیت ملی مجلس: مردم در سخت ترین شرایط میدان را رها نکردند": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=False scope=local: سخنان نماینده مجلس درباره مردم، شعاری و بدون تصمیم رسمی",
-      "topic": "سیاست",
-      "until": 1796337196.239556
-    },
-    "v5|فاجعه در لیگ برتر انگلیس؛ توپچی ها بر بام و شیاطین سرخ در باتلاق سقوط": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: نتیجه لیگ برتر، خبر سطحی و غیر مهم",
-      "topic": "ورزش",
-      "until": 1796337193.032051
     },
     "v5|فاصله ۲۰ ساله تعهدات جهانی تا تحقق حقوق افراد دارای معلولیت": {
       "ok": false,
@@ -3460,12 +3460,6 @@
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: مردم رشت در میدان جمع شدند",
       "topic": "جامعه",
       "until": 1796414736.8618128
-    },
-    "v5|میبدی ها؛ ۲۷۷ شب ایستادگی، یک صدا در خیابان": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=local: خبر محلی و تکراری از اجتماع شهرستانی که ارزش خبری ملی ندارد",
-      "topic": "جامعه",
-      "until": 1796337208.779515
     },
     "v5|میدری ثابت کرد سربازی فداکار برای کشور است": {
       "ok": false,
@@ -4225,6 +4219,10 @@
       "reason": "content_duplicate",
       "until": 1796335575.649252
     },
+    "نماینده مجلس: بر اساس کدهای امنیتی دریافتی از سوی شورای عالی امنیت ملی، هدف دشمن این بود که با مجلس را حضور نمایندگان، بمباران کند": {
+      "reason": "content_duplicate",
+      "until": 1796358817.2941234
+    },
     "نپال هزاران نفر از مفقودشدگان سیل اواخر تابستان را رسما جان باخته اعلام کرد": {
       "reason": "content_duplicate",
       "until": 1796344638.1422975
@@ -4790,27 +4788,6 @@
   ],
   "_importance_rescue_log": [
     {
-      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=iran_national: Health minister stresses professional responsibility in health reforms",
-      "rescued": false,
-      "rule": "routine-metaphorical-topic",
-      "t": 1796303076,
-      "title": "وزارت بهداشت برای اصلاح چالش های حوزه سلامت و ارتقای آموزش تلاش می کند"
-    },
-    {
-      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=world: اعلام هشدار توسط فعال سیاسی عراق",
-      "rescued": false,
-      "rule": "strict-source-below-importance(8<10)",
-      "t": 1796303077,
-      "title": "هشدار نسبت به نقشه دولت ترامپ علیه مرزهای عراق"
-    },
-    {
-      "ai": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=iran_national: دیدار مقامات در آستانه اجلاس اهمیتی برای رده اول ندارد",
-      "rescued": false,
-      "rule": "foreign-local-preselection",
-      "t": 1796303102,
-      "title": "دیدار وزیر خارجه افغانستان با دبیرکل اکو در آستانه برگزاری اجلاس"
-    },
-    {
       "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: Retired colonel's comment, no concrete event",
       "rescued": false,
       "rule": "strict-source-below-importance(7<10)",
@@ -5348,6 +5325,27 @@
       "rule": "strict-source-below-importance(7<10)",
       "t": 1796335459,
       "title": "روایت مهر از ۲۷۸ شب حضور مردم آستانه اشرفیه در اجتماعات"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=3 happened=True scope=iran_national: Domestic toy share rise, limited economic significance",
+      "rescued": false,
+      "rule": "routine-metaphorical-topic",
+      "t": 1796337193,
+      "title": "سهم تولیدات داخلی در بازار اسباب بازی کشور به ۴۰ درصد رسید"
+    },
+    {
+      "ai": "ai gemini/gemini-3.5-flash-lite score=3 happened=True scope=world: بیانیه گروه شبه‌نظامی درباره سلاح، مواضع تکراری و کم‌اهمیت.",
+      "rescued": false,
+      "rule": "strict-source-below-importance(8<10)",
+      "t": 1796337208,
+      "title": "جنبش نجباء عراق: سلاح مقاومت را هرگز زمین نخواهیم گذاشت"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=world: Tiger Woods returns to PGA Tour after 2 years",
+      "rescued": false,
+      "rule": "no-concrete-event",
+      "t": 1796337209,
+      "title": "'I was racing' - Woods shoots 77 on Tour comeback"
     }
   ],
   "_join_button_cleanup_done": true,
@@ -9730,7 +9728,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1796335286
+    "at": 1796337111
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -9745,13 +9743,13 @@
     "last_status": 402
   },
   "gemini:gemini-3.6-flash": {
-    "disabled_until": 1796336046,
-    "last_failure": 1796335446,
-    "last_status": 429
+    "disabled_until": 1796337500.0,
+    "last_failure": 1796337200,
+    "last_status": 503
   },
   "gemini:gemini-3.8-flash": {
-    "disabled_until": 1796336042,
-    "last_failure": 1796335442,
+    "disabled_until": 1796337795,
+    "last_failure": 1796337195,
     "last_status": 429
   },
   "github:openai/gpt-4.1-mini": {
