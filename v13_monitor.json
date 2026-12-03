@@ -1,9 +1,11 @@
 {
   "ai_pool": {},
   "all_selected_blocked": false,
-  "ambiguous_publications": 0,
-  "checked_at": "2026-12-03T09:35:26.061114+00:00",
+  "ambiguous_publications": 1,
+  "checked_at": "2026-12-03T10:07:18.641948+00:00",
   "diagnostics": [
+    "Selected stories did not reach confirmed publication.",
+    "Publication attempts failed or raised exceptions.",
     "Editorial gate blocked one or more candidates."
   ],
   "editorial_blocked": [
@@ -13,22 +15,6 @@
       "result": "editorial_blocked",
       "source": "",
       "title": "وای نت درباره ادعای رسانه ای عملیات نظامی یکجانبه اسرائیل در ایران: حمله ای برنامه ریزی نشده بود که بعدا لغو شود",
-      "url": ""
-    },
-    {
-      "error": "",
-      "reason": "editor_gate: cached:ai gemini/gemini-3.1-flash-lite batch score=3 happened=True scope=local: Maritime accident with low casualty count is not national or global.",
-      "result": "editorial_blocked",
-      "source": "",
-      "title": "نجات ۳ نفر و فوت ۲ نفر در سانحه کشتی مروارید دریا/۹ نفر همچنان مفقود هستند",
-      "url": ""
-    },
-    {
-      "error": "",
-      "reason": "editor_gate: cached:ai gemini/gemini-3.5-flash-lite batch score=2 happened=True scope=world: مرگ حیوانات و رویداد غیرمرتبط با سطح اول خبری.",
-      "result": "editorial_blocked",
-      "source": "",
-      "title": "Botswana investigates deaths of over 40 elephants after water pump failure",
       "url": ""
     },
     {
@@ -49,30 +35,57 @@
     },
     {
       "error": "",
-      "reason": "editor_gate: cached:ai gemini/gemini-3.5-flash-lite batch score=2 happened=True scope=local: حادثه محلی و جنایی در خرم‌آباد.",
+      "reason": "editor_gate: cached:ai gemini/gemini-3.1-flash-lite batch score=6 happened=True scope=iran_national: Significant seizure of military-grade weapons at national borders.",
       "result": "editorial_blocked",
       "source": "",
-      "title": "ماجرای کشته شدن یک زن در جریان دستگیری یک متهم",
+      "title": "کشف ۴۴۰ قبضه سلاح جنگی در مرزهای کشور/ توقیف هفت میلیون لیتر سوخت قاچاق",
+      "url": ""
+    },
+    {
+      "error": "",
+      "reason": "editor_gate: cached:ai gemini/gemini-3.1-flash-lite batch score=2 happened=True scope=iran_national: Routine diplomatic expression of intent for cooperation.",
+      "result": "editorial_blocked",
+      "source": "",
+      "title": "پلیس ایران برای مشارکت در پروژه های اینترپل اعلام آمادگی کرد",
       "url": ""
     }
   ],
-  "failed_publication_attempts": [],
+  "failed_publication_attempts": [
+    {
+      "error": "",
+      "reason": "telegram-transport-uncertain-no-retry",
+      "result": "ambiguous",
+      "source": "khabaronline.ir",
+      "started_at": "2026-12-03T10:06:18.334162+00:00",
+      "title": "دستیار رهبر انقلاب: دکترین جمهوری اسلامی حفظ هرمز و شکست محاصره است/ جغرافیای ایران تحریم ناپذیر است",
+      "url": "https://khabaronline.ir/news/2310107/%D8%AF%D8%B3%D8%AA%DB%8C%D8%A7%D8%B1-%D8%B1%D9%87%D8%A8%D8%B1-%D8%A7%D9%86%D9%82%D9%84%D8%A7%D8%A8-%D8%AF%DA%A9%D8%AA%D8%B1%DB%8C%D9%86-%D8%AC%D9%85%D9%87%D9%88%D8%B1%DB%8C-%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C-%D8%AD%D9%81%D8%B8-%D9%87%D8%B1%D9%85%D8%B2-%D9%88-%D8%B4%DA%A9%D8%B3%D8%AA-%D9%85%D8%AD%D8%A7%D8%B5%D8%B1%D9%87"
+    }
+  ],
   "failed_publications": 0,
   "feed_summary": {},
   "important_missed": [],
-  "missed_selected_stories": [],
+  "missed_selected_stories": [
+    {
+      "intelligence_score": 18,
+      "monitor_reason": "selected-but-not-published",
+      "publication_tier": 4,
+      "source": "khabaronline.ir",
+      "title": "دستیار رهبر انقلاب: دکترین جمهوری اسلامی حفظ هرمز و شکست محاصره است/ جغرافیای ایران تحریم ناپذیر است",
+      "url": "https://khabaronline.ir/news/2310107/%D8%AF%D8%B3%D8%AA%DB%8C%D8%A7%D8%B1-%D8%B1%D9%87%D8%A8%D8%B1-%D8%A7%D9%86%D9%82%D9%84%D8%A7%D8%A8-%D8%AF%DA%A9%D8%AA%D8%B1%DB%8C%D9%86-%D8%AC%D9%85%D9%87%D9%88%D8%B1%DB%8C-%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C-%D8%AD%D9%81%D8%B8-%D9%87%D8%B1%D9%85%D8%B2-%D9%88-%D8%B4%DA%A9%D8%B3%D8%AA-%D9%85%D8%AD%D8%A7%D8%B5%D8%B1%D9%87"
+    }
+  ],
   "no_publication_candidate": false,
   "publication_gap": false,
-  "published": 2,
+  "published": 1,
   "run_status": "success",
-  "selected_for_publication": 10,
+  "selected_for_publication": 9,
   "skipped_duplicate": [
     {
       "error": "",
       "reason": "recent-semantic-history",
       "result": "skipped_duplicate",
       "source": "khabaronline.ir",
-      "started_at": "2026-12-03T09:34:38.198758+00:00",
+      "started_at": "2026-12-03T10:06:11.180662+00:00",
       "title": "سیل در نپال ۵۳۷۹ زندگی را با خود برد",
       "url": "https://khabaronline.ir/news/2310083/%D8%B3%DB%8C%D9%84-%D8%AF%D8%B1-%D9%86%D9%BE%D8%A7%D9%84-%DB%B5%DB%B3%DB%B7%DB%B9-%D8%B2%D9%86%D8%AF%DA%AF%DB%8C-%D8%B1%D8%A7-%D8%A8%D8%A7-%D8%AE%D9%88%D8%AF-%D8%A8%D8%B1%D8%AF-%D9%81%DB%8C%D9%84%D9%85"
     },
@@ -80,11 +93,11 @@
       "error": "",
       "reason": "recent-semantic-history",
       "result": "skipped_duplicate",
-      "source": "khabaronline.ir",
-      "started_at": "2026-12-03T09:34:45.418753+00:00",
-      "title": "چراغ سبز اروپا به واگذاری خاک اوکراین/ کالاس از سناریوی تازه پایان جنگ گفت",
-      "url": "https://khabaronline.ir/news/2310096/%DA%86%D8%B1%D8%A7%D8%BA-%D8%B3%D8%A8%D8%B2-%D8%A7%D8%B1%D9%88%D9%BE%D8%A7-%D8%A8%D9%87-%D9%88%D8%A7%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%D8%AE%D8%A7%DA%A9-%D8%A7%D9%88%DA%A9%D8%B1%D8%A7%DB%8C%D9%86-%DA%A9%D8%A7%D9%84%D8%A7%D8%B3-%D8%A7%D8%B2-%D8%B3%D9%86%D8%A7%D8%B1%DB%8C%D9%88%DB%8C-%D8%AA%D8%A7%D8%B2%D9%87"
+      "source": "france24.com",
+      "started_at": "2026-12-03T10:07:15.052768+00:00",
+      "title": "Live: Saudi Arabia and Houthi rebels accuse each other of missile strikes",
+      "url": "https://france24.com/en/middle-east/20261203-live-saudi-arabia-and-houthi-rebels-accuse-each-other-of-missile-strikes"
     }
   ],
-  "status": "healthy"
+  "status": "publication_failure"
 }
