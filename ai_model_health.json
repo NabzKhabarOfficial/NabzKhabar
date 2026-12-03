@@ -1,18 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1796250796
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1796250796
-    },
-    {
-      "e": "EDITOR GATE gemini/gemini-3.8-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
-      "t": 1796250799
-    },
-    {
       "e": "EDITOR GATE gemini/gemini-3.6-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
       "t": 1796250804
     },
@@ -159,6 +147,18 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 1x",
       "t": 1796258008
+    },
+    {
+      "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1796259779
+    },
+    {
+      "e": "EDITOR BATCH: 2/2 via groq/openai/gpt-oss-20b",
+      "t": 1796259780
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 2x",
+      "t": 1796259785
     }
   ],
   "_ai_pace": {
@@ -180,11 +180,11 @@
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-03",
-      "n": 6
+      "n": 8
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-12-03",
-      "n": 1
+      "n": 3
     },
     "openrouter:*": {
       "day": "2026-12-02",
@@ -492,14 +492,14 @@
     "2026-12-03": {
       "groq:openai/gpt-oss-120b": {
         "429": 0,
-        "calls": 6,
-        "ok": 6,
+        "calls": 8,
+        "ok": 8,
         "other": 0
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 1,
-        "ok": 1,
+        "calls": 3,
+        "ok": 3,
         "other": 0
       }
     }
@@ -1405,6 +1405,12 @@
       "topic": "جامعه",
       "until": 1796277923.8137338
     },
+    "v5|change of striker but same story as lack of killer instinct hurts arsenal": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=2 happened=True scope=local: Arsenal draw, no goal.",
+      "topic": "ورزش",
+      "until": 1796346180.631689
+    },
     "v5|confusion as hundreds feared dead in boat incident off mauritania": {
       "ok": true,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=7 happened=True scope=world: Mass casualty event involving hundreds of people is major world news.",
@@ -1440,15 +1446,6 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=6 happened=True scope=world: Maritime disaster with multiple deaths is significant international news.",
       "topic": "حادثه",
       "until": 1796324724.8420637
-    },
-    "v5|iran war live: saudi arabia, qatar sign defence pact for joint coordination": {
-      "happened": true,
-      "ok": true,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=8 happened=True scope=world: امضای پیمان دفاعی میان عربستان و قطر در تنش‌های منطقه‌ای",
-      "scope": "world",
-      "score": 8,
-      "topic": "نظامی",
-      "until": 1796258011.0920842
     },
     "v5|israeli forces launch west bank settlements operation after church attacks": {
       "ok": true,
@@ -2259,6 +2256,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=9 happened=True scope=world: Major military escalation involving US-Iran conflict and mass casualties.",
       "topic": "نظامی",
       "until": 1796281459.7573366
+    },
+    "v5|تداوم بارش برف و باران در مناطق کوهستانی/ از کوهنوردی بپرهیزید": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: هشدار آب و هوایی، بدون خسارت یا حوادث جدی",
+      "topic": "آب و هوا",
+      "until": 1796346177.937531
     },
     "v5|تداوم کاهش قیمت طلا در بازار جهانی": {
       "ok": false,
@@ -4012,6 +4015,12 @@
       "topic": "حادثه",
       "until": 1796306664.7709236
     },
+    "v5|وای نت درباره ادعای رسانه ای عملیات نظامی یکجانبه اسرائیل در ایران: حمله ای برنامه ریزی نشده بود که بعدا لغو شود": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=2 happened=False scope=iran_national: Speculation, no confirmation.",
+      "topic": "سیاست",
+      "until": 1796346180.6233785
+    },
     "v5|ورزشکاران مازندران در ۳۶ رشته ورزشی افتخارآفرینی می کنند": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=local: خبر استانی و ارزیابی عملکرد مدیرکل ورزش مازندران.",
@@ -4074,6 +4083,12 @@
       "score": 3,
       "topic": "حادثه",
       "until": 1796310303.3472342
+    },
+    "v5|پاکستان در مسیر اتصال ریلی به مسکو": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=False scope=local: آینده‌نگر، برنامه‌ریزی حمل‌ونقل، نه رویداد واقعی",
+      "topic": "سیاست",
+      "until": 1796346178.8188798
     },
     "v5|پایان نیم فصل مسابقات لیگ برتر بانوان کشور با قهرمانی خاتون بم": {
       "ok": false,
@@ -5074,20 +5089,6 @@
   ],
   "_importance_rescue_log": [
     {
-      "ai": "ai groq/openai/gpt-oss-120b score=1 happened=True scope=local: مراسم عروسی دانشجویان، اثر ملی ندارد",
-      "rescued": false,
-      "rule": "no-concrete-event",
-      "t": 1796227870,
-      "title": "جشن ازدواج ۲۸ زوج دانشجو در دانشگاه فرهنگیان بوشهر برگزار شد"
-    },
-    {
-      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: Students honored martyr families in Alborz",
-      "rescued": false,
-      "rule": "below-event-threshold",
-      "t": 1796227870,
-      "title": "دانشجویان البرز مقام مادران و همسران شهدا را تکریم کردند"
-    },
-    {
       "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=world: Security warning, no actual incident, low significance",
       "rescued": false,
       "rule": "foreign-local-preselection",
@@ -5632,6 +5633,20 @@
       "rule": "routine-metaphorical-topic",
       "t": 1796258004,
       "title": "Pochettino makes worst Man Utd start for 105 years - next, a 'must-win' game"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: هشدار آب و هوایی، بدون خسارت یا حوادث جدی",
+      "rescued": false,
+      "rule": "below-event-threshold",
+      "t": 1796259777,
+      "title": "تداوم بارش برف و باران در مناطق کوهستانی/ از کوهنوردی بپرهیزید"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=False scope=local: آینده‌نگر، برنامه‌ریزی حمل‌ونقل، نه رویداد واقعی",
+      "rescued": false,
+      "rule": "below-event-threshold",
+      "t": 1796259778,
+      "title": "پاکستان در مسیر اتصال ریلی به مسکو"
     }
   ],
   "_join_button_cleanup_done": true,
@@ -10491,7 +10506,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1796257922
+    "at": 1796259683
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
