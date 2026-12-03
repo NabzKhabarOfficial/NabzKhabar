@@ -1,10 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
-      "t": 1796250793
-    },
-    {
       "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
       "t": 1796250796
     },
@@ -159,6 +155,10 @@
     {
       "e": "EDITOR BATCH: 4/4 via groq/openai/gpt-oss-120b",
       "t": 1796256174
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 1x",
+      "t": 1796258008
     }
   ],
   "_ai_pace": {
@@ -180,11 +180,11 @@
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-03",
-      "n": 4
+      "n": 6
     },
     "groq:openai/gpt-oss-20b": {
-      "day": "2026-12-02",
-      "n": 90
+      "day": "2026-12-03",
+      "n": 1
     },
     "openrouter:*": {
       "day": "2026-12-02",
@@ -492,8 +492,14 @@
     "2026-12-03": {
       "groq:openai/gpt-oss-120b": {
         "429": 0,
-        "calls": 4,
-        "ok": 4,
+        "calls": 6,
+        "ok": 6,
+        "other": 0
+      },
+      "groq:openai/gpt-oss-20b": {
+        "429": 0,
+        "calls": 1,
+        "ok": 1,
         "other": 0
       }
     }
@@ -1429,12 +1435,6 @@
       "topic": "نظامی",
       "until": 1796335451.7868822
     },
-    "v5|hezbollah supporters take to beirut streets over explosives court referral": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b batch score=3 happened=True scope=local: Protest in Beirut, soldier killed, limited significance",
-      "topic": "سیاست",
-      "until": 1796256238.68814
-    },
     "v5|how iceland raced to save sailors from a disaster in icy waters": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=6 happened=True scope=world: Maritime disaster with multiple deaths is significant international news.",
@@ -1468,18 +1468,6 @@
       "topic": "سیاست",
       "until": 1796331832.427018
     },
-    "v5|mass trial of el salvador ‘gang members’": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: Mass trial of gang members in El Salvador",
-      "topic": "قضایی",
-      "until": 1796258000.8369136
-    },
-    "v5|neymar 'never wanted to leave' psg after mbappe fallout": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: Neymar's exit from PSG after Mbappe fallout",
-      "topic": "ورزش",
-      "until": 1796258001.9710207
-    },
     "v5|nvidia’s rev lebaredian: america’s factory comeback pairs humans with machines": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=world: NVIDIA unveils humanoid robot tech",
@@ -1491,6 +1479,12 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=8 happened=True scope=world: واکنش مقامات ارشد به مرگ چهره سرشناس جهانی.",
       "topic": "سیاست",
       "until": 1796292285.950132
+    },
+    "v5|pochettino makes worst man utd start for 105 years - next, a 'must-win' game": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=world: Poor start for Man Utd manager, not major competition",
+      "topic": "ورزش",
+      "until": 1796344404.831054
     },
     "v5|rubio heads to nato amid growing frustration over us handling of ukraine war": {
       "ok": true,
@@ -1539,12 +1533,6 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=7 happened=True scope=world: Official government decision impacting international diplomatic efforts in a conflict.",
       "topic": "سیاست",
       "until": 1796333638.19445
-    },
-    "v5|the unfolding jensen huang scandal: a timeline": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=False scope=world: شایعه یا اسکنری درباره استعفای مدیرعامل انویدیا صحت ندارد",
-      "topic": "فناوری",
-      "until": 1796256236.7350712
     },
     "v5|tributes flow for michael caine, dead at 93": {
       "ok": true,
@@ -2637,12 +2625,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=world: حمله سایبری مهم به زیرساخت مالی بزرگ در اروپا",
       "topic": "فناوری",
       "until": 1796315722.8839567
-    },
-    "v5|حمله هوایی عربستان به یک ایستگاه نفتی در الحدیده/ صنعا هم بمباران شد": {
-      "ok": true,
-      "reason": "ai groq/openai/gpt-oss-120b batch score=8 happened=True scope=world: Saudi airstrike on Iranian oil facility",
-      "topic": "نظامی",
-      "until": 1796256238.6616523
     },
     "v5|حمله پهپادی یمن به عربستان": {
       "ok": true,
@@ -3769,12 +3751,6 @@
       "topic": "جامعه",
       "until": 1796290501.518369
     },
-    "v5|نقش فیبر جلبک دریایی در بهبود «کولیت زخمی روده»": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b batch score=2 happened=True scope=local: Scientific study on algae fiber, low impact",
-      "topic": "سلامت",
-      "until": 1796256238.6751
-    },
     "v5|نقشه راه ۵ ماده ای عربستان برای اتحاد غزه و کرانه باختری و پایان دادن به جنگ با اسرائیل": {
       "ok": true,
       "reason": "ai gemini/gemini-3.6-flash batch score=8 happened=True scope=world: ارائه طرح و موضع رسمی عربستان برای پایان جنگ",
@@ -3786,6 +3762,12 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=1 happened=True scope=local: نشست فرهنگی و نقد عکس، کاملاً محلی و غیرمرتبط با اخبار درجه یک.",
       "topic": "جامعه",
       "until": 1796295939.435631
+    },
+    "v5|نماینده کنگره آمریکا: نمایندگان خواهان افشای اسناد اپستین آینده سیاسی خود را قربانی کردند": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: US political comment, no concrete decision",
+      "topic": "سیاست",
+      "until": 1796344403.9743001
     },
     "v5|نمدمالی سنتی و آیین تیرگان در فهرست جهانی یونسکو ثبت شدند": {
       "ok": false,
@@ -3946,12 +3928,6 @@
       "topic": "اقتصاد",
       "until": 1796331827.7298737
     },
-    "v5|وارن بافت درگذشت": {
-      "ok": true,
-      "reason": "ai groq/openai/gpt-oss-120b score=8 happened=True scope=world: Death of globally influential billionaire, major economic figure",
-      "topic": "اقتصاد",
-      "until": 1796258000.2494104
-    },
     "v5|واشنگتن پست: پهپاد شاهد ۶ نظامی آمریکایی را کشت": {
       "ok": true,
       "reason": "ai groq/openai/gpt-oss-120b score=8 happened=True scope=world: Iranian drone strike killed US personnel in Kuwait",
@@ -4035,12 +4011,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=3 happened=True scope=local: واکنش رئیس‌جمهور به سانحه یک فروند کشتی محلی در انزلی است.",
       "topic": "حادثه",
       "until": 1796306664.7709236
-    },
-    "v5|وران بافت، سرمایه گذار افسانه ای آمریکا، درگذشت": {
-      "ok": true,
-      "reason": "ai groq/openai/gpt-oss-120b score=9 happened=True scope=world: مرگ سرمایه‌گذار افسانه‌ای، تأثیر جهانی",
-      "topic": "اقتصاد",
-      "until": 1796256225.8271027
     },
     "v5|ورزشکاران مازندران در ۳۶ رشته ورزشی افتخارآفرینی می کنند": {
       "ok": false,
@@ -5104,20 +5074,6 @@
   ],
   "_importance_rescue_log": [
     {
-      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Provincial school shortage, limited national significance",
-      "rescued": false,
-      "rule": "foreign-local-preselection",
-      "t": 1796227867,
-      "title": "استاندار البرز: البرز به ۳۰۰ مدرسه نیاز دارد"
-    },
-    {
-      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: مطب غیرمجاز، تعزیرات حکومتی، کهگیلویه",
-      "rescued": false,
-      "rule": "no-concrete-event",
-      "t": 1796227869,
-      "title": "مهروموم مطب غیرمجاز با حکم تعزیرات حکومتی کهگیلویه و بویراحمد"
-    },
-    {
       "ai": "ai groq/openai/gpt-oss-120b score=1 happened=True scope=local: مراسم عروسی دانشجویان، اثر ملی ندارد",
       "rescued": false,
       "rule": "no-concrete-event",
@@ -5662,6 +5618,20 @@
       "rule": "foreign-local-preselection",
       "t": 1796256172,
       "title": "'We have to keep believing' - Pochettino urges Man Utd to 'stay strong'"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: US political comment, no concrete decision",
+      "rescued": false,
+      "rule": "foreign-local-preselection",
+      "t": 1796258003,
+      "title": "نماینده کنگره آمریکا: نمایندگان خواهان افشای اسناد اپستین آینده سیاسی خود را قربانی کردند"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=world: Poor start for Man Utd manager, not major competition",
+      "rescued": false,
+      "rule": "routine-metaphorical-topic",
+      "t": 1796258004,
+      "title": "Pochettino makes worst Man Utd start for 105 years - next, a 'must-win' game"
     }
   ],
   "_join_button_cleanup_done": true,
@@ -10521,7 +10491,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1796256078
+    "at": 1796257922
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
