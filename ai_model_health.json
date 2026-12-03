@@ -1,30 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR GATE gemini/gemini-3.6-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
-      "t": 1796250804
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1796250808
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1796250808
-    },
-    {
-      "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1796250813
-    },
-    {
-      "e": "EDITOR BATCH groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1796250813
-    },
-    {
-      "e": "EDITOR BATCH gemini/gemini-3.5-flash-lite: HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"statu",
-      "t": 1796250817
-    },
-    {
       "e": "EDITOR BATCH: 8/8 via gemini/gemini-3.1-flash-lite",
       "t": 1796250822
     },
@@ -159,6 +135,30 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 2x",
       "t": 1796259785
+    },
+    {
+      "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
+      "t": 1796261604
+    },
+    {
+      "e": "EDITOR BATCH groq/openai/gpt-oss-20b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
+      "t": 1796261606
+    },
+    {
+      "e": "EDITOR BATCH gemini/gemini-3.8-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
+      "t": 1796261606
+    },
+    {
+      "e": "EDITOR BATCH gemini/gemini-3.6-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
+      "t": 1796261610
+    },
+    {
+      "e": "EDITOR BATCH: 8/8 via gemini/gemini-3.5-flash-lite",
+      "t": 1796261616
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 5x",
+      "t": 1796261637
     }
   ],
   "_ai_pace": {
@@ -168,23 +168,23 @@
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-02",
-      "n": 208
+      "n": 210
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-02",
-      "n": 91
+      "n": 92
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-12-02",
-      "n": 91
+      "n": 92
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-03",
-      "n": 8
+      "n": 10
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-12-03",
-      "n": 3
+      "n": 9
     },
     "openrouter:*": {
       "day": "2026-12-02",
@@ -490,16 +490,45 @@
       }
     },
     "2026-12-03": {
+      "gemini:gemini-3.5-flash-lite": {
+        "429": 0,
+        "calls": 2,
+        "ok": 2,
+        "other": 0
+      },
+      "gemini:gemini-3.6-flash": {
+        "429": 1,
+        "calls": 1,
+        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
+        "ok": 0,
+        "other": 0
+      },
+      "gemini:gemini-3.8-flash": {
+        "429": 1,
+        "calls": 1,
+        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
+        "ok": 0,
+        "other": 0
+      },
       "groq:openai/gpt-oss-120b": {
         "429": 0,
-        "calls": 8,
-        "ok": 8,
-        "other": 0
+        "calls": 10,
+        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
+        "ok": 9,
+        "other": 1
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
+        "calls": 9,
+        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
+        "ok": 7,
+        "other": 2
+      },
+      "mistral:open-mistral-nemo": {
+        "429": 1,
         "calls": 3,
-        "ok": 3,
+        "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
+        "ok": 2,
         "other": 0
       }
     }
@@ -1465,12 +1494,6 @@
       "topic": "سیاست",
       "until": 1796331832.427018
     },
-    "v5|nvidia’s rev lebaredian: america’s factory comeback pairs humans with machines": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=world: NVIDIA unveils humanoid robot tech",
-      "topic": "فناوری",
-      "until": 1796261569.9327714
-    },
     "v5|obama and clinton lead tributes after billionaire investor warren buffett dies aged 96": {
       "ok": true,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=8 happened=True scope=world: واکنش مقامات ارشد به مرگ چهره سرشناس جهانی.",
@@ -1726,6 +1749,12 @@
       "topic": "سیاست",
       "until": 1796272378.1791735
     },
+    "v5|ائتلاف سعودی مدعی مقابله با موشک کروز یمنی شد": {
+      "ok": true,
+      "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=world: رویداد جنگی و رهگیری موشک کروز در منطقه",
+      "topic": "نظامی",
+      "until": 1796348016.8619213
+    },
     "v5|ابزار هوش مصنوعی پیش بینی حمله قلبی در سیستم سلامت بریتانیا تأییدیه گرفت": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=5 happened=True scope=world: تاییدیه گرفتن ابزار هوش مصنوعی پزشکی در بریتانیا؛ اهمیت جهانی متوسط.",
@@ -1881,6 +1910,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: موضع رسمی درباره کمبود تسلیحات پدافندی و تنش‌های نظامی.",
       "topic": "نظامی",
       "until": 1796326480.4152133
+    },
+    "v5|اعتراف وزیر خارجه آمریکا به کمبود موشک های رهگیر": {
+      "ok": true,
+      "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=world: موضع رسمی وزیر خارجه آمریکا درباره تامین تسلیحات",
+      "topic": "نظامی",
+      "until": 1796348016.8713274
     },
     "v5|اعزام تیم های تخصصی هلال احمر به محل واژگونی کشتی تجاری": {
       "ok": true,
@@ -2605,6 +2640,12 @@
       "topic": "فناوری",
       "until": 1796308471.6704633
     },
+    "v5|حملات روسیه به شهرهای اوکراین ۲۵ نفر کشته و ده ها زخمی برجای گذاشت، سفارت آلمان آسیب دید": {
+      "ok": true,
+      "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=world: حملات مرگبار روسیه و کشته شدن ۲۵ نفر در اوکراین",
+      "topic": "حادثه",
+      "until": 1796348016.833884
+    },
     "v5|حملات عربستان علیه فرودگاه و تأسیسات شرکت نفت یمن": {
       "ok": true,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=world: بمباران تأسیسات نفتی و فرودگاه در منطقه جنگی یمن.",
@@ -2628,6 +2669,12 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=world: حمله سایبری مهم به زیرساخت مالی بزرگ در اروپا",
       "topic": "فناوری",
       "until": 1796315722.8839567
+    },
+    "v5|حمله عربستان به پایتخت یمن": {
+      "ok": true,
+      "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=world: حمله نظامی در منطقه جنگی یمن و پایتخت آن",
+      "topic": "نظامی",
+      "until": 1796348016.8433058
     },
     "v5|حمله پهپادی یمن به عربستان": {
       "ok": true,
@@ -2700,12 +2747,6 @@
       "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Local official urging media coordination, no significant national impact",
       "topic": "اقتصاد",
       "until": 1796301227.3668988
-    },
-    "v5|درخواست بازداشت ترامپ و روبیو به اتهام همدستی در نسل کشی غزه": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b batch score=2 happened=True scope=world: legal request, not official action",
-      "topic": "قضایی",
-      "until": 1796260369.3849187
     },
     "v5|درخواست بازداشت ترامپ و روبیو در پرونده جنایات غزه": {
       "ok": false,
@@ -2803,12 +2844,6 @@
       "topic": "سیاست",
       "until": 1796326460.5771258
     },
-    "v5|رئیس جمهور لیتوانی، از استقرار مجدد نیروها در مرز با منطقه کالینینگراد روسیه خبر داد": {
-      "ok": true,
-      "reason": "ai groq/openai/gpt-oss-120b score=8 happened=True scope=world: President announces troop redeployment to Kaliningrad border",
-      "topic": "نظامی",
-      "until": 1796261569.4325008
-    },
     "v5|رئیس دانشگاه ایلام: مهار سیلاب نیازمند تصمیم گیری بر پایه داده های علمی است": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=1 happened=False scope=local: Routine academic opinion on flood management, not a national decision.",
@@ -2887,6 +2922,12 @@
       "topic": "سیاست",
       "until": 1796304893.9478936
     },
+    "v5|روبیو: کمبود جهانی موشک های رهگیر، افزایش ظرفیت تولید را ضروری کرده است": {
+      "ok": true,
+      "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=world: موضع وزیر خارجه آمریکا درباره کمبود موشک های رهگیر",
+      "topic": "نظامی",
+      "until": 1796348016.8525608
+    },
     "v5|روزنامه جمهوری اسلامی: آقای پزشکیان! بودجه اضافی سازمانهایی را که شکم تمسخرکنندگان شما را سیر می کنند قطع کنید": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite score=2 happened=False scope=iran_national: این مطلب یک یادداشت تحلیلی و توصیه رسانه‌ای است، نه خبر.",
@@ -2910,6 +2951,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: Official report of military strikes on strategic infrastructure in ongoing war.",
       "topic": "نظامی",
       "until": 1796279671.5043292
+    },
+    "v5|روغن نعناع در کاهش فشار خون موثر است": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=False scope=local: Health claim, not major national or international event",
+      "topic": "سلامت",
+      "until": 1796348000.0249405
     },
     "v5|رویترز: آیزنکوت پس از دست یافتن به توافق هایی با احزاب شریک خود، به تشکیل دولت برای پایان دادن به حضور نتانیاهو در قدرت نزدیک تر شده/ دولت آیزنکوت در صورتی که حزب یهودیت متحد تورات": {
       "ok": true,
@@ -3042,12 +3089,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=iran_national: تصویب‌نامه رسمی معاون اول رئیس‌جمهور",
       "topic": "اقتصاد",
       "until": 1796294060.0634375
-    },
-    "v5|سقوط هواپیمای نظامی در شرق لیبی و کشته شدن خدمه آن": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b batch score=3 happened=True scope=world: few dead, limited international impact",
-      "topic": "حادثه",
-      "until": 1796260369.3654294
     },
     "v5|سناتورهای دموکرات برای توقف توافق هسته ای آمریکا و عربستان تلاش می کنند": {
       "ok": true,
@@ -3499,12 +3540,6 @@
       "topic": "نظامی",
       "until": 1796277923.7881453
     },
-    "v5|مادر فرانسوی به دلیل تبلیغ برای داعش به ۱۶ سال زندان محکوم شد": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=world: French sentencing for ISIS propaganda",
-      "topic": "قضایی",
-      "until": 1796260367.3800025
-    },
     "v5|متفکر آزاد: بدون تحقق هفت شرط ایران، وارد هیچ مذاکره با آمریکا نمی شویم/ در داخل جمهوری اسلامی هیچ اختلافی درباره الزام به اجرای هفت شرط وجود ندارد": {
       "ok": true,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=8 happened=True scope=iran_national: اعلام موضع رسمی مقام ارشد پارلمان درباره مذاکرات و پیش‌شرط‌ها.",
@@ -3574,12 +3609,6 @@
       "topic": "سیاست",
       "until": 1796263405.7320704
     },
-    "v5|مشاوران ترامپ با سناتورهای آمریکایی درباره جنگ اوکراین گفت وگو کردند": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b batch score=2 happened=True scope=world: advisors meeting, no concrete decision",
-      "topic": "سیاست",
-      "until": 1796260369.3756433
-    },
     "v5|مصرف خودسرانه آنتی بیوتیک برای درمان آنفلوآنزا ممنوع/ خطر مقاومت دارویی": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=2 happened=False scope=iran_national: توصیه پزشکی عمومی وroutine درباره مصرف دارو",
@@ -3639,6 +3668,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=7 happened=True scope=world: Official US position on Iran's nuclear program and security threats.",
       "topic": "سیاست",
       "until": 1796328235.1800516
+    },
+    "v5|مقصد جدید سرمایه گذاری غول های نفتی": {
+      "ok": false,
+      "reason": "ai gemini/gemini-3.5-flash-lite batch score=6 happened=True scope=world: روند کلان اقتصادی و سرمایه گذاری غول های نفتی",
+      "topic": "اقتصاد",
+      "until": 1796348016.8900692
     },
     "v5|ممنوعیت مشروبات الکلی، دولت را از مسوولیت نظارت معاف نمی کند": {
       "ok": false,
@@ -3789,6 +3824,18 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=5 happened=True scope=iran_national: Official announcement regarding upcoming dairy price increases based on raw milk.",
       "topic": "اقتصاد",
       "until": 1796303116.0471244
+    },
+    "v5|نیویورک تایمز: جنگنده های آمریکا در ۱۰ روز اخیر، یک روز در میان مواضع موشکی ایران را در امتداد تنگه هرمز بمباران کرده اند": {
+      "ok": true,
+      "reason": "ai gemini/gemini-3.5-flash-lite batch score=8 happened=True scope=world: درگیری نظامی ایران و آمریکا در تنگه هرمز و بمباران مواضع",
+      "topic": "نظامی",
+      "until": 1796348016.8240893
+    },
+    "v5|نیویورک تایمز: پنتاگون خسارت های واقعی درگیری با ایران را پنهان می کند": {
+      "ok": true,
+      "reason": "ai gemini/gemini-3.5-flash-lite batch score=8 happened=True scope=world: گزارش درباره تشدید درگیری نظامی میان ایران و آمریکا",
+      "topic": "نظامی",
+      "until": 1796348016.8806036
     },
     "v5|نیچیروان بارزانی: امیدواریم که جنگ علیه ایران با دپیلماسی پایان یابد": {
       "happened": true,
@@ -4515,9 +4562,17 @@
       "reason": "content_duplicate",
       "until": 1796276038.5660079
     },
+    "حملات روسیه به شهرهای اوکراین ۲۵ نفر کشته و ده ها زخمی برجای گذاشت، سفارت آلمان آسیب دید": {
+      "reason": "content_duplicate",
+      "until": 1796283233.831599
+    },
     "رایزنی معاون وزیر خارجه روسیه با سفیر مصر درباره جنگ آمریکا علیه ایران": {
       "reason": "content_duplicate",
       "until": 1796254504.2892494
+    },
+    "روبیو: کمبود جهانی موشک های رهگیر، افزایش ظرفیت تولید را ضروری کرده است": {
+      "reason": "content_duplicate",
+      "until": 1796283221.5391676
     },
     "سناتورهای دموکرات به دنبال قطع تأمین مالی تجاوز علیه ایران هستند": {
       "reason": "content_duplicate",
@@ -4530,6 +4585,10 @@
     "مقام خزانه داری آمریکا: دستیابی ایران به سلاح هسته ای تهدید بزرگی است": {
       "reason": "content_duplicate",
       "until": 1796263572.0898736
+    },
+    "نیویورک تایمز: جنگنده های آمریکا در ۱۰ روز اخیر، یک روز در میان مواضع موشکی ایران را در امتداد تنگه هرمز بمباران کرده اند": {
+      "reason": "content_duplicate",
+      "until": 1796283225.5054498
     },
     "واژگونی اتوبوس در جاده تربت حیدریه ۱ کشته و ۴ مصدوم بر جا گذاشت": {
       "reason": "content_duplicate",
@@ -5089,13 +5148,6 @@
   ],
   "_importance_rescue_log": [
     {
-      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=world: Security warning, no actual incident, low significance",
-      "rescued": false,
-      "rule": "foreign-local-preselection",
-      "t": 1796229289,
-      "title": "هشدار امنیتی آمریکا به اتباعش در منطقه"
-    },
-    {
       "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: تشکیل انجمن علمی موزه داری در دانشگاه محقق اردبیلی",
       "rescued": false,
       "rule": "below-event-threshold",
@@ -5647,6 +5699,13 @@
       "rule": "below-event-threshold",
       "t": 1796259778,
       "title": "پاکستان در مسیر اتصال ریلی به مسکو"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=False scope=local: Health claim, not major national or international event",
+      "rescued": false,
+      "rule": "strict-source-below-importance(7<10)",
+      "t": 1796261600,
+      "title": "روغن نعناع در کاهش فشار خون موثر است"
     }
   ],
   "_join_button_cleanup_done": true,
@@ -10506,7 +10565,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1796259683
+    "at": 1796261511
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -10521,13 +10580,13 @@
     "last_status": 402
   },
   "gemini:gemini-3.6-flash": {
-    "disabled_until": 1796255007,
-    "last_failure": 1796254407,
+    "disabled_until": 1796262210,
+    "last_failure": 1796261610,
     "last_status": 429
   },
   "gemini:gemini-3.8-flash": {
-    "disabled_until": 1796255003,
-    "last_failure": 1796254403,
+    "disabled_until": 1796262206,
+    "last_failure": 1796261606,
     "last_status": 429
   },
   "github:openai/gpt-4.1-mini": {
