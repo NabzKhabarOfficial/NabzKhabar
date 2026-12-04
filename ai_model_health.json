@@ -1,14 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1796335441
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1796335442
-    },
-    {
       "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
       "t": 1796335442
     },
@@ -159,6 +151,14 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 8x, groq:openai/gpt-oss-20b held 8x",
       "t": 1796340829
+    },
+    {
+      "e": "EDITOR BATCH: 2/2 via groq/openai/gpt-oss-120b",
+      "t": 1796342578
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 3x",
+      "t": 1796342606
     }
   ],
   "_ai_pace": {
@@ -179,12 +179,12 @@
       "n": 79
     },
     "groq:openai/gpt-oss-120b": {
-      "day": "2026-12-03",
-      "n": 90
+      "day": "2026-12-04",
+      "n": 4
     },
     "groq:openai/gpt-oss-20b": {
-      "day": "2026-12-03",
-      "n": 90
+      "day": "2026-12-04",
+      "n": 3
     },
     "openrouter:*": {
       "day": "2026-12-03",
@@ -192,104 +192,6 @@
     }
   },
   "_ai_usage": {
-    "2026-11-30": {
-      "gemini:gemini-3.1-flash-lite": {
-        "429": 0,
-        "calls": 162,
-        "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 150,
-        "other": 12
-      },
-      "gemini:gemini-3.5-flash-lite": {
-        "429": 0,
-        "calls": 318,
-        "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 317,
-        "other": 1
-      },
-      "gemini:gemini-3.6-flash": {
-        "429": 97,
-        "calls": 122,
-        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
-        "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 17,
-        "other": 8
-      },
-      "gemini:gemini-3.8-flash": {
-        "429": 92,
-        "calls": 117,
-        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
-        "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 0,
-        "other": 25
-      },
-      "groq:openai/gpt-oss-120b": {
-        "429": 0,
-        "calls": 90,
-        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 62,
-        "other": 28
-      },
-      "groq:openai/gpt-oss-20b": {
-        "429": 0,
-        "calls": 90,
-        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 57,
-        "other": 33
-      },
-      "mistral:ministral-8b-latest": {
-        "429": 0,
-        "calls": 9,
-        "last_error": "HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402}",
-        "ok": 0,
-        "other": 9
-      },
-      "mistral:open-mistral-nemo": {
-        "429": 0,
-        "calls": 224,
-        "last_error": "HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402}",
-        "ok": 0,
-        "other": 224
-      },
-      "openrouter:baidu/ernie-5.5-flash-preview:free": {
-        "429": 0,
-        "calls": 3,
-        "ok": 3,
-        "other": 0
-      },
-      "openrouter:google/gemma-4-26b-a4b-it:free": {
-        "429": 4,
-        "calls": 4,
-        "last_429": "{\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.a",
-        "ok": 0,
-        "other": 0
-      },
-      "openrouter:google/gemma-4-31b-it:free": {
-        "429": 4,
-        "calls": 4,
-        "last_429": "{\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/wo",
-        "ok": 0,
-        "other": 0
-      },
-      "openrouter:liquid/lfm-3-1.7b:free": {
-        "429": 0,
-        "calls": 1,
-        "ok": 1,
-        "other": 0
-      },
-      "openrouter:nvidia/nemotron-3.5-super-vl:free": {
-        "429": 0,
-        "calls": 1,
-        "ok": 1,
-        "other": 0
-      },
-      "openrouter:openrouter/free": {
-        "429": 0,
-        "calls": 6,
-        "ok": 6,
-        "other": 0
-      }
-    },
     "2026-12-01": {
       "gemini:gemini-3.1-flash-lite": {
         "429": 0,
@@ -587,30 +489,30 @@
         "ok": 18,
         "other": 0
       }
+    },
+    "2026-12-04": {
+      "groq:openai/gpt-oss-120b": {
+        "429": 0,
+        "calls": 4,
+        "ok": 4,
+        "other": 0
+      },
+      "groq:openai/gpt-oss-20b": {
+        "429": 0,
+        "calls": 3,
+        "ok": 3,
+        "other": 0
+      },
+      "mistral:open-mistral-nemo": {
+        "429": 1,
+        "calls": 3,
+        "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
+        "ok": 2,
+        "other": 0
+      }
     }
   },
   "_daily_items": [
-    {
-      "label": "نظامی",
-      "level": 4,
-      "t": 1796168018.0303729,
-      "title": "بازرسی یک نفتکش روسیه توسط نیروهای اتحادیه اروپا در دریای عرب",
-      "urgent": false
-    },
-    {
-      "label": "اقتصاد",
-      "level": 4,
-      "t": 1796168042.1188314,
-      "title": "وارن بافت، سرمایه گذار برجسته آمریکایی در ۹۶ سالگی درگذشت",
-      "urgent": false
-    },
-    {
-      "label": "حادثه",
-      "level": 4,
-      "t": 1796168073.6003973,
-      "title": "طوفان شدید در کالیفرنیا؛ عملیات امداد و نجات در پی وقوع سیل گسترده",
-      "urgent": false
-    },
     {
       "label": "نظامی",
       "level": 5,
@@ -1366,21 +1268,28 @@
       "t": 1796335493.2897627,
       "title": "قالیباف: از امنیت منطقه ای مبتنی بر نگرانی های مشروع کشورها استقبال می کنیم",
       "urgent": false
+    },
+    {
+      "label": "سیاست",
+      "level": 5,
+      "t": 1796342588.3092358,
+      "title": "سفیر چین در سازمان ملل خواستار پایان جنگ آمریکا و اسرائیل علیه ایران و آتش بس جامع شد",
+      "urgent": false
     }
   ],
   "_digest_last_date": "2026-12-03",
   "_editor_gate_cache": {
+    "v5|'i really enjoyed that' - allen into uk quarter-final": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Minor snooker match, not top-tier, low national relevance",
+      "topic": "ورزش",
+      "until": 1796428976.8511038
+    },
     "v5|'i was racing' - woods shoots 77 on tour comeback": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=world: Tiger Woods returns to PGA Tour after 2 years",
       "topic": "ورزش",
       "until": 1796423609.1285942
-    },
-    "v5|'we have to keep believing' - pochettino urges man utd to 'stay strong'": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: ordinary league loss, not major event",
-      "topic": "ورزش",
-      "until": 1796342572.3256097
     },
     "v5|4 killed as kyiv mall takes direct russian hit in third straight day of strikes": {
       "happened": true,
@@ -1421,12 +1330,6 @@
       "topic": "ورزش",
       "until": 1796346180.631689
     },
-    "v5|eisenkot ally threatens bid to oust netanyahu over arab party support": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=7 happened=True scope=world: تهدید ائتلاف علیه نتانیاهو در آستانه مهلت تشکیل دولت",
-      "topic": "سیاست",
-      "until": 1796340828.8729632
-    },
     "v5|four injured in riyadh after houthi missile intercepted": {
       "ok": true,
       "reason": "ai mistral/open-mistral-nemo batch score=8 happened=True scope=world: هجوم موشکی هوثی در ریاض، ۴ مجروح",
@@ -1453,6 +1356,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: Official position by parliament speaker on strategic US-Iran tensions.",
       "topic": "سیاست",
       "until": 1796375062.6922698
+    },
+    "v5|light switch to dimmer: nvidia’s vladimir troy and warren barkley on data centers that work with the grid": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=world: Tech talk, no significant national/international impact",
+      "topic": "فناوری",
+      "until": 1796428975.6007943
     },
     "v5|live: saudi arabia and houthi rebels accuse each other of missile strikes": {
       "ok": true,
@@ -1544,12 +1453,6 @@
       "topic": "نظامی",
       "until": 1796394902.7647114
     },
-    "v5|us supreme court divided over bans on assault-style rifles used in many mass shootings": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: Landmark US Supreme Court hearing on constitutional gun control measures.",
-      "topic": "قضایی",
-      "until": 1796340833.8161457
-    },
     "v5|warren tears into nvidia’s huang over china chip sales and trump ties": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=6 happened=True scope=world: درگیری لفظی سناتور برجسته آمریکایی با مدیرعامل انویدیا درباره امنیت ملی.",
@@ -1615,6 +1518,12 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=iran_national: سخنان مقام رسمی درباره حکمرانی فضای مجازی رویداد عینی نیست",
       "topic": "جامعه",
       "until": 1796427188.3353922
+    },
+    "v5|آلمان از تأمین موشک های پدافند هوایی برای اوکراین خبر داد": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=8 happened=True scope=world: آلمان تصمیم به ارسال موشک به اوکراین",
+      "topic": "سیاست",
+      "until": 1796428978.8526974
     },
     "v5|آلمان خطاب به روسیه: جنگ در اوکراین را بیش از این تشدید نکنید": {
       "ok": true,
@@ -1711,12 +1620,6 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=True scope=local: Local search and rescue operation in Anzali.",
       "topic": "حادثه",
       "until": 1796369678.9683146
-    },
-    "v5|ادامه فشارهای نتانیاهو بر واشنگتن برای تشدید جنگ علیه ایران": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b batch score=2 happened=False scope=world: Unverified pressure claim",
-      "topic": "سیاست",
-      "until": 1796342574.9370754
     },
     "v5|ادعای «بسنت»: در منزوی کردن ایران به موفقیتی بی سابقه دست یافتیم": {
       "ok": true,
@@ -2015,12 +1918,6 @@
       "topic": "سیاست",
       "until": 1796358802.7935452
     },
-    "v5|انتقاد عضو دموکرات کنگره از سیاست های جنگ طلبانه ترامپ؛ مردم آمریکا از فساد خسته شده اند": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b batch score=2 happened=True scope=world: Criticism, no concrete decision",
-      "topic": "سیاست",
-      "until": 1796342574.9282782
-    },
     "v5|اندیشمند برجسته آمریکایی: واشنگتن در هر چهار هدف جنگ علیه ایران شکست خورد!": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=False scope=world: Speculative political commentary and opinion by an individual.",
@@ -2044,12 +1941,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=3 happened=True scope=local: انفجار با ۴ مصدوم در یک شهر؛ زیر حد نصاب فاجعه ملی.",
       "topic": "حادثه",
       "until": 1796389508.5828307
-    },
-    "v5|انفجار مهیب در ریاض؛ ستون های دود در آسمان پایتخت عربستان": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.1-flash-lite batch score=9 happened=True scope=world: Explosion in a regional capital is major world security news.",
-      "topic": "نظامی",
-      "until": 1796340833.8431497
     },
     "v5|انهدام یک فروند پهپاد شناسایی در غرب تنگه هرمز توسط نیروی پدافند هوایی ارتش": {
       "happened": true,
@@ -2152,12 +2043,6 @@
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=iran_national: Speculative future conflict, no event yet",
       "topic": "سیاست",
       "until": 1796371461.6783729
-    },
-    "v5|برخورد تریلی با خودروی سواری در گناباد ۲ کشته و پنج مصدوم داشت": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=True scope=local: Local traffic accident with low casualties, not of national significance.",
-      "topic": "حادثه",
-      "until": 1796340833.8299737
     },
     "v5|برخورد مرگبار خودروی پراید با تیر برق در ایلام ۲ کشته برجای گذاشت": {
       "ok": false,
@@ -2266,12 +2151,6 @@
       "reason": "ai gemini/gemini-3.6-flash score=2 happened=True scope=local: خبر استانی و آمار روتین قوه قضاییه در خراسان رضوی",
       "topic": "قضایی",
       "until": 1796407430.6328514
-    },
-    "v5|تأکید آیزنکوت بر تسریع در تشکیل کابینه جدید اسرائیل؛ نفتالی بنت مانع تراشی می کند": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=7 happened=True scope=world: تلاش آیزنکوت برای تشکیل کابینه جدید اسرائیل و بحران سیاسی",
-      "topic": "سیاست",
-      "until": 1796340812.0821612
     },
     "v5|تاخیر در استیضاح وزیر کار به دلیل شرایط جنگی بود": {
       "ok": false,
@@ -2780,12 +2659,6 @@
       "topic": "جامعه",
       "until": 1796427195.1838877
     },
-    "v5|دویست و هفتاد و هفتمین شب تجمعات مردم زنجان در میدان": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=local: تجمع محلی شبانه در زنجان اخبار درجه یک محسوب نمی‌شود",
-      "topic": "جامعه",
-      "until": 1796340824.7481563
-    },
     "v5|دیدار ذوب آهن اصفهان و استقلال تهران": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Domestic league match, not top‑tier national significance",
@@ -3011,12 +2884,6 @@
       "topic": "نظامی",
       "until": 1796412858.445821
     },
-    "v5|سنای آمریکا راه شکایت برای افشای اسناد دیگری از اپستین را باز کرد؛ طرح روی میز ترامپ": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=7 happened=True scope=world: تصویب طرح افشای اسناد جفری اپستین در سنای آمریکا",
-      "topic": "قضایی",
-      "until": 1796340816.2486722
-    },
     "v5|سه تشک، چهار رده سنی و یک هدف؛ ووشوکاران البرزی توانمندی خود را محک زدند": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: مسابقه ورزشی محلی، تأثیر محدود بر کل کشور",
@@ -3079,12 +2946,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=local: خبر استانی و روتین جمع‌آوری برق غیرمجاز در لرستان اهمیت ملی ندارد.",
       "topic": "اقتصاد",
       "until": 1796416433.531277
-    },
-    "v5|شنیده شدن صدای انفجارهای شدید در ریاض": {
-      "ok": true,
-      "reason": "ai groq/openai/gpt-oss-120b batch score=8 happened=True scope=world: Explosions reported in Riyadh, possible war zone",
-      "topic": "حادثه",
-      "until": 1796342574.9453084
     },
     "v5|شهادت مرزبان هنگ مرزی مریوان در درگیری با اشرار مسلح": {
       "ok": true,
@@ -3494,12 +3355,6 @@
       "topic": "فناوری",
       "until": 1796378743.8220592
     },
-    "v5|نشست جدید هیات های لبنان و رژیم صهیونیستی در هفته آینده با میانجیگری آمریکا": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=5 happened=True scope=world: گزارش رسانه از نشست آتی میانجیگری آمریکا میان لبنان و اسرائیل",
-      "topic": "سیاست",
-      "until": 1796340820.5087981
-    },
     "v5|نظارت سازمان غذا و دارو بر آلودگی سالمونلا در طیور": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=2 happened=True scope=iran_national: توضیحات روتین اداری و سازمانی، فاقد اهمیت خبری سطح اول",
@@ -3610,12 +3465,6 @@
       "reason": "ai groq/openai/gpt-oss-120b score=2 happened=False scope=local: کنسرت فرهنگی، اثر کم‌اهمیت، نه‌رویداد ملی",
       "topic": "جامعه",
       "until": 1796402065.3259249
-    },
-    "v5|هزینه مقابله با پهپادهای ایران؛ ذخایر موشکی آمریکا در مسیر ته کشیدن": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b batch score=3 happened=False scope=world: Unverified claim about US missile depletion",
-      "topic": "نظامی",
-      "until": 1796342574.953575
     },
     "v5|هزینه های اقتصادی سنگین جنگ برای آمریکا": {
       "ok": false,
@@ -3857,6 +3706,12 @@
       "topic": "فناوری",
       "until": 1796414760.5128539
     },
+    "v5|چین خواستار پایان جنگ آمریکا و اسرائیل علیه ایران و دستیابی به آتش بس جامع شد": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=8 happened=True scope=world: چینی‌ها موقعیت رسمی درباره جنگ اعلام کردند",
+      "topic": "سیاست",
+      "until": 1796428978.8448997
+    },
     "v5|ژاپن از گرانی گاز به زغال سنگ پناه برد": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-120b score=5 happened=True scope=world: جاپان به دلیل گاز گران به زغال‌سنگ روی آورد",
@@ -3985,12 +3840,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=local: خبر محلی و سطح پایین درباره دستگیری مجرمان خرد در فارس.",
       "topic": "قضایی",
       "until": 1796384089.5244133
-    },
-    "v5|کیوان اسدی پور مدیرکل بنیاد شهید و امور ایثارگران گلستان شد": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: استانی، تاثیر محدود، خبر محلی",
-      "topic": "سیاست",
-      "until": 1796342571.3481183
     },
     "v5|گرامیداشت بیست ویکمین سالگرد شهادت خبرنگاران و تعدادی از نیروهای ارتش در بهشت زهرا (س)": {
       "ok": false,
@@ -4167,6 +4016,10 @@
       "reason": "policy_scope_blocked",
       "until": 1796342725.9851944
     },
+    "آلمان از تأمین موشک های پدافند هوایی برای اوکراین خبر داد": {
+      "reason": "content_duplicate",
+      "until": 1796364197.6515481
+    },
     "آلمان خطاب به روسیه: جنگ در اوکراین را بیش از این تشدید نکنید": {
       "reason": "content_duplicate",
       "until": 1796349974.3061671
@@ -4222,16 +4075,6 @@
     }
   },
   "_event_judge_log": [
-    {
-      "confirm": "gemini/gemini-3.5-flash-lite:repeat",
-      "head": "مقام آمریکایی: دستیابی ایران به سلاح هسته ای تهدیدی برای آمریکا است ⚡️ معاون وزیر خزانه داری آمریکا گفت که بزر",
-      "id": "c1a3f2cf8f",
-      "match": "ترامپ پس از گفت وگو با آیزنکوت: نباید اجازه دستیابی ایران به سلاح هسته ای را بدهیم",
-      "model": "mistral/open-mistral-nemo",
-      "t": 1796241962,
-      "verdict": "repeat",
-      "why": "دستیابی ایران به سلاح هسته‌ای تهدید آمریکا"
-    },
     {
       "head": "شرط هفت گانه ایران برای مذاکره با آمریکا تغییرناپذیر است ⚡️ روح الله متفکر آزاد، عضو هیئت رئیسه مجلس شورای اسل",
       "id": "3df6049d1f",
@@ -4761,23 +4604,18 @@
       "t": 1796335492,
       "verdict": "new",
       "why": "This is a new statement by Qalibaf regarding regional security."
+    },
+    {
+      "head": "سفیر چین در سازمان ملل خواستار پایان جنگ آمریکا و اسرائیل علیه ایران و آتش بس جامع شد ⚡️ سفیر چین در سازمان مل",
+      "id": "4dc941cd1f",
+      "match": "",
+      "model": "mistral/open-mistral-nemo",
+      "t": 1796342587,
+      "verdict": "new",
+      "why": "چین در سازمان ملل خواستار آتش‌بس جامع شد"
     }
   ],
   "_importance_rescue_log": [
-    {
-      "ai": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=iran_national: اظهارات مقام دولتی درباره همکاری‌های اکو فاقد ارزش خبری درجه یک است.",
-      "rescued": false,
-      "rule": "no-concrete-event",
-      "t": 1796306661,
-      "title": "رفع موانع گمرکی و ترانزیتی؛ پیش شرط توسعه تجارت در اکو"
-    },
-    {
-      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Local crackdown on illegal clinics, limited national impact",
-      "rescued": false,
-      "rule": "no-concrete-event",
-      "t": 1796308456,
-      "title": "۲۷ مرکز غیرمجاز پزشکی و دندانپزشکی در سقز پلمب شد"
-    },
     {
       "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Local health update, limited national significance",
       "rescued": false,
@@ -5323,69 +5161,26 @@
       "rule": "strict-source-below-importance(7<10)",
       "t": 1796340801,
       "title": "عضو شورای اسلامی شهر مشهد: تعریض بلوار طبرسی با مشارکت مالکان وارد مرحله اجرا می شود"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=world: Tech talk, no significant national/international impact",
+      "rescued": false,
+      "rule": "no-concrete-event",
+      "t": 1796342575,
+      "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Minor snooker match, not top-tier, low national relevance",
+      "rescued": false,
+      "rule": "foreign-local-preselection",
+      "t": 1796342576,
+      "title": "'I really enjoyed that' - Allen into UK quarter-final"
     }
   ],
   "_join_button_cleanup_done": true,
   "_mistral_nemo_purge_v1": 1792089848,
   "_mistral_nemo_purge_v2": 1792091005,
   "_published_heads": [
-    {
-      "h": [
-        "اسلم",
-        "انقلب",
-        "جغرف",
-        "حفظ",
-        "دستر",
-        "دکترن",
-        "رهبر",
-        "شکست",
-        "محصر",
-        "نپذر",
-        "هرمز"
-      ],
-      "t": 1796292386.1440444,
-      "title": "دستیار رهبر انقلاب: دکترین جمهوری اسلامی حفظ هرمز و شکست محاصره است ⚡️ دستیار رهبر انقلاب اعلام کرد که دکترین جمهوری اسل"
-    },
-    {
-      "h": [
-        "انجم",
-        "ترک",
-        "تفق",
-        "دستب",
-        "رهبر",
-        "شمل",
-        "مذکر",
-        "مقصد",
-        "مهم",
-        "پکن",
-        "کره",
-        "کشرش"
-      ],
-      "t": 1796292433.4911506,
-      "title": "دستیابی به توافق های مهم میان دو کشور ⚡️ رهبر کره شمالی پس از انجام مذاکرات و دستیابی به توافق های مهم با رئیس جمهور چین"
-    },
-    {
-      "h": [
-        "اسد",
-        "بده",
-        "برن",
-        "بشر",
-        "جمند",
-        "حکمت",
-        "خند",
-        "در",
-        "دمشق",
-        "محمد",
-        "نخهد",
-        "نمشرع",
-        "پردخت",
-        "پرلم",
-        "کنم",
-        "یسر"
-      ],
-      "t": 1796297743.8460922,
-      "title": "وزیر دارایی سوریه: بدهی های دوران بشار اسد به ایران و روسیه را پرداخت نمی کنیم ⚡️ محمد یسر برنیه، وزیر دارایی سوریه، در "
-    },
     {
       "h": [
         "اذرم",
@@ -5746,6 +5541,21 @@
       ],
       "t": 1796335493.2776568,
       "title": "قالیباف: از امنیت منطقه ای مبتنی بر نگرانی های مشروع کشورها استقبال می کنیم ⚡️ رئیس مجلس در شبکه ایکس اعلام کرد که ایران"
+    },
+    {
+      "h": [
+        "اتش",
+        "تقف",
+        "جمع",
+        "خستر",
+        "سزم",
+        "سفر",
+        "شر",
+        "ملل",
+        "نشست"
+      ],
+      "t": 1796342588.301871,
+      "title": "سفیر چین در سازمان ملل خواستار پایان جنگ آمریکا و اسرائیل علیه ایران و آتش بس جامع شد ⚡️ سفیر چین در سازمان ملل در نشست "
     }
   ],
   "_published_incidents": [
@@ -6057,182 +5867,6 @@
   ],
   "_published_incidents_v2": true,
   "_published_stories": [
-    {
-      "k": [
-        "انجم",
-        "حمل",
-        "خبر",
-        "عربست",
-        "غرب",
-        "منبع",
-        "منطق",
-        "پهپد",
-        "یمن"
-      ],
-      "t": 1796205921.5487475,
-      "title": "حمله پهپادی یمن به عربستان ⚡️ منابع خبری از انجام حمله پهپادی توسط یمن به منطقه غربی عربستان خبر دادند."
-    },
-    {
-      "k": [
-        "احتمل",
-        "ارپ",
-        "ال",
-        "امر",
-        "امرک",
-        "اکرن",
-        "بر",
-        "برکسل",
-        "بشتر",
-        "تکد",
-        "جنگ",
-        "خرج",
-        "خهد",
-        "ددر",
-        "دشر",
-        "دفع",
-        "رب",
-        "ره",
-        "رکرد",
-        "سفر",
-        "سهم",
-        "شرکت",
-        "قبل",
-        "لزم",
-        "متحد",
-        "مرک",
-        "نت",
-        "نشست",
-        "نظم",
-        "هزن",
-        "وزر",
-        "وزرت",
-        "وشنگتن",
-        "پذرش",
-        "پرسش",
-        "چهرشنب",
-        "کهش"
-      ],
-      "t": 1796205965.0862572,
-      "title": "سفر مارکو روبیو به بروکسل برای شرکت در نشست ناتو ⚡️ مارکو روبیو، وزیر امور خارجه ایالات متحده، روز چهارشنبه برای شرکت در"
-    },
-    {
-      "k": [
-        "ار",
-        "اسرل",
-        "امرک",
-        "امنت",
-        "اپزسن",
-        "ترش",
-        "تلش",
-        "تهدد",
-        "جلگر",
-        "جنگ",
-        "حمل",
-        "خشم",
-        "خند",
-        "رژم",
-        "سس",
-        "طلب",
-        "متجزن",
-        "متهم",
-        "مخلفت",
-        "مسر",
-        "مشترک",
-        "منع",
-        "وزر",
-        "چهر"
-      ],
-      "t": 1796207693.5987651,
-      "title": "خشم وزیر جنگ اسرائیل از مانع تراشی در مسیر جنگ با ایران ⚡️ وزیر جنگ اسرائیل چهره های اپوزیسیون را به تلاش برای جلوگیری ا"
-    },
-    {
-      "k": [
-        "ابلغ",
-        "افزش",
-        "ال",
-        "تعن",
-        "جمهر",
-        "دلر",
-        "رس",
-        "سقف",
-        "مبن",
-        "مسفر",
-        "مصب",
-        "معفت",
-        "معن",
-        "هت",
-        "هزر",
-        "همر",
-        "وزر",
-        "کش",
-        "کل",
-        "گمرک"
-      ],
-      "t": 1796207704.631279,
-      "title": "افزایش سقف معافیت گمرکی کالای همراه مسافر از کیش به ۳ هزار دلار ⚡️ معاون اول رئیس جمهور مصوبه هیئت وزیران مبنی بر تعیین "
-    },
-    {
-      "k": [
-        "الت",
-        "انفجر",
-        "برج",
-        "بمب",
-        "خبرپختنخ",
-        "زخم",
-        "شمل",
-        "غرب",
-        "پکست",
-        "کشت",
-        "گذشت"
-      ],
-      "t": 1796211775.048476,
-      "title": "انفجار بمب در پاکستان ۳ کشته و ۱۰ زخمی برجا گذاشت ⚡️ انفجار بمب در ایالت خیبرپختونخوا در شمال غرب پاکستان سه کشته و ۱۰ ز"
-    },
-    {
-      "k": [
-        "ابعد",
-        "ارتبط",
-        "ازمش",
-        "اسلد",
-        "اسند",
-        "اشکر",
-        "امرک",
-        "انتشر",
-        "برنم",
-        "ترر",
-        "تز",
-        "جمهر",
-        "جن",
-        "دگر",
-        "ذهن",
-        "رز",
-        "رس",
-        "رن",
-        "رهگر",
-        "زر",
-        "قتل",
-        "متهم",
-        "مجلس",
-        "محرمن",
-        "مخف",
-        "مدرک",
-        "ممر",
-        "منتشر",
-        "نشن",
-        "نظر",
-        "نظرت",
-        "نقش",
-        "نم",
-        "نمندگ",
-        "هر",
-        "پزشک",
-        "پنه",
-        "کمت",
-        "کند"
-      ],
-      "t": 1796211785.5605497,
-      "title": "انتشار اسناد تازه از ترور کندی؛ رازهای جدید آشکار شد ⚡️ کمیته نظارت مجلس نمایندگان آمریکا گزارش و اسناد تازه ای را دربار"
-    },
     {
       "k": [
         "احتمل",
@@ -9092,6 +8726,34 @@
       "s": "قالیباف",
       "t": 1796335493.265125,
       "title": "قالیباف: از امنیت منطقه ای مبتنی بر نگرانی های مشروع کشورها استقبال می کنیم ⚡️ رئیس مجلس در شبکه ایکس اعلام کرد که ایران"
+    },
+    {
+      "k": [
+        "اتش",
+        "اختلف",
+        "ار",
+        "اسرل",
+        "امرک",
+        "امنت",
+        "تقف",
+        "تکد",
+        "جمع",
+        "جنگ",
+        "خستر",
+        "دستب",
+        "سرع",
+        "سزم",
+        "سفر",
+        "شر",
+        "طرفن",
+        "طرق",
+        "مذکر",
+        "ملل",
+        "نشست",
+        "چن"
+      ],
+      "t": 1796342588.2940164,
+      "title": "سفیر چین در سازمان ملل خواستار پایان جنگ آمریکا و اسرائیل علیه ایران و آتش بس جامع شد ⚡️ سفیر چین در سازمان ملل در نشست "
     }
   ],
   "_telegram_errors": [
@@ -9705,7 +9367,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1796340698
+    "at": 1796342471
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
