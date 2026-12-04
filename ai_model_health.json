@@ -1,14 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "AI PACE: groq:openai/gpt-oss-120b held 2x, groq:openai/gpt-oss-20b held 1x",
-      "t": 1796337217
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1796338998
-    },
-    {
       "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
       "t": 1796338999
     },
@@ -159,32 +151,40 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 8x, groq:openai/gpt-oss-20b held 7x",
       "t": 1796344469
+    },
+    {
+      "e": "EDITOR BATCH: 2/2 via groq/openai/gpt-oss-120b",
+      "t": 1796346288
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 5x, groq:openai/gpt-oss-20b held 3x",
+      "t": 1796346351
     }
   ],
   "_ai_pace": {
     "gemini:gemini-3.1-flash-lite": {
       "day": "2026-12-03",
-      "n": 113
+      "n": 115
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-03",
-      "n": 194
+      "n": 196
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-03",
-      "n": 80
+      "n": 82
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-12-03",
-      "n": 80
+      "n": 82
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-04",
-      "n": 6
+      "n": 8
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-12-04",
-      "n": 6
+      "n": 8
     },
     "openrouter:*": {
       "day": "2026-12-03",
@@ -493,49 +493,50 @@
     "2026-12-04": {
       "gemini:gemini-3.1-flash-lite": {
         "429": 0,
-        "calls": 3,
-        "ok": 3,
-        "other": 0
-      },
-      "gemini:gemini-3.5-flash-lite": {
-        "429": 0,
         "calls": 5,
         "ok": 5,
         "other": 0
       },
+      "gemini:gemini-3.5-flash-lite": {
+        "429": 0,
+        "calls": 7,
+        "ok": 7,
+        "other": 0
+      },
       "gemini:gemini-3.6-flash": {
-        "429": 1,
-        "calls": 1,
+        "429": 3,
+        "calls": 3,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "ok": 0,
         "other": 0
       },
       "gemini:gemini-3.8-flash": {
-        "429": 0,
-        "calls": 1,
+        "429": 2,
+        "calls": 3,
+        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
         "ok": 0,
         "other": 1
       },
       "groq:openai/gpt-oss-120b": {
         "429": 0,
-        "calls": 6,
+        "calls": 8,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 4,
+        "ok": 6,
         "other": 2
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 6,
+        "calls": 8,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 5,
-        "other": 1
+        "ok": 6,
+        "other": 2
       },
       "mistral:open-mistral-nemo": {
-        "429": 1,
-        "calls": 5,
+        "429": 2,
+        "calls": 8,
         "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "ok": 4,
+        "ok": 6,
         "other": 0
       }
     }
@@ -1296,6 +1297,13 @@
       "t": 1796344460.9529815,
       "title": "وزیر دفاع پاکستان: روابط با تهران تحت تأثیر تنش های یمن قرار نمی گیرد",
       "urgent": false
+    },
+    {
+      "label": "نظامی",
+      "level": 5,
+      "t": 1796346312.6279418,
+      "title": "شلیک موشک کروز به ریاض",
+      "urgent": false
     }
   ],
   "_digest_last_date": "2026-12-03",
@@ -1344,12 +1352,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=2 happened=False scope=world: مقاله تحلیلی و برنامه‌ریزی نظامی است و رویداد قطعی اتفاق افتاده محسوب نمی‌شود.",
       "topic": "نظامی",
       "until": 1796387668.3277009
-    },
-    "v5|change of striker but same story as lack of killer instinct hurts arsenal": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-20b batch score=2 happened=True scope=local: Arsenal draw, no goal.",
-      "topic": "ورزش",
-      "until": 1796346180.631689
     },
     "v5|four injured in riyadh after houthi missile intercepted": {
       "ok": true,
@@ -2209,12 +2211,6 @@
       "topic": "آب و هوا",
       "until": 1796384095.4541025
     },
-    "v5|تداوم بارش برف و باران در مناطق کوهستانی/ از کوهنوردی بپرهیزید": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: هشدار آب و هوایی، بدون خسارت یا حوادث جدی",
-      "topic": "آب و هوا",
-      "until": 1796346177.937531
-    },
     "v5|تداوم بمباران یمن از سوی عربستان": {
       "ok": true,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=8 happened=True scope=world: بمباران مناطق مسکونی در یمن از سوی عربستان در منطقه جنگی.",
@@ -2854,6 +2850,12 @@
       "topic": "نظامی",
       "until": 1796407436.3882618
     },
+    "v5|سخنگوی نیروهای مسلح یمن: به ایستگاه پمپاژ شماره ۱۰ در مسیر خط لوله نفت شرق به غرب عربستان حمله کردیم/ فرودگاه ملک خالد و یک هدف حساس در ریاض را مورد تهاجم قرار دادیم/ نیروگاه برق ا": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=8 happened=True scope=world: یمن به اهداف کلیدی عربستان حمله کرد",
+      "topic": "نظامی",
+      "until": 1796432688.0172038
+    },
     "v5|سد زاینده رود تنها ۱۲ درصد آب دارد؛ حق آبه گاوخونی همچنان تخصیص نیافت": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=True scope=local: Regional water management report for Isfahan province.",
@@ -2967,6 +2969,12 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=world: فاجعه طبیعی مرگبار با بیش از ۵ هزار کشته.",
       "topic": "حادثه",
       "until": 1796376865.2620754
+    },
+    "v5|شلیک موشک به ریاض": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=8 happened=True scope=world: موشک کروز به پایتخت عربستان شلیک شد",
+      "topic": "نظامی",
+      "until": 1796432688.0045207
     },
     "v5|شمارش معکوس جنگ در انگلیس؟ / وزیر دفاع دولت برنهام خواستار آمادگی نظامی شد": {
       "ok": false,
@@ -3565,12 +3573,6 @@
       "topic": "اقتصاد",
       "until": 1796362455.968987
     },
-    "v5|وای نت درباره ادعای رسانه ای عملیات نظامی یکجانبه اسرائیل در ایران: حمله ای برنامه ریزی نشده بود که بعدا لغو شود": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-20b batch score=2 happened=False scope=iran_national: Speculation, no confirmation.",
-      "topic": "سیاست",
-      "until": 1796346180.6233785
-    },
     "v5|ورزشکارانی با تجربه حضور در رشته های مختلف؛ پادوانی از استقلال تا تیراندازی با کمان": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite score=1 happened=True scope=local: این یک گزارش تحلیلی و عمومی درباره تغییر رشته ورزشکاران است.",
@@ -3618,12 +3620,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=False scope=iran_national: تحلیل و انتقاد رسانه‌ای از سیاست خارجی و مقامات است.",
       "topic": "سیاست",
       "until": 1796387639.189611
-    },
-    "v5|پاکستان در مسیر اتصال ریلی به مسکو": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=False scope=local: آینده‌نگر، برنامه‌ریزی حمل‌ونقل، نه رویداد واقعی",
-      "topic": "سیاست",
-      "until": 1796346178.8188798
     },
     "v5|پایان سفر کیم جونگ اون به چین؛ شی از دستیابی دو طرف به توافق هایی «مهم» خبر داد/ احتمالا پکن برای به رسمیت شناختن کره شمالی توسط آمریکا به عنوان یک کشور مسلح به سلاح هسته ای، میانج": {
       "ok": true,
@@ -3898,6 +3894,12 @@
       "topic": "جامعه",
       "until": 1796393038.5880246
     },
+    "v5|گره کور گواهینامه موتورسیکلت بانوان؛ یک سال رانندگی بدون بیمه و استرس مضاعف": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: عدم تصمیم‌گیری برای گواهینامه زنان",
+      "topic": "جامعه",
+      "until": 1796432686.1870785
+    },
     "v5|گروهی کوچک در چت روم های ناشناس به گسترش دیپ فیک های جنسی دامن می زند": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite score=3 happened=True scope=world: گزارش پژوهشی درباره دیپ‌فیک‌های جنسی و آموزش آن در اینترنت",
@@ -4091,7 +4093,7 @@
     },
     "سخنگوی نیروهای مسلح یمن: به ایستگاه پمپاژ شماره ۱۰ در مسیر خط لوله نفت شرق به غرب عربستان حمله کردیم/ فرودگاه ملک خالد و یک هدف حساس در ریاض را مورد تهاجم قرار دادیم/ نیروگاه برق ا": {
       "reason": "content_duplicate",
-      "until": 1796344705.2476382
+      "until": 1796367940.9285667
     },
     "سناتور آمریکایی: اگر ایران هشدار داده بود، چرا ۲۲ مدرسه در معرض بمباران قرار گرفتند": {
       "at": 1796330166.3418558,
@@ -4132,15 +4134,6 @@
     }
   },
   "_event_judge_log": [
-    {
-      "head": "مکرون: اروپا باید از وابستگی به آمریکا رها شود ⚡️ امانوئل مکرون رئیس جمهور فرانسه در مصاحبه با مجله تایم تأکید",
-      "id": "32fad7def6",
-      "match": "",
-      "model": "mistral/open-mistral-nemo",
-      "t": 1796247247,
-      "verdict": "new",
-      "why": "مکرون: استقلال اروپا از آمریکا، موضوع جدید"
-    },
     {
       "head": "امارات متحده عربی از گروه تلاش برای پایان جنگ سودان خارج شد ⚡️ امارات متحده عربی تصمیم گرفت از گروهی که با هدف",
       "id": "ba1009a510",
@@ -4670,16 +4663,18 @@
       "t": 1796344459,
       "verdict": "new",
       "why": "رابطه پاکستان و ایران، موضوع جدید"
+    },
+    {
+      "head": "شلیک موشک کروز به ریاض ⚡️ یک موشک کروز به ریاض شلیک شد.",
+      "id": "bb36e98cf3",
+      "match": "",
+      "model": "mistral/open-mistral-nemo",
+      "t": 1796346311,
+      "verdict": "new",
+      "why": "موشک کروز جدید به ریاض شلیک شد"
     }
   ],
   "_importance_rescue_log": [
-    {
-      "ai": "ai groq/openai/gpt-oss-120b score=8 happened=True scope=world: US base attacked by upgraded Shahed drone",
-      "rescued": true,
-      "rule": "final-scope-preselection",
-      "t": 1796310257,
-      "title": "پهپاد شاهد ارتقایافته کابوس تازه پدافند آمریکا در منطقه"
-    },
     {
       "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=iran_national: football match, local sports event",
       "rescued": false,
@@ -5232,6 +5227,13 @@
       "rule": "strict-source-below-importance(9<10)",
       "t": 1796344427,
       "title": "چطور سحرخیز شویم؟"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: عدم تصمیم‌گیری برای گواهینامه زنان",
+      "rescued": false,
+      "rule": "strict-source-below-importance(9<10)",
+      "t": 1796346286,
+      "title": "گره کور گواهینامه موتورسیکلت بانوان؛ یک سال رانندگی بدون بیمه و استرس مضاعف"
     }
   ],
   "_join_button_cleanup_done": true,
@@ -5618,107 +5620,6 @@
   "_published_incidents": [
     {
       "a": [
-        "اشتب",
-        "افش",
-        "انجمد",
-        "اهمل",
-        "بندر",
-        "تجهز",
-        "تحقق",
-        "تلش",
-        "تکد",
-        "حفظ",
-        "دفع",
-        "دقق",
-        "سفد",
-        "شعب",
-        "ضعف",
-        "فرمنده",
-        "مرگبر",
-        "ندد",
-        "نشن",
-        "هشدر",
-        "وضعت",
-        "گرفتن"
-      ],
-      "cities": [
-        "کویت"
-      ],
-      "kind": "attack",
-      "places": [
-        "کویت"
-      ],
-      "regions": [
-        "gulf"
-      ],
-      "t": 1796274251.9422214,
-      "title": "افشای اهمال فرماندهان آمریکایی در حمله مرگبار پهپادی ایران به کویت ⚡️ گزارش ارتش آمریکا از حمله پهپادی ایران به بندر شعی",
-      "toll": 0
-    },
-    {
-      "a": [
-        "اتش",
-        "اپرخن",
-        "برز",
-        "سختم",
-        "مجب"
-      ],
-      "cities": [
-        "کی یف"
-      ],
-      "kind": "fire",
-      "places": [
-        "کی یف"
-      ],
-      "regions": [
-        "ukraine"
-      ],
-      "t": 1796277912.4939747,
-      "title": "حمله هوایی روسیه به اپراخانه و ساختمان های غیرنظامی در کی یف ⚡️ حملات پهپادی روسیه به ساختمان اپراخانه و یک ساختمان دیگر",
-      "toll": 0
-    },
-    {
-      "a": [
-        "اتش",
-        "ارژنتن",
-        "دنبل",
-        "وقع",
-        "چند",
-        "کرخن",
-        "کمدر",
-        "گسترد"
-      ],
-      "cities": [],
-      "kind": "fire",
-      "places": [],
-      "regions": [],
-      "t": 1796279751.1983747,
-      "title": "انفجار و آتش سوزی در کارخانه مواد شیمیایی در آرژانتین ⚡️ وقوع چند انفجار و به دنبال آن آتش سوزی گسترده در یک کارخانه موا",
-      "toll": 0
-    },
-    {
-      "a": [
-        "اخر",
-        "اعترف",
-        "انهدم",
-        "اگل",
-        "خسرت",
-        "رسم",
-        "رپر",
-        "فرند",
-        "مطلع",
-        "پنتگن"
-      ],
-      "cities": [],
-      "kind": "attack",
-      "places": [],
-      "regions": [],
-      "t": 1796279767.2074678,
-      "title": "انهدام سه پهپاد آمریکایی طی ۷۲ ساعت اخیر به دست ایران ⚡️ مقامات مطلع آمریکایی اعتراف کردند نیروهای این کشور بیش از اعلام",
-      "toll": 0
-    },
-    {
-      "a": [
         "اخر",
         "امتدد",
         "تنگ",
@@ -5920,119 +5821,29 @@
       "t": 1796331903.7896395,
       "title": "شهادت ۹ دختر خردسال در حمله هوایی عربستان به صعده ⚡️ منابع یمنی از شهادت ۹ دختر خردسال در حمله هوایی عربستان به استان صع",
       "toll": 9
+    },
+    {
+      "a": [
+        "شلک",
+        "کرز"
+      ],
+      "cities": [
+        "ریاض"
+      ],
+      "kind": "attack",
+      "places": [
+        "ریاض"
+      ],
+      "regions": [
+        "gulf"
+      ],
+      "t": 1796346312.6117218,
+      "title": "شلیک موشک کروز به ریاض ⚡️ یک موشک کروز به ریاض شلیک شد.",
+      "toll": 0
     }
   ],
   "_published_incidents_v2": true,
   "_published_stories": [
-    {
-      "k": [
-        "احتمل",
-        "ار",
-        "اقدم",
-        "امرک",
-        "تغر",
-        "تن",
-        "تند",
-        "جنگدن",
-        "خرج",
-        "درگر",
-        "رب",
-        "رس",
-        "مرک",
-        "معدل",
-        "نظم",
-        "هچ",
-        "وزر",
-        "وکنش",
-        "پرسش",
-        "کشر",
-        "کمک"
-      ],
-      "t": 1796214978.6879067,
-      "title": "واکنش مارکو روبیو به کمک نظامی روسیه به ایران ⚡️ مارکو روبیو، وزیر خارجه آمریکا، در واکنش به پرسشی درباره احتمال کمک نظا"
-    },
-    {
-      "k": [
-        "اتبس",
-        "استگ",
-        "انرژ",
-        "اکرن",
-        "برکسل",
-        "ثبت",
-        "حمل",
-        "خرج",
-        "خرکف",
-        "خسرت",
-        "دزد",
-        "رس",
-        "زرسخت",
-        "سرنگن",
-        "شلک",
-        "شهر",
-        "مجرح",
-        "مشک",
-        "نت",
-        "نر",
-        "نشست",
-        "نفر",
-        "نقط",
-        "هفت",
-        "هفتد",
-        "همن",
-        "وزر",
-        "پنج",
-        "پهپد",
-        "کشت",
-        "گسترد"
-      ],
-      "t": 1796215000.8308241,
-      "title": "شلیک روسی به ایستگاه اتوبوس خارکیف؛ شش کشته ⚡️ روسی ها در حمله ای موشکی به ایستگاه اتوبوس در شهر خارکیف، شش نفر را کشته "
-    },
-    {
-      "k": [
-        "ار",
-        "استثن",
-        "استفد",
-        "استن",
-        "الجل",
-        "امرک",
-        "بدج",
-        "بدن",
-        "بمبر",
-        "تثر",
-        "تدن",
-        "تصب",
-        "جنگ",
-        "در",
-        "دسمبر",
-        "دفع",
-        "دلت",
-        "دمکر",
-        "سن",
-        "سنتر",
-        "صرت",
-        "ضرب",
-        "عمل",
-        "قطع",
-        "متمم",
-        "مجز",
-        "محصر",
-        "مرد",
-        "مطرح",
-        "مطلع",
-        "مظف",
-        "ممنع",
-        "نظم",
-        "نه",
-        "وزر",
-        "وزرت",
-        "پشنهد",
-        "کنگر",
-        "گره"
-      ],
-      "t": 1796215027.5208023,
-      "title": "متمم دموکرات ها در سنا برای قطع بودجه بمباران و محاصره ایران ⚡️ گروهی از سناتورهای دموکرات در سنای آمریکا تدوین پیشنهادی"
-    },
     {
       "k": [
         "ابد",
@@ -8847,6 +8658,21 @@
       "s": "وزیر دفاع پاکستان",
       "t": 1796344460.9277048,
       "title": "وزیر دفاع پاکستان: روابط با تهران تحت تأثیر تنش های یمن قرار نمی گیرد ⚡️ خواجه محمد آصف، وزیر دفاع پاکستان، هرگونه تأثیر"
+    },
+    {
+      "k": [
+        "است",
+        "السلل",
+        "ددن",
+        "رض",
+        "شلک",
+        "مشک",
+        "نح",
+        "هدف",
+        "کرز"
+      ],
+      "t": 1796346312.5976124,
+      "title": "شلیک موشک کروز به ریاض ⚡️ یک موشک کروز به ریاض شلیک شد. ▫️ پیش از آن، هدف قرار دادن استان السلیل در ناحیه ریاض رخ داد."
     }
   ],
   "_telegram_errors": [
@@ -9460,7 +9286,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1796344300
+    "at": 1796346184
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -9475,14 +9301,14 @@
     "last_status": 402
   },
   "gemini:gemini-3.6-flash": {
-    "disabled_until": 1796345012,
-    "last_failure": 1796344412,
+    "disabled_until": 1796346897,
+    "last_failure": 1796346297,
     "last_status": 429
   },
   "gemini:gemini-3.8-flash": {
-    "disabled_until": 1796344711.0,
-    "last_failure": 1796344411,
-    "last_status": 503
+    "disabled_until": 1796346893,
+    "last_failure": 1796346293,
+    "last_status": 429
   },
   "github:openai/gpt-4.1-mini": {
     "disabled_until": 1791937176.0,
