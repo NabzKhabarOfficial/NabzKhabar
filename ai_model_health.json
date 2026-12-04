@@ -1,26 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1796338999
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1796338999
-    },
-    {
-      "e": "EDITOR GATE gemini/gemini-3.8-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
-      "t": 1796338999
-    },
-    {
-      "e": "EDITOR GATE gemini/gemini-3.6-flash: HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"statu",
-      "t": 1796339007
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1796339012
-    },
-    {
       "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
       "t": 1796339012
     },
@@ -159,32 +139,52 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 5x, groq:openai/gpt-oss-20b held 3x",
       "t": 1796346351
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1796348007
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
+      "t": 1796348008
+    },
+    {
+      "e": "EDITOR GATE gemini/gemini-3.8-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
+      "t": 1796348008
+    },
+    {
+      "e": "EDITOR GATE gemini/gemini-3.6-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
+      "t": 1796348012
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 8x, groq:openai/gpt-oss-20b held 7x",
+      "t": 1796348114
     }
   ],
   "_ai_pace": {
     "gemini:gemini-3.1-flash-lite": {
       "day": "2026-12-03",
-      "n": 115
+      "n": 118
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-03",
-      "n": 196
+      "n": 201
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-03",
-      "n": 82
+      "n": 86
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-12-03",
-      "n": 82
+      "n": 86
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-04",
-      "n": 8
+      "n": 10
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-12-04",
-      "n": 8
+      "n": 10
     },
     "openrouter:*": {
       "day": "2026-12-03",
@@ -493,26 +493,26 @@
     "2026-12-04": {
       "gemini:gemini-3.1-flash-lite": {
         "429": 0,
-        "calls": 5,
-        "ok": 5,
+        "calls": 8,
+        "ok": 8,
         "other": 0
       },
       "gemini:gemini-3.5-flash-lite": {
         "429": 0,
-        "calls": 7,
-        "ok": 7,
+        "calls": 12,
+        "ok": 12,
         "other": 0
       },
       "gemini:gemini-3.6-flash": {
-        "429": 3,
-        "calls": 3,
+        "429": 7,
+        "calls": 7,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "ok": 0,
         "other": 0
       },
       "gemini:gemini-3.8-flash": {
-        "429": 2,
-        "calls": 3,
+        "429": 5,
+        "calls": 6,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
         "ok": 0,
@@ -520,35 +520,28 @@
       },
       "groq:openai/gpt-oss-120b": {
         "429": 0,
-        "calls": 8,
+        "calls": 10,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 6,
+        "ok": 8,
         "other": 2
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 8,
+        "calls": 10,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 6,
-        "other": 2
+        "ok": 7,
+        "other": 3
       },
       "mistral:open-mistral-nemo": {
-        "429": 2,
-        "calls": 8,
+        "429": 4,
+        "calls": 14,
         "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "ok": 6,
+        "ok": 10,
         "other": 0
       }
     }
   },
   "_daily_items": [
-    {
-      "label": "نظامی",
-      "level": 4,
-      "t": 1796175194.893241,
-      "title": "لیتوانی از استقرار مجدد نیروها در مرز روسیه خبر داد",
-      "urgent": false
-    },
     {
       "label": "حادثه",
       "level": 4,
@@ -1304,6 +1297,27 @@
       "t": 1796346312.6279418,
       "title": "شلیک موشک کروز به ریاض",
       "urgent": false
+    },
+    {
+      "label": "نظامی",
+      "level": 4,
+      "t": 1796348031.4474833,
+      "title": "آلمان موشک های پدافندی به اوکراین می فرستد",
+      "urgent": false
+    },
+    {
+      "label": "نظامی",
+      "level": 5,
+      "t": 1796348064.3035228,
+      "title": "وقوع انفجار در یک نفتکش در تنگه هرمز",
+      "urgent": false
+    },
+    {
+      "label": "نظامی",
+      "level": 4,
+      "t": 1796348101.478202,
+      "title": "استقرار ۵۰۰ سرباز در غزه برای اجرای طرح ترامپ",
+      "urgent": false
     }
   ],
   "_digest_last_date": "2026-12-03",
@@ -1488,6 +1502,12 @@
       "topic": "نظامی",
       "until": 1796367887.2903688
     },
+    "v5|white house says trump has issued 63 pardons and commutations": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=world: Former US president's pardons, limited global impact",
+      "topic": "سیاست",
+      "until": 1796434406.914763
+    },
     "v5|«جنگ صد ساله» و «چرا متفقین پیروز شدند»": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=1 happened=True scope=local: خبر انتشار کتاب یک رویداد فرهنگی عادی و غیر استراتژیک است",
@@ -1595,12 +1615,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=local: گزارش همایش خیرین مدرسه‌ساز و اخبار استانی اهمیت ملی ندارد",
       "topic": "جامعه",
       "until": 1796373283.0107834
-    },
-    "v5|ائتلاف سعودی مدعی مقابله با موشک کروز یمنی شد": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=world: رویداد جنگی و رهگیری موشک کروز در منطقه",
-      "topic": "نظامی",
-      "until": 1796348016.8619213
     },
     "v5|ابلاغ دستورالعمل تعطیلی مدارس به علت آنفلوانزا": {
       "ok": false,
@@ -1746,6 +1760,15 @@
       "topic": "جامعه",
       "until": 1796375052.6152363
     },
+    "v5|استقرار ۵۰۰ سرباز ظرف ۲ ماه در غزه؛ «ماموریت آزمایشی» برای اجرای طرح ترامپ": {
+      "happened": true,
+      "ok": true,
+      "reason": "ai gemini/gemini-3.5-flash-lite score=8 happened=True scope=world: استقرار نیروی بین‌المللی در غزه و اجرای طرح ترامپ",
+      "scope": "world",
+      "score": 8,
+      "topic": "نظامی",
+      "until": 1796434419.3442638
+    },
     "v5|استقلال با سهراب روی ابرها؛ پرواز آبی ها با سه امتیاز شیرین در فولادشهر": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=iran_national: football match, local sports event",
@@ -1793,12 +1816,6 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=1 happened=False scope=iran_national: Opinion piece and commentary on economic policy, not a concrete event.",
       "topic": "اقتصاد",
       "until": 1796369671.0154958
-    },
-    "v5|اعتراف وزیر خارجه آمریکا به کمبود موشک های رهگیر": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=world: موضع رسمی وزیر خارجه آمریکا درباره تامین تسلیحات",
-      "topic": "نظامی",
-      "until": 1796348016.8713274
     },
     "v5|اعتراف پوتین به تعجب دنیا از قدرت ایستادگی ایران در مقابل آمریکا و صهیونیست ها": {
       "ok": false,
@@ -2508,23 +2525,11 @@
       "topic": "سیاست",
       "until": 1796393040.923606
     },
-    "v5|حملات روسیه به شهرهای اوکراین ۲۵ نفر کشته و ده ها زخمی برجای گذاشت، سفارت آلمان آسیب دید": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=world: حملات مرگبار روسیه و کشته شدن ۲۵ نفر در اوکراین",
-      "topic": "حادثه",
-      "until": 1796348016.833884
-    },
     "v5|حملات هوایی عربستان به یمن/انفجار در ریاض و اختلال در فرودگاه ها": {
       "ok": true,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=9 happened=True scope=world: Explosions in a capital city and regional military escalation.",
       "topic": "نظامی",
       "until": 1796362455.9945624
-    },
-    "v5|حمله عربستان به پایتخت یمن": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=world: حمله نظامی در منطقه جنگی یمن و پایتخت آن",
-      "topic": "نظامی",
-      "until": 1796348016.8433058
     },
     "v5|خان محمدی: خیرین یزدی در مدرسه سازی فراتر از مرزهای استان مشارکت دارند": {
       "ok": false,
@@ -2766,12 +2771,6 @@
       "topic": "جامعه",
       "until": 1796421859.1002934
     },
-    "v5|روبیو: کمبود جهانی موشک های رهگیر، افزایش ظرفیت تولید را ضروری کرده است": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=world: موضع وزیر خارجه آمریکا درباره کمبود موشک های رهگیر",
-      "topic": "نظامی",
-      "until": 1796348016.8525608
-    },
     "v5|روته، دبیرکل ناتو: ایران هرگز نباید به توانمندی هسته ای دست یابد": {
       "ok": true,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=8 happened=True scope=world: موضع‌گیری رسمی دبیرکل ناتو درباره برنامه هسته‌ای ایران.",
@@ -2801,12 +2800,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=world: حمله گسترده پهپادی و انهدام رکوردشکنی در جنگ اوکراین",
       "topic": "نظامی",
       "until": 1796376868.6881807
-    },
-    "v5|روغن نعناع در کاهش فشار خون موثر است": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=False scope=local: Health claim, not major national or international event",
-      "topic": "سلامت",
-      "until": 1796348000.0249405
     },
     "v5|رویترز به نقل از مقام نظامی سوری: سرتیپ «محمد السعود»، فرمانده نیروی دریایی سوریه، در میان چهار افسر ارشد نظامی ای بود که در حادثه ای در یک پایگاه دریایی عربستان جان باخت/ کشته شدگ": {
       "ok": true,
@@ -3336,12 +3329,6 @@
       "topic": "سیاست",
       "until": 1796380452.8462994
     },
-    "v5|مقصد جدید سرمایه گذاری غول های نفتی": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=6 happened=True scope=world: روند کلان اقتصادی و سرمایه گذاری غول های نفتی",
-      "topic": "اقتصاد",
-      "until": 1796348016.8900692
-    },
     "v5|موافقت هیأت دولت با سرمایه گذاری ۳۰ میلیون دلاری در آبدانان": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=2 happened=True scope=local: تصویب سرمایه‌گذاری محلی در آبدانان، خبر استانی است.",
@@ -3395,6 +3382,12 @@
       "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=world: Negotiations progress, no official cabinet formation yet",
       "topic": "سیاست",
       "until": 1796418220.271176
+    },
+    "v5|نسخه گوترش برای محافظت از ناوبری دریایی و بازگرداندن امنیت به آبراه های بین المللی": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=world: UN comment, no concrete action or decision",
+      "topic": "اقتصاد",
+      "until": 1796434405.773128
     },
     "v5|نسل جدید کارت های گرافیک انویدیا با معماری rubin / بحران حافظه کابوس گیمرها می شود": {
       "ok": false,
@@ -3465,12 +3458,6 @@
       "topic": "ورزش",
       "until": 1796364261.9360986
     },
-    "v5|نیویورک تایمز: جنگنده های آمریکا در ۱۰ روز اخیر، یک روز در میان مواضع موشکی ایران را در امتداد تنگه هرمز بمباران کرده اند": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=8 happened=True scope=world: درگیری نظامی ایران و آمریکا در تنگه هرمز و بمباران مواضع",
-      "topic": "نظامی",
-      "until": 1796348016.8240893
-    },
     "v5|نیویورک تایمز: در حمله پهپادی ایران در ۳۰ آبان، رادار یک آتشبار سامانه پدافند هوایی پاتریوت در بحرین منهدم شد": {
       "ok": true,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: انهدام تجهیزات نظامی استراتژیک در درگیری‌های منطقه‌ای",
@@ -3488,12 +3475,6 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=False scope=world: Speculative media report on behind-the-scenes pressure, not an official event.",
       "topic": "سیاست",
       "until": 1796369670.9970872
-    },
-    "v5|نیویورک تایمز: پنتاگون خسارت های واقعی درگیری با ایران را پنهان می کند": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=8 happened=True scope=world: گزارش درباره تشدید درگیری نظامی میان ایران و آمریکا",
-      "topic": "نظامی",
-      "until": 1796348016.8806036
     },
     "v5|هر سه ثانیه، ۴۰۰ دلار؛ مالیات آمریکایی ها در جیب رژیم اسرائیل": {
       "ok": false,
@@ -4135,33 +4116,6 @@
   },
   "_event_judge_log": [
     {
-      "head": "امارات متحده عربی از گروه تلاش برای پایان جنگ سودان خارج شد ⚡️ امارات متحده عربی تصمیم گرفت از گروهی که با هدف",
-      "id": "ba1009a510",
-      "match": "",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "t": 1796247278,
-      "verdict": "new",
-      "why": "رویداد خروج امارات از گروه پایان جنگ سودان در لیست قبلی وجود ندارد"
-    },
-    {
-      "head": "موافقت ناتو با اختصاص بسته نظامی ۴۰۰ میلیون دلاری به اوکراین ⚡️ آندری سیبیها، وزیر خارجه اوکراین اعلام کرد اعض",
-      "id": "168e871ec1",
-      "match": "",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "t": 1796250840,
-      "verdict": "new",
-      "why": "It is a new financial aid package approved at NATO."
-    },
-    {
-      "head": "ترامپ از کنگره خواست بودجه نظامی آمریکا را تصویب کند ⚡️ رئیس جمهور آمریکا، دونالد ترامپ، در شرایطی که تحت فشار",
-      "id": "4616df036c",
-      "match": "",
-      "model": "mistral/open-mistral-nemo",
-      "t": 1796250864,
-      "verdict": "new",
-      "why": "موضوع بودجه نظامی آمریکا، جدید و غیرمستقیم مرتبط"
-    },
-    {
       "head": "انفجار مهیب در ریاض ⚡️ صدای انفجاری قدرتمند در ریاض، پایتخت عربستان سعودی شنیده شد و ستون هایی از دود در آسمان",
       "id": "3d97e2db20",
       "match": "",
@@ -4672,23 +4626,36 @@
       "t": 1796346311,
       "verdict": "new",
       "why": "موشک کروز جدید به ریاض شلیک شد"
+    },
+    {
+      "head": "آلمان موشک های پدافندی به اوکراین می فرستد ⚡️ وزارت دفاع آلمان از تحویل فوری محموله جدیدی از موشک های هدایت شو",
+      "id": "d8d6ab65d8",
+      "match": "",
+      "model": "mistral/open-mistral-nemo",
+      "t": 1796348030,
+      "verdict": "new",
+      "why": "موشک‌های پدافندی آلمان به اوکراین، موضوع جدید"
+    },
+    {
+      "head": "وقوع انفجار در یک نفتکش در تنگه هرمز ⚡️ سپاه پاسداران انقلاب اسلامی ایران اعلام کرد یک نفتکش هنگام خروج مخفیان",
+      "id": "14fe298e20",
+      "match": "",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "t": 1796348063,
+      "verdict": "new",
+      "why": "Explosion of an oil tanker in the Strait of Hormuz is a new event."
+    },
+    {
+      "head": "استقرار ۵۰۰ سرباز در غزه برای اجرای طرح ترامپ ⚡️ نیروهای یادشده با فعالیت از پایگاهی موقت، وظایف نظامی را در چ",
+      "id": "bd049d6016",
+      "match": "",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "t": 1796348100,
+      "verdict": "new",
+      "why": "This is a new report about deploying troops to Gaza."
     }
   ],
   "_importance_rescue_log": [
-    {
-      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=iran_national: football match, local sports event",
-      "rescued": false,
-      "rule": "below-event-threshold",
-      "t": 1796310257,
-      "title": "استقلال با سهراب روی ابرها؛ پرواز آبی ها با سه امتیاز شیرین در فولادشهر"
-    },
-    {
-      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: دستگیری ۱۰ حفار غیرمجاز در عجب شیر",
-      "rescued": false,
-      "rule": "no-concrete-event",
-      "t": 1796310258,
-      "title": "دستگیری باند حفاران غیرمجاز در عجب شیر"
-    },
     {
       "ai": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=local: آمادگی زیرساخت‌های ارتباطی استان خوزستان در پی بارندگی خبری استانی و محلی است.",
       "rescued": false,
@@ -5234,26 +5201,26 @@
       "rule": "strict-source-below-importance(9<10)",
       "t": 1796346286,
       "title": "گره کور گواهینامه موتورسیکلت بانوان؛ یک سال رانندگی بدون بیمه و استرس مضاعف"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=world: UN comment, no concrete action or decision",
+      "rescued": false,
+      "rule": "strict-source-below-importance(9<10)",
+      "t": 1796348005,
+      "title": "نسخه گوترش برای محافظت از ناوبری دریایی و بازگرداندن امنیت به آبراه های بین المللی"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=world: Former US president's pardons, limited global impact",
+      "rescued": false,
+      "rule": "no-concrete-event",
+      "t": 1796348006,
+      "title": "White House says Trump has issued 63 pardons and commutations"
     }
   ],
   "_join_button_cleanup_done": true,
   "_mistral_nemo_purge_v1": 1792089848,
   "_mistral_nemo_purge_v2": 1792091005,
   "_published_heads": [
-    {
-      "h": [
-        "است",
-        "اندنز",
-        "بر",
-        "بشر",
-        "حقق",
-        "شرق",
-        "نرم",
-        "پپ"
-      ],
-      "t": 1796303160.097018,
-      "title": "ناآرامی های استان پاپوا در اندونزی کشته بار شد ⚡️ منابع حقوق بشری اعلام کردند در ناآرامی های استان پاپوا در شرق اندونزی "
-    },
     {
       "h": [
         "بخت",
@@ -5615,6 +5582,67 @@
       ],
       "t": 1796344460.9406333,
       "title": "وزیر دفاع پاکستان: روابط با تهران تحت تأثیر تنش های یمن قرار نمی گیرد ⚡️ خواجه محمد آصف، وزیر دفاع پاکستان، هرگونه تأثیر"
+    },
+    {
+      "h": [
+        "ارس",
+        "الم",
+        "تحل",
+        "جدد",
+        "دفع",
+        "سمن",
+        "شند",
+        "فر",
+        "فرستد",
+        "محمل",
+        "مشک",
+        "هدت",
+        "وزرت",
+        "پدفند"
+      ],
+      "t": 1796348031.4237785,
+      "title": "آلمان موشک های پدافندی به اوکراین می فرستد ⚡️ وزارت دفاع آلمان از تحویل فوری محموله جدیدی از موشک های هدایت شونده سامانه"
+    },
+    {
+      "h": [
+        "اسلم",
+        "انقلب",
+        "برخرد",
+        "تنگ",
+        "حرق",
+        "خرج",
+        "در",
+        "دچر",
+        "مخفن",
+        "من",
+        "نفتکش",
+        "هرمز",
+        "هنگم",
+        "وقع",
+        "پسدر"
+      ],
+      "t": 1796348064.2795608,
+      "title": "وقوع انفجار در یک نفتکش در تنگه هرمز ⚡️ سپاه پاسداران انقلاب اسلامی ایران اعلام کرد یک نفتکش هنگام خروج مخفیانه از تنگه "
+    },
+    {
+      "h": [
+        "اتش",
+        "اجر",
+        "استقرر",
+        "انجم",
+        "بزسز",
+        "دهند",
+        "سربز",
+        "طرح",
+        "فعلت",
+        "مقت",
+        "وظف",
+        "پگه",
+        "چرچب",
+        "یدشد"
+      ],
+      "t": 1796348101.466227,
+      "title": "استقرار ۵۰۰ سرباز در غزه برای اجرای طرح ترامپ ⚡️ نیروهای یادشده با فعالیت از پایگاهی موقت، وظایف نظامی را در چارچوب طرح "
     }
   ],
   "_published_incidents": [
@@ -5840,50 +5868,57 @@
       "t": 1796346312.6117218,
       "title": "شلیک موشک کروز به ریاض ⚡️ یک موشک کروز به ریاض شلیک شد.",
       "toll": 0
+    },
+    {
+      "a": [
+        "ارس",
+        "الم",
+        "تحل",
+        "جدد",
+        "دفع",
+        "فرستد",
+        "محمل",
+        "وزرت"
+      ],
+      "cities": [],
+      "kind": "attack",
+      "places": [],
+      "regions": [],
+      "t": 1796348031.4358497,
+      "title": "آلمان موشک های پدافندی به اوکراین می فرستد ⚡️ وزارت دفاع آلمان از تحویل فوری محموله جدیدی از موشک های هدایت شونده سامانه",
+      "toll": 0
+    },
+    {
+      "a": [
+        "اسلم",
+        "انقلب",
+        "برخرد",
+        "تنگ",
+        "حرق",
+        "خرج",
+        "دچر",
+        "مخفن",
+        "نفتکش",
+        "هرمز",
+        "هنگم",
+        "وقع",
+        "پسدر"
+      ],
+      "cities": [],
+      "kind": "fire",
+      "places": [
+        "تنگه هرمز"
+      ],
+      "regions": [
+        "hormuz"
+      ],
+      "t": 1796348064.2917209,
+      "title": "وقوع انفجار در یک نفتکش در تنگه هرمز ⚡️ سپاه پاسداران انقلاب اسلامی ایران اعلام کرد یک نفتکش هنگام خروج مخفیانه از تنگه ",
+      "toll": 0
     }
   ],
   "_published_incidents_v2": true,
   "_published_stories": [
-    {
-      "k": [
-        "ابد",
-        "ار",
-        "ارد",
-        "اردغ",
-        "ارزشمند",
-        "اسرل",
-        "اسلم",
-        "امرک",
-        "امز",
-        "انکر",
-        "برد",
-        "ترک",
-        "تفهم",
-        "جمهر",
-        "جنگ",
-        "حفظ",
-        "خربکر",
-        "در",
-        "دستب",
-        "رجب",
-        "رس",
-        "رهکر",
-        "طب",
-        "فرصت",
-        "قمت",
-        "مسلمت",
-        "مند",
-        "نش",
-        "همچن",
-        "پرلم",
-        "کشر",
-        "کمک",
-        "یددشت"
-      ],
-      "s": "اردوغان",
-      "t": 1796216733.9358475,
-      "title": "اردوغان: خرابکاری اسرائیل تفاهم اسلام آباد را از بین برد ⚡️ رئیس جمهور ترکیه در پارلمان این کشور اعلام کرد خرابکاری اسرا"
-    },
     {
       "k": [
         "ابتد",
@@ -8673,6 +8708,79 @@
       ],
       "t": 1796346312.5976124,
       "title": "شلیک موشک کروز به ریاض ⚡️ یک موشک کروز به ریاض شلیک شد. ▫️ پیش از آن، هدف قرار دادن استان السلیل در ناحیه ریاض رخ داد."
+    },
+    {
+      "k": [
+        "ارس",
+        "ارسل",
+        "الم",
+        "اکرن",
+        "تحل",
+        "جدد",
+        "خهد",
+        "دفع",
+        "سمن",
+        "شند",
+        "صرت",
+        "فر",
+        "فرستد",
+        "محمل",
+        "مشک",
+        "هدت",
+        "وزرت",
+        "پدفند",
+        "کشر"
+      ],
+      "t": 1796348031.4117293,
+      "title": "آلمان موشک های پدافندی به اوکراین می فرستد ⚡️ وزارت دفاع آلمان از تحویل فوری محموله جدیدی از موشک های هدایت شونده سامانه"
+    },
+    {
+      "k": [
+        "ار",
+        "اسلم",
+        "انفجر",
+        "انقلب",
+        "برخرد",
+        "تنگ",
+        "حرق",
+        "خرج",
+        "در",
+        "دچر",
+        "سپ",
+        "مخفن",
+        "من",
+        "نفتکش",
+        "هرمز",
+        "هنگم",
+        "وقع",
+        "پسدر"
+      ],
+      "t": 1796348064.2674642,
+      "title": "وقوع انفجار در یک نفتکش در تنگه هرمز ⚡️ سپاه پاسداران انقلاب اسلامی ایران اعلام کرد یک نفتکش هنگام خروج مخفیانه از تنگه "
+    },
+    {
+      "k": [
+        "اتش",
+        "اجر",
+        "استقرر",
+        "انجم",
+        "بزسز",
+        "ترمپ",
+        "دهند",
+        "سربز",
+        "طرح",
+        "غزه",
+        "فعلت",
+        "مقت",
+        "نر",
+        "نظم",
+        "وظف",
+        "پگه",
+        "چرچب",
+        "یدشد"
+      ],
+      "t": 1796348101.4536939,
+      "title": "استقرار ۵۰۰ سرباز در غزه برای اجرای طرح ترامپ ⚡️ نیروهای یادشده با فعالیت از پایگاهی موقت، وظایف نظامی را در چارچوب طرح "
     }
   ],
   "_telegram_errors": [
@@ -9286,7 +9394,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1796346184
+    "at": 1796347881
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -9301,13 +9409,13 @@
     "last_status": 402
   },
   "gemini:gemini-3.6-flash": {
-    "disabled_until": 1796346897,
-    "last_failure": 1796346297,
+    "disabled_until": 1796348612,
+    "last_failure": 1796348012,
     "last_status": 429
   },
   "gemini:gemini-3.8-flash": {
-    "disabled_until": 1796346893,
-    "last_failure": 1796346293,
+    "disabled_until": 1796348608,
+    "last_failure": 1796348008,
     "last_status": 429
   },
   "github:openai/gpt-4.1-mini": {
@@ -9321,6 +9429,10 @@
     "last_error": "bad body JSONDecodeError: OK\r\n",
     "last_failure": 1791936876,
     "last_status": 599
+  },
+  "groq:openai/gpt-oss-20b": {
+    "last_quality_failure": 1796348024,
+    "last_status": 422
   },
   "groq:qwen/qwen3-32b": {
     "disabled_until": 1792151656.0,
