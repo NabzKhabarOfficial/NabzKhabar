@@ -1,14 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "AI PACE: groq:openai/gpt-oss-120b held 10x, groq:openai/gpt-oss-20b held 8x",
-      "t": 1796420051
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1796421804
-    },
-    {
       "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
       "t": 1796421805
     },
@@ -159,32 +151,40 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 5x, groq:openai/gpt-oss-20b held 2x",
       "t": 1796432617
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
+      "t": 1796434381
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 7x, groq:openai/gpt-oss-20b held 6x",
+      "t": 1796434462
     }
   ],
   "_ai_pace": {
     "gemini:gemini-3.1-flash-lite": {
       "day": "2026-12-04",
-      "n": 120
+      "n": 123
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-04",
-      "n": 202
+      "n": 207
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-04",
-      "n": 91
+      "n": 93
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-12-04",
-      "n": 91
+      "n": 93
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-05",
-      "n": 8
+      "n": 10
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-12-05",
-      "n": 8
+      "n": 10
     },
     "openrouter:*": {
       "day": "2026-12-04",
@@ -494,49 +494,50 @@
     "2026-12-05": {
       "gemini:gemini-3.1-flash-lite": {
         "429": 0,
-        "calls": 3,
-        "ok": 3,
+        "calls": 6,
+        "ok": 6,
         "other": 0
       },
       "gemini:gemini-3.5-flash-lite": {
         "429": 0,
-        "calls": 2,
+        "calls": 5,
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 1,
+        "ok": 4,
         "other": 1
       },
       "gemini:gemini-3.6-flash": {
-        "429": 2,
-        "calls": 2,
+        "429": 3,
+        "calls": 4,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
-        "ok": 0,
+        "ok": 1,
         "other": 0
       },
       "gemini:gemini-3.8-flash": {
-        "429": 3,
-        "calls": 3,
+        "429": 5,
+        "calls": 5,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "ok": 0,
         "other": 0
       },
       "groq:openai/gpt-oss-120b": {
         "429": 0,
-        "calls": 8,
-        "ok": 8,
-        "other": 0
+        "calls": 10,
+        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"ma",
+        "ok": 9,
+        "other": 1
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 8,
+        "calls": 10,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 7,
+        "ok": 9,
         "other": 1
       },
       "mistral:open-mistral-nemo": {
-        "429": 2,
-        "calls": 7,
+        "429": 4,
+        "calls": 11,
         "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "ok": 5,
+        "ok": 7,
         "other": 0
       }
     }
@@ -1298,6 +1299,15 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=8 happened=True scope=world: موشک یمنی بر فراز ریاض رهگیری شد، رویداد مهم منطقه‌ای.",
       "topic": "نظامی",
       "until": 1796454281.9785805
+    },
+    "v5|iran war live: us air force f-16 crashes near strait of hormuz": {
+      "happened": true,
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-120b score=8 happened=True scope=world: US fighter crash near strategic Hormuz, global security impact",
+      "scope": "world",
+      "score": 8,
+      "topic": "نظامی",
+      "until": 1796520783.148393
     },
     "v5|iran war live: yemen’s houthis target riyadh for third consecutive night": {
       "ok": true,
@@ -2556,6 +2566,12 @@
       "topic": "نظامی",
       "until": 1796452470.9703653
     },
+    "v5|روایت قاسم روانبخش از تغییرات در جایگاه دبیرکل و ترکیب شورای مرکزی جبهه پایداری؛ مسیر تحول با نظارت و در حضور اعضای قدیمی جبهه پایداری صورت می گیرد": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: تغییرات داخلی در رهبری حزب",
+      "topic": "سیاست",
+      "until": 1796520782.1354463
+    },
     "v5|رودز: خاموشی تهران را پیروزی راهبردی جا نزنید؛ جنگ علیه ایران از ابتدا دروغ بود": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=3 happened=True scope=iran_national: اظهارنظر مقام سابق آمریکایی تحلیل و نظر محسوب می شود.",
@@ -2663,12 +2679,6 @@
       "reason": "ai gemini/gemini-3.6-flash batch score=7 happened=True scope=iran_national: حادثه مسمومیت گسترده با ۱۶ فوتی و بیش از ۱۸۰ مصدوم.",
       "topic": "سلامت",
       "until": 1796465564.3558862
-    },
-    "v5|سخنگوی نیروهای مسلح یمن: به ایستگاه پمپاژ شماره ۱۰ در مسیر خط لوله نفت شرق به غرب عربستان حمله کردیم/ فرودگاه ملک خالد و یک هدف حساس در ریاض را مورد تهاجم قرار دادیم/ نیروگاه برق ا": {
-      "ok": true,
-      "reason": "ai groq/openai/gpt-oss-120b batch score=8 happened=True scope=world: یمن به اهداف کلیدی عربستان حمله کرد",
-      "topic": "نظامی",
-      "until": 1796432688.0172038
     },
     "v5|سخنگوی وزارت خارجه: برگزاری موفق هجدهمین اجلاس اکو حامل این پیام است که ملت های منطقه به خوبی بر این امر واقفند که آینده منطقه را نمی توان با حذف یا منزوی سازی کشورهای آن ساخت": {
       "ok": false,
@@ -2810,12 +2820,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=iran_national: سفر مقام مسئول به مجمع و همایش‌ها اهمیت درجه یک ندارد",
       "topic": "سیاست",
       "until": 1796495630.2606773
-    },
-    "v5|شلیک موشک به ریاض": {
-      "ok": true,
-      "reason": "ai groq/openai/gpt-oss-120b batch score=8 happened=True scope=world: موشک کروز به پایتخت عربستان شلیک شد",
-      "topic": "نظامی",
-      "until": 1796432688.0045207
     },
     "v5|شهباز شریف با پزشکیان دیدار کرد": {
       "ok": false,
@@ -3609,12 +3613,6 @@
       "topic": "اقتصاد",
       "until": 1796459677.1105094
     },
-    "v5|گره کور گواهینامه موتورسیکلت بانوان؛ یک سال رانندگی بدون بیمه و استرس مضاعف": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: عدم تصمیم‌گیری برای گواهینامه زنان",
-      "topic": "جامعه",
-      "until": 1796432686.1870785
-    },
     "v5|گزارش آسوشیتدپرس از آتش سوزی در مرکز اصلی تحقیقات هسته ای روسیه با ۵ کشته": {
       "ok": true,
       "reason": "ai gemini/gemini-3.6-flash batch score=7 happened=True scope=world: حادثه آتش‌سوزی در مرکز اصلی تحقیقات هسته‌ای روسیه با پنج کشته.",
@@ -3785,7 +3783,7 @@
     },
     "انفجار در یک مرکز تحقیقات هسته ای روسیه «پنج کشته» بر جا گذاشت": {
       "reason": "content_duplicate",
-      "until": 1796433043.839991
+      "until": 1796456030.0249498
     },
     "تأیید طبیعی بودن سطح تشعشعات پس از انفجار در مرکز هسته ای روسیه": {
       "reason": "content_duplicate",
@@ -3813,24 +3811,6 @@
     }
   },
   "_event_judge_log": [
-    {
-      "head": "دستگیری ۲ عامل حمله به خوابگاه دخترانه فاطمیه کرمانشاه در کمتر از ۲۴ ساعت ⚡️ جانشین فرمانده انتظامی استان کرما",
-      "id": "361b79c323",
-      "match": "",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "t": 1796369742,
-      "verdict": "new",
-      "why": "This is a new report about an arrest."
-    },
-    {
-      "head": "انویدیا از نسل تازه مدل های هوش مصنوعی رونمایی کرد ⚡️ انویدیا در کنفرانس جی تی سی واشنگتن مجموعه ای از مدل های",
-      "id": "c6067cfc4c",
-      "match": "",
-      "model": "mistral/open-mistral-nemo",
-      "t": 1796371568,
-      "verdict": "new",
-      "why": "NVIDIA AI models announcement unrelated to prior events"
-    },
     {
       "head": "حملات شبانه روسیه به تأسیسات برق کی یف و دنیپرو ⚡️ روسیه در حملات شبانه خود پست های برق در مناطق دنیپرو و کی ی",
       "id": "0a6f765c47",
@@ -4382,16 +4362,29 @@
       "t": 1796429055,
       "verdict": "repeat",
       "why": "Same nuclear site explosion, 5 killed"
+    },
+    {
+      "confirm": "gemini/gemini-3.1-flash-lite:repeat",
+      "head": "انفجار در مرکز تحقیقات هسته ای ساروف، پنج نفر کشته شد ⚡️ انفجار در مرکز تحقیقات هسته ای ساروف، در شب پنج شنبه ",
+      "id": "b03f133db4",
+      "match": "۵ کشته بر اثر حادثه در سایت هسته ای ساروف روسیه",
+      "model": "mistral/open-mistral-nemo",
+      "t": 1796434390,
+      "verdict": "repeat",
+      "why": "انفجار مشابه در مرکز هسته‌ای ساروف با تلفات"
+    },
+    {
+      "confirm": "gemini/gemini-3.1-flash-lite:repeat",
+      "head": "انفجار در مرکز تحقیقات هسته ای ساروف، پنج نفر کشته شد ⚡️ انفجار در مرکز تحقیقات هسته ای ساروف، در شب پنج شنبه ",
+      "id": "b03f133db4",
+      "match": "۵ کشته بر اثر حادثه در سایت هسته ای ساروف روسیه",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "t": 1796434416,
+      "verdict": "repeat",
+      "why": "خبر انفجار و ۵ کشته سایت هسته ای ساروف قبلاً منتشر شده است."
     }
   ],
   "_importance_rescue_log": [
-    {
-      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: کلاس‌های غیرحضوری برای جلوگیری از آنفلوآنزا",
-      "rescued": false,
-      "rule": "routine-metaphorical-topic",
-      "t": 1796394817,
-      "title": "کلاس های درس یزد در روزهای ۱۴ و ۱۵ آذر غیرحضوری شد"
-    },
     {
       "ai": "ai gemini/gemini-3.6-flash score=2 happened=True scope=iran_national: نتایج هفته سوم لیگ والیبال زنان خبر مهم و درجه یک نیست",
       "rescued": false,
@@ -4944,6 +4937,13 @@
       "rule": "routine-metaphorical-topic",
       "t": 1796432581,
       "title": "Murphy calls foul on himself in classy display of sportsmanship"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: تغییرات داخلی در رهبری حزب",
+      "rescued": false,
+      "rule": "below-event-threshold",
+      "t": 1796434382,
+      "title": "روایت قاسم روانبخش از تغییرات در جایگاه دبیرکل و ترکیب شورای مرکزی جبهه پایداری؛ مسیر تحول با نظارت و در حضور اعضای قدیم"
     }
   ],
   "_join_button_cleanup_done": true,
@@ -8511,7 +8511,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1796432483
+    "at": 1796434279
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -8524,11 +8524,6 @@
     "last_error": "HTTP 402 payment required (no free quota on this account)",
     "last_failure": 1791935762,
     "last_status": 402
-  },
-  "gemini:gemini-3.5-flash-lite": {
-    "disabled_until": 1796432899.0,
-    "last_failure": 1796432599,
-    "last_status": 503
   },
   "gemini:gemini-3.6-flash": {
     "disabled_until": 1796433211,
@@ -8551,10 +8546,6 @@
     "last_error": "bad body JSONDecodeError: OK\r\n",
     "last_failure": 1791936876,
     "last_status": 599
-  },
-  "groq:openai/gpt-oss-20b": {
-    "last_quality_failure": 1796432598,
-    "last_status": 422
   },
   "groq:qwen/qwen3-32b": {
     "disabled_until": 1792151656.0,
