@@ -1,22 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1796421805
-    },
-    {
-      "e": "EDITOR GATE gemini/gemini-3.5-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=15)",
-      "t": 1796421820
-    },
-    {
-      "e": "EDITOR GATE gemini/gemini-3.8-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
-      "t": 1796421820
-    },
-    {
-      "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1796421826
-    },
-    {
       "e": "EDITOR BATCH groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
       "t": 1796421826
     },
@@ -159,32 +143,48 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 4x, groq:openai/gpt-oss-20b held 3x",
       "t": 1796436231
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
+      "t": 1796437969
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
+      "t": 1796437970
+    },
+    {
+      "e": "EDITOR BATCH: 2/2 via groq/openai/gpt-oss-120b",
+      "t": 1796437978
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 5x, groq:openai/gpt-oss-20b held 4x",
+      "t": 1796438027
     }
   ],
   "_ai_pace": {
     "gemini:gemini-3.1-flash-lite": {
       "day": "2026-12-04",
-      "n": 127
+      "n": 130
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-04",
-      "n": 213
+      "n": 216
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-04",
-      "n": 95
+      "n": 97
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-12-04",
-      "n": 95
+      "n": 97
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-05",
-      "n": 12
+      "n": 14
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-12-05",
-      "n": 12
+      "n": 14
     },
     "openrouter:*": {
       "day": "2026-12-04",
@@ -494,50 +494,50 @@
     "2026-12-05": {
       "gemini:gemini-3.1-flash-lite": {
         "429": 0,
-        "calls": 10,
-        "ok": 10,
+        "calls": 13,
+        "ok": 13,
         "other": 0
       },
       "gemini:gemini-3.5-flash-lite": {
         "429": 0,
-        "calls": 11,
+        "calls": 14,
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 9,
-        "other": 2
+        "ok": 11,
+        "other": 3
       },
       "gemini:gemini-3.6-flash": {
-        "429": 4,
-        "calls": 6,
+        "429": 5,
+        "calls": 8,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
-        "ok": 2,
+        "ok": 3,
         "other": 0
       },
       "gemini:gemini-3.8-flash": {
-        "429": 7,
-        "calls": 7,
+        "429": 9,
+        "calls": 9,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "ok": 0,
         "other": 0
       },
       "groq:openai/gpt-oss-120b": {
         "429": 0,
-        "calls": 12,
-        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"ma",
-        "ok": 11,
-        "other": 1
+        "calls": 14,
+        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
+        "ok": 12,
+        "other": 2
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 12,
+        "calls": 14,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 11,
-        "other": 1
+        "ok": 12,
+        "other": 2
       },
       "mistral:open-mistral-nemo": {
         "429": 6,
-        "calls": 18,
+        "calls": 20,
         "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "ok": 12,
+        "ok": 14,
         "other": 0
       }
     }
@@ -1180,18 +1180,6 @@
       "topic": "حادثه",
       "until": 1796475815.1982899
     },
-    "v5|canada’s controversial bill to fast-track projects clears house of commons": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Canadian bill, limited global impact",
-      "topic": "سیاست",
-      "until": 1796437959.358807
-    },
-    "v5|carney abandons 2030 climate target as his major projects bill advances": {
-      "ok": true,
-      "reason": "ai groq/openai/gpt-oss-20b score=8 happened=True scope=world: Canada drops 2030 climate target, bill passes",
-      "topic": "آب و هوا",
-      "until": 1796436210.2895122
-    },
     "v5|daughter of uzbekistan’s president elected governing party leader": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite score=3 happened=True scope=world: انتخابات حزبی در ازبکستان اهمیت راهبردی برای مخاطب ایرانی ندارد.",
@@ -1816,6 +1804,12 @@
       "topic": "نظامی",
       "until": 1796466863.5269837
     },
+    "v5|انفجار شدید و فعال شدن آژیر هشدار در ریاض": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=8 happened=True scope=world: Explosion and sirens in Riyadh capital",
+      "topic": "حادثه",
+      "until": 1796524378.8689547
+    },
     "v5|انویدیا از نسل تازه مدل های هوش مصنوعی باز رونمایی کرد": {
       "ok": true,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=7 happened=True scope=world: Major global tech product launch by a leading industry corporation.",
@@ -2122,6 +2116,12 @@
       "topic": "حادثه",
       "until": 1796452451.4546921
     },
+    "v5|تصاویر تماشایی از سد کرج": {
+      "ok": false,
+      "reason": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=local: انتشار ویدئوی تفریحی و محلی از سد کرج ارزش خبری ندارد",
+      "topic": "جامعه",
+      "until": 1796524377.140214
+    },
     "v5|تصاویر؛ عملیات جستجوی مفقودین کشتی مروارید": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=6 happened=True scope=iran_national: حادثه دریایی با تلفات انسانی و مفقودی در آب‌های ایران اهمیت ملی دارد.",
@@ -2308,6 +2308,12 @@
       "topic": "جامعه",
       "until": 1796477724.652334
     },
+    "v5|جهش ترانزیت اینترنت ایران به ۶.۵ ترابیت/کریدور دیجیتال شرق به غرب در راه است": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=3 happened=True scope=iran_national: Internet transit growth not top‑tier",
+      "topic": "فناوری",
+      "until": 1796524378.878558
+    },
     "v5|جوان گرایی جشنواره تئاتر اصفهان امیدبخش بود/تولید تئاتر بدون پشتوانه مالی دشوار است": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: جشنواره تئاتر جوان‌گرایی در اصفهان",
@@ -2400,12 +2406,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=2 happened=True scope=world: اعتراضات مردمی و شعار درباره تحریم اسرائیل خبری روتین است.",
       "topic": "جامعه",
       "until": 1796452470.9791632
-    },
-    "v5|خسارت ۱۰۴ میلیارد دلاری صنعت هوانوردی از بحران زنجیره تامین تا پایان سال ۲۰۳۰": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=False scope=world: پیش‌بینی بلندمدت و غیرفوری توسط یک شرکت مشاوره خصوصی",
-      "topic": "اقتصاد",
-      "until": 1796436215.7491121
     },
     "v5|خلاصه بازی پرسپولیس و سپاهان": {
       "ok": false,
@@ -3133,12 +3133,6 @@
       "topic": "سیاست",
       "until": 1796468679.9219995
     },
-    "v5|موضع صریح پکن در شورای امنیت: پایان جنگ آمریکا و \"اسرائیل\" علیه ایران": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: موضع رسمی سفیر چین در سازمان ملل درباره تنش‌های ایران و اسرائیل",
-      "topic": "سیاست",
-      "until": 1796436215.739762
-    },
     "v5|میدان داری مردم خمین در شب ۲۷۹ تجدیدعهد با آرمان های انقلاب": {
       "ok": false,
       "reason": "ai gemini/gemini-3.6-flash score=1 happened=True scope=local: تجمع و مراسم محلی و روتین فاقد ارزش خبری کشوری",
@@ -3162,12 +3156,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=iran_national: شکایت یک فعال کارگری درباره سامانه کارگری محلی و کم اهمیت است",
       "topic": "جامعه",
       "until": 1796452456.124531
-    },
-    "v5|نایب رئیس مجلس: تراستی ها فرزندان مسئولان هستند که نمی توان دستگیرشان کرد/ ۱۶ ساله اند و می توانند تریلیاردر باشند": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=iran_national: Statement, no event",
-      "topic": "سیاست",
-      "until": 1796437959.9305859
     },
     "v5|نبرد حساس پرسپولیس و سپاهان در ال کلاسیکوی وطنی": {
       "ok": false,
@@ -3265,12 +3253,6 @@
       "topic": "سیاست",
       "until": 1796447045.7444918
     },
-    "v5|نماینده کنگره آمریکا خواستار پایان ممنوعیت برگزاری آزمون های آموزشی در ایران شد": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: درخواست نماینده، تصمیمی اتخاذ نشده",
-      "topic": "سیاست",
-      "until": 1796437958.2810922
-    },
     "v5|نیازمند: اجازه ندادیم اتحادمان در پرسپولیس خدشه دار شود": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: بیان دروازه‌بان پرسپولیس درباره اتحاد تیم",
@@ -3366,12 +3348,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=local: خبر استانی مربوط به همکاری گردشگری با ترکیه اهمیت ملی ندارد",
       "topic": "جامعه",
       "until": 1796504584.6499293
-    },
-    "v5|وعده های توخالی ترامپ در سایه بحران اقتصادی ناشی از جنگ علیه ایران": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-20b batch score=2 happened=False scope=world: Trump's unfulfilled promises, no concrete action",
-      "topic": "سیاست",
-      "until": 1796437961.1534889
     },
     "v5|وقوع حادثه در یکی از مراکز هسته ای روسیه": {
       "ok": true,
@@ -3577,12 +3553,6 @@
       "topic": "سلامت",
       "until": 1796493805.402857
     },
-    "v5|کوشنر و ویتکاف دم از همکاری با اروپایی ها و تماس ها با مسکو و کی یف زدند": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=5 happened=True scope=world: اظهارات فرستادگان ترامپ درباره جنگ اوکراین و تماس با مسکو و کی‌یف",
-      "topic": "سیاست",
-      "until": 1796436208.6638
-    },
     "v5|کیا:کنش۹۷ درصد دانشجویان توده وار است/نقاشی:آثار خنثی سازی تشکل های دانشجویی حالا عیان شده": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Student activism comment, low national impact",
@@ -3612,12 +3582,6 @@
       "reason": "ai groq/openai/gpt-oss-20b batch score=1 happened=False scope=local: Festival criticism, no major event",
       "topic": "جامعه",
       "until": 1796447045.7693317
-    },
-    "v5|گوترش خواستار ورود فوری کمک های بشردوستانه به نوار غزه شد": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-20b batch score=2 happened=False scope=world: UN request, no action yet",
-      "topic": "سیاست",
-      "until": 1796437961.1620243
     },
     "v5|یدیعوت آحارونت: ارتش اسرائیل در پی اظهارات روز گذشته کاتس، وزیر جنگ، درباره تشدید تهدید از سوی ایران، به شدت از او انتقاد کرد / مقام های ارشد نظامی می گویند که کاتس از اطلاعات محرم": {
       "ok": false,
@@ -3743,7 +3707,7 @@
   "_editorial_blocks": {
     "blast at a top russian nuclear weapons center kills 5, officials say": {
       "reason": "content_duplicate",
-      "until": 1796457831.9572487
+      "until": 1796459627.9523928
     },
     "five killed in explosion at russian nuclear centre, officials say": {
       "reason": "content_duplicate",
@@ -3799,15 +3763,6 @@
     }
   },
   "_event_judge_log": [
-    {
-      "head": "۵ کشته بر اثر حادثه در سایت هسته ای ساروف روسیه ⚡️ وزارت امور اضطراری روسیه از کشته شدن دست کم ۵ نفر بر اثر حا",
-      "id": "24d30bbbec",
-      "match": "",
-      "model": "mistral/open-mistral-nemo",
-      "t": 1796375086,
-      "verdict": "new",
-      "why": "Different event: nuclear site accident in Russia"
-    },
     {
       "head": "انگلیس ادعای توافق مکرون و نخست وزیر درباره جنگ اوکراین را رد کرد ⚡️ وزیر خارجه انگلیس در آستانه نشست پاریس در",
       "id": "e29abebf43",
@@ -4373,16 +4328,19 @@
       "t": 1796436229,
       "verdict": "repeat",
       "why": "انفجار در مرکز تسلیحات اتمی روسیه، مشابه انفجار سایت هسته‌ای ساروف"
+    },
+    {
+      "confirm": "gemini/gemini-3.6-flash:repeat",
+      "head": "انفجار در مرکز تسلیحات هسته ای روسیه ۵ کشته بر جای گذاشت ⚡️ وقوع انفجار در یکی از مراکز اصلی تسلیحات هسته ای ر",
+      "id": "04f000b600",
+      "match": "۵ کشته بر اثر حادثه در سایت هسته ای ساروف روسیه",
+      "model": "mistral/open-mistral-nemo",
+      "t": 1796438018,
+      "verdict": "repeat",
+      "why": "انفجار هسته‌ای روسیه، ۵ کشته، سایت ساروف"
     }
   ],
   "_importance_rescue_log": [
-    {
-      "ai": "ai gemini/gemini-3.6-flash score=2 happened=True scope=iran_national: نتایج هفته سوم لیگ والیبال زنان خبر مهم و درجه یک نیست",
-      "rescued": false,
-      "rule": "foreign-local-preselection",
-      "t": 1796394835,
-      "title": "صدرنشینی استقلال و سپاهان در لیگ والیبال زنان"
-    },
     {
       "ai": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=local: نتیجه مسابقه لیگ برتر بسکتبال بانوان اهمیت ملی ندارد",
       "rescued": false,
@@ -4935,6 +4893,13 @@
       "rule": "below-event-threshold",
       "t": 1796434382,
       "title": "روایت قاسم روانبخش از تغییرات در جایگاه دبیرکل و ترکیب شورای مرکزی جبهه پایداری؛ مسیر تحول با نظارت و در حضور اعضای قدیم"
+    },
+    {
+      "ai": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=local: انتشار ویدئوی تفریحی و محلی از سد کرج ارزش خبری ندارد",
+      "rescued": false,
+      "rule": "no-concrete-event",
+      "t": 1796437977,
+      "title": "تصاویر تماشایی از سد کرج"
     }
   ],
   "_join_button_cleanup_done": true,
@@ -8502,7 +8467,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1796436113
+    "at": 1796437878
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -8516,14 +8481,19 @@
     "last_failure": 1791935762,
     "last_status": 402
   },
+  "gemini:gemini-3.5-flash-lite": {
+    "disabled_until": 1796438298.0,
+    "last_failure": 1796437998,
+    "last_status": 503
+  },
   "gemini:gemini-3.6-flash": {
-    "disabled_until": 1796435096,
-    "last_failure": 1796435036,
-    "last_status": 422
+    "disabled_until": 1796438593,
+    "last_failure": 1796437993,
+    "last_status": 429
   },
   "gemini:gemini-3.8-flash": {
-    "disabled_until": 1796435628,
-    "last_failure": 1796435028,
+    "disabled_until": 1796438589,
+    "last_failure": 1796437989,
     "last_status": 429
   },
   "github:openai/gpt-4.1-mini": {
