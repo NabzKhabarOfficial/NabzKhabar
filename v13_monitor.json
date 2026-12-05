@@ -1,13 +1,22 @@
 {
   "ai_pool": {},
-  "all_selected_blocked": true,
+  "all_selected_blocked": false,
   "ambiguous_publications": 0,
-  "checked_at": "2026-12-05T03:34:11.990263+00:00",
+  "checked_at": "2026-12-05T04:04:06.024489+00:00",
   "diagnostics": [
-    "All selected stories were blocked or reconciled without a confirmed publication.",
+    "Selected stories did not reach confirmed publication.",
+    "Publication attempts failed or raised exceptions.",
     "Editorial gate blocked one or more candidates."
   ],
   "editorial_blocked": [
+    {
+      "error": "",
+      "reason": "editor_gate: cached:ai gemini/gemini-3.1-flash-lite batch score=2 happened=False scope=iran_national: This is an analytical opinion piece, not an official government decision.",
+      "result": "editorial_blocked",
+      "source": "",
+      "title": "روزنامه اطلاعات: نه توافق پایدار در منطقه ممکن است، نه احتمال جنگ فراگیر وجود دارد / حتی اسرائیل با وجود اعتقاد به حمله، از پیامدهای آن نگران است",
+      "url": ""
+    },
     {
       "error": "",
       "reason": "editor_gate: cached:ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Minor earthquakes, no casualties, limited impact",
@@ -18,30 +27,65 @@
     },
     {
       "error": "",
-      "reason": "editor_gate: cached:ai gemini/gemini-3.5-flash-lite batch score=6 happened=True scope=iran_national: حادثه دریایی با تلفات انسانی و مفقودی در آب‌های ایران اهمیت ملی دارد.",
+      "reason": "editor_gate: cached:ai gemini/gemini-3.5-flash-lite batch score=4 happened=True scope=world: اختلاف نظر درونی ارتش اسرائیل و وزیر جنگ، اهمیت بین المللی محدودی دارد.",
       "result": "editorial_blocked",
       "source": "",
-      "title": "تصاویر؛ عملیات جستجوی مفقودین کشتی مروارید",
+      "title": "یدیعوت آحارونت: ارتش اسرائیل در پی اظهارات روز گذشته کاتس، وزیر جنگ، درباره تشدید تهدید از سوی ایران، به شدت از او انتقاد کرد / مقام های ارشد نظامی می گویند که کاتس از اطلاعات محرم",
+      "url": ""
+    },
+    {
+      "error": "",
+      "reason": "editor_gate: cached:ai gemini/gemini-3.1-flash-lite batch score=2 happened=True scope=world: Celebrity opinion on humanitarian issues does not meet first-tier news criteria.",
+      "result": "editorial_blocked",
+      "source": "",
+      "title": "Lewis Hamilton urges urgent international flood relief effort in Gaza",
       "url": ""
     }
   ],
-  "failed_publication_attempts": [],
-  "failed_publications": 0,
+  "failed_publication_attempts": [
+    {
+      "error": "",
+      "result": "failed",
+      "source": "nytimes.com",
+      "started_at": "2026-12-05T04:04:03.783514+00:00",
+      "title": "Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say",
+      "url": "https://nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html"
+    }
+  ],
+  "failed_publications": 1,
   "feed_summary": {},
   "important_missed": [],
-  "missed_selected_stories": [],
+  "missed_selected_stories": [
+    {
+      "intelligence_score": 14,
+      "monitor_reason": "selected-but-not-published",
+      "publication_tier": 4,
+      "source": "nytimes.com",
+      "title": "Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say",
+      "url": "https://nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html"
+    }
+  ],
   "no_publication_candidate": false,
   "publication_gap": true,
   "published": 0,
   "run_status": "success",
-  "selected_for_publication": 6,
+  "selected_for_publication": 8,
   "skipped_duplicate": [
     {
       "error": "",
       "reason": "recent-semantic-history",
       "result": "skipped_duplicate",
+      "source": "entekhab.ir",
+      "started_at": "2026-12-05T04:03:39.858217+00:00",
+      "title": "سقوط یک جنگنده F16 در نزدیکی تنگه هرمز / واشنگتن پست: پنتاگون این سقوط را احتمالا سرنگونی ناشی از موشک زمین به هوای ایران تلقی می کند / ترامپ: هیچکس نمی داند چه اتفاقی افتاده بود /",
+      "url": "https://entekhab.ir/fa/news/950935/سقوط-یک-جنگنده-f16-در-نزدیکی-تنگه-هرمز-واشنگتن-پست-پنتاگون-این-سقوط-را-احتمالا-سرنگونی-ناشی-از-موشک-زمین-به-هوای-ایران-تلقی-می-کند-ترامپ-هیچکس-نمی-داند-چه-اتفاقی-افتاده-بود-دوحه-تماس-تلفنی-امیر-قطر-و-ترامپ-در-این-تماس-هماهنگی-ها-برای-کاهش-تنش-ها-مورد-بحث-و-بررسی-قرار-گرفت"
+    },
+    {
+      "error": "",
+      "reason": "recent-semantic-history",
+      "result": "skipped_duplicate",
       "source": "aljazeera.com",
-      "started_at": "2026-12-05T03:33:42.062028+00:00",
+      "started_at": "2026-12-05T04:03:50.705483+00:00",
       "title": "Iran war live: US Air Force F-16 crashes near Strait of Hormuz",
       "url": "https://aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss"
     },
@@ -49,29 +93,11 @@
       "error": "",
       "reason": "recent-semantic-history",
       "result": "skipped_duplicate",
-      "source": "aljazeera.com",
-      "started_at": "2026-12-05T03:33:48.420163+00:00",
-      "title": "Armed fighters take foreign hostages at Pakistan’s Barrick copper-gold mine",
-      "url": "https://aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine?traffic_source=rss"
-    },
-    {
-      "error": "",
-      "reason": "recent-semantic-history",
-      "result": "skipped_duplicate",
       "source": "entekhab.ir",
-      "started_at": "2026-12-05T03:34:01.471252+00:00",
+      "started_at": "2026-12-05T04:03:55.399904+00:00",
       "title": "سپاه: ساعاتی قبل، در شرق تنگه هرمز، نفتکش متخلف در جریان انتقال نفت خام دچار انفجار شد / این نفتکش قصد داشت با استفاده از روش انتقال کشتی به کشتی، محموله نفتی خود را از منطقه خارج",
       "url": "https://entekhab.ir/fa/news/950929/سپاه-ساعاتی-قبل-در-شرق-تنگه-هرمز-نفتکش-متخلف-در-جریان-انتقال-نفت-خام-دچار-انفجار-شد-این-نفتکش-قصد-داشت-با-استفاده-از-روش-انتقال-کشتی-به-کشتی-محموله-نفتی-خود-را-از-منطقه-خارج-کند-اگر-نفت-ایران-صادر-نشود-نفت-هیچ-کشوری-صادر-نخواهد-شد"
-    },
-    {
-      "error": "",
-      "reason": "recent-semantic-history",
-      "result": "skipped_duplicate",
-      "source": "nytimes.com",
-      "started_at": "2026-12-05T03:34:08.250915+00:00",
-      "title": "Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say",
-      "url": "https://nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html"
     }
   ],
-  "status": "editorial_blocked"
+  "status": "publication_failure"
 }
