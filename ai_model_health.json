@@ -1,10 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1796421805
-    },
-    {
       "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
       "t": 1796421805
     },
@@ -159,6 +155,10 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 7x, groq:openai/gpt-oss-20b held 6x",
       "t": 1796435052
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 4x, groq:openai/gpt-oss-20b held 3x",
+      "t": 1796436231
     }
   ],
   "_ai_pace": {
@@ -168,7 +168,7 @@
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-04",
-      "n": 210
+      "n": 213
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-04",
@@ -180,11 +180,11 @@
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-05",
-      "n": 11
+      "n": 12
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-12-05",
-      "n": 11
+      "n": 12
     },
     "openrouter:*": {
       "day": "2026-12-04",
@@ -500,9 +500,9 @@
       },
       "gemini:gemini-3.5-flash-lite": {
         "429": 0,
-        "calls": 8,
+        "calls": 11,
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 6,
+        "ok": 9,
         "other": 2
       },
       "gemini:gemini-3.6-flash": {
@@ -521,23 +521,23 @@
       },
       "groq:openai/gpt-oss-120b": {
         "429": 0,
-        "calls": 11,
+        "calls": 12,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"ma",
-        "ok": 10,
+        "ok": 11,
         "other": 1
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 11,
+        "calls": 12,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 10,
+        "ok": 11,
         "other": 1
       },
       "mistral:open-mistral-nemo": {
         "429": 6,
-        "calls": 16,
+        "calls": 18,
         "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "ok": 10,
+        "ok": 12,
         "other": 0
       }
     }
@@ -3743,7 +3743,7 @@
   "_editorial_blocks": {
     "blast at a top russian nuclear weapons center kills 5, officials say": {
       "reason": "content_duplicate",
-      "until": 1796456652.2808611
+      "until": 1796457831.9572487
     },
     "five killed in explosion at russian nuclear centre, officials say": {
       "reason": "content_duplicate",
@@ -3799,15 +3799,6 @@
     }
   },
   "_event_judge_log": [
-    {
-      "head": "واکنش محسن رضایی به اظهارات ترامپ درباره توافق با ایران ⚡️ سرلشکر محسن رضایی، دبیر شورای عالی امنیت ملی اعلام ",
-      "id": "808054ea38",
-      "match": "",
-      "model": "mistral/open-mistral-nemo",
-      "t": 1796373289,
-      "verdict": "new",
-      "why": "موضوع جدید: واکنش سیاسی به اظهارات ترامپ"
-    },
     {
       "head": "۵ کشته بر اثر حادثه در سایت هسته ای ساروف روسیه ⚡️ وزارت امور اضطراری روسیه از کشته شدن دست کم ۵ نفر بر اثر حا",
       "id": "24d30bbbec",
@@ -4372,6 +4363,16 @@
       "t": 1796435008,
       "verdict": "repeat",
       "why": "Both report the explosion and 5 deaths at the Sarov nuclear facility in Russia."
+    },
+    {
+      "confirm": "gemini/gemini-3.5-flash-lite:repeat",
+      "head": "انفجار در مرکز تسلیحات اتمی روسیه ۵ کشته برجای گذاشت ⚡️ مقام ها از وقوع انفجار در یکی از مراکز برتر تسلیحات ات",
+      "id": "1d4b5971b5",
+      "match": "۵ کشته بر اثر حادثه در سایت هسته ای ساروف روسیه",
+      "model": "mistral/open-mistral-nemo",
+      "t": 1796436229,
+      "verdict": "repeat",
+      "why": "انفجار در مرکز تسلیحات اتمی روسیه، مشابه انفجار سایت هسته‌ای ساروف"
     }
   ],
   "_importance_rescue_log": [
@@ -8501,7 +8502,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1796434906
+    "at": 1796436113
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -8514,11 +8515,6 @@
     "last_error": "HTTP 402 payment required (no free quota on this account)",
     "last_failure": 1791935762,
     "last_status": 402
-  },
-  "gemini:gemini-3.5-flash-lite": {
-    "disabled_until": 1796435324.0,
-    "last_failure": 1796435024,
-    "last_status": 503
   },
   "gemini:gemini-3.6-flash": {
     "disabled_until": 1796435096,
