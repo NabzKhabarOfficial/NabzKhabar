@@ -1,18 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1796420000
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1796420000
-    },
-    {
-      "e": "EDITOR GATE gemini/gemini-3.1-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=15)",
-      "t": 1796420017
-    },
-    {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 10x, groq:openai/gpt-oss-20b held 8x",
       "t": 1796420051
     },
@@ -159,32 +147,44 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 4x",
       "t": 1796429078
+    },
+    {
+      "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1796432581
+    },
+    {
+      "e": "EDITOR BATCH: 4/4 via groq/openai/gpt-oss-20b",
+      "t": 1796432583
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 5x, groq:openai/gpt-oss-20b held 2x",
+      "t": 1796432617
     }
   ],
   "_ai_pace": {
     "gemini:gemini-3.1-flash-lite": {
       "day": "2026-12-04",
-      "n": 118
+      "n": 120
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-04",
-      "n": 201
+      "n": 202
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-04",
-      "n": 90
+      "n": 91
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-12-04",
-      "n": 90
+      "n": 91
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-05",
-      "n": 5
+      "n": 8
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-12-05",
-      "n": 4
+      "n": 8
     },
     "openrouter:*": {
       "day": "2026-12-04",
@@ -494,48 +494,49 @@
     "2026-12-05": {
       "gemini:gemini-3.1-flash-lite": {
         "429": 0,
-        "calls": 1,
-        "ok": 1,
+        "calls": 3,
+        "ok": 3,
         "other": 0
       },
       "gemini:gemini-3.5-flash-lite": {
         "429": 0,
-        "calls": 1,
+        "calls": 2,
+        "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
         "ok": 1,
-        "other": 0
+        "other": 1
       },
       "gemini:gemini-3.6-flash": {
-        "429": 1,
-        "calls": 1,
-        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
-        "ok": 0,
-        "other": 0
-      },
-      "gemini:gemini-3.8-flash": {
         "429": 2,
         "calls": 2,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "ok": 0,
         "other": 0
       },
+      "gemini:gemini-3.8-flash": {
+        "429": 3,
+        "calls": 3,
+        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
+        "ok": 0,
+        "other": 0
+      },
       "groq:openai/gpt-oss-120b": {
         "429": 0,
-        "calls": 5,
-        "ok": 5,
+        "calls": 8,
+        "ok": 8,
         "other": 0
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 4,
+        "calls": 8,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 3,
+        "ok": 7,
         "other": 1
       },
       "mistral:open-mistral-nemo": {
         "429": 2,
-        "calls": 6,
+        "calls": 7,
         "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "ok": 4,
+        "ok": 5,
         "other": 0
       }
     }
@@ -1286,17 +1287,23 @@
       "topic": "نظامی",
       "until": 1796456071.9339638
     },
+    "v5|insurgents in pakistan attack vast mining project, taking hostages, authorities say": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=7 happened=True scope=world: Insurgents attack mining project, hostages taken.",
+      "topic": "نظامی",
+      "until": 1796518983.5164545
+    },
     "v5|iran war live: saudi air defences intercept houthi missile over riyadh": {
       "ok": true,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=8 happened=True scope=world: موشک یمنی بر فراز ریاض رهگیری شد، رویداد مهم منطقه‌ای.",
       "topic": "نظامی",
       "until": 1796454281.9785805
     },
-    "v5|iran war live: tehran claims more tankers hitting naval mines in hormuz": {
+    "v5|iran war live: yemen’s houthis target riyadh for third consecutive night": {
       "ok": true,
-      "reason": "ai gemini/gemini-3.1-flash-lite batch score=9 happened=True scope=world: Explosion at oil tanker in Hormuz is a major world event.",
+      "reason": "ai groq/openai/gpt-oss-20b batch score=7 happened=True scope=world: Houthis fire missile at Riyadh.",
       "topic": "نظامی",
-      "until": 1796430831.5137548
+      "until": 1796518983.543634
     },
     "v5|kyrgios to return from doping ban on 12 december": {
       "ok": false,
@@ -1339,6 +1346,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=True scope=world: Opinion and social commentary following a past event.",
       "topic": "جامعه",
       "until": 1796477724.6294506
+    },
+    "v5|murphy calls foul on himself in classy display of sportsmanship": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=world: Minor snooker incident, not top-tier",
+      "topic": "ورزش",
+      "until": 1796518981.4210482
     },
     "v5|olympic cycling gold medallist barker retires after crash": {
       "ok": false,
@@ -2102,12 +2115,6 @@
       "topic": "ورزش",
       "until": 1796447041.9427316
     },
-    "v5|تشدید بحران اقتصادی در آمریکا/حذف هزینه درمانی ضروری از سبد میلیون ها خانوار آمریکایی": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.1-flash-lite score=3 happened=True scope=world: گزارش نظرسنجی درباره وضعیت معیشتی در آمریکا فاقد رویداد سیاسی فوری است.",
-      "topic": "اقتصاد",
-      "until": 1796430820.848005
-    },
     "v5|تصادف تریلی و پژو با هفت مصدوم و یک جانباخته در جاده گرمسار": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=local: تصادف جاده‌ای محلی با آمار تلفات پایین",
@@ -2125,12 +2132,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=6 happened=True scope=iran_national: حادثه دریایی با تلفات انسانی و مفقودی در آب‌های ایران اهمیت ملی دارد.",
       "topic": "حادثه",
       "until": 1796502867.936089
-    },
-    "v5|تصمیم آلمان برای ارسال فوری موشک های پدافندی به اوکراین": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: Official government decision to send advanced air defense missiles to Ukraine.",
-      "topic": "نظامی",
-      "until": 1796430831.5266752
     },
     "v5|تصمیم دیرهنگام درباره تعطیلی مدارس و سرگردانی دانش آموزان سیستان و بلوچستان": {
       "ok": false,
@@ -2471,6 +2472,12 @@
       "topic": "ورزش",
       "until": 1796456058.6454444
     },
+    "v5|دولت رفاه؛ تاریخچه، ویژگی ها، الگوها و چالش ها": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=False scope=local: توضیح نظریه دولت رفاه، خبری نیست",
+      "topic": "سیاست",
+      "until": 1796518980.660667
+    },
     "v5|دویست و هفتاد و نهمین شب تجمعات مردم زنجان در میدان": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=local: تجمع محلی و استانی در زنجان فاقد ارزش خبری ملی است",
@@ -2723,6 +2730,12 @@
       "topic": "نظامی",
       "until": 1796515417.0213387
     },
+    "v5|سقوط یک جنگنده f16 در نزدیکی تنگه هرمز / واشنگتن پست: پنتاگون این سقوط را احتمالا سرنگونی ناشی از موشک زمین به هوای ایران تلقی می کند / ترامپ: هیچکس نمی داند چه اتفاقی افتاده بود /": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=8 happened=True scope=world: F-16 crashed near Hormuz, possible missile strike.",
+      "topic": "نظامی",
+      "until": 1796518983.5257046
+    },
     "v5|سلماسی ها همچنان پای وطن ایستاده اند": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: جمعیت در خیابان برای حمایت از نظام",
@@ -2840,12 +2853,6 @@
       "topic": "جامعه",
       "until": 1796486661.2078857
     },
-    "v5|شکاف پنهانی در دولت ترامپ؛ روبیو جدیت پوتین درباره صلح را زیر سوال برد": {
-      "ok": true,
-      "reason": "ai groq/openai/gpt-oss-20b score=8 happened=True scope=world: Rubio says Russia not serious about Ukraine peace talks",
-      "topic": "سیاست",
-      "until": 1796430806.6342328
-    },
     "v5|شکست تیم بسکتبال بانوان «باتسام» مشهد در هفته پنجم لیگ برتر": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=local: نتیجه مسابقه لیگ برتر بسکتبال بانوان اهمیت ملی ندارد",
@@ -2887,6 +2894,12 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=0 happened=True scope=local: داستان زندگی شخصی و لایف استایل.",
       "topic": "جامعه",
       "until": 1796456071.9687445
+    },
+    "v5|عراقچی وارد پایتخت قطر شد": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: وزیر امور ایران برای مجمع دوحه به قطر سفر کرد",
+      "topic": "سیاست",
+      "until": 1796518979.5864625
     },
     "v5|عراقچی: برگزاری اجلاس اکو در تهران نشان می دهد انزوای ایران امکان پذیر نیست": {
       "ok": true,
@@ -3230,12 +3243,6 @@
       "topic": "سیاست",
       "until": 1796468689.249922
     },
-    "v5|نظر ترامپ درباره فاصله بین آمریکا و چین در بخش انرژی هسته ای و پس گرفتن حمایتش از هوانگ": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=False scope=world: Campaign rhetoric and personal opinion, not a concrete policy decision.",
-      "topic": "سیاست",
-      "until": 1796430831.53924
-    },
     "v5|نظرسنجی جدید یک شبکه خبری فنلاند: اکثر مردم کشور معتقدند که در صورت وقوع جنگ، آمریکا از فنلاند یا دیگر متحدان اروپایی خود دفاع نخواهد کرد / ۴۵ درصد از پاسخ دهندگان نسبت به پایبندی": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=2 happened=False scope=world: نظرسنجی و گمانه‌زنی عمومی بدون رویداد مشخص.",
@@ -3326,6 +3333,12 @@
       "topic": "ورزش",
       "until": 1796468679.0179732
     },
+    "v5|هوش مصنوعی جای کارکنان بانک ها را می گیرد؟": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=2 happened=False scope=local: AI may replace bank staff.",
+      "topic": "فناوری",
+      "until": 1796518983.5346856
+    },
     "v5|هیچ برنامه ای برای تغییر شیوه آموزش در مدارس کهگیلویه و بویراحمد وجود ندارد": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: بیانیه مسئول آموزش، تغییر روش آموزش در استان وجود ندارد",
@@ -3349,12 +3362,6 @@
       "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=world: General diplomatic comment, no concrete decision or policy change",
       "topic": "سیاست",
       "until": 1796484856.926988
-    },
-    "v5|وزیر دفاع پاکستان: تنش های یمن تأثیری بر روابط با تهران نخواهد داشت": {
-      "ok": true,
-      "reason": "ai groq/openai/gpt-oss-20b score=8 happened=True scope=world: Official statement on Yemen tensions not affecting Iran-Pakistan relations.",
-      "topic": "سیاست",
-      "until": 1796430821.4468083
     },
     "v5|وضعیت شهر کاماریلو در کالیفرنیای آمریکا پس از سیل": {
       "ok": false,
@@ -3530,12 +3537,6 @@
       "topic": "حادثه",
       "until": 1796457886.231173
     },
-    "v5|چطور سحرخیز شویم؟": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=1 happened=False scope=local: مطلب آموزشی و سبک زندگی است و ارزش خبری درجه یک ندارد",
-      "topic": "سلامت",
-      "until": 1796430827.449146
-    },
     "v5|چه بر سر خدمه مروارید دریا آمد؟ / اسامی نجات یافتگان، جان باختگان و مفقودان": {
       "ok": true,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=6 happened=True scope=iran_national: Maritime disaster with confirmed deaths and ongoing search operations.",
@@ -3613,12 +3614,6 @@
       "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: عدم تصمیم‌گیری برای گواهینامه زنان",
       "topic": "جامعه",
       "until": 1796432686.1870785
-    },
-    "v5|گروهی کوچک در چت روم های ناشناس به گسترش دیپ فیک های جنسی دامن می زند": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=3 happened=True scope=world: گزارش پژوهشی درباره دیپ‌فیک‌های جنسی و آموزش آن در اینترنت",
-      "topic": "فناوری",
-      "until": 1796430822.7012305
     },
     "v5|گزارش آسوشیتدپرس از آتش سوزی در مرکز اصلی تحقیقات هسته ای روسیه با ۵ کشته": {
       "ok": true,
@@ -3767,6 +3762,10 @@
     "five killed in explosion at russian nuclear centre, officials say": {
       "reason": "content_duplicate",
       "until": 1796448892.5277438
+    },
+    "insurgents in pakistan attack vast mining project, taking hostages, authorities say": {
+      "reason": "content_duplicate",
+      "until": 1796454194.2283278
     },
     "آتش سوزی در نفتکش در نزدیکی فجیره امارات": {
       "reason": "content_duplicate",
@@ -4387,27 +4386,6 @@
   ],
   "_importance_rescue_log": [
     {
-      "ai": "ai gemini/gemini-3.5-flash-lite score=3 happened=True scope=local: ترخیص مصدومان یک حادثه جاده‌ای محلی اهمیت ملی ندارد.",
-      "rescued": true,
-      "rule": "no-concrete-event",
-      "t": 1796393097,
-      "title": "۵۱ مصدوم اتوبوس واژگون شده در چناران از بیمارستان مرخص شدند"
-    },
-    {
-      "ai": "ai groq/openai/gpt-oss-120b score=3 happened=True scope=iran_national: Statement of continued cooperation, no concrete decision",
-      "rescued": false,
-      "rule": "strict-source-below-importance(8<10)",
-      "t": 1796394807,
-      "title": "نخست وزیر آذربایجان: همکاری ها با ایران برای توسعه کریدور شمال-جنوب ادامه دارد"
-    },
-    {
-      "ai": "ai gemini/gemini-3.5-flash-lite score=3 happened=True scope=iran_national: سخنرانی تشریفاتی مقام خارجی در اجلاس اکو، اخبار سطح پایین محسوب می‌شود",
-      "rescued": false,
-      "rule": "foreign-local-preselection",
-      "t": 1796394816,
-      "title": "معاون رئیس جمهور ترکیه: همبستگی ما امنیت و آینده منطقه را تامین خواهد کرد"
-    },
-    {
       "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: کلاس‌های غیرحضوری برای جلوگیری از آنفلوآنزا",
       "rescued": false,
       "rule": "routine-metaphorical-topic",
@@ -4945,6 +4923,27 @@
       "rule": "local-routine-low-value",
       "t": 1796427216,
       "title": "دویست و هفتاد و نهمین شب تجمعات مردم زنجان در میدان"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: وزیر امور ایران برای مجمع دوحه به قطر سفر کرد",
+      "rescued": false,
+      "rule": "strict-source-below-importance(8<10)",
+      "t": 1796432579,
+      "title": "عراقچی وارد پایتخت قطر شد"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=False scope=local: توضیح نظریه دولت رفاه، خبری نیست",
+      "rescued": false,
+      "rule": "below-event-threshold",
+      "t": 1796432580,
+      "title": "دولت رفاه؛ تاریخچه، ویژگی ها، الگوها و چالش ها"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=world: Minor snooker incident, not top-tier",
+      "rescued": false,
+      "rule": "routine-metaphorical-topic",
+      "t": 1796432581,
+      "title": "Murphy calls foul on himself in classy display of sportsmanship"
     }
   ],
   "_join_button_cleanup_done": true,
@@ -8512,7 +8511,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1796430680
+    "at": 1796432483
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -8526,14 +8525,19 @@
     "last_failure": 1791935762,
     "last_status": 402
   },
+  "gemini:gemini-3.5-flash-lite": {
+    "disabled_until": 1796432899.0,
+    "last_failure": 1796432599,
+    "last_status": 503
+  },
   "gemini:gemini-3.6-flash": {
-    "disabled_until": 1796427805,
-    "last_failure": 1796427205,
+    "disabled_until": 1796433211,
+    "last_failure": 1796432611,
     "last_status": 429
   },
   "gemini:gemini-3.8-flash": {
-    "disabled_until": 1796429636,
-    "last_failure": 1796429036,
+    "disabled_until": 1796433207,
+    "last_failure": 1796432607,
     "last_status": 429
   },
   "github:openai/gpt-4.1-mini": {
@@ -8547,6 +8551,10 @@
     "last_error": "bad body JSONDecodeError: OK\r\n",
     "last_failure": 1791936876,
     "last_status": 599
+  },
+  "groq:openai/gpt-oss-20b": {
+    "last_quality_failure": 1796432598,
+    "last_status": 422
   },
   "groq:qwen/qwen3-32b": {
     "disabled_until": 1792151656.0,
