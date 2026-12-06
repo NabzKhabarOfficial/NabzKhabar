@@ -1,14 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR BATCH groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1796508183
-    },
-    {
-      "e": "EDITOR BATCH: 2/2 via gemini/gemini-3.5-flash-lite",
-      "t": 1796508187
-    },
-    {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 7x, groq:openai/gpt-oss-20b held 5x",
       "t": 1796508213
     },
@@ -159,32 +151,40 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 7x, groq:openai/gpt-oss-20b held 7x",
       "t": 1796513640
+    },
+    {
+      "e": "EDITOR BATCH: 3/3 via groq/openai/gpt-oss-120b",
+      "t": 1796515385
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 3x",
+      "t": 1796515435
     }
   ],
   "_ai_pace": {
     "gemini:gemini-3.1-flash-lite": {
       "day": "2026-12-05",
-      "n": 110
+      "n": 111
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-05",
-      "n": 188
+      "n": 190
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-05",
-      "n": 78
+      "n": 81
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-12-05",
-      "n": 78
+      "n": 81
     },
     "groq:openai/gpt-oss-120b": {
-      "day": "2026-12-05",
-      "n": 90
+      "day": "2026-12-06",
+      "n": 4
     },
     "groq:openai/gpt-oss-20b": {
-      "day": "2026-12-05",
-      "n": 90
+      "day": "2026-12-06",
+      "n": 3
     },
     "openrouter:*": {
       "day": "2026-12-05",
@@ -192,106 +192,6 @@
     }
   },
   "_ai_usage": {
-    "2026-12-02": {
-      "gemini:gemini-3.1-flash-lite": {
-        "429": 0,
-        "calls": 139,
-        "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 118,
-        "other": 21
-      },
-      "gemini:gemini-3.5-flash-lite": {
-        "429": 0,
-        "calls": 283,
-        "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 278,
-        "other": 5
-      },
-      "gemini:gemini-3.6-flash": {
-        "429": 80,
-        "calls": 103,
-        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
-        "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 7,
-        "other": 16
-      },
-      "gemini:gemini-3.8-flash": {
-        "429": 84,
-        "calls": 117,
-        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
-        "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 1,
-        "other": 32
-      },
-      "groq:openai/gpt-oss-120b": {
-        "429": 0,
-        "calls": 90,
-        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"ma",
-        "ok": 68,
-        "other": 22
-      },
-      "groq:openai/gpt-oss-20b": {
-        "429": 0,
-        "calls": 90,
-        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 54,
-        "other": 36
-      },
-      "mistral:ministral-8b-latest": {
-        "429": 11,
-        "calls": 14,
-        "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "ok": 3,
-        "other": 0
-      },
-      "mistral:open-mistral-nemo": {
-        "429": 132,
-        "calls": 303,
-        "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "ok": 171,
-        "other": 0
-      },
-      "openrouter:baidu/ernie-5.5-flash-preview:free": {
-        "429": 2,
-        "calls": 4,
-        "last_429": "{\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"baidu/ernie-5.5-flash-preview:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrout",
-        "ok": 2,
-        "other": 0
-      },
-      "openrouter:google/gemma-4-26b-a4b-it:free": {
-        "429": 8,
-        "calls": 8,
-        "last_429": "{\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.a",
-        "ok": 0,
-        "other": 0
-      },
-      "openrouter:google/gemma-4-31b-it:free": {
-        "429": 6,
-        "calls": 6,
-        "last_429": "{\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/wo",
-        "ok": 0,
-        "other": 0
-      },
-      "openrouter:liquid/lfm-3-1.7b:free": {
-        "429": 1,
-        "calls": 3,
-        "last_429": "{\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"liquid/lfm-3-1.7b:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/worksp",
-        "ok": 2,
-        "other": 0
-      },
-      "openrouter:nvidia/nemotron-3.5-super-vl:free": {
-        "429": 0,
-        "calls": 3,
-        "ok": 3,
-        "other": 0
-      },
-      "openrouter:openrouter/free": {
-        "429": 0,
-        "calls": 12,
-        "ok": 12,
-        "other": 0
-      }
-    },
     "2026-12-03": {
       "gemini:gemini-3.1-flash-lite": {
         "429": 0,
@@ -588,23 +488,57 @@
         "ok": 5,
         "other": 0
       }
+    },
+    "2026-12-06": {
+      "gemini:gemini-3.1-flash-lite": {
+        "429": 0,
+        "calls": 1,
+        "ok": 1,
+        "other": 0
+      },
+      "gemini:gemini-3.5-flash-lite": {
+        "429": 0,
+        "calls": 2,
+        "ok": 2,
+        "other": 0
+      },
+      "gemini:gemini-3.6-flash": {
+        "429": 3,
+        "calls": 3,
+        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
+        "ok": 0,
+        "other": 0
+      },
+      "gemini:gemini-3.8-flash": {
+        "429": 2,
+        "calls": 2,
+        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
+        "ok": 0,
+        "other": 0
+      },
+      "groq:openai/gpt-oss-120b": {
+        "429": 0,
+        "calls": 4,
+        "ok": 4,
+        "other": 0
+      },
+      "groq:openai/gpt-oss-20b": {
+        "429": 0,
+        "calls": 3,
+        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
+        "ok": 0,
+        "other": 3
+      },
+      "mistral:open-mistral-nemo": {
+        "429": 1,
+        "calls": 3,
+        "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
+        "ok": 2,
+        "other": 0
+      }
     }
   },
   "_daily_items": [
-    {
-      "label": "موضع‌گیری",
-      "level": 4,
-      "t": 1796335493.2897627,
-      "title": "قالیباف: از امنیت منطقه ای مبتنی بر نگرانی های مشروع کشورها استقبال می کنیم",
-      "urgent": false
-    },
-    {
-      "label": "سیاست",
-      "level": 5,
-      "t": 1796342588.3092358,
-      "title": "سفیر چین در سازمان ملل خواستار پایان جنگ آمریکا و اسرائیل علیه ایران و آتش بس جامع شد",
-      "urgent": false
-    },
     {
       "label": "سیاست",
       "level": 4,
@@ -1185,6 +1119,13 @@
       "t": 1796508211.9492338,
       "title": "کشته شدن ۱۶ نفر در حمله به معدن طلا در جنوب غربی پاکستان",
       "urgent": false
+    },
+    {
+      "label": "فناوری",
+      "level": 4,
+      "t": 1796515434.3821933,
+      "title": "هشدار رئیس ام آی سیکس درباره دروغ پراکنی روسیه با هوش مصنوعی در انتخابات",
+      "urgent": false
     }
   ],
   "_digest_last_date": "2026-12-05",
@@ -1231,6 +1172,12 @@
       "topic": "حادثه",
       "until": 1796576696.1272914
     },
+    "v5|bethlehem christmas tree lights up during troubled times": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=1 happened=True scope=local: Cultural event, low national significance",
+      "topic": "جامعه",
+      "until": 1796601785.6049995
+    },
     "v5|brentford's igor thiago snatches late equaliser against man city": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=world: نتیجه بازی عادی لیگ برتر انگلیس؛ فینال و مهم نیست",
@@ -1254,6 +1201,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=False scope=world: Speculation and analysis regarding government formation deadlines.",
       "topic": "سیاست",
       "until": 1796587463.7951314
+    },
+    "v5|did protest delay help man utd 'play angry' against coventry?": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=2 happened=True scope=world: Regular match commentary, not top-tier",
+      "topic": "ورزش",
+      "until": 1796601785.5931687
     },
     "v5|doha forum 2026: can global trust be rebuilt?": {
       "ok": false,
@@ -1351,6 +1304,12 @@
       "topic": "حادثه",
       "until": 1796544354.184399
     },
+    "v5|mi6 chief warns of 'russian lies' boosted by ai set to sway key elections": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=8 happened=True scope=world: Official MI6 warning announced",
+      "topic": "سیاست",
+      "until": 1796601785.5796115
+    },
     "v5|newport beat rochdale in five-goal thriller": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=local: جام حذفی فوتبال انگلیس جزو رقابت‌های درجه یک جهانی نیست",
@@ -1416,6 +1375,12 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=9 happened=True scope=world: رویداد جنگی و سقوط جنگنده در منطقه حساس خلیج فارس.",
       "topic": "نظامی",
       "until": 1796540723.468621
+    },
+    "v5|trump to face world champion wu in uk final": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=False scope=local: Snooker final, not major international or national significance",
+      "topic": "ورزش",
+      "until": 1796601784.0009246
     },
     "v5|tsmc ظاهراً زمان توسعه فناوری ساخت تراشه های ۱ نانومتری را از ۲۸ به ۲۲ ماه کاهش می دهد": {
       "ok": false,
@@ -1896,12 +1861,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=2 happened=False scope=world: اظهارنظر و تحلیل کارشناسی و نظریه‌پرداز.",
       "topic": "سیاست",
       "until": 1796540723.5135612
-    },
-    "v5|انصاری: پرونده جنایات ترامپ و آمریکا در مراجع بین المللی ثبت شد": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=7 happened=True scope=iran_national: ثبت پرونده حقوقی علیه ترامپ و آمریکا در مراجع بین‌المللی",
-      "topic": "قضایی",
-      "until": 1796526220.0381749
     },
     "v5|انفجار در مغازه تعمیرات دوچرخه در میاندوآب حادثه آفرید": {
       "ok": true,
@@ -2725,12 +2684,6 @@
       "topic": "سیاست",
       "until": 1796596393.8446238
     },
-    "v5|دستگیری عاملان نزاع منجر به قتل در سقز کمتر از ۱۰ ساعت پس از وقوع حادثه": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=3 happened=True scope=local: دستگیری قاتل در یک شهر کوچک رویداد محلی است",
-      "topic": "قضایی",
-      "until": 1796526243.4291363
-    },
     "v5|دستگیری ۲سارق حرفه ای کابل برق پس از تعقیب و گریز پلیس در ایوانکی": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=local: دستگیری سارقان خرد سیم برق در ایوانکی، محلی و کم‌اهمیت است.",
@@ -3325,12 +3278,6 @@
       "topic": "جامعه",
       "until": 1796589227.7355134
     },
-    "v5|طاهری: حمد خداوند، ستایش کمالات الهی است": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=local: سخنرانی مذهبی نماینده مجلس خبرگان، فاقد اهمیت ملی یا جهانی",
-      "topic": "جامعه",
-      "until": 1796526228.6455026
-    },
     "v5|طعنه زیدآبادی به عراقچی؛ این چه وعده ای است که سر نمی رسد؟": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=2 happened=False scope=iran_national: نظر تحلیلگر و فعال سیاسی درباره وضعیت موجود، رویداد ملموس محسوب نمی شود.",
@@ -3774,12 +3721,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=local: رویداد فرهنگی و هنری و جوایز مستند اهمیت ملی ندارد",
       "topic": "جامعه",
       "until": 1796546061.4550624
-    },
-    "v5|مقاله مهم سیدحسین موسویان: خروج از ان پی تی به زیان ایران است / داشتن بمب اتمی بازدارندگی ایجاد نمی کند/ خطر جنگ دوباره جدی است": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=3 happened=False scope=iran_national: مقاله، نظر و تحلیل یک دیپلمات پیشین است و رویداد نیست.",
-      "topic": "سیاست",
-      "until": 1796526250.9383442
     },
     "v5|مقام روس: مسکو و مینسک برای برداشتن گام هایی جهت جلوگیری از جنگ آمادگی دارند": {
       "happened": true,
@@ -4252,12 +4193,6 @@
       "topic": "سیاست",
       "until": 1796580242.339307
     },
-    "v5|پاسخ کوبنده تر و سخت تر به اقدام نظامی جدید آمریکا می دهیم": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=7 happened=True scope=iran_national: هشدار مقام ارشد نظامی درباره پاسخ به اقدام احتمالی آمریکا",
-      "topic": "نظامی",
-      "until": 1796526212.9917326
-    },
     "v5|پایان حادثه گروگانگیری در پاکستان؛ هشت نفر از جمله سه تبعه خارجی کشته شدند": {
       "ok": true,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=7 happened=True scope=world: Terrorist attack with mass casualties involving foreign nationals.",
@@ -4702,6 +4637,12 @@
       "topic": "اقتصاد",
       "until": 1796531635.1542637
     },
+    "v5|۲۸۰ شب از حضور پرشور مردم چناران در خیابان ها": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: محلی، تظاهرات شهرچناران بدون اثر ملی",
+      "topic": "جامعه",
+      "until": 1796601783.1793242
+    },
     "v5|۲۸۰ شب میدان داری مردم قوچان": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=local: گزارش ویدیویی محلی از قوچان، فاقد اهمیت ملی و بین‌المللی",
@@ -4898,16 +4839,6 @@
     }
   },
   "_event_judge_log": [
-    {
-      "confirm": "groq/openai/gpt-oss-120b:new",
-      "head": "سقوط جنگنده اف-۱۶ آمریکا در نزدیکی تنگه هرمز ⚡️ یک جنگنده اف-۱۶ آمریکایی در نزدیکی تنگه هرمز سقوط کرد.",
-      "id": "8b0f069677",
-      "match": "وقوع انفجار در یک نفتکش در تنگه هرمز",
-      "model": "mistral/open-mistral-nemo",
-      "t": 1796429025,
-      "verdict": "unconfirmed-repeat",
-      "why": "سقوط جنگنده در تنگه هرمز با انفجار نفتکش مرتبط"
-    },
     {
       "confirm": "gemini/gemini-3.1-flash-lite:repeat",
       "head": "انفجار در مرکز مهم سلاح های هسته ای روسیه پنج کشته شد ⚡️ یک انفجار در یک مرکز مهم سلاح های هسته ای روسیه منجر ",
@@ -5453,23 +5384,19 @@
       "t": 1796508210,
       "verdict": "update",
       "why": "Updated casualty toll from the previously reported mining attack in Pakistan."
+    },
+    {
+      "confirm": "gemini/gemini-3.5-flash-lite:new",
+      "head": "هشدار رئیس ام آی سیکس درباره دروغ پراکنی روسیه با هوش مصنوعی در انتخابات ⚡️ رئیس سازمان اطلاعات مخفی بریتانیا ",
+      "id": "47f6c5e887",
+      "match": "واکنش سخنگوی وزارت خارجه به اتهام زنی رئیس ام آی سیکس",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "t": 1796515420,
+      "verdict": "unconfirmed-repeat",
+      "why": "The post refers to the same statement by the MI6 chief."
     }
   ],
   "_importance_rescue_log": [
-    {
-      "ai": "ai gemini/gemini-3.1-flash-lite score=0 happened=True scope=local: رویدادهای فرهنگی و کنسرت‌ها در اولویت خبری این کانال نیستند.",
-      "rescued": false,
-      "rule": "low-value",
-      "t": 1796486672,
-      "title": "کنسرت های این هفته تهران کدامند؟"
-    },
-    {
-      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Provincial education meeting, low national impact",
-      "rescued": false,
-      "rule": "routine-metaphorical-topic",
-      "t": 1796488434,
-      "title": "بستر هوش مصنوعی برای آینده سازان یزد؛ ۵۰ درصد دانش آموزان هدف وارد ایران دیجیتال شدند"
-    },
     {
       "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: آموزش غیرحضوری در 8 شهرستان کرمان",
       "rescued": false,
@@ -6015,240 +5942,26 @@
       "rule": "routine-metaphorical-topic",
       "t": 1796513630,
       "title": "تجاوز توپخانه ای رژیم صهیونیستی به جنوب لبنان"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: محلی، تظاهرات شهرچناران بدون اثر ملی",
+      "rescued": false,
+      "rule": "local-routine-low-value",
+      "t": 1796515383,
+      "title": "۲۸۰ شب از حضور پرشور مردم چناران در خیابان ها"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=False scope=local: Snooker final, not major international or national significance",
+      "rescued": false,
+      "rule": "no-concrete-event",
+      "t": 1796515384,
+      "title": "Trump to face world champion Wu in UK final"
     }
   ],
   "_join_button_cleanup_done": true,
   "_mistral_nemo_purge_v1": 1792089848,
   "_mistral_nemo_purge_v2": 1792091005,
   "_published_heads": [
-    {
-      "h": [
-        "اعض",
-        "ال",
-        "انتقل",
-        "اندخت",
-        "تحل",
-        "تخر",
-        "تسلح",
-        "تمن",
-        "خرد",
-        "فرند",
-        "متحد",
-        "مشک",
-        "مل",
-        "نت",
-        "وجد",
-        "پترت"
-      ],
-      "t": 1796465087.2318485,
-      "title": "آمریکا تحویل موشک های پاتریوت به اوکراین را به تأخیر انداخت ⚡️ ایالات متحده با وجود تأمین مالی خرید موشک های پاتریوت از "
-    },
-    {
-      "h": [
-        "اجر",
-        "احتمل",
-        "برگزر",
-        "تفق",
-        "تقبل",
-        "تلش",
-        "جلگر",
-        "دد",
-        "دمکر",
-        "سعد",
-        "سل",
-        "سن",
-        "سنتر",
-        "صحن",
-        "غرنظم",
-        "همکر",
-        "کنگر",
-        "گر"
-      ],
-      "t": 1796465105.281075,
-      "title": "تقابل در کنگره آمریکا بر سر توافق هسته ای ۳۰ ساله با عربستان سعودی ⚡️ دو سناتور دموکرات آمریکایی برای جلوگیری از اجرای ت"
-    },
-    {
-      "h": [
-        "ابلغ",
-        "اتحد",
-        "افزش",
-        "خم",
-        "درصد",
-        "سنت",
-        "شر",
-        "صنف",
-        "قلم",
-        "محصل",
-        "نرخ",
-        "وحد"
-      ],
-      "t": 1796465131.9012432,
-      "title": "افزایش قیمت ۱۸ قلم لبنیات سنتی ابلاغ شد ⚡️ اتحادیه صنف لبنیات تهران قیمت جدید ۱۸ قلم محصولات لبنی سنتی را پس از افزایش ۱"
-    },
-    {
-      "h": [
-        "برعشت",
-        "تپخن",
-        "جنب",
-        "جنگند",
-        "حم",
-        "زبقن",
-        "شهرک",
-        "شکن",
-        "قبرخ",
-        "هدف",
-        "ود",
-        "گسترد",
-        "یگن"
-      ],
-      "t": 1796466937.080682,
-      "title": "حملات هوایی و توپخانه ای اسرائیل به جنوب لبنان ⚡️ جنگنده ها و یگان های توپخانه ارتش اسرائیل مناطقی از جنوب لبنان از جمله"
-    },
-    {
-      "h": [
-        "بدرعبدلعط",
-        "تحل",
-        "تقف",
-        "جهن",
-        "حش",
-        "خرج",
-        "دح",
-        "ددر",
-        "رزن",
-        "سد",
-        "عبس",
-        "عرقچ",
-        "مجمع",
-        "مصر",
-        "گفتگ"
-      ],
-      "t": 1796467029.619576,
-      "title": "رایزنی وزرای خارجه ایران و مصر در دوحه برای توقف جنگ در منطقه ⚡️ سید عباس عراقچی وزیر امور خارجه ایران و بدرعبدالعاطی وز"
-    },
-    {
-      "h": [
-        "اسپس",
-        "افزش",
-        "برنم",
-        "تعلق",
-        "تقف",
-        "دلل",
-        "رز",
-        "سخت",
-        "شرکت",
-        "مدت",
-        "مشکل",
-        "مل",
-        "نش",
-        "هزن",
-        "هند"
-      ],
-      "t": 1796468754.4833744,
-      "title": "توقف پروازهای اسپایس جت هند در پی افزایش هزینه سوخت ناشی از جنگ ایران ⚡️ شرکت هواپیمایی اسپایس جت هند به دلیل مشکلات مال"
-    },
-    {
-      "h": [
-        "ابلغ",
-        "اجر",
-        "اصلح",
-        "تعطل",
-        "خدم",
-        "سع",
-        "قلبف",
-        "قنن",
-        "محمدبقر",
-        "مد",
-        "مدرت",
-        "مسعد",
-        "پزشک",
-        "پنجشنب",
-        "کر"
-      ],
-      "t": 1796468813.887171,
-      "title": "قالیباف قانون اصلاح ساعات کاری و تعطیلی پنجشنبه ها را ابلاغ کرد ⚡️ محمدباقر قالیباف قانون اصلاح ماده ۸۷ قانون مدیریت خدم"
-    },
-    {
-      "h": [
-        "ارتبط",
-        "ال",
-        "انگلس",
-        "تلگرف",
-        "درخست",
-        "دفتر",
-        "دل",
-        "رزنم",
-        "زمن",
-        "لندن",
-        "مبن",
-        "متحد",
-        "مذکر",
-        "منجگر",
-        "نخست"
-      ],
-      "t": 1796470559.3051836,
-      "title": "لندن ادعای ارتباط با تهران در زمینه مذاکرات پایان جنگ را رد کرد ⚡️ دفتر نخست وزیری انگلیس ادعای روزنامه دیلی تلگراف مبنی"
-    },
-    {
-      "h": [
-        "ابن",
-        "اجر",
-        "افزش",
-        "به",
-        "ترم",
-        "درصد",
-        "مرکز",
-        "مسکن",
-        "یفت"
-      ],
-      "t": 1796470575.1011915,
-      "title": "تورم اجاره بهای آبان ماه ۳۳.۸ درصد شد ⚡️ مرکز آمار ایران گزارش داد که تورم اجاره مسکن در آبان ماه ۳۳.۸ درصد افزایش یافته"
-    },
-    {
-      "h": [
-        "اتلف",
-        "ترک",
-        "تشکل",
-        "تکد",
-        "خرج",
-        "خستر",
-        "ددن",
-        "درگر",
-        "دفع",
-        "فد",
-        "فرخ",
-        "لزم",
-        "مسلت",
-        "مشکل",
-        "هک",
-        "پذر",
-        "پم",
-        "چرخ"
-      ],
-      "t": 1796470604.1562452,
-      "title": "فراخوان وزیر خارجه ترکیه برای تشکیل پیمان امنیتی و ائتلاف دفاعی منطقه ای ⚡️ هاکان فیدان وزیر امور خارجه ترکیه با تأکید ب"
-    },
-    {
-      "h": [
-        "احد",
-        "الزم",
-        "تبدل",
-        "تنگ",
-        "جلگر",
-        "حفظ",
-        "خهد",
-        "شرط",
-        "شکست",
-        "قلبف",
-        "محمدبقر",
-        "مدر",
-        "نشد",
-        "نشست",
-        "هرمز",
-        "هستم"
-      ],
-      "t": 1796470626.3838947,
-      "title": "قالیباف: در شرایط جنگ اُحد و پیروز هستیم/ حفظ تنگه هرمز برای جلوگیری از شکست الزامی است ⚡️ محمدباقر قالیباف، رئیس مجلس د"
-    },
     {
       "h": [
         "اتش",
@@ -6665,6 +6378,34 @@
       ],
       "t": 1796508211.926827,
       "title": "کشته شدن ۱۶ نفر در حمله به معدن طلا در جنوب غربی پاکستان ⚡️ حمله مسلحانه به یک معدن طلا در جنوب غربی پاکستان به مرگ ۱۶ ت"
+    },
+    {
+      "h": [
+        "اجد",
+        "اختلف",
+        "اطلع",
+        "انتخب",
+        "اند",
+        "اندخت",
+        "برتن",
+        "تسلحت",
+        "تضعف",
+        "خهد",
+        "درغ",
+        "دمکرس",
+        "ره",
+        "سرسر",
+        "سزم",
+        "سکس",
+        "مج",
+        "مخف",
+        "مصنع",
+        "هش",
+        "هشدر",
+        "پرکن"
+      ],
+      "t": 1796515434.3709135,
+      "title": "هشدار رئیس ام آی سیکس درباره دروغ پراکنی روسیه با هوش مصنوعی در انتخابات ⚡️ رئیس سازمان اطلاعات مخفی بریتانیا هشدار داد "
     }
   ],
   "_published_incidents": [
@@ -6868,84 +6609,6 @@
   ],
   "_published_incidents_v2": true,
   "_published_stories": [
-    {
-      "k": [
-        "ادع",
-        "استن",
-        "انگلس",
-        "اکرن",
-        "تشدد",
-        "تفق",
-        "تلفن",
-        "جمهر",
-        "جنگ",
-        "خرج",
-        "رس",
-        "طلن",
-        "فرنس",
-        "فشر",
-        "مطرح",
-        "مکرن",
-        "نخست",
-        "نشست",
-        "نفتکش",
-        "نگ",
-        "وزر",
-        "پرس"
-      ],
-      "t": 1796379181.4653683,
-      "title": "انگلیس ادعای توافق مکرون و نخست وزیر درباره جنگ اوکراین را رد کرد ⚡️ وزیر خارجه انگلیس در آستانه نشست پاریس درباره تشدید"
-    },
-    {
-      "k": [
-        "استرل",
-        "اطلع",
-        "افش",
-        "امل",
-        "امن",
-        "امنت",
-        "اپلکشن",
-        "بررس",
-        "بنک",
-        "ترخ",
-        "تلد",
-        "تلفن",
-        "خرد",
-        "دد",
-        "دسترس",
-        "رخن",
-        "زنجر",
-        "ست",
-        "سرقت",
-        "شرکت",
-        "شمر",
-        "شمل",
-        "ضمن",
-        "طرح",
-        "عض",
-        "فرش",
-        "فرشگ",
-        "مجمع",
-        "محدد",
-        "مدرک",
-        "مشتر",
-        "ملن",
-        "مند",
-        "مهر",
-        "نشن",
-        "نم",
-        "هت",
-        "هکر",
-        "ورث",
-        "وفدر",
-        "ول",
-        "پگ",
-        "کرت",
-        "گذرژ"
-      ],
-      "t": 1796380477.801587,
-      "title": "افشای اطلاعات ۱۴ میلیون مشتری فروشگاه زنجیره ای وول ورث در استرالیا ⚡️ شرکت خرده فروشی وول ورث استرالیا از دسترسی هکرها "
-    },
     {
       "k": [
         "اتحد",
@@ -9331,6 +8994,45 @@
       ],
       "t": 1796508211.9156902,
       "title": "کشته شدن ۱۶ نفر در حمله به معدن طلا در جنوب غربی پاکستان ⚡️ حمله مسلحانه به یک معدن طلا در جنوب غربی پاکستان به مرگ ۱۶ ت"
+    },
+    {
+      "k": [
+        "اثرگذر",
+        "اجد",
+        "اختلف",
+        "ارشد",
+        "ارپ",
+        "استفد",
+        "اطلع",
+        "اطلعت",
+        "انتخب",
+        "اند",
+        "اندخت",
+        "برتن",
+        "تسلحت",
+        "تضعف",
+        "خهد",
+        "درغ",
+        "دمکرس",
+        "رس",
+        "رش",
+        "ره",
+        "سرسر",
+        "سزم",
+        "سکس",
+        "قصد",
+        "مج",
+        "مخف",
+        "مسک",
+        "مصنع",
+        "مقم",
+        "هش",
+        "هشدر",
+        "پرکن",
+        "کلد"
+      ],
+      "t": 1796515434.3583086,
+      "title": "هشدار رئیس ام آی سیکس درباره دروغ پراکنی روسیه با هوش مصنوعی در انتخابات ⚡️ رئیس سازمان اطلاعات مخفی بریتانیا هشدار داد "
     }
   ],
   "_telegram_errors": [
@@ -9944,7 +9646,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1796513482
+    "at": 1796515278
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -9959,14 +9661,14 @@
     "last_status": 402
   },
   "gemini:gemini-3.6-flash": {
-    "disabled_until": 1796514198,
-    "last_failure": 1796513598,
+    "disabled_until": 1796515995,
+    "last_failure": 1796515395,
     "last_status": 429
   },
   "gemini:gemini-3.8-flash": {
-    "disabled_until": 1796513898.0,
-    "last_failure": 1796513598,
-    "last_status": 599
+    "disabled_until": 1796515990,
+    "last_failure": 1796515390,
+    "last_status": 429
   },
   "github:openai/gpt-4.1-mini": {
     "disabled_until": 1791937176.0,
@@ -9979,6 +9681,14 @@
     "last_error": "bad body JSONDecodeError: OK\r\n",
     "last_failure": 1791936876,
     "last_status": 599
+  },
+  "groq:openai/gpt-oss-120b": {
+    "last_quality_failure": 1796515389,
+    "last_status": 422
+  },
+  "groq:openai/gpt-oss-20b": {
+    "last_quality_failure": 1796515390,
+    "last_status": 422
   },
   "groq:qwen/qwen3-32b": {
     "disabled_until": 1792151656.0,
