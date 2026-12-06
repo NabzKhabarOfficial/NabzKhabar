@@ -1,14 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR BATCH groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1796591031
-    },
-    {
-      "e": "EDITOR BATCH gemini/gemini-3.5-flash-lite: no usable verdict",
-      "t": 1796591035
-    },
-    {
       "e": "EDITOR BATCH: 5/5 via gemini/gemini-3.1-flash-lite",
       "t": 1796591041
     },
@@ -159,32 +151,40 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 6x, groq:openai/gpt-oss-20b held 5x",
       "t": 1796596445
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1796598206
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 2x, groq:openai/gpt-oss-20b held 1x",
+      "t": 1796598243
     }
   ],
   "_ai_pace": {
     "gemini:gemini-3.1-flash-lite": {
       "day": "2026-12-06",
-      "n": 94
+      "n": 95
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-06",
-      "n": 159
+      "n": 160
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-06",
-      "n": 70
+      "n": 71
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-12-06",
-      "n": 70
+      "n": 71
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-06",
-      "n": 89
+      "n": 90
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-12-06",
-      "n": 89
+      "n": 90
     },
     "openrouter:*": {
       "day": "2026-12-05",
@@ -492,21 +492,21 @@
     "2026-12-06": {
       "gemini:gemini-3.1-flash-lite": {
         "429": 0,
-        "calls": 116,
+        "calls": 117,
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 115,
+        "ok": 116,
         "other": 1
       },
       "gemini:gemini-3.5-flash-lite": {
         "429": 0,
-        "calls": 202,
+        "calls": 203,
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 201,
+        "ok": 202,
         "other": 1
       },
       "gemini:gemini-3.6-flash": {
-        "429": 55,
-        "calls": 75,
+        "429": 56,
+        "calls": 76,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
         "ok": 17,
@@ -522,23 +522,29 @@
       },
       "groq:openai/gpt-oss-120b": {
         "429": 0,
-        "calls": 89,
+        "calls": 90,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"ma",
-        "ok": 71,
+        "ok": 72,
         "other": 18
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 89,
+        "calls": 90,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 54,
+        "ok": 55,
         "other": 35
+      },
+      "mistral:ministral-8b-latest": {
+        "429": 0,
+        "calls": 2,
+        "ok": 2,
+        "other": 0
       },
       "mistral:open-mistral-nemo": {
         "429": 53,
-        "calls": 171,
+        "calls": 173,
         "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "ok": 118,
+        "ok": 120,
         "other": 0
       }
     }
@@ -1281,12 +1287,6 @@
       "topic": "فناوری",
       "until": 1796598224.987935
     },
-    "v5|hull end bournemouth's unbeaten run with ruthless away victory": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: Premier League match, not a final",
-      "topic": "ورزش",
-      "until": 1796598202.7170093
-    },
     "v5|iran says it seized us sea drone that rescued downed f-16 pilot": {
       "ok": true,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=8 happened=True scope=world: توقیف پهپاد دریایی آمریکا و رخداد مهم نظامی",
@@ -1358,12 +1358,6 @@
       "reason": "ai gemini/gemini-3.1-flash-lite score=1 happened=True scope=local: Minor sports injury update, lacks national or international significance.",
       "topic": "ورزش",
       "until": 1796682819.016791
-    },
-    "v5|stand-in kopylov beats adesanya with two days' notice": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=world: UFC fight not top-tier international news",
-      "topic": "ورزش",
-      "until": 1796598202.2279794
     },
     "v5|surfer dies in shark attack in eastern australia": {
       "ok": false,
@@ -2058,6 +2052,12 @@
       "topic": "جامعه",
       "until": 1796668427.2648969
     },
+    "v5|تاکر کارلسون از مصاحبه با عراقچی خبر داد": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: مصاحبه رسانه‌ای، نه تصمیم یا رویداد مهم",
+      "topic": "سیاست",
+      "until": 1796684606.5642416
+    },
     "v5|تاکید رییس نظام پزشکی مشهد بر تعطیلی مراکز آموزشی و دانشگاه ها برای کنترل آنفلوآنزا": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Regional flu closure advice, limited national significance",
@@ -2645,6 +2645,12 @@
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=iran_national: انتخابات کمیته پارالمپیک، رقابت داخلی",
       "topic": "ورزش",
       "until": 1796614366.1825035
+    },
+    "v5|دویست و هشتاد و یکمین شب تجمعات مردم زنجان در میدان": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: جمعیت محلی در میدان تجمع کردند",
+      "topic": "جامعه",
+      "until": 1796684607.1063604
     },
     "v5|دویست و هشتادویکمین شب تجمعات مردم کرج": {
       "ok": false,
@@ -5089,20 +5095,6 @@
   ],
   "_importance_rescue_log": [
     {
-      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: دپلمات اظهار نظر، بدون تصمیم یا اثر بزرگ",
-      "rescued": false,
-      "rule": "routine-statement",
-      "t": 1796569421,
-      "title": "یک دیپلمات ایرانی: کشورهای منطقه بر تعیین منافع خود بدون دیکته قدرت های خارجی تأکید دارند"
-    },
-    {
-      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: آمار تولدهای استانی، اهمیت ملی کم",
-      "rescued": false,
-      "rule": "low-value",
-      "t": 1796569422,
-      "title": "تولد بیش از ۱۸ هزار نوزاد در هرمزگان"
-    },
-    {
       "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: استاندار درباره نقش حسابداران در سلامت مالی صحبت کرد",
       "rescued": false,
       "rule": "below-event-threshold",
@@ -5647,6 +5639,20 @@
       "rule": "no-concrete-event",
       "t": 1796596419,
       "title": "Runner hurt in Colombia crash improving, say team"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: مصاحبه رسانه‌ای، نه تصمیم یا رویداد مهم",
+      "rescued": false,
+      "rule": "no-concrete-event",
+      "t": 1796598206,
+      "title": "تاکر کارلسون از مصاحبه با عراقچی خبر داد"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: جمعیت محلی در میدان تجمع کردند",
+      "rescued": false,
+      "rule": "local-routine-low-value",
+      "t": 1796598207,
+      "title": "دویست و هشتاد و یکمین شب تجمعات مردم زنجان در میدان"
     }
   ],
   "_join_button_cleanup_done": true,
@@ -10394,7 +10400,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1796596289
+    "at": 1796598085
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -10409,17 +10415,17 @@
     "last_status": 402
   },
   "gemini:gemini-3.1-flash-lite": {
-    "last_quality_failure": 1796596442,
+    "last_quality_failure": 1796598234,
     "last_status": 422
   },
   "gemini:gemini-3.5-flash-lite": {
-    "last_quality_failure": 1796596438,
+    "last_quality_failure": 1796598230,
     "last_status": 422
   },
   "gemini:gemini-3.6-flash": {
-    "disabled_until": 1796596712.0,
-    "last_failure": 1796596412,
-    "last_status": 503
+    "disabled_until": 1796598825,
+    "last_failure": 1796598225,
+    "last_status": 429
   },
   "gemini:gemini-3.8-flash": {
     "disabled_until": 1796597003,
@@ -10444,7 +10450,7 @@
     "last_status": 404
   },
   "mistral:ministral-8b-latest": {
-    "last_quality_failure": 1796379242,
+    "last_quality_failure": 1796598242,
     "last_status": 422
   },
   "mistral:mistral-large-latest": {
@@ -10459,7 +10465,7 @@
   },
   "mistral:open-mistral-nemo": {
     "last_failure": 1796402068,
-    "last_quality_failure": 1796594643,
+    "last_quality_failure": 1796598237,
     "last_status": 422
   },
   "openrouter:apodex/apodex-1.1-mini:free": {
@@ -10513,11 +10519,6 @@
     "disabled_until": 1796502951,
     "last_failure": 1796502891,
     "last_status": 422
-  },
-  "openrouter:ministral-8b-latest": {
-    "disabled_until": 1796503471,
-    "last_failure": 1796502871,
-    "last_status": 429
   },
   "openrouter:mistral-small-latest": {
     "disabled_until": 1792091270,
