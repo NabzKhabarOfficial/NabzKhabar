@@ -1,22 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1796509988
-    },
-    {
-      "e": "EDITOR BATCH groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1796509988
-    },
-    {
-      "e": "EDITOR BATCH: 2/2 via gemini/gemini-3.1-flash-lite",
-      "t": 1796509993
-    },
-    {
-      "e": "AI PACE: groq:openai/gpt-oss-120b held 3x, groq:openai/gpt-oss-20b held 1x",
-      "t": 1796509993
-    },
-    {
       "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
       "t": 1796511802
     },
@@ -159,32 +143,48 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 3x",
       "t": 1796517358
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1796518988
+    },
+    {
+      "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1796518989
+    },
+    {
+      "e": "EDITOR BATCH: 2/2 via groq/openai/gpt-oss-20b",
+      "t": 1796518990
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 3x, groq:openai/gpt-oss-20b held 1x",
+      "t": 1796519007
     }
   ],
   "_ai_pace": {
     "gemini:gemini-3.1-flash-lite": {
       "day": "2026-12-05",
-      "n": 111
+      "n": 112
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-05",
-      "n": 191
+      "n": 192
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-05",
-      "n": 82
+      "n": 83
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-12-05",
-      "n": 82
+      "n": 83
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-06",
-      "n": 6
+      "n": 8
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-12-06",
-      "n": 6
+      "n": 8
     },
     "openrouter:*": {
       "day": "2026-12-05",
@@ -492,48 +492,48 @@
     "2026-12-06": {
       "gemini:gemini-3.1-flash-lite": {
         "429": 0,
-        "calls": 1,
-        "ok": 1,
+        "calls": 2,
+        "ok": 2,
         "other": 0
       },
       "gemini:gemini-3.5-flash-lite": {
         "429": 0,
-        "calls": 3,
-        "ok": 3,
+        "calls": 4,
+        "ok": 4,
         "other": 0
       },
       "gemini:gemini-3.6-flash": {
+        "429": 5,
+        "calls": 5,
+        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
+        "ok": 0,
+        "other": 0
+      },
+      "gemini:gemini-3.8-flash": {
         "429": 4,
         "calls": 4,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "ok": 0,
         "other": 0
       },
-      "gemini:gemini-3.8-flash": {
-        "429": 3,
-        "calls": 3,
-        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
-        "ok": 0,
-        "other": 0
-      },
       "groq:openai/gpt-oss-120b": {
         "429": 0,
-        "calls": 6,
-        "ok": 6,
+        "calls": 8,
+        "ok": 8,
         "other": 0
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 6,
+        "calls": 8,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 2,
+        "ok": 4,
         "other": 4
       },
       "mistral:open-mistral-nemo": {
         "429": 1,
-        "calls": 4,
+        "calls": 5,
         "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "ok": 3,
+        "ok": 4,
         "other": 0
       }
     }
@@ -1147,12 +1147,6 @@
       "reason": "ai gemini/gemini-3.1-flash-lite score=1 happened=True scope=world: این یک مطلب آموزشی و سبک زندگی در حوزه فناوری است.",
       "topic": "فناوری",
       "until": 1796594583.5802696
-    },
-    "v5|armed fighters take foreign hostages at pakistan’s barrick copper-gold mine": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.1-flash-lite batch score=7 happened=True scope=world: Hostage-taking of foreign nationals at a major industrial site is international news.",
-      "topic": "نظامی",
-      "until": 1796528020.6577785
     },
     "v5|as f-16 downed near hormuz, how many us aircraft impacted in iran war?": {
       "ok": false,
@@ -2189,6 +2183,12 @@
       "topic": "سیاست",
       "until": 1796549689.2666733
     },
+    "v5|ترکیه برای گرفتن اف-۳۵ با اس-۴۰۰های روسی چه خواهد کرد؟": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=2 happened=False scope=local: Speculation on Turkey's F-35 decision.",
+      "topic": "سیاست",
+      "until": 1796605390.6210217
+    },
     "v5|ترکیه: تأثیر تجاوز علیه ایران بر عرضه انرژی ۷ برابر جنگ اوکراین است": {
       "ok": true,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: Official statement by a government minister regarding global energy security.",
@@ -2506,12 +2506,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=8 happened=True scope=iran_national: موضع‌گیری رسمی و مهم عضو مجلس درباره بودجه و حقوق.",
       "topic": "اقتصاد",
       "until": 1796540723.5248032
-    },
-    "v5|حدود ۳۰ میلیون آمریکایی فاقد بیمه درمانی هستند": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.1-flash-lite score=3 happened=True scope=world: Routine statistical report on US healthcare, lacks immediate global impact.",
-      "topic": "سلامت",
-      "until": 1796528013.3569632
     },
     "v5|حذف یک باره درآمدهای نفتی از بودجه منطقی نیست/حرکت به سمت اقتصاد بدون نفت باید تدریجی باشد": {
       "ok": false,
@@ -2921,12 +2915,6 @@
       "topic": "سیاست",
       "until": 1796529804.7837234
     },
-    "v5|روزنامه اطلاعات: نه توافق پایدار در منطقه ممکن است، نه احتمال جنگ فراگیر وجود دارد / حتی اسرائیل با وجود اعتقاد به حمله، از پیامدهای آن نگران است": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=False scope=iran_national: This is an analytical opinion piece, not an official government decision.",
-      "topic": "سیاست",
-      "until": 1796528020.6703272
-    },
     "v5|روزهای محرم رزمندگان جنگ": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=0 happened=False scope=local: Historical/cultural commentary with no current news event.",
@@ -3142,6 +3130,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=7 happened=True scope=iran_national: Concrete government decision affecting industrial costs and market prices.",
       "topic": "اقتصاد",
       "until": 1796576696.220418
+    },
+    "v5|سوءاستفاده از سیم کارت ها با نظارت بر احراز هویت کاهش می یابد": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=local: سیاست‌گذاری محلی، عدم تأیید تصمیم رسمی",
+      "topic": "قضایی",
+      "until": 1796605389.0288374
     },
     "v5|سیل خروشان خونخواهی رهبر شهید در مازندران": {
       "ok": false,
@@ -3593,6 +3587,12 @@
       "topic": "سیاست",
       "until": 1796556927.3088078
     },
+    "v5|لوپن: اروپا باید برای حل وفصل مناقشه اوکراین با پوتین گفت وگو کند": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=world: Political comment, no concrete decision or event",
+      "topic": "سیاست",
+      "until": 1796605388.5748565
+    },
     "v5|مادر کارتر، آذر ۱۳۵۸: اگر یک میلیون دلار داشتم یک آدم کش حرفه ای استخدام کرده و طرح ترور آیت الله خمینی را به مرحله اجرا درمی آوردم": {
       "ok": false,
       "reason": "ai gemini/gemini-3.8-flash batch score=1 happened=True scope=world: روایت تاریخی مربوط به سال ۱۳۵۸ و فاقد ارزش خبری روز.",
@@ -4028,6 +4028,12 @@
       "topic": "نظامی",
       "until": 1796582024.9125683
     },
+    "v5|هگست خطاب به متحدان واشنگتن: بیش از خودتان نگران امنیت شما نخواهیم بود": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-120b score=7 happened=True scope=world: بیانیه رسمی وزیر دفاع آمریکا، تأثیر بر روابط امنیتی جهانی",
+      "topic": "نظامی",
+      "until": 1796605387.7616417
+    },
     "v5|هیچ واحد صنعتی در خراسان رضوی به دلیل کمبود مواد اولیه متوقف نشده است": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=2 happened=False scope=local: Provincial official's routine report on local industry status, low importance.",
@@ -4310,12 +4316,6 @@
       "topic": "جامعه",
       "until": 1796582357.3585348
     },
-    "v5|پیشنهاد افزایش ۷۵ درصدی تعرفه پرستاری": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.1-flash-lite score=3 happened=True scope=iran_national: پیشنهاد برای آینده است و هنوز تصمیم قطعی اتخاذ نشده است.",
-      "topic": "سلامت",
-      "until": 1796528015.0221577
-    },
     "v5|پیشنهاد ترمیم حقوق و دست خالی دولت": {
       "ok": false,
       "reason": "ai gemini/gemini-3.8-flash batch score=2 happened=False scope=iran_national: گزارش تحلیلی درباره بلاتکلیفی موضوع ترمیم حقوق بدون رویداد مشخص.",
@@ -4501,6 +4501,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=7 happened=True scope=world: Official announcement by IAEA head regarding nuclear facility safety.",
       "topic": "سیاست",
       "until": 1796553304.817948
+    },
+    "v5|گروگان گیری در معدن مس و طلای پاکستان؛ هشت نفر در عملیات آزادسازی گروگان ها کشته شدند": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=7 happened=True scope=world: 8 killed in Pakistani mine hostage rescue.",
+      "topic": "حادثه",
+      "until": 1796605390.6051795
     },
     "v5|گروگانگیری در معدنی در پاکستان توسط عناصر تروریستی؛ رهایی ۹۵۰ نفر، ۸ کشته و ۱۴ زخمی": {
       "ok": true,
@@ -4718,12 +4724,6 @@
       "topic": "جامعه",
       "until": 1796555117.9609864
     },
-    "v5|۸ نفر همچنان مفقود در حادثه دریایی بندر انزلی؛ بسیج ۱۵۳ تیم عملیاتی برای یافتن مفقودان": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.1-flash-lite batch score=6 happened=True scope=iran_national: Maritime disaster with multiple missing persons is a significant national incident.",
-      "topic": "حادثه",
-      "until": 1796528020.6795378
-    },
     "v5|۸ هزار میلیارد تومان از پرونده های مولدسازی لرستان آماده ورود به مزایده است": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=local: خبر استانی مربوط به مولدسازی دارایی‌ها در لرستان کم‌اهمیت است",
@@ -4822,6 +4822,10 @@
     "پایان گروگانگیری در پاکستان/ ۸ نفر از جمله سه تبعه خارجی کشته شدند": {
       "reason": "content_duplicate",
       "until": 1796520899.3303795
+    },
+    "گروگان گیری در معدن مس و طلای پاکستان؛ هشت نفر در عملیات آزادسازی گروگان ها کشته شدند": {
+      "reason": "content_duplicate",
+      "until": 1796540607.1999147
     },
     "گفت وگوی تلفنی الزیدی و الشرع درباره تقویت روابط دوجانبه و تحولات منطقه": {
       "reason": "content_duplicate",
@@ -5405,27 +5409,6 @@
   ],
   "_importance_rescue_log": [
     {
-      "ai": "ai gemini/gemini-3.5-flash-lite score=5 happened=True scope=iran_national: دیدار وزیر خارجه ایران و عراق در حاشیه مجمع دوحه",
-      "rescued": false,
-      "rule": "routine-statement",
-      "t": 1796488452,
-      "title": "عراقچی و فواد حسین دیدار و گفت وگو کردند"
-    },
-    {
-      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Proposal only, no decision, limited impact",
-      "rescued": false,
-      "rule": "below-event-threshold",
-      "t": 1796490266,
-      "title": "پیشنهادمعتمدیان برای تشکیل شورای حل اختلاف تخصصی دراتاق بازرگانی تهران"
-    },
-    {
-      "ai": "ai gemini/gemini-3.5-flash-lite score=2 happened=False scope=iran_national: سخنان مقام دولتی درباره نقش زنان، فاقد رویداد عینی و ملی مهم.",
-      "rescued": false,
-      "rule": "below-event-threshold",
-      "t": 1796490278,
-      "title": "نقش آفرینی زنان در بازسازی زیرساخت های کشور"
-    },
-    {
       "ai": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=local: خالی بودن ۵۰۰ هزار ویلا، گاز روشن، وضعیت محلی",
       "rescued": false,
       "rule": "below-event-threshold",
@@ -5963,6 +5946,27 @@
       "rule": "no-concrete-event",
       "t": 1796517344,
       "title": "10 fun tiny gadgets you've probably never heard of"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=7 happened=True scope=world: بیانیه رسمی وزیر دفاع آمریکا، تأثیر بر روابط امنیتی جهانی",
+      "rescued": true,
+      "rule": "strict-source-below-importance(9<10)",
+      "t": 1796518987,
+      "title": "هگست خطاب به متحدان واشنگتن: بیش از خودتان نگران امنیت شما نخواهیم بود"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=world: Political comment, no concrete decision or event",
+      "rescued": false,
+      "rule": "routine-statement",
+      "t": 1796518988,
+      "title": "لوپن: اروپا باید برای حل وفصل مناقشه اوکراین با پوتین گفت وگو کند"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=local: سیاست‌گذاری محلی، عدم تأیید تصمیم رسمی",
+      "rescued": false,
+      "rule": "strict-source-below-importance(9<10)",
+      "t": 1796518989,
+      "title": "سوءاستفاده از سیم کارت ها با نظارت بر احراز هویت کاهش می یابد"
     }
   ],
   "_join_button_cleanup_done": true,
@@ -9653,7 +9657,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1796517262
+    "at": 1796518887
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -9667,14 +9671,18 @@
     "last_failure": 1791935762,
     "last_status": 402
   },
+  "gemini:gemini-3.1-flash-lite": {
+    "last_quality_failure": 1796519002,
+    "last_status": 422
+  },
   "gemini:gemini-3.6-flash": {
-    "disabled_until": 1796517949,
-    "last_failure": 1796517349,
+    "disabled_until": 1796519596,
+    "last_failure": 1796518996,
     "last_status": 429
   },
   "gemini:gemini-3.8-flash": {
-    "disabled_until": 1796517945,
-    "last_failure": 1796517345,
+    "disabled_until": 1796519592,
+    "last_failure": 1796518992,
     "last_status": 429
   },
   "github:openai/gpt-4.1-mini": {
