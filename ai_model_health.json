@@ -1,18 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR GATE gemini/gemini-3.8-flash: HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"statu",
-      "t": 1796677446
-    },
-    {
-      "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1796677451
-    },
-    {
-      "e": "EDITOR BATCH groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1796677451
-    },
-    {
       "e": "EDITOR BATCH: 8/8 via gemini/gemini-3.1-flash-lite",
       "t": 1796677461
     },
@@ -159,32 +147,44 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 9x, groq:openai/gpt-oss-20b held 7x",
       "t": 1796682850
+    },
+    {
+      "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1796686387
+    },
+    {
+      "e": "EDITOR BATCH: 3/3 via groq/openai/gpt-oss-20b",
+      "t": 1796686388
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 6x, groq:openai/gpt-oss-20b held 5x",
+      "t": 1796686433
     }
   ],
   "_ai_pace": {
     "gemini:gemini-3.1-flash-lite": {
       "day": "2026-12-07",
-      "n": 87
+      "n": 89
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-07",
-      "n": 150
+      "n": 153
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-07",
-      "n": 64
+      "n": 66
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-12-07",
-      "n": 61
+      "n": 63
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-07",
-      "n": 89
+      "n": 90
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-12-07",
-      "n": 89
+      "n": 90
     },
     "openrouter:*": {
       "day": "2026-12-07",
@@ -491,29 +491,29 @@
     "2026-12-07": {
       "gemini:gemini-3.1-flash-lite": {
         "429": 0,
-        "calls": 114,
+        "calls": 116,
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 71,
+        "ok": 73,
         "other": 43
       },
       "gemini:gemini-3.5-flash-lite": {
         "429": 0,
-        "calls": 224,
+        "calls": 227,
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 204,
+        "ok": 207,
         "other": 20
       },
       "gemini:gemini-3.6-flash": {
-        "429": 54,
-        "calls": 74,
+        "429": 56,
+        "calls": 76,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
         "ok": 19,
         "other": 1
       },
       "gemini:gemini-3.8-flash": {
-        "429": 54,
-        "calls": 83,
+        "429": 55,
+        "calls": 84,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
         "ok": 0,
@@ -521,16 +521,16 @@
       },
       "groq:openai/gpt-oss-120b": {
         "429": 0,
-        "calls": 89,
+        "calls": 90,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 71,
+        "ok": 72,
         "other": 18
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 89,
+        "calls": 90,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 62,
+        "ok": 63,
         "other": 27
       },
       "mistral:ministral-8b-latest": {
@@ -541,10 +541,10 @@
         "other": 0
       },
       "mistral:open-mistral-nemo": {
-        "429": 154,
-        "calls": 315,
+        "429": 155,
+        "calls": 318,
         "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "ok": 161,
+        "ok": 163,
         "other": 0
       },
       "openrouter:baidu/ernie-5.5-flash-preview:free": {
@@ -1225,6 +1225,13 @@
       "t": 1796682848.9519842,
       "title": "ترامپ: ممکن است نظامیان خود را از آسیا و اروپا خارج کنیم",
       "urgent": false
+    },
+    {
+      "label": "فناوری",
+      "level": 5,
+      "t": 1796686402.8442688,
+      "title": "حمله سایبری به سیستم پرداخت های وزارت خارجه آمریکا",
+      "urgent": false
     }
   ],
   "_digest_last_date": "2026-12-07",
@@ -1370,12 +1377,6 @@
       "topic": "نظامی",
       "until": 1796699045.0951302
     },
-    "v5|runner hurt in colombia crash improving, say team": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.1-flash-lite score=1 happened=True scope=local: Minor sports injury update, lacks national or international significance.",
-      "topic": "ورزش",
-      "until": 1796682819.016791
-    },
     "v5|search on for canadian pilot who crash-landed in florida after cuba stunt": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite score=2 happened=True scope=world: Minor international incident involving a private pilot, lacks major global impact.",
@@ -1394,17 +1395,17 @@
       "topic": "جامعه",
       "until": 1796724326.975202
     },
+    "v5|trump threatens ukraine aid, military shift over budget row with democrats": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=8 happened=True scope=world: Trump threatens Ukraine aid amid budget dispute",
+      "topic": "سیاست",
+      "until": 1796772788.3026552
+    },
     "v5|trump wins third uk championship title": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite score=3 happened=True scope=world: قهرمانی اسنوکر جزو اخبار درجه یک جهانی نیست.",
       "topic": "ورزش",
       "until": 1796689996.455127
-    },
-    "v5|ukraine’s general drapatyi sees “no reason” for talks with russia": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.1-flash-lite batch score=7 happened=True scope=world: Official position by a top military commander regarding war and negotiations.",
-      "topic": "سیاست",
-      "until": 1796685537.856701
     },
     "v5|un appeals for $37 billion aid for 2027 as ebola, wars, climate change fuel needs": {
       "ok": true,
@@ -1612,6 +1613,12 @@
       "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Protest blocking streets in Beirut, not a major national event",
       "topic": "سیاست",
       "until": 1796769169.3515913
+    },
+    "v5|ادعاهای مطرح شده درباره برنامه هسته ای ایران صحت ندارد": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=8 happened=True scope=world: Iran denies nuclear claims, rejects UNSC allegations",
+      "topic": "سیاست",
+      "until": 1796772788.3199782
     },
     "v5|ادعای حزب آیزنکوت: تشکیل کابینه مانع حمله مشترک به ایران نخواهد شد": {
       "ok": true,
@@ -2024,12 +2031,6 @@
       "topic": "جامعه",
       "until": 1796722429.020063
     },
-    "v5|تاکر کارلسون از مصاحبه با عراقچی خبر داد": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: مصاحبه رسانه‌ای، نه تصمیم یا رویداد مهم",
-      "topic": "سیاست",
-      "until": 1796684606.5642416
-    },
     "v5|تاکر کارلسون از گفت وگو با عراقچی درباره مسیر صلح با ایران خبر داد": {
       "ok": true,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: High-level diplomatic communication regarding Iran-US relations is top-tier.",
@@ -2282,12 +2283,6 @@
       "topic": "سیاست",
       "until": 1796726069.9514716
     },
-    "v5|حضور مردم رامیان در موج ۲۸۱ تجمعات شبانه": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: مظاهرات محلی در رامیان",
-      "topic": "جامعه",
-      "until": 1796682801.641495
-    },
     "v5|حضور پرشمار استقلالی ها در بصره؛ بلیت ها در بازار سیاه ۵۰۰ دینار!": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=iran_national: Fans travel to Iraq, black market tickets sold",
@@ -2306,17 +2301,17 @@
       "topic": "جامعه",
       "until": 1796700793.3523817
     },
-    "v5|حمله به یک نیروگاه برق در جنوب غربی عربستان": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: Attack on energy infrastructure in the Middle East is world news.",
-      "topic": "نظامی",
-      "until": 1796685537.8323126
-    },
     "v5|حمله تند بن گویر به آیزنکوت و زیر سوال بردن مشروعیتش برای تشکیل کابینه": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=5 happened=True scope=world: مناقشه سیاسی داخلی در اسرائیل، اهمیت درجه دوم دارد.",
       "topic": "سیاست",
       "until": 1796713454.4845304
+    },
+    "v5|حمله سایبری به سیستم انتقال مالی وزارت خارجه آمریکا": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-120b score=8 happened=True scope=world: US State Dept cyberattack impacts global financial transfers",
+      "topic": "فناوری",
+      "until": 1796772787.114532
     },
     "v5|حمله سعودی به تاسیسات گاز در تعز/ شکار ۵ پهپاد عربستان در یمن": {
       "ok": true,
@@ -2498,12 +2493,6 @@
       "topic": "سیاست",
       "until": 1796767406.1393466
     },
-    "v5|دویست و هشتاد و یکمین شب تجمعات مردم زنجان در میدان": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: جمعیت محلی در میدان تجمع کردند",
-      "topic": "جامعه",
-      "until": 1796684607.1063604
-    },
     "v5|دیار آفتاب، ۲۸۲ شب است که پای بیعت با رهبر استوار مانده است": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: Video shows local pledge to Supreme Leader",
@@ -2563,12 +2552,6 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=False scope=world: گزارش تحلیلی و عمومی درباره فناوری بدون رویداد مشخص.",
       "topic": "فناوری",
       "until": 1796755046.8758295
-    },
-    "v5|رسانه صهیونیستی: ۱۰۰ شهروند اسرائیلی از ۷ اکتبر ۲۰۲۳ به جاسوسی برای ایران متهم شدند": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=7 happened=True scope=world: متهم شدن صد شهروند اسرائیلی به جاسوسی برای ایران",
-      "topic": "نظامی",
-      "until": 1796682800.2561266
     },
     "v5|رشد ۲ درصدی تولید مواد معدنی کشور در نیمه نخست ۱۴۰۵/ افزایش ۱۵۳ میلیون تنی ذخایر مس": {
       "ok": false,
@@ -3008,12 +2991,6 @@
       "topic": "نظامی",
       "until": 1796765627.4475408
     },
-    "v5|فریاد خونخواهی رهبر شهید توسط جانفدایان اندیمشک": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=local: گردهمایی محلی و استانی است و اهمیت ملی ندارد",
-      "topic": "جامعه",
-      "until": 1796682813.5701292
-    },
     "v5|فعال بودن ۱۰۰ فروند هواپیمادر کشور/ قیمت بلیت تهران_ مشهد ۷ تا ۱۵ میلیون تومان است": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=True scope=iran_national: Routine report on aviation fleet status and ticket pricing.",
@@ -3134,12 +3111,6 @@
       "topic": "اقتصاد",
       "until": 1796749488.9688203
     },
-    "v5|مجلس شورای اسلامی پیگیر افزایش دوباره حقوق کارکنان و کارگران تا پایان سال جاری است": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=4 happened=False scope=iran_national: پیگیری و تمایل نمایندگان مجلس، هنوز تصمیم قطعی دولت نیست",
-      "topic": "اقتصاد",
-      "until": 1796682821.9269803
-    },
     "v5|مجلس پیگیر افزایش دوباره حقوق ها پیش از پایان سال است": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=False scope=iran_national: اظهارات یک نماینده درباره موضوعی که هنوز مصوبه نهایی ندارد.",
@@ -3229,12 +3200,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=1 happened=False scope=local: خبر محلی و درخواست مشارکت مالی برای مدرسه سازی در رودان",
       "topic": "جامعه",
       "until": 1796731484.6338673
-    },
-    "v5|مروی: هنر تنها در پیوند با ارزش های الهی جاودانه می شود": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=local: سخنان تولیت آستان قدس درباره هنر، خبری غیرراهبردی است.",
-      "topic": "جامعه",
-      "until": 1796685531.9278033
     },
     "v5|مرکز مبادله نرخ حواله دلار، یورو و سه ارز دیگر را اعلام کرد": {
       "ok": false,
@@ -3397,6 +3362,12 @@
       "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Routine university remarks, no national significance",
       "topic": "جامعه",
       "until": 1796720660.2222323
+    },
+    "v5|نامه ایران به شورای امنیت سازمان ملل در اعتراض به نشست «غیرقانونی و خارج از رویه» آن": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=8 happened=True scope=world: Iran protests UN meeting, letter to UNSC",
+      "topic": "سیاست",
+      "until": 1796772788.311643
     },
     "v5|نبض خبر با ایرنا سمنان؛ کسب رتبه نخست کشور در ژئوکدینگ تا آغاز برداشت چای ترش": {
       "ok": false,
@@ -3620,12 +3591,6 @@
       "topic": "نظامی",
       "until": 1796733303.518685
     },
-    "v5|پایان بهسازی بوستان خواجوی کرمانی و رونمایی از اِلمان «گذر سیاوش از آتش»": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Local park renovation ceremony, no national impact",
-      "topic": "جامعه",
-      "until": 1796682801.10791
-    },
     "v5|پایان جنگ علیه ایران یا تعطیلی دولت فدرال پیش از کریسمس؟": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=False scope=world: تحلیل و گمانه‌زنی درباره تصمیمات آینده کنگره آمریکا است.",
@@ -3685,12 +3650,6 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=7 happened=True scope=world: Mass casualties exceeding 10 people in civil unrest.",
       "topic": "حادثه",
       "until": 1796706275.5800903
-    },
-    "v5|پنتاگون پس از حادثه جنگنده اف-۱۶، اصطلاح «آتش خودی» را کنار می گذارد": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=world: تصمیم رسمی پنتاگون درباره تغییر اصطلاحات نظامی مهم",
-      "topic": "نظامی",
-      "until": 1796682821.9113064
     },
     "v5|پیروزی جزیره قشم در لیگ دسته اول فوتبال کشور": {
       "ok": false,
@@ -3848,12 +3807,6 @@
       "topic": "سیاست",
       "until": 1796745957.1188905
     },
-    "v5|گفت وگوی زلنسکی با وزیر دفاع انگلیس درمورد تقویت پدافند اوکراین": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.1-flash-lite batch score=4 happened=True scope=world: Routine diplomatic meeting and discussion on defense cooperation.",
-      "topic": "سیاست",
-      "until": 1796685537.8716521
-    },
     "v5|گفت وگوی مکرون و برنهام نشان داد اروپایی ها از تاریخ درس نگرفته اند": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=3 happened=False scope=world: اظهارنظر و تحلیل سفیر روسیه درباره مواضع مقامات اروپایی",
@@ -3901,12 +3854,6 @@
       "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: پیشرفت زیرساخت دیجیتال در شهر قم",
       "topic": "فناوری",
       "until": 1796688179.8774886
-    },
-    "v5|یک تصویرساز: تصویرگری کتاب کودک در ایران قربانی کم توجهی ناشران شده است": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=False scope=local: انتقاد یک تصویرساز از وضعیت نشر کتاب کودک اهمیت ملی ندارد",
-      "topic": "جامعه",
-      "until": 1796685523.6709566
     },
     "v5|۱۳۶ جوان مهارتی البرزی به مرحله ملی مسابقات مهارت آموزی راه یافتند": {
       "ok": false,
@@ -4006,15 +3953,13 @@
       "reason": "ai gemini/gemini-3.6-flash score=2 happened=True scope=local: جمع‌بندی اخبار محلی و استانی خراسان شمالی با اهمیت کم",
       "topic": "جامعه",
       "until": 1796740442.801606
-    },
-    "v5|۷۵ جایزه سینمایی «منوچهر محمدی» به آستان قدس رضوی اهدا شد": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=local: اهدای جوایز هنری به آستان قدس خبری غیرمرتبط با سطح اول است",
-      "topic": "جامعه",
-      "until": 1796685527.8426275
     }
   },
   "_editorial_blocks": {
+    "trump threatens ukraine aid, military shift over budget row with democrats": {
+      "reason": "content_duplicate",
+      "until": 1796708028.9106197
+    },
     "آیزنکوت به ترامپ: تهدید فوری «اورانیوم غنی سازی شده ایران» است/ از حمله مشترک آمریکا و اسرائیل حمایت می کنم": {
       "at": 1796679286.7918823,
       "reason": "final_guard:ai-contradiction",
@@ -4047,15 +3992,6 @@
     }
   },
   "_event_judge_log": [
-    {
-      "head": "مجازر با بمب خودرو در اردوگاه معدنی پاکستان؛ یک شهروند استرالیا کشته شد ⚡️ قوات رسمی پاکستان اعلام کردند یک بم",
-      "id": "1454a13a28",
-      "match": "کشته شدن ۱۶ نفر در حمله به معدن طلا در جنوب غربی پاکستان",
-      "model": "mistral/open-mistral-nemo",
-      "t": 1796587511,
-      "verdict": "repeat",
-      "why": "همان حمله بمب خودرو به معدن پاکستان، با کشته شدن شهروند استرالیا"
-    },
     {
       "head": "هشدار ترامپ: هرکس به آمریکا حمله کند، او را پیدا می کنیم و می کشیم ⚡️ دونالد ترامپ، رئیس جمهوری آمریکا، در پیا",
       "id": "f80fb0dccc",
@@ -4587,16 +4523,18 @@
       "t": 1796682848,
       "verdict": "new",
       "why": "Donald Trump's statement unrelated to prior events"
+    },
+    {
+      "head": "حمله سایبری به سیستم پرداخت های وزارت خارجه آمریکا ⚡️ سیستم انتقال وجه و تسویه پرداخت های وزارت امور خارجه آمر",
+      "id": "1632592994",
+      "match": "",
+      "model": "mistral/open-mistral-nemo",
+      "t": 1796686402,
+      "verdict": "new",
+      "why": "هیچ تطابق با رویدادهای قبلی وجود ندارد"
     }
   ],
   "_importance_rescue_log": [
-    {
-      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Provincial ceremony, limited impact",
-      "rescued": false,
-      "rule": "below-event-threshold",
-      "t": 1796650464,
-      "title": "استاندار فارس پای مطالبات دانشجویان، پاسخ صریح و قول مساعد"
-    },
     {
       "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: Local praise of media, no national impact",
       "rescued": false,
@@ -5149,6 +5087,13 @@
       "rule": "below-event-threshold",
       "t": 1796682790,
       "title": "ادعای ونس: ترامپ می تواند به گزینه های نظامی متوسل شود"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=8 happened=True scope=world: US State Dept cyberattack impacts global financial transfers",
+      "rescued": true,
+      "rule": "foreign-local-preselection",
+      "t": 1796686387,
+      "title": "حمله سایبری به سیستم انتقال مالی وزارت خارجه آمریکا"
     }
   ],
   "_join_button_cleanup_done": true,
@@ -5530,6 +5475,21 @@
       ],
       "t": 1796682848.9421377,
       "title": "ترامپ: ممکن است نظامیان خود را از آسیا و اروپا خارج کنیم ⚡️ دونالد ترامپ در پیامی در شبکه اجتماعی تروث سوشال اعلام کرد ک"
+    },
+    {
+      "h": [
+        "انتقل",
+        "تس",
+        "خرج",
+        "سبر",
+        "سستم",
+        "هدف",
+        "وجه",
+        "وزرت",
+        "پردخت"
+      ],
+      "t": 1796686402.8278804,
+      "title": "حمله سایبری به سیستم پرداخت های وزارت خارجه آمریکا ⚡️ سیستم انتقال وجه و تسویه پرداخت های وزارت امور خارجه آمریکا هدف حم"
     }
   ],
   "_published_incidents": [
@@ -5747,193 +5707,28 @@
       "t": 1796682819.9850557,
       "title": "حمله جنگنده های سعودی به تأسیسات گاز در تعز و انهدام پهپادهای عربستان ⚡️ جنگنده های سعودی یک ایستگاه توزیع گاز خانگی را ",
       "toll": 0
+    },
+    {
+      "a": [
+        "انتقل",
+        "خرج",
+        "سبر",
+        "سستم",
+        "وجه",
+        "وزرت",
+        "پردخت"
+      ],
+      "cities": [],
+      "kind": "cyber",
+      "places": [],
+      "regions": [],
+      "t": 1796686402.836316,
+      "title": "حمله سایبری به سیستم پرداخت های وزارت خارجه آمریکا ⚡️ سیستم انتقال وجه و تسویه پرداخت های وزارت امور خارجه آمریکا هدف حم",
+      "toll": 0
     }
   ],
   "_published_incidents_v2": true,
   "_published_stories": [
-    {
-      "k": [
-        "ار",
-        "است",
-        "استقلل",
-        "امک",
-        "امکن",
-        "انتقل",
-        "برنم",
-        "بشتر",
-        "بشند",
-        "تج",
-        "تحرم",
-        "تسع",
-        "تکد",
-        "جهن",
-        "جگ",
-        "دلر",
-        "دلل",
-        "رس",
-        "فتبل",
-        "فدرسن",
-        "فف",
-        "فن",
-        "محمدنب",
-        "مطلب",
-        "مل",
-        "ملن",
-        "منع",
-        "نب",
-        "ندرد",
-        "نزد",
-        "هت",
-        "پشبرد",
-        "کشر",
-        "کمت",
-        "یبد"
-      ],
-      "s": "محمدنبی",
-      "t": 1796553311.9725204,
-      "title": "محمدنبی: تحریم ها مانع انتقال ۱۵ میلیون دلار مطالبات فوتبال ایران از فیفا می شود ⚡️ نایب رئیس فدراسیون فوتبال ایران گفت "
-    },
-    {
-      "k": [
-        "ابرز",
-        "ار",
-        "ارشد",
-        "اضع",
-        "ال",
-        "الملل",
-        "امرک",
-        "تند",
-        "جنگ",
-        "حش",
-        "خرج",
-        "دح",
-        "دپلم",
-        "رهبر",
-        "رهبرد",
-        "شنب",
-        "لحظ",
-        "متحد",
-        "مجمع",
-        "مشخص",
-        "منطق",
-        "نبد",
-        "نسبت",
-        "نپدر",
-        "نگرن",
-        "هشدر",
-        "همن",
-        "وضعت",
-        "وقعت",
-        "کنترل"
-      ],
-      "t": 1796553361.8680038,
-      "title": "هشدار ایران درباره ناپایداری وضعیت جنگ با آمریکا در حاشیه مجمع دوحه ⚡️ رهبران منطقه ای و بین المللی روز شنبه در مجمع دوح"
-    },
-    {
-      "k": [
-        "اسب",
-        "است",
-        "امز",
-        "انن",
-        "بختند",
-        "بلندپ",
-        "تعدد",
-        "جن",
-        "جنبز",
-        "حدث",
-        "حضر",
-        "حقق",
-        "حمل",
-        "خرج",
-        "خستر",
-        "خسر",
-        "خطب",
-        "خطر",
-        "خند",
-        "دخل",
-        "ددر",
-        "ددگ",
-        "دفع",
-        "دنش",
-        "رت",
-        "رسن",
-        "سخنرن",
-        "سلن",
-        "شدند",
-        "ششم",
-        "شمر",
-        "شهد",
-        "شهرست",
-        "فرس",
-        "لمرد",
-        "مجرح",
-        "محکمت",
-        "مرب",
-        "مرسلر",
-        "مسل",
-        "مسلحن",
-        "مقم",
-        "نمندگ",
-        "هت",
-        "ورد",
-        "ورزش",
-        "کدک",
-        "ینسف"
-      ],
-      "t": 1796555228.0127003,
-      "title": "روایت دانش آموز مجروح لامردی از حمله مسلحانه در حضور مقام های یونیسف ⚡️ هیاتی بلندپایه از مسئولان یونیسف و رسانه های داخ"
-    },
-    {
-      "k": [
-        "اجز",
-        "اختلل",
-        "ار",
-        "استفد",
-        "اسس",
-        "اقتصد",
-        "امرک",
-        "بغدد",
-        "بند",
-        "بنم",
-        "تشکل",
-        "تمل",
-        "تنگ",
-        "تکد",
-        "جنگ",
-        "حسن",
-        "حضر",
-        "حمل",
-        "خرج",
-        "خسرت",
-        "خک",
-        "دلل",
-        "رهبر",
-        "صدر",
-        "طرق",
-        "عرق",
-        "فد",
-        "قنن",
-        "متحمل",
-        "مخلف",
-        "مشرکت",
-        "مضع",
-        "منطق",
-        "ندرد",
-        "نزدک",
-        "نشن",
-        "نفت",
-        "هت",
-        "هرمز",
-        "هچ",
-        "وزر",
-        "پشنهد",
-        "کشر",
-        "گفتگ"
-      ],
-      "s": "فواد حسین",
-      "t": 1796555238.1634636,
-      "title": "فواد حسین: نشانه ای از نزدیک شدن مواضع میان آمریکا و ایران نمی بینم ⚡️ فؤاد حسین وزیر خارجه عراق اعلام کرد که مخالف جنگ "
-    },
     {
       "k": [
         "اذرم",
@@ -8447,6 +8242,24 @@
       "s": "ترامپ",
       "t": 1796682848.932477,
       "title": "ترامپ: ممکن است نظامیان خود را از آسیا و اروپا خارج کنیم ⚡️ دونالد ترامپ در پیامی در شبکه اجتماعی تروث سوشال اعلام کرد ک"
+    },
+    {
+      "k": [
+        "امر",
+        "امرک",
+        "انتقل",
+        "تس",
+        "حمل",
+        "خرج",
+        "سبر",
+        "سستم",
+        "هدف",
+        "وجه",
+        "وزرت",
+        "پردخت"
+      ],
+      "t": 1796686402.8193986,
+      "title": "حمله سایبری به سیستم پرداخت های وزارت خارجه آمریکا ⚡️ سیستم انتقال وجه و تسویه پرداخت های وزارت امور خارجه آمریکا هدف حم"
     }
   ],
   "_telegram_errors": [
@@ -9060,7 +8873,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1796682681
+    "at": 1796686304
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -9075,13 +8888,13 @@
     "last_status": 402
   },
   "gemini:gemini-3.6-flash": {
-    "disabled_until": 1796683375,
-    "last_failure": 1796682775,
+    "disabled_until": 1796686995,
+    "last_failure": 1796686395,
     "last_status": 429
   },
   "gemini:gemini-3.8-flash": {
-    "disabled_until": 1796683371,
-    "last_failure": 1796682771,
+    "disabled_until": 1796686990,
+    "last_failure": 1796686390,
     "last_status": 429
   },
   "github:openai/gpt-4.1-mini": {
