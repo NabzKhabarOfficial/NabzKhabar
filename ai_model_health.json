@@ -1,18 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1796596401
-    },
-    {
-      "e": "EDITOR GATE gemini/gemini-3.8-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
-      "t": 1796596403
-    },
-    {
-      "e": "EDITOR GATE gemini/gemini-3.6-flash: HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"statu",
-      "t": 1796596412
-    },
-    {
       "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
       "t": 1796596413
     },
@@ -159,32 +147,44 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 3x, groq:openai/gpt-oss-20b held 2x, openrouter:* held 2x",
       "t": 1796605436
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1796607163
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1796607164
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 6x, groq:openai/gpt-oss-20b held 4x",
+      "t": 1796607211
     }
   ],
   "_ai_pace": {
     "gemini:gemini-3.1-flash-lite": {
       "day": "2026-12-06",
-      "n": 103
+      "n": 104
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-06",
-      "n": 175
+      "n": 179
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-06",
-      "n": 77
+      "n": 79
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-12-06",
-      "n": 77
+      "n": 79
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-07",
-      "n": 8
+      "n": 10
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-12-07",
-      "n": 8
+      "n": 10
     },
     "openrouter:*": {
       "day": "2026-12-07",
@@ -491,42 +491,42 @@
     "2026-12-07": {
       "gemini:gemini-3.1-flash-lite": {
         "429": 0,
-        "calls": 6,
-        "ok": 6,
+        "calls": 7,
+        "ok": 7,
         "other": 0
       },
       "gemini:gemini-3.5-flash-lite": {
         "429": 0,
-        "calls": 8,
-        "ok": 8,
+        "calls": 12,
+        "ok": 12,
         "other": 0
       },
       "gemini:gemini-3.6-flash": {
-        "429": 3,
-        "calls": 3,
+        "429": 5,
+        "calls": 5,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "ok": 0,
         "other": 0
       },
       "gemini:gemini-3.8-flash": {
-        "429": 4,
-        "calls": 4,
+        "429": 6,
+        "calls": 6,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "ok": 0,
         "other": 0
       },
       "groq:openai/gpt-oss-120b": {
         "429": 0,
-        "calls": 8,
+        "calls": 10,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 5,
+        "ok": 7,
         "other": 3
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 8,
+        "calls": 10,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 6,
+        "ok": 8,
         "other": 2
       },
       "mistral:ministral-8b-latest": {
@@ -537,10 +537,10 @@
         "other": 0
       },
       "mistral:open-mistral-nemo": {
-        "429": 2,
-        "calls": 8,
+        "429": 3,
+        "calls": 11,
         "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "ok": 6,
+        "ok": 8,
         "other": 0
       },
       "openrouter:baidu/ernie-5.5-flash-preview:free": {
@@ -1216,6 +1216,13 @@
       "t": 1796603629.5818727,
       "title": "شهادت و زخمی شدن شماری از فلسطینیان در بمباران مناطق مسکونی غزه",
       "urgent": false
+    },
+    {
+      "label": "خبر",
+      "level": 3,
+      "t": 1796607210.6406534,
+      "title": "تمایل دلسی رودریگز برای پرهیز از رویارویی با ایالات متحده",
+      "urgent": false
     }
   ],
   "_digest_last_date": "2026-12-06",
@@ -1376,6 +1383,12 @@
       "topic": "قضایی",
       "until": 1796659471.9697769
     },
+    "v5|venezuela’s delcy rodríguez aims to avoid confrontation with u.s.": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-20b score=7 happened=True scope=world: Interim president says avoid confrontation with US",
+      "topic": "سیاست",
+      "until": 1796693564.5775957
+    },
     "v5|vibe-coding startup anything shuts down its ai app builder a year after reaching $100m valuation": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=4 happened=True scope=world: تعطیلی یک استارتاپ هوش مصنوعی در مقیاس جهانی است.",
@@ -1474,6 +1487,15 @@
       "reason": "ai gemini/gemini-3.1-flash-lite score=9 happened=True scope=world: تغییر احتمالی در رهبری اسرائیل و تشکیل کابینه جدید توسط آیزنکوت",
       "topic": "سیاست",
       "until": 1796675645.8000884
+    },
+    "v5|آیزنکوت سه ساعت مانده به پایان مهلت از تشکیل دولت خبر داد؛ نتانیاهو: استعفاء نمی دهیم، می جنگیم": {
+      "happened": true,
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-20b score=8 happened=True scope=world: ایزینکوت دولت می‌سازد، نتانیاهو جنگ می‌گوید",
+      "scope": "world",
+      "score": 8,
+      "topic": "سیاست",
+      "until": 1796693565.1660838
     },
     "v5|آیزنکوت: برای کنار زدن نتانیاهو از قدرت، دولت اضطراری تشکیل خواهیم داد / به رئیس جمهور اطلاع دادم که تشکیل دولت اضطراری را برای کسب موافقت به کنست ارائه خواهیم کرد / تمام تلاش خود": {
       "ok": true,
@@ -3074,6 +3096,12 @@
       "topic": "اقتصاد",
       "until": 1796628862.8614159
     },
+    "v5|ظرفیت زیرساختی شرکت های دانش بنیان قم دو برابر شد": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: محلی، اثر محدود بر اقتصاد ملی",
+      "topic": "فناوری",
+      "until": 1796693563.5673509
+    },
     "v5|عارف: حتی افزایش یک درصدی قیمت کالاها آثار روانی بر جامعه بر جای می گذارد": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=iran_national: Statement on psychological effects of price hikes",
@@ -3343,6 +3371,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=5 happened=True scope=iran_national: Official government decision regarding import regulations affecting citizens nationwide.",
       "topic": "اقتصاد",
       "until": 1796623416.197676
+    },
+    "v5|محصولات و خدماتی که مایکروسافت امسال به آنها پایان داد": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=world: محصولات مایکروسافت متوقف شد، اثر محدود",
+      "topic": "فناوری",
+      "until": 1796693562.9577932
     },
     "v5|محمدخانی: ۱۲۰۰ نماینده تشکل های مردمی در روز داوطلب گرد هم آمدند": {
       "ok": false,
@@ -4407,15 +4441,6 @@
   },
   "_event_judge_log": [
     {
-      "head": "علت شنیده شدن صدای انفجار در جنوب اصفهان اعلام شد ⚡️ مدیرکل مدیریت بحران استانداری اصفهان اعلام کرد صدای انفجا",
-      "id": "284da7a0e3",
-      "match": "",
-      "model": "mistral/open-mistral-nemo",
-      "t": 1796533501,
-      "verdict": "new",
-      "why": "صدای انفجار کنترل شده مهمات عمل نکرده"
-    },
-    {
       "confirm": "gemini/gemini-3.1-flash-lite:new",
       "head": "رئیس سیا: آمریکا برای پایان دادن به جنگ با ایران نیازی به توافق ندارد ⚡️ جان رتکلیف، رئیس سازمان اطلاعات مرکزی",
       "id": "f5b687cee3",
@@ -4950,30 +4975,18 @@
       "t": 1796603628,
       "verdict": "new",
       "why": "This is a new airstrike in Gaza with no matching prior report."
+    },
+    {
+      "head": "تمایل دلسی رودریگز برای پرهیز از رویارویی با ایالات متحده ⚡️ دلسی رودریگز، رئیس جمهور موقت ونزوئلا، در گفت وگو",
+      "id": "c819becde1",
+      "match": "",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "t": 1796607209,
+      "verdict": "new",
+      "why": "This is a new statement by Delcy Rodriguez not previously reported."
     }
   ],
   "_importance_rescue_log": [
-    {
-      "ai": "ai gemini/gemini-3.5-flash-lite score=3 happened=True scope=iran_national: دیدار مقام سابق اروپایی با وزیر خارجه جزو اخبار روتین است.",
-      "rescued": false,
-      "rule": "routine-statement",
-      "t": 1796573050,
-      "title": "هلگا اشمیت با عراقچی دیدار کرد"
-    },
-    {
-      "ai": "ai gemini/gemini-3.1-flash-lite score=1 happened=True scope=local: رویداد فرهنگی و نمایشگاهی که فاقد اهمیت ملی یا بین‌المللی است.",
-      "rescued": false,
-      "rule": "no-concrete-event",
-      "t": 1796573054,
-      "title": "نمایشگاه مشترک هشت کشور برای معرفی هنر نمدمالی در شیامن چین برگزار شد"
-    },
-    {
-      "ai": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=local: دیدار مقام محلی با خانواده شهدا در گچساران خبری محلی است",
-      "rescued": false,
-      "rule": "routine-metaphorical-topic",
-      "t": 1796573058,
-      "title": "دیدار فرمانده سپاه فتح با خانواده های شهدای جنگ تحمیلی در گچساران"
-    },
     {
       "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Volunteer day gathering, no significant national impact",
       "rescued": false,
@@ -5512,75 +5525,33 @@
       "rule": "strict-source-below-importance(9<10)",
       "t": 1796605396,
       "title": "درخواست رئیس رژیم صهیونیستی از آیزنکوت برای جلوگیری از برگزاری انتخابات مجدد"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=world: محصولات مایکروسافت متوقف شد، اثر محدود",
+      "rescued": false,
+      "rule": "no-concrete-event",
+      "t": 1796607162,
+      "title": "محصولات و خدماتی که مایکروسافت امسال به آنها پایان داد"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: محلی، اثر محدود بر اقتصاد ملی",
+      "rescued": false,
+      "rule": "strict-source-below-importance(9<10)",
+      "t": 1796607163,
+      "title": "ظرفیت زیرساختی شرکت های دانش بنیان قم دو برابر شد"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-20b score=7 happened=True scope=world: Interim president says avoid confrontation with US",
+      "rescued": true,
+      "rule": "no-concrete-event",
+      "t": 1796607164,
+      "title": "Venezuela’s Delcy Rodríguez Aims to Avoid Confrontation With U.S."
     }
   ],
   "_join_button_cleanup_done": true,
   "_mistral_nemo_purge_v1": 1792089848,
   "_mistral_nemo_purge_v2": 1792091005,
   "_published_heads": [
-    {
-      "h": [
-        "خهد",
-        "ردد",
-        "شمر",
-        "شهرند",
-        "صدرشد",
-        "فرنس",
-        "نصف",
-        "چشمگر",
-        "کهش",
-        "گردشگر"
-      ],
-      "t": 1796560493.5942888,
-      "title": "کاهش چشمگیر روادید گردشگری فرانسه برای شهروندان روسیه ⚡️ فرانسه اعلام کرد شمار روادید گردشگری صادرشده برای شهروندان روسی"
-    },
-    {
-      "h": [
-        "اشتن",
-        "الم",
-        "انتقد",
-        "برجم",
-        "تفق",
-        "جلگر",
-        "خرج",
-        "دنست",
-        "فرصت",
-        "فرنک",
-        "مر",
-        "منع",
-        "نددن",
-        "ولتر",
-        "پمد",
-        "کنن"
-      ],
-      "t": 1796560505.034796,
-      "title": "رئیس جمهور آلمان: خروج از برجام مانع جلوگیری از جنگ با ایران شد ⚡️ فرانک والتر اشتاین مایر رئیس جمهور آلمان با انتقاد از"
-    },
-    {
-      "h": [
-        "افزش",
-        "بحبح",
-        "بدج",
-        "ترلن",
-        "تصب",
-        "تقت",
-        "خست",
-        "درخست",
-        "درگر",
-        "دلر",
-        "ذخر",
-        "مصنع",
-        "مهم",
-        "هش",
-        "هگست",
-        "پت",
-        "پنتگن",
-        "پهپد",
-        "کنگر"
-      ],
-      "t": 1796562242.5018575,
-      "title": "درخواست وزیر جنگ آمریکا برای افزایش بودجه پنتاگون به ۱.۵ تریلیون دلار ⚡️ پیت هگست وزیر جنگ آمریکا از کنگره خواست بودجه ن"
-    },
     {
       "h": [
         "الم",
@@ -6093,6 +6064,28 @@
       ],
       "t": 1796603629.564231,
       "title": "شهادت و زخمی شدن شماری از فلسطینیان در بمباران مناطق مسکونی غزه ⚡️ جنگنده های اسرائیل در ادامه حملات به مناطق مختلف نوار"
+    },
+    {
+      "h": [
+        "اشکر",
+        "ال",
+        "تمز",
+        "تمل",
+        "تنش",
+        "در",
+        "دلس",
+        "دنبل",
+        "ردرگز",
+        "رر",
+        "متحد",
+        "مقت",
+        "نشر",
+        "ونزل",
+        "وگ",
+        "پرهز"
+      ],
+      "t": 1796607210.6275737,
+      "title": "تمایل دلسی رودریگز برای پرهیز از رویارویی با ایالات متحده ⚡️ دلسی رودریگز، رئیس جمهور موقت ونزوئلا، در گفت وگو با نشریه "
     }
   ],
   "_published_incidents": [
@@ -6313,120 +6306,6 @@
   ],
   "_published_incidents_v2": true,
   "_published_stories": [
-    {
-      "k": [
-        "ابزر",
-        "اتهم",
-        "ار",
-        "ارتقفت",
-        "ارن",
-        "ازم",
-        "اشر",
-        "اصل",
-        "اعتمد",
-        "اقدم",
-        "انجم",
-        "بلز",
-        "بلک",
-        "تفق",
-        "تلف",
-        "تند",
-        "تهجم",
-        "تکد",
-        "جن",
-        "جنگ",
-        "جهن",
-        "حث",
-        "حمل",
-        "رس",
-        "رست",
-        "زن",
-        "سز",
-        "فرز",
-        "فقد",
-        "لزم",
-        "مترل",
-        "مدع",
-        "مسر",
-        "مشکل",
-        "منجر",
-        "منطق",
-        "نمن",
-        "همکر",
-        "پرز",
-        "پشنهد",
-        "پهپد",
-        "کت",
-        "کشترن",
-        "کمبد"
-      ],
-      "t": 1796474166.4220574,
-      "title": "اتهام زنی رئیس ام آی۶ به ایران درباره حملات منطقه ای و ناامن سازی کشتیرانی ⚡️ بلیز مترولی، رئیس ام آی۶ مدعی شد که ایران "
-    },
-    {
-      "k": [
-        "اذرم",
-        "بنک",
-        "بهر",
-        "ثبت",
-        "درصد",
-        "رند",
-        "شخص",
-        "مرکز",
-        "منته",
-        "منگن",
-        "نرخ",
-        "نسبت",
-        "وزن",
-        "چهرشنب",
-        "کهش",
-        "یفت"
-      ],
-      "t": 1796475918.048615,
-      "title": "نرخ بهره بین بانکی کاهش یافت ⚡️ بانک مرکزی اعلام کرد میانگین وزنی نرخ بهره بین بانکی در هفته منتهی به چهارشنبه ۱۲ آذرماه"
-    },
-    {
-      "k": [
-        "اجد",
-        "احترم",
-        "ار",
-        "الملل",
-        "الکعب",
-        "امرک",
-        "انتقل",
-        "انرژ",
-        "تجهز",
-        "تخر",
-        "تفق",
-        "تنگ",
-        "تکد",
-        "جهت",
-        "جهن",
-        "حفظت",
-        "خستر",
-        "درخست",
-        "درگر",
-        "دلل",
-        "ربط",
-        "زرسخت",
-        "سعد",
-        "شمل",
-        "طرق",
-        "قطر",
-        "لزم",
-        "مبتن",
-        "متقبل",
-        "مد",
-        "مصنت",
-        "نتن",
-        "نظم",
-        "هرمز",
-        "وزر",
-        "پرژ"
-      ],
-      "t": 1796475953.0878177,
-      "title": "درخواست وزیر انرژی قطر برای توافق بین المللی جهت حفاظت از زیرساخت های انرژی ⚡️ سعد الکعبی وزیر انرژی قطر با تاکید بر لزو"
-    },
     {
       "k": [
         "استفد",
@@ -9086,6 +8965,33 @@
       ],
       "t": 1796603629.5546658,
       "title": "شهادت و زخمی شدن شماری از فلسطینیان در بمباران مناطق مسکونی غزه ⚡️ جنگنده های اسرائیل در ادامه حملات به مناطق مختلف نوار"
+    },
+    {
+      "k": [
+        "اشکر",
+        "ال",
+        "ترمپ",
+        "تمز",
+        "تمل",
+        "تنش",
+        "جمهر",
+        "در",
+        "دلت",
+        "دلس",
+        "دنبل",
+        "دنلد",
+        "ردرگز",
+        "رر",
+        "رس",
+        "متحد",
+        "مقت",
+        "نشر",
+        "ونزل",
+        "وگ",
+        "پرهز"
+      ],
+      "t": 1796607210.6141195,
+      "title": "تمایل دلسی رودریگز برای پرهیز از رویارویی با ایالات متحده ⚡️ دلسی رودریگز، رئیس جمهور موقت ونزوئلا، در گفت وگو با نشریه "
     }
   ],
   "_telegram_errors": [
@@ -9699,7 +9605,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1796605311
+    "at": 1796607078
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -9714,21 +9620,17 @@
     "last_status": 402
   },
   "gemini:gemini-3.1-flash-lite": {
-    "last_quality_failure": 1796605414,
-    "last_status": 422
-  },
-  "gemini:gemini-3.5-flash-lite": {
-    "last_quality_failure": 1796605410,
+    "last_quality_failure": 1796607191,
     "last_status": 422
   },
   "gemini:gemini-3.6-flash": {
-    "disabled_until": 1796605991,
-    "last_failure": 1796605391,
+    "disabled_until": 1796607772,
+    "last_failure": 1796607172,
     "last_status": 429
   },
   "gemini:gemini-3.8-flash": {
-    "disabled_until": 1796605987,
-    "last_failure": 1796605387,
+    "disabled_until": 1796607768,
+    "last_failure": 1796607168,
     "last_status": 429
   },
   "github:openai/gpt-4.1-mini": {
@@ -9847,11 +9749,6 @@
     "disabled_until": 1796599246,
     "last_failure": 1796599186,
     "last_status": 422
-  },
-  "openrouter:open-mistral-nemo": {
-    "disabled_until": 1796606018,
-    "last_failure": 1796605418,
-    "last_status": 429
   },
   "openrouter:openrouter/free": {
     "disabled_until": 1796605494,
