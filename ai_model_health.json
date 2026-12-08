@@ -1,26 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1796763849
-    },
-    {
-      "e": "EDITOR BATCH groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1796763849
-    },
-    {
-      "e": "EDITOR BATCH gemini/gemini-3.6-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
-      "t": 1796763851
-    },
-    {
-      "e": "EDITOR BATCH gemini/gemini-3.5-flash-lite: no usable verdict",
-      "t": 1796763857
-    },
-    {
-      "e": "EDITOR BATCH: 5/5 via gemini/gemini-3.1-flash-lite",
-      "t": 1796763862
-    },
-    {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 4x, groq:openai/gpt-oss-20b held 2x",
       "t": 1796763862
     },
@@ -159,32 +139,52 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 5x, groq:openai/gpt-oss-20b held 3x",
       "t": 1796769233
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
+      "t": 1796770974
+    },
+    {
+      "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1796770974
+    },
+    {
+      "e": "EDITOR BATCH groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1796770974
+    },
+    {
+      "e": "EDITOR BATCH: 3/3 via gemini/gemini-3.8-flash",
+      "t": 1796771005
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 7x, groq:openai/gpt-oss-20b held 7x",
+      "t": 1796771080
     }
   ],
   "_ai_pace": {
     "gemini:gemini-3.1-flash-lite": {
       "day": "2026-12-08",
-      "n": 87
+      "n": 90
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-08",
-      "n": 150
+      "n": 153
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-08",
-      "n": 65
+      "n": 68
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-12-08",
-      "n": 64
+      "n": 68
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-08",
-      "n": 89
+      "n": 90
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-12-08",
-      "n": 89
+      "n": 90
     },
     "openrouter:*": {
       "day": "2026-12-08",
@@ -497,46 +497,46 @@
     "2026-12-08": {
       "gemini:gemini-3.1-flash-lite": {
         "429": 0,
-        "calls": 110,
+        "calls": 113,
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 70,
+        "ok": 73,
         "other": 40
       },
       "gemini:gemini-3.5-flash-lite": {
         "429": 0,
-        "calls": 230,
+        "calls": 233,
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 197,
+        "ok": 200,
         "other": 33
       },
       "gemini:gemini-3.6-flash": {
-        "429": 61,
-        "calls": 79,
+        "429": 63,
+        "calls": 82,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 14,
+        "ok": 15,
         "other": 4
       },
       "gemini:gemini-3.8-flash": {
-        "429": 58,
-        "calls": 90,
+        "429": 60,
+        "calls": 93,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 0,
+        "ok": 1,
         "other": 32
       },
       "groq:openai/gpt-oss-120b": {
         "429": 0,
-        "calls": 89,
-        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"ma",
+        "calls": 90,
+        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
         "ok": 63,
-        "other": 26
+        "other": 27
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 89,
+        "calls": 90,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 53,
+        "ok": 54,
         "other": 36
       },
       "mistral:ministral-8b-latest": {
@@ -547,11 +547,11 @@
         "other": 0
       },
       "mistral:open-mistral-nemo": {
-        "429": 142,
-        "calls": 301,
+        "429": 144,
+        "calls": 307,
         "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
         "last_error": "HTTP 503: upstream connect error or disconnect/reset before headers. reset reason: remote connection failure",
-        "ok": 158,
+        "ok": 162,
         "other": 1
       },
       "openrouter:google/gemma-4-26b-a4b-it:free": {
@@ -596,13 +596,6 @@
     }
   },
   "_daily_items": [
-    {
-      "label": "نظامی",
-      "level": 4,
-      "t": 1796594677.4627106,
-      "title": "آتش سوزی یک نفتکش در غرب دریای عمان",
-      "urgent": false
-    },
     {
       "label": "نظامی",
       "level": 5,
@@ -1140,6 +1133,13 @@
       "level": 4,
       "t": 1796767471.8059714,
       "title": "تدوین طرح جامع آمریکا برای حل وفصل جنگ اوکراین توسط کوشنر",
+      "urgent": false
+    },
+    {
+      "label": "خبر",
+      "level": 4,
+      "t": 1796771078.9568415,
+      "title": "استقبال سازمان همکاری اسلامی از تمدید مأموریت آنروا",
       "urgent": false
     }
   ],
@@ -2477,6 +2477,12 @@
       "topic": "جامعه",
       "until": 1796808893.4762762
     },
+    "v5|سازمان همکاری اسلامی از تمدید مأموریت آنروا برای سه سال دیگر استقبال کرد": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-20b score=8 happened=True scope=world: UN extends UNRWA mission for 3 years",
+      "topic": "سیاست",
+      "until": 1796857374.5783315
+    },
     "v5|سامانه پرداخت جهانی وزارت خارجه آمریکا غیرفعال شد": {
       "ok": true,
       "reason": "ai groq/openai/gpt-oss-120b score=7 happened=True scope=world: US diplomatic payment system knocked offline by cyber attack",
@@ -2650,6 +2656,12 @@
       "reason": "ai groq/openai/gpt-oss-20b batch score=8 happened=True scope=world: Explosion heard in Riyadh, war zone.",
       "topic": "حادثه",
       "until": 1796781786.3158646
+    },
+    "v5|شنیده شدن صدای انفجار و مشاهده دود در ریاض": {
+      "ok": true,
+      "reason": "ai gemini/gemini-3.8-flash batch score=8 happened=True scope=world: شنیده شدن صدای انفجار و فعال شدن آژیرها در پایتخت عربستان",
+      "topic": "نظامی",
+      "until": 1796857405.2303724
     },
     "v5|شهید باقری، مردی که پای موشک های ایرانی را به لبنان باز کرد": {
       "ok": false,
@@ -2998,6 +3010,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=True scope=local: Minor local incident involving few casualties.",
       "topic": "حادثه",
       "until": 1796807116.5108106
+    },
+    "v5|مشاور ترامپ: برای نهایی کردن توافق تبادل اسرا میان روسیه و اوکراین قبل از کریسمس در تلاشیم": {
+      "ok": true,
+      "reason": "ai gemini/gemini-3.8-flash batch score=7 happened=True scope=world: اعلام مذاکرات آمریکا و روسیه برای تبادل اسرا و ترتیبات امنیتی",
+      "topic": "سیاست",
+      "until": 1796857405.2120788
     },
     "v5|مصرف گاز در بخش خانگی و تجاری افزایش یافت": {
       "ok": false,
@@ -3491,6 +3509,12 @@
       "topic": "اقتصاد",
       "until": 1796807116.4996183
     },
+    "v5|چین هزینه برق مراکز داده را کاهش می دهد": {
+      "ok": false,
+      "reason": "ai gemini/gemini-3.8-flash batch score=2 happened=True scope=world: اقدام یک شرکت فناوری سبز برای بهینه‌سازی مصرف برق، فاقد اهمیت اول",
+      "topic": "فناوری",
+      "until": 1796857405.2215097
+    },
     "v5|کابل: در حمله هوایی پاکستان به ولایت نیمروز ۳ نیروی امنیتی افغانستان کشته شدند": {
       "happened": true,
       "ok": false,
@@ -3811,6 +3835,10 @@
       "reason": "final_guard:media-source",
       "until": 1796781978.511396
     },
+    "شنیده شدن صدای انفجار و مشاهده دود در ریاض": {
+      "reason": "content_duplicate",
+      "until": 1796792665.0547266
+    },
     "عراقچی: درباره توافق نامه امنیتی با بغداد در حال رایزنی هستیم؛ برخی از بندهای آن اجرا شده/ در امور داخلی عراق دخالت نمی کنیم؛ اما اگر توانایی کمک داشته باشیم در ارائه آن تردید نخوا": {
       "at": 1796769233.1346543,
       "reason": "final_guard:media-source",
@@ -3821,39 +3849,16 @@
       "reason": "policy_scope_blocked",
       "until": 1796774837.7711053
     },
+    "مشاور ترامپ: برای نهایی کردن توافق تبادل اسرا میان روسیه و اوکراین قبل از کریسمس در تلاشیم": {
+      "reason": "content_duplicate",
+      "until": 1796792621.188459
+    },
     "وقوع چندین انفجار در جنوب عربستان": {
       "reason": "content_duplicate",
       "until": 1796789112.960313
     }
   },
   "_event_judge_log": [
-    {
-      "head": "زلزله خوی را لرزاند ⚡️ مرکز لرزه نگاری کشور گزارش داد که زمین لرزه ای خوی را دقایقی پیش لرزاند.",
-      "id": "2f8277d38b",
-      "match": "",
-      "model": "mistral/open-mistral-nemo",
-      "t": 1796657914,
-      "verdict": "new",
-      "why": "earthquake in Khorramabad distinct from listed events"
-    },
-    {
-      "head": "دادرس آمریکایی درخواست مخفی سازی گفتگوی شلیک کنندهٔ تامبر ریدج را رد کرد و اکنون اپن آی می خواهد دعاوی را رد ک",
-      "id": "34f677b1d6",
-      "match": "",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "t": 1796665000,
-      "verdict": "new",
-      "why": "این خبر مربوط به اپن آی و شلیک کننده تامبر ریدج است و مشابهی در لیست ندارد."
-    },
-    {
-      "head": "عراقچی: تضمین عدم تکرار جنگ، شرط اصلی توافق با آمریکا است ⚡️ عراقچی افزود که مساله اصلی ایران در هرگونه توافق ",
-      "id": "b6aafc3606",
-      "match": "عراقچی: عقب نشینی اسرائیل از لبنان شرط اصلی ایران است",
-      "model": "mistral/open-mistral-nemo",
-      "t": 1796668661,
-      "verdict": "repeat",
-      "why": "same statement by عراقچی on Israel withdrawal"
-    },
     {
       "head": "عراقچی: تضمین عدم تکرار جنگ، شرط اصلی توافق با آمریکا است ⚡️ عراقچی افزود که مساله اصلی ایران در هرگونه توافق ",
       "id": "b6aafc3606",
@@ -4369,16 +4374,36 @@
       "t": 1796767470,
       "verdict": "new",
       "why": "جدید: طرح جامع آمریکا برای اوکراین"
+    },
+    {
+      "head": "شنیده شدن صدای انفجار و مشاهده دود در ریاض ⚡️ صدای انفجار و ستون دود در پایتخت عربستان همزمان با فعال شدن آژیر",
+      "id": "023bf8116d",
+      "match": "درخواست تهران برای توافق صلح واقعی و انهدام یک موشک بر فراز ریاض",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "t": 1796771041,
+      "verdict": "repeat",
+      "why": "Both report an explosion and security incident in Riyadh."
+    },
+    {
+      "head": "شنیده شدن صدای انفجار و مشاهده دود در ریاض ⚡️ صدای انفجار و ستون دود در پایتخت عربستان همزمان با فعال شدن آژیر",
+      "id": "023bf8116d",
+      "match": "درخواست تهران برای توافق صلح واقعی و انهدام یک موشک بر فراز ریاض",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "t": 1796771065,
+      "verdict": "repeat",
+      "why": "گزارش انفجار و آژیر هشدار در ریاض قبلاً منتشر شده است."
+    },
+    {
+      "head": "استقبال سازمان همکاری اسلامی از تمدید مأموریت آنروا ⚡️ سازمان همکاری اسلامی در بیانیه ای از تصمیم مجمع عمومی س",
+      "id": "4ba728ed42",
+      "match": "",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "t": 1796771077,
+      "verdict": "new",
+      "why": "The news about UNRWA mandate extension is a distinct event."
     }
   ],
   "_importance_rescue_log": [
-    {
-      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=iran_national: سخنگوی دولت واکنش نشان داد",
-      "rescued": false,
-      "rule": "strict-source-below-importance(9<10)",
-      "t": 1796736829,
-      "title": "مهاجرانی: به نیروهای نظامی کشورمان افتخار می کنیم و دستبوس آن ها هستیم"
-    },
     {
       "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Referee suspended, not major competition result",
       "rescued": false,
@@ -4931,32 +4956,19 @@
       "rule": "no-concrete-event",
       "t": 1796769205,
       "title": "عراقچی: امنیت و ثبات عراق بخشی از امنیت ایران است"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-20b score=8 happened=True scope=world: UN extends UNRWA mission for 3 years",
+      "rescued": true,
+      "rule": "below-event-threshold",
+      "t": 1796770974,
+      "title": "سازمان همکاری اسلامی از تمدید مأموریت آنروا برای سه سال دیگر استقبال کرد"
     }
   ],
   "_join_button_cleanup_done": true,
   "_mistral_nemo_purge_v1": 1792089848,
   "_mistral_nemo_purge_v2": 1792091005,
   "_published_heads": [
-    {
-      "h": [
-        "ابلغ",
-        "اجر",
-        "انقلب",
-        "دندنپزشک",
-        "سمنده",
-        "شر",
-        "ظرفت",
-        "عل",
-        "عمم",
-        "فرهنگ",
-        "مد",
-        "مسعد",
-        "پذرش",
-        "پزشک"
-      ],
-      "t": 1796724437.5329583,
-      "title": "پزشکیان ماده ساماندهی پذیرش پزشکی و دندانپزشکی را ابلاغ کرد ⚡️ مسعود پزشکیان، رئیس جمهور و رئیس شورای عالی انقلاب فرهنگی"
-    },
     {
       "h": [
         "اتش",
@@ -5264,6 +5276,31 @@
       ],
       "t": 1796767471.7946215,
       "title": "تدوین طرح جامع آمریکا برای حل وفصل جنگ اوکراین توسط کوشنر ⚡️ جرد کوشنر، نماینده ویژه رئیس جمهور آمریکا، از تلاش واشنگتن "
+    },
+    {
+      "h": [
+        "ارگ",
+        "استقبل",
+        "اسلم",
+        "امددرسن",
+        "انر",
+        "اژنس",
+        "تصمم",
+        "تمدد",
+        "سزم",
+        "عمم",
+        "فلسطن",
+        "متحد",
+        "مجمع",
+        "مدت",
+        "مسم",
+        "ملل",
+        "ممرت",
+        "همکر",
+        "کرب"
+      ],
+      "t": 1796771078.947691,
+      "title": "استقبال سازمان همکاری اسلامی از تمدید مأموریت آنروا ⚡️ سازمان همکاری اسلامی در بیانیه ای از تصمیم مجمع عمومی سازمان ملل "
     }
   ],
   "_published_incidents": [
@@ -5457,42 +5494,6 @@
   ],
   "_published_incidents_v2": true,
   "_published_stories": [
-    {
-      "k": [
-        "ار",
-        "ارد",
-        "امر",
-        "امرک",
-        "بلک",
-        "تهن",
-        "جدت",
-        "حمل",
-        "خرج",
-        "خنت",
-        "دنست",
-        "دپلمس",
-        "سخنگ",
-        "طرح",
-        "عرق",
-        "لزم",
-        "مذکر",
-        "مشکل",
-        "مقم",
-        "منج",
-        "ندد",
-        "ندرد",
-        "نستند",
-        "نشن",
-        "وزرت",
-        "وشنگتن",
-        "وکنش",
-        "کشر",
-        "کفت",
-        "کمت"
-      ],
-      "t": 1796638024.9619904,
-      "title": "واکنش وزارت خارجه به طرح عراق: مشکل میانجی ها نیستند، واشنگتن اراده دیپلماسی ندارد ⚡️ سخنگوی وزارت امور خارجه درباره طرح"
-    },
     {
       "k": [
         "ار",
@@ -7539,6 +7540,41 @@
       ],
       "t": 1796767471.7830276,
       "title": "تدوین طرح جامع آمریکا برای حل وفصل جنگ اوکراین توسط کوشنر ⚡️ جرد کوشنر، نماینده ویژه رئیس جمهور آمریکا، از تلاش واشنگتن "
+    },
+    {
+      "k": [
+        "ارگ",
+        "استقبل",
+        "اسلم",
+        "امددرسن",
+        "انر",
+        "انن",
+        "اژنس",
+        "بن",
+        "تصمم",
+        "تمدد",
+        "تکد",
+        "حقق",
+        "دنست",
+        "سزم",
+        "عمم",
+        "فلسطن",
+        "قبل",
+        "متحد",
+        "مجمع",
+        "مدت",
+        "مذکر",
+        "مسل",
+        "مسلت",
+        "مسم",
+        "مشرع",
+        "ملل",
+        "ممرت",
+        "همکر",
+        "کرب"
+      ],
+      "t": 1796771078.7266133,
+      "title": "استقبال سازمان همکاری اسلامی از تمدید مأموریت آنروا ⚡️ سازمان همکاری اسلامی در بیانیه ای از تصمیم مجمع عمومی سازمان ملل "
     }
   ],
   "_telegram_errors": [
@@ -8152,7 +8188,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1796769088
+    "at": 1796770889
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -8166,19 +8202,14 @@
     "last_failure": 1791935762,
     "last_status": 402
   },
-  "gemini:gemini-3.1-flash-lite": {
-    "disabled_until": 1796769524.0,
-    "last_failure": 1796769224,
-    "last_status": 599
-  },
   "gemini:gemini-3.6-flash": {
-    "disabled_until": 1796769796,
-    "last_failure": 1796769196,
+    "disabled_until": 1796771613,
+    "last_failure": 1796771013,
     "last_status": 429
   },
   "gemini:gemini-3.8-flash": {
-    "disabled_until": 1796769792,
-    "last_failure": 1796769192,
+    "disabled_until": 1796771609,
+    "last_failure": 1796771009,
     "last_status": 429
   },
   "github:openai/gpt-4.1-mini": {
