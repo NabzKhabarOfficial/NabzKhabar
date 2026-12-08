@@ -1,10 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR BATCH: 8/8 via gemini/gemini-3.1-flash-lite",
-      "t": 1796677461
-    },
-    {
       "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
       "t": 1796677461
     },
@@ -159,6 +155,10 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 6x, groq:openai/gpt-oss-20b held 5x",
       "t": 1796686433
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 3x",
+      "t": 1796688235
     }
   ],
   "_ai_pace": {
@@ -179,12 +179,12 @@
       "n": 63
     },
     "groq:openai/gpt-oss-120b": {
-      "day": "2026-12-07",
-      "n": 90
+      "day": "2026-12-08",
+      "n": 4
     },
     "groq:openai/gpt-oss-20b": {
-      "day": "2026-12-07",
-      "n": 90
+      "day": "2026-12-08",
+      "n": 3
     },
     "openrouter:*": {
       "day": "2026-12-07",
@@ -192,106 +192,6 @@
     }
   },
   "_ai_usage": {
-    "2026-12-04": {
-      "gemini:gemini-3.1-flash-lite": {
-        "429": 0,
-        "calls": 138,
-        "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 126,
-        "other": 12
-      },
-      "gemini:gemini-3.5-flash-lite": {
-        "429": 0,
-        "calls": 252,
-        "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 221,
-        "other": 31
-      },
-      "gemini:gemini-3.6-flash": {
-        "429": 78,
-        "calls": 114,
-        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
-        "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 34,
-        "other": 2
-      },
-      "gemini:gemini-3.8-flash": {
-        "429": 72,
-        "calls": 92,
-        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
-        "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 1,
-        "other": 19
-      },
-      "groq:openai/gpt-oss-120b": {
-        "429": 0,
-        "calls": 90,
-        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"ma",
-        "ok": 62,
-        "other": 28
-      },
-      "groq:openai/gpt-oss-20b": {
-        "429": 0,
-        "calls": 90,
-        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 51,
-        "other": 39
-      },
-      "mistral:ministral-8b-latest": {
-        "429": 15,
-        "calls": 21,
-        "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "ok": 6,
-        "other": 0
-      },
-      "mistral:open-mistral-nemo": {
-        "429": 94,
-        "calls": 246,
-        "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "ok": 152,
-        "other": 0
-      },
-      "openrouter:baidu/ernie-5.5-flash-preview:free": {
-        "429": 1,
-        "calls": 7,
-        "last_429": "{\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"baidu/ernie-5.5-flash-preview:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrout",
-        "ok": 6,
-        "other": 0
-      },
-      "openrouter:google/gemma-4-26b-a4b-it:free": {
-        "429": 7,
-        "calls": 7,
-        "last_429": "{\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.a",
-        "ok": 0,
-        "other": 0
-      },
-      "openrouter:google/gemma-4-31b-it:free": {
-        "429": 7,
-        "calls": 7,
-        "last_429": "{\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/wo",
-        "ok": 0,
-        "other": 0
-      },
-      "openrouter:liquid/lfm-3-1.7b:free": {
-        "429": 1,
-        "calls": 4,
-        "last_429": "{\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"liquid/lfm-3-1.7b:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/worksp",
-        "ok": 3,
-        "other": 0
-      },
-      "openrouter:nvidia/nemotron-3.5-super-vl:free": {
-        "429": 0,
-        "calls": 3,
-        "ok": 3,
-        "other": 0
-      },
-      "openrouter:openrouter/free": {
-        "429": 0,
-        "calls": 14,
-        "ok": 14,
-        "other": 0
-      }
-    },
     "2026-12-05": {
       "gemini:gemini-3.1-flash-lite": {
         "429": 0,
@@ -591,6 +491,27 @@
         "calls": 1,
         "last_429": "{\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"particle-ai/particle-1:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/w",
         "ok": 0,
+        "other": 0
+      }
+    },
+    "2026-12-08": {
+      "groq:openai/gpt-oss-120b": {
+        "429": 0,
+        "calls": 4,
+        "ok": 4,
+        "other": 0
+      },
+      "groq:openai/gpt-oss-20b": {
+        "429": 0,
+        "calls": 3,
+        "ok": 3,
+        "other": 0
+      },
+      "mistral:open-mistral-nemo": {
+        "429": 2,
+        "calls": 4,
+        "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
+        "ok": 2,
         "other": 0
       }
     }
@@ -1232,6 +1153,20 @@
       "t": 1796686402.8442688,
       "title": "حمله سایبری به سیستم پرداخت های وزارت خارجه آمریکا",
       "urgent": false
+    },
+    {
+      "label": "نظامی",
+      "level": 4,
+      "t": 1796688204.8773813,
+      "title": "تازه ترین آمار خودکشی نیروهای آمریکا در جنگ علیه ایران؛ ۱۴ مرگ و ۱۲۴ اقدام به خودکشی",
+      "urgent": false
+    },
+    {
+      "label": "سیاست",
+      "level": 3,
+      "t": 1796688229.187368,
+      "title": "ایران به برگزاری نشست غیرقانونی و خارج از رویه شورای امنیت سازمان ملل اعتراض کرد",
+      "urgent": false
     }
   ],
   "_digest_last_date": "2026-12-07",
@@ -1307,15 +1242,6 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=True scope=world: Shortlist announcement for a minor award, not a decisive sports result.",
       "topic": "ورزش",
       "until": 1796720746.298559
-    },
-    "v5|iran war live: us says f-16 downed near hormuz hit by another us aircraft": {
-      "happened": true,
-      "ok": true,
-      "reason": "ai groq/openai/gpt-oss-120b score=8 happened=True scope=world: US jet downed by own aircraft near strategic Hormuz",
-      "scope": "world",
-      "score": 8,
-      "topic": "نظامی",
-      "until": 1796688180.8989966
     },
     "v5|israel’s war and economic crisis worsen food insecurity in lebanon": {
       "ok": false,
@@ -1727,6 +1653,15 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=3 happened=True scope=iran_national: هشدار معمول بهداشتی و توصیه پیشگیرانه فاقد رویداد مهم.",
       "topic": "سلامت",
       "until": 1796709914.119579
+    },
+    "v5|اعتراض ایران به برگزاری نشست «غیرقانونی و خارج از رویه» سازمان ملل": {
+      "happened": true,
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-120b score=8 happened=True scope=world: Official protest against UN meeting on nuclear issue",
+      "scope": "world",
+      "score": 8,
+      "topic": "سیاست",
+      "until": 1796774593.419585
     },
     "v5|اعتماد وزارت علوم به هفت دهه تجربه دانشگاه علوم کشاورزی و منابع طبیعی خوزستان": {
       "ok": false,
@@ -3849,12 +3784,6 @@
       "topic": "اقتصاد",
       "until": 1796717069.1691554
     },
-    "v5|یزدانیان: توسعه زیرساخت های دیجیتال قم به مرز ۹۸ درصد رسید": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: پیشرفت زیرساخت دیجیتال در شهر قم",
-      "topic": "فناوری",
-      "until": 1796688179.8774886
-    },
     "v5|۱۳۶ جوان مهارتی البرزی به مرحله ملی مسابقات مهارت آموزی راه یافتند": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=local: خبر استانی مربوط به مسابقات مهارت‌آموزی جوانان در البرز",
@@ -3992,24 +3921,6 @@
     }
   },
   "_event_judge_log": [
-    {
-      "head": "هشدار ترامپ: هرکس به آمریکا حمله کند، او را پیدا می کنیم و می کشیم ⚡️ دونالد ترامپ، رئیس جمهوری آمریکا، در پیا",
-      "id": "f80fb0dccc",
-      "match": "",
-      "model": "mistral/open-mistral-nemo",
-      "t": 1796589304,
-      "verdict": "new",
-      "why": "هشدار جدید ترامپ به حمله به آمریکا"
-    },
-    {
-      "head": "سنتکام: جنگنده اف-۱۶ آمریکا بر اثر آتش خودی ساقط شد ⚡️ فرماندهی مرکزی آمریکا در بیانیه ای اعلام کرد که بر اساس",
-      "id": "f92762d2cc",
-      "match": "",
-      "model": "mistral/open-mistral-nemo",
-      "t": 1796591069,
-      "verdict": "new",
-      "why": "جنگنده اف-۱۶ آمریکا توسط آتش خودی سقوط کرد، موضوع جدید"
-    },
     {
       "head": "رئیس سیا: جنگ اوکراین تا بهار آینده ادامه دارد ⚡️ جان رتکلیف، رئیس سازمان اطلاعات مرکزی آمریکا (سیا)، در نشست ",
       "id": "3cc4d65335",
@@ -4532,6 +4443,24 @@
       "t": 1796686402,
       "verdict": "new",
       "why": "هیچ تطابق با رویدادهای قبلی وجود ندارد"
+    },
+    {
+      "head": "تازه ترین آمار خودکشی نیروهای آمریکا در جنگ علیه ایران؛ ۱۴ مرگ و ۱۲۴ اقدام به خودکشی ⚡️ از زمان آغاز جنگ تجاوز",
+      "id": "0d88ac3969",
+      "match": "",
+      "model": "mistral/open-mistral-nemo",
+      "t": 1796688203,
+      "verdict": "new",
+      "why": "خودکشی نیروهای آمریکایی در جنگ با ایران"
+    },
+    {
+      "head": "ایران به برگزاری نشست غیرقانونی و خارج از رویه شورای امنیت سازمان ملل اعتراض کرد ⚡️ سفیر ایران در سازمان ملل، ",
+      "id": "851167d147",
+      "match": "",
+      "model": "groq/openai/gpt-oss-20b",
+      "t": 1796688228,
+      "verdict": "new",
+      "why": "No matching event found"
     }
   ],
   "_importance_rescue_log": [
@@ -5490,6 +5419,59 @@
       ],
       "t": 1796686402.8278804,
       "title": "حمله سایبری به سیستم پرداخت های وزارت خارجه آمریکا ⚡️ سیستم انتقال وجه و تسویه پرداخت های وزارت امور خارجه آمریکا هدف حم"
+    },
+    {
+      "h": [
+        "اسفند",
+        "اغز",
+        "اقدم",
+        "تجزکرن",
+        "ترن",
+        "تز",
+        "جن",
+        "خدکش",
+        "دد",
+        "در",
+        "دست",
+        "دستکم",
+        "دلل",
+        "زمن",
+        "فر",
+        "مرگ",
+        "مل",
+        "نهم"
+      ],
+      "t": 1796688204.865377,
+      "title": "تازه ترین آمار خودکشی نیروهای آمریکا در جنگ علیه ایران؛ ۱۴ مرگ و ۱۲۴ اقدام به خودکشی ⚡️ از زمان آغاز جنگ تجاوزکارانه دون"
+    },
+    {
+      "h": [
+        "اذر",
+        "اسلم",
+        "اشع",
+        "اعترض",
+        "برگزر",
+        "تحت",
+        "خرج",
+        "دبرکل",
+        "درز",
+        "دسترکر",
+        "دسمبر",
+        "سزم",
+        "سفر",
+        "شر",
+        "عدم",
+        "غرقنن",
+        "غلمحسن",
+        "قطع",
+        "مخلفت",
+        "ملل",
+        "نسبت",
+        "نشست",
+        "نم"
+      ],
+      "t": 1796688229.1752143,
+      "title": "ایران به برگزاری نشست غیرقانونی و خارج از رویه شورای امنیت سازمان ملل اعتراض کرد ⚡️ سفیر ایران در سازمان ملل، غلامحسین د"
     }
   ],
   "_published_incidents": [
@@ -5729,42 +5711,6 @@
   ],
   "_published_incidents_v2": true,
   "_published_stories": [
-    {
-      "k": [
-        "اذرم",
-        "ار",
-        "افزش",
-        "امر",
-        "بخش",
-        "تجر",
-        "تلد",
-        "جز",
-        "خنگ",
-        "درصد",
-        "دم",
-        "رسد",
-        "رند",
-        "شرکت",
-        "شنب",
-        "صنع",
-        "مترمکعب",
-        "مز",
-        "مصرف",
-        "معدل",
-        "مل",
-        "ملن",
-        "نشن",
-        "کشر",
-        "کهش",
-        "گز"
-      ],
-      "n": [
-        "536",
-        "705"
-      ],
-      "t": 1796556964.6175303,
-      "title": "مصرف گاز خانگی به ۷۶ درصد کل تولید کشور رسید ⚡️ با کاهش دمای هوا و ادامه روند افزایشی مصرف، میزان مصرف گاز در بخش خانگی،"
-    },
     {
       "k": [
         "ار",
@@ -8260,6 +8206,110 @@
       ],
       "t": 1796686402.8193986,
       "title": "حمله سایبری به سیستم پرداخت های وزارت خارجه آمریکا ⚡️ سیستم انتقال وجه و تسویه پرداخت های وزارت امور خارجه آمریکا هدف حم"
+    },
+    {
+      "k": [
+        "ار",
+        "اسفند",
+        "اغز",
+        "اقدم",
+        "امر",
+        "امرک",
+        "تجزکرن",
+        "ترمپ",
+        "ترن",
+        "تز",
+        "جمهر",
+        "جن",
+        "جنگ",
+        "خدکش",
+        "دد",
+        "در",
+        "دست",
+        "دستکم",
+        "دلل",
+        "دنلد",
+        "رس",
+        "زمن",
+        "فر",
+        "مرگ",
+        "مل",
+        "ملن",
+        "نر",
+        "نفر",
+        "نهم",
+        "کشت",
+        "کشر"
+      ],
+      "n": [
+        "124"
+      ],
+      "t": 1796688204.852866,
+      "title": "تازه ترین آمار خودکشی نیروهای آمریکا در جنگ علیه ایران؛ ۱۴ مرگ و ۱۲۴ اقدام به خودکشی ⚡️ از زمان آغاز جنگ تجاوزکارانه دون"
+    },
+    {
+      "k": [
+        "اختر",
+        "اذر",
+        "ار",
+        "اسلم",
+        "اشع",
+        "اعترض",
+        "اعض",
+        "امنت",
+        "ان",
+        "اهدف",
+        "اکتبر",
+        "برخ",
+        "برگزر",
+        "تحت",
+        "تصف",
+        "تلش",
+        "تکد",
+        "جلس",
+        "جمهر",
+        "حقق",
+        "ختم",
+        "خرج",
+        "دبرکل",
+        "دخل",
+        "درز",
+        "دسترکر",
+        "دسمبر",
+        "سزم",
+        "سزکر",
+        "سس",
+        "سستفد",
+        "سفر",
+        "شر",
+        "طر",
+        "طلبن",
+        "عدم",
+        "غرقنن",
+        "غلمحسن",
+        "فرصت",
+        "قطع",
+        "قطعنم",
+        "مبن",
+        "محدد",
+        "مخلفت",
+        "مرتبط",
+        "ملل",
+        "ندرد",
+        "نسبت",
+        "نشست",
+        "نقض",
+        "نم",
+        "هچ",
+        "وجد",
+        "پشبرد",
+        "یفت"
+      ],
+      "n": [
+        "2231"
+      ],
+      "t": 1796688229.1625423,
+      "title": "ایران به برگزاری نشست غیرقانونی و خارج از رویه شورای امنیت سازمان ملل اعتراض کرد ⚡️ سفیر ایران در سازمان ملل، غلامحسین د"
     }
   ],
   "_telegram_errors": [
@@ -8873,7 +8923,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1796686304
+    "at": 1796688094
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
