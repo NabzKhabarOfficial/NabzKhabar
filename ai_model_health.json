@@ -1,10 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1796679250
-    },
-    {
       "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
       "t": 1796679250
     },
@@ -159,6 +155,10 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 6x, groq:openai/gpt-oss-20b held 5x",
       "t": 1796690036
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 1x",
+      "t": 1796691814
     }
   ],
   "_ai_pace": {
@@ -180,11 +180,11 @@
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-08",
-      "n": 6
+      "n": 8
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-12-08",
-      "n": 6
+      "n": 7
     },
     "openrouter:*": {
       "day": "2026-12-07",
@@ -523,23 +523,23 @@
       },
       "groq:openai/gpt-oss-120b": {
         "429": 0,
-        "calls": 6,
+        "calls": 8,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 4,
+        "ok": 6,
         "other": 2
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 6,
+        "calls": 7,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 3,
+        "ok": 4,
         "other": 3
       },
       "mistral:open-mistral-nemo": {
         "429": 2,
-        "calls": 6,
+        "calls": 7,
         "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "ok": 4,
+        "ok": 5,
         "other": 0
       }
     }
@@ -2360,12 +2360,6 @@
       "topic": "سیاست",
       "until": 1796756642.9905674
     },
-    "v5|درخواست رئیس رژیم صهیونیستی از آیزنکوت برای جلوگیری از برگزاری انتخابات مجدد": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=5 happened=True scope=world: درخواست رئیس اسرائیل برای جلوگیری از انتخابات زودهنگام.",
-      "topic": "سیاست",
-      "until": 1796691796.8012214
-    },
     "v5|درمان کبد چرب با مهندسی یک باکتری روده": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-20b score=3 happened=True scope=iran_national: Engineered gut bacteria for fatty liver treatment",
@@ -2689,6 +2683,15 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=True scope=iran_national: Routine administrative regulation for border cooperatives, lacks major national economic impact.",
       "topic": "اقتصاد",
       "until": 1796720746.2401218
+    },
+    "v5|سی ان ان: ارتش آمریکا در هفته های اخیر دست کم یک بار برای حمله گسترده در ایران آماده شد": {
+      "happened": false,
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=False scope=iran_national: Unverified claim of US attack preparation",
+      "scope": "iran_national",
+      "score": 2,
+      "topic": "نظامی",
+      "until": 1796778206.157275
     },
     "v5|سیاستمدار فنلاندی: ناتو ممکن است موشک های دوربرد در فنلاند مستقر کند": {
       "ok": false,
@@ -3359,12 +3362,6 @@
       "topic": "فناوری",
       "until": 1796715236.0204024
     },
-    "v5|نمایشگاه آثار فقهی و کلامی معاصر در قم میزبان ۳۲ ناشر شد": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: نمایشگاه محلی، فرهنگی، تأثیر محدود",
-      "topic": "جامعه",
-      "until": 1796691785.210619
-    },
     "v5|نماینده ولی فقیه و استاندار کرمانشاه: دانشگاه باید در متن تصمیم سازی های استان باشد": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: پیام مشترک درباره نقش دانشگاه در تصمیم‌گیری",
@@ -3851,15 +3848,6 @@
       "topic": "جامعه",
       "until": 1796700792.6380668
     },
-    "v5|۲ فلسطینی در حمله هوایی رژیم اسرائیل به آپارتمانی در محله شیخ رضوان غزه شهید شدند": {
-      "happened": true,
-      "ok": true,
-      "reason": "ai groq/openai/gpt-oss-20b score=8 happened=True scope=world: 2 Palestinians killed in Israeli airstrike on Gaza apartment",
-      "scope": "world",
-      "score": 8,
-      "topic": "نظامی",
-      "until": 1796691797.4288182
-    },
     "v5|۲ محیط بان خویی در درگیری با شکارچیان متخلف دچار آسیب شدند": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: محیط‌های طبیعی محلی، نه‌چندان مهم برای کل کشور",
@@ -3927,6 +3915,10 @@
       "at": 1796661432.2439852,
       "reason": "policy_scope_blocked",
       "until": 1796683032.2439852
+    },
+    "حمله موشکی به ریاض": {
+      "reason": "content_duplicate",
+      "until": 1796713410.0775073
     },
     "عراقچی: تضمین عدم تکرار جنگ، شرط اصلی ایران برای توافق با آمریکاست": {
       "reason": "content_duplicate",
@@ -8975,7 +8967,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1796689867
+    "at": 1796691734
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
