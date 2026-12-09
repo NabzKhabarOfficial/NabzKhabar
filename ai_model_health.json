@@ -1,26 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1796769205
-    },
-    {
-      "e": "EDITOR GATE gemini/gemini-3.1-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=15)",
-      "t": 1796769224
-    },
-    {
-      "e": "AI PACE: groq:openai/gpt-oss-120b held 5x, groq:openai/gpt-oss-20b held 3x",
-      "t": 1796769233
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
-      "t": 1796770974
-    },
-    {
-      "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1796770974
-    },
-    {
       "e": "EDITOR BATCH groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
       "t": 1796770974
     },
@@ -159,32 +139,52 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 5x, groq:openai/gpt-oss-20b held 4x",
       "t": 1796780605
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1796783588
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1796783588
+    },
+    {
+      "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1796783589
+    },
+    {
+      "e": "EDITOR BATCH: 3/3 via groq/openai/gpt-oss-20b",
+      "t": 1796783591
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 8x, groq:openai/gpt-oss-20b held 5x",
+      "t": 1796783642
     }
   ],
   "_ai_pace": {
     "gemini:gemini-3.1-flash-lite": {
       "day": "2026-12-08",
-      "n": 99
+      "n": 102
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-08",
-      "n": 170
+      "n": 174
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-08",
-      "n": 76
+      "n": 77
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-12-08",
-      "n": 76
+      "n": 77
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-09",
-      "n": 11
+      "n": 14
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-12-09",
-      "n": 11
+      "n": 14
     },
     "openrouter:*": {
       "day": "2026-12-08",
@@ -499,61 +499,55 @@
     "2026-12-09": {
       "gemini:gemini-3.1-flash-lite": {
         "429": 0,
-        "calls": 6,
-        "ok": 6,
+        "calls": 8,
+        "ok": 8,
         "other": 0
       },
       "gemini:gemini-3.5-flash-lite": {
         "429": 0,
-        "calls": 12,
-        "ok": 12,
-        "other": 0
+        "calls": 16,
+        "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
+        "ok": 15,
+        "other": 1
       },
       "gemini:gemini-3.6-flash": {
-        "429": 6,
-        "calls": 6,
+        "429": 7,
+        "calls": 7,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "ok": 0,
         "other": 0
       },
       "gemini:gemini-3.8-flash": {
-        "429": 6,
-        "calls": 6,
+        "429": 7,
+        "calls": 7,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "ok": 0,
         "other": 0
       },
       "groq:openai/gpt-oss-120b": {
         "429": 0,
-        "calls": 11,
+        "calls": 14,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 9,
+        "ok": 12,
         "other": 2
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 11,
+        "calls": 14,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 7,
+        "ok": 10,
         "other": 4
       },
       "mistral:open-mistral-nemo": {
-        "429": 6,
-        "calls": 17,
+        "429": 7,
+        "calls": 21,
         "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "ok": 11,
+        "ok": 14,
         "other": 0
       }
     }
   },
   "_daily_items": [
-    {
-      "label": "خبر",
-      "level": 3,
-      "t": 1796607210.6406534,
-      "title": "تمایل دلسی رودریگز برای پرهیز از رویارویی با ایالات متحده",
-      "urgent": false
-    },
     {
       "label": "هسته‌ای",
       "level": 4,
@@ -1099,6 +1093,13 @@
       "t": 1796779996.7310526,
       "title": "تلاش جمهوری خواهان آمریکا برای تمدید بودجه و جلوگیری از تعطیلی دولت",
       "urgent": false
+    },
+    {
+      "label": "نظامی",
+      "level": 5,
+      "t": 1796783600.2418702,
+      "title": "حمله موشکی حوثی ها به برج «کینگدام» در ریاض با ۱۳ مجروح",
+      "urgent": false
     }
   ],
   "_digest_last_date": "2026-12-08",
@@ -1132,6 +1133,12 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=2 happened=True scope=world: اعطای جایزه و مراسم است و امتیاز پایین دارد",
       "topic": "جامعه",
       "until": 1796808893.4226043
+    },
+    "v5|an economic ‘reckoning’? us treasury’s bessent announces new iran sanctions": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=9 happened=True scope=world: US Treasury imposes new sanctions on Iran",
+      "topic": "اقتصاد",
+      "until": 1796869991.1571727
     },
     "v5|anthropic bans use of claude to research vulnerabilities in widely used encryption": {
       "ok": false,
@@ -1219,6 +1226,12 @@
       "score": 8,
       "topic": "سیاست",
       "until": 1796864625.3223948
+    },
+    "v5|houthi strike on riyadh’s kingdom tower injures 13, damages site": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=8 happened=True scope=world: Houthi drone strike hits Riyadh, injures civilians",
+      "topic": "نظامی",
+      "until": 1796869991.1362998
     },
     "v5|indonesia evacuates more than 3,600 from riot-hit city in papua": {
       "ok": true,
@@ -1433,6 +1446,12 @@
       "topic": "حادثه",
       "until": 1796805303.523427
     },
+    "v5|آرسنال - رئال؛ طلسم عجیب مادریدی ها مقابل توپچی ها": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=False scope=world: پیش‌بینی مسابقه، نه رویداد واقعی",
+      "topic": "ورزش",
+      "until": 1796869985.903928
+    },
     "v5|آزادسازی ۱۳.۹ هکتار از اراضی صنعتی لرستان با فسخ ۲۵ قرارداد": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Provincial land release, low national impact",
@@ -1516,12 +1535,6 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=7 happened=True scope=world: Official diplomatic response to accusations regarding maritime security in the Gulf.",
       "topic": "سیاست",
       "until": 1796846673.4135683
-    },
-    "v5|اثر جدید بنکسی در لندن برای ادای احترام به مایکل کین": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Cultural art event, low impact, not major news",
-      "topic": "جامعه",
-      "until": 1796781783.5274713
     },
     "v5|اجتماع مردم انقلابی آبدان در شب ۲۸۳": {
       "ok": false,
@@ -2093,6 +2106,12 @@
       "topic": "آب و هوا",
       "until": 1796841244.1334305
     },
+    "v5|تروریسم اقتصادی آمریکا علیه ایرانیان جنایت علیه بشریت است": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=2 happened=True scope=iran_national: Iran delegation condemns US sanctions as terrorism",
+      "topic": "سیاست",
+      "until": 1796869991.146941
+    },
     "v5|تریتا پارسی: مهم ترین نقشی که آیزنکوت ممکن است در پایان دادن به جنگ ایران ایفا کند/ او ترامپ را به صلح ترغیب می کند": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=False scope=iran_national: Speculative analysis and opinion piece by a commentator.",
@@ -2185,15 +2204,6 @@
       "score": 8,
       "topic": "نظامی",
       "until": 1796839538.6105914
-    },
-    "v5|تکرار ادعاهای ترامپ درباره ایران و هشدار در مورد قطع کمک به اوکراین": {
-      "happened": true,
-      "ok": true,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=7 happened=True scope=world: هشدار ترامپ درباره بودجه آمریکا، کمک به اوکراین و ایران",
-      "scope": "world",
-      "score": 7,
-      "topic": "سیاست",
-      "until": 1796781800.2053518
     },
     "v5|تکمیل آبرسانی به ۲۱۸ روستای لرستان/ پروژه های ۱۵ ساله به جریان افتادند": {
       "ok": false,
@@ -2324,17 +2334,17 @@
       "topic": "جامعه",
       "until": 1796791364.120399
     },
+    "v5|دامن پاک جامی: راست افراطی به بازیگر تثبیت شده سیاست اروپا تبدیل شده است": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=iran_national: Political commentary, not a concrete event",
+      "topic": "سیاست",
+      "until": 1796869988.8631601
+    },
     "v5|دانش آموزان البرزی در رقابت های جهانی برزیل ۱۰ مدال کسب کردند": {
       "ok": true,
       "reason": "ai gemini/gemini-3.5-flash-lite score=7 happened=True scope=iran_national: کسب ۱۰ مدال جهانی توسط دانش‌آموزان ایرانی در برزیل",
       "topic": "ورزش",
       "until": 1796808860.5885453
-    },
-    "v5|دانشجویان باید در تصمیم گیری های دانشگاه مشارکت داشته باشند/ آماده شنیدن نقدها هستیم": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: University event, limited national relevance",
-      "topic": "جامعه",
-      "until": 1796781782.2027771
     },
     "v5|دانشگاه های سراسر کشور فردا مجازی شدند": {
       "ok": true,
@@ -2482,6 +2492,12 @@
       "score": 8,
       "topic": "اقتصاد",
       "until": 1796819772.3390994
+    },
+    "v5|رژیم غذایی فستینگ به نوجوانان در مبارزه با چاقی کمک می کند": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: Small health study, limited national impact",
+      "topic": "سلامت",
+      "until": 1796869986.9750507
     },
     "v5|رکوردشکنی در آزادگان؛ نصب پنجمین پمپ درون چاهی در کمتر از ۱۰ روز": {
       "ok": false,
@@ -2684,12 +2700,6 @@
       "topic": "جامعه",
       "until": 1796817922.0650325
     },
-    "v5|شنیده شدن صدای انفجار در ریاض همزمان با فعال شدن هشدار خطر در پایتخت عربستان": {
-      "ok": true,
-      "reason": "ai groq/openai/gpt-oss-20b batch score=8 happened=True scope=world: Explosion heard in Riyadh, war zone.",
-      "topic": "حادثه",
-      "until": 1796781786.3158646
-    },
     "v5|شنیده شدن صدای انفجار و مشاهده دود در ریاض": {
       "ok": true,
       "reason": "ai gemini/gemini-3.8-flash batch score=8 happened=True scope=world: شنیده شدن صدای انفجار و فعال شدن آژیرها در پایتخت عربستان",
@@ -2867,6 +2877,12 @@
       "topic": "سیاست",
       "until": 1796812475.4153697
     },
+    "v5|فرار راننده پژوپارس پس از تصادف با خودروی چانگان در دزفول": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Local traffic collision, driver fled, no major impact",
+      "topic": "حادثه",
+      "until": 1796869987.9099832
+    },
     "v5|فرانسه: به دنبال قطعنامه خروج منظم یونیفل از لبنان هستیم": {
       "ok": true,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=world: اقدام رسمی وزارت خارجه فرانسه برای قطعنامه خروج یونیفل از لبنان",
@@ -2972,12 +2988,6 @@
       "topic": "سیاست",
       "until": 1796812480.9623394
     },
-    "v5|مجتبی زارعی خطاب به یک واعظ: این تویی که در قرنطینه تحجر گرفتار شده ای": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=iran_national: Political statement, no major consequence",
-      "topic": "سیاست",
-      "until": 1796781784.0161467
-    },
     "v5|محرومیت داور لیگ یک تا اطلاع ثانوی! + ویدیو صحنه مشکوک": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Referee suspended, not major competition result",
@@ -3049,6 +3059,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=True scope=local: Minor local incident involving few casualties.",
       "topic": "حادثه",
       "until": 1796807116.5108106
+    },
+    "v5|مسی و رونالدو در فهرست سیاه اسطوره ها؛ ستاره هایی که هرگز به آن ها رای ندادند": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: Voting info, not a major sports event",
+      "topic": "ورزش",
+      "until": 1796869989.4880931
     },
     "v5|مشاور ترامپ: برای نهایی کردن توافق تبادل اسرا میان روسیه و اوکراین قبل از کریسمس در تلاشیم": {
       "ok": true,
@@ -3274,15 +3290,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=local: دستور دادستان استانی برای ثبت املاک دولتی، محلی و غیرمهم است.",
       "topic": "قضایی",
       "until": 1796834133.153923
-    },
-    "v5|هگست در صورت تعطیلی دولت، تمام حمایت های آمریکا از اوکراین را تعلیق می کند": {
-      "happened": true,
-      "ok": true,
-      "reason": "ai gemini/gemini-3.1-flash-lite score=8 happened=True scope=world: اعلام تصمیم وزیر دفاع آمریکا برای تعلیق حمایت‌ها از اوکراین",
-      "scope": "world",
-      "score": 8,
-      "topic": "سیاست",
-      "until": 1796781798.087688
     },
     "v5|واحدی: خدمت به پیشکسوتان ورزش برایم افتخاری بزرگ بود": {
       "ok": false,
@@ -3847,6 +3854,10 @@
     }
   },
   "_editorial_blocks": {
+    "an economic ‘reckoning’? us treasury’s bessent announces new iran sanctions": {
+      "reason": "content_duplicate",
+      "until": 1796805242.9197462
+    },
     "iran war live: us tightens sanctions; houthi missile hits tower in riyadh": {
       "at": 1796776415.8638775,
       "reason": "final_guard:headline-body-gap",
@@ -3862,7 +3873,7 @@
     },
     "اعتراض شدید روسیه به ژاپن نسبت به برنامه استقرار سامانه های موشکی در هوکایدو؛ «این تسلیحات تنها در ۲۰۰ کیلومتری جزیره روسی «کوناشیر» مستقر خواهند شد؛ چنین اقدامی یک تهدید امنیتی مح": {
       "reason": "content_duplicate",
-      "until": 1796781904.7140448
+      "until": 1796805231.9546947
     },
     "افشای اطلاعات شخصی پنج میلیون مشتری پست استرالیا در پی حمله سایبری": {
       "reason": "content_duplicate",
@@ -3916,15 +3927,6 @@
     }
   },
   "_event_judge_log": [
-    {
-      "head": "حمله سایبری به سیستم پرداخت های وزارت خارجه آمریکا ⚡️ سیستم انتقال وجه و تسویه پرداخت های وزارت امور خارجه آمر",
-      "id": "1632592994",
-      "match": "",
-      "model": "mistral/open-mistral-nemo",
-      "t": 1796686402,
-      "verdict": "new",
-      "why": "هیچ تطابق با رویدادهای قبلی وجود ندارد"
-    },
     {
       "head": "تازه ترین آمار خودکشی نیروهای آمریکا در جنگ علیه ایران؛ ۱۴ مرگ و ۱۲۴ اقدام به خودکشی ⚡️ از زمان آغاز جنگ تجاوز",
       "id": "0d88ac3969",
@@ -4461,44 +4463,19 @@
       "t": 1796780592,
       "verdict": "repeat",
       "why": "The post discusses the same US economic sanctions policy against Iran."
+    },
+    {
+      "confirm": "gemini/gemini-3.5-flash-lite:new",
+      "head": "حمله موشکی حوثی ها به برج «کینگدام» در ریاض با ۱۳ مجروح ⚡️ حمله موشکی حوثی ها به برج «کینگدام» در مرکز شهر ریا",
+      "id": "8d6922d5e1",
+      "match": "حمله پهپاد حوثی ها به تأسیسات گازی خمیس مشیط؛ چهار نفر زخمی و فعالیت ها متوقف شد",
+      "model": "mistral/open-mistral-nemo",
+      "t": 1796783598,
+      "verdict": "unconfirmed-repeat",
+      "why": "همان حمله موشکی حوثی به تأسیسات گازی"
     }
   ],
   "_importance_rescue_log": [
-    {
-      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=local: کنفرانس محلی درباره هویت اسلامی و ایرانی",
-      "rescued": false,
-      "rule": "local-routine-low-value",
-      "t": 1796742339,
-      "title": "همایش \"حکمرانی فرهنگ و هویت اسلامی- ایرانی در مکتب امام شهید\" در کردستان برگزار می شود"
-    },
-    {
-      "ai": "ai gemini/gemini-3.5-flash-lite score=7 happened=True scope=iran_national: مصوبه دولت درباره تخفیف ۳۰ درصدی گاز برای مشترکان کم‌مصرف",
-      "rescued": true,
-      "rule": "low-value",
-      "t": 1796742353,
-      "title": "صرفه جویی ۱۰ درصدی در مصرف گاز مشمول ۳۰ درصد تخفیف می شود"
-    },
-    {
-      "ai": "ai gemini/gemini-3.5-flash-lite score=7 happened=True scope=world: ارزیابی اطلاعاتی آمریکا درباره مواضع ایران در برابر فشار اقتصادی",
-      "rescued": true,
-      "rule": "strict-source-below-importance(7<10)",
-      "t": 1796744104,
-      "title": "سی ان ان: ارزیابی کلی مقام های اطلاعاتی آمریکا این است که ایران معتقد است می تواند در برابر آمریکا دوام بیاورند و بعید ا"
-    },
-    {
-      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Municipal price control, limited national impact",
-      "rescued": false,
-      "rule": "foreign-local-preselection",
-      "t": 1796744105,
-      "title": "پنیر و رب گوجه فرنگی مشمول افزایش قیمت نمی شوند"
-    },
-    {
-      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=iran_national: بازدهی ۲۲۱٪ شرکت تاپیکو",
-      "rescued": false,
-      "rule": "strict-source-below-importance(9<10)",
-      "t": 1796744105,
-      "title": "عملکرد درخشان تاپیکو در بازار سرمایه؛ بازدهی ۲۲۱ درصدی در یک سال"
-    },
     {
       "ai": "ai gemini/gemini-3.5-flash-lite score=2 happened=False scope=local: تکمیل پروژه عمرانی منوط به تأمین بودجه است و رویداد مهمی نیست.",
       "rescued": false,
@@ -5023,38 +5000,47 @@
       "rule": "foreign-local-preselection",
       "t": 1796780568,
       "title": "PSG endure one of their ‘worst matches’ says Luis Enrique after Villa draw"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=False scope=world: پیش‌بینی مسابقه، نه رویداد واقعی",
+      "rescued": false,
+      "rule": "below-event-threshold",
+      "t": 1796783585,
+      "title": "آرسنال - رئال؛ طلسم عجیب مادریدی ها مقابل توپچی ها"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: Small health study, limited national impact",
+      "rescued": false,
+      "rule": "strict-source-below-importance(7<10)",
+      "t": 1796783586,
+      "title": "رژیم غذایی فستینگ به نوجوانان در مبارزه با چاقی کمک می کند"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Local traffic collision, driver fled, no major impact",
+      "rescued": false,
+      "rule": "below-event-threshold",
+      "t": 1796783587,
+      "title": "فرار راننده پژوپارس پس از تصادف با خودروی چانگان در دزفول"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=iran_national: Political commentary, not a concrete event",
+      "rescued": false,
+      "rule": "routine-metaphorical-topic",
+      "t": 1796783588,
+      "title": "دامن پاک جامی: راست افراطی به بازیگر تثبیت شده سیاست اروپا تبدیل شده است"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: Voting info, not a major sports event",
+      "rescued": false,
+      "rule": "no-concrete-event",
+      "t": 1796783589,
+      "title": "مسی و رونالدو در فهرست سیاه اسطوره ها؛ ستاره هایی که هرگز به آن ها رای ندادند"
     }
   ],
   "_join_button_cleanup_done": true,
   "_mistral_nemo_purge_v1": 1792089848,
   "_mistral_nemo_purge_v2": 1792091005,
   "_published_heads": [
-    {
-      "h": [
-        "اقدم",
-        "السلل",
-        "تشدد",
-        "تصف",
-        "تنش",
-        "تهدد",
-        "حقق",
-        "خصمن",
-        "خلج",
-        "خند",
-        "درنرد",
-        "طبع",
-        "عمل",
-        "فرس",
-        "قطر",
-        "محکم",
-        "مع",
-        "نفتکش",
-        "نقض",
-        "گز"
-      ],
-      "t": 1796738975.4071405,
-      "title": "قطر محکوم کرد حمله به نفتکش حامل گاز طبیعی خود در خلیج فارس ⚡️ قطر حمله به نفتکش حامل گاز طبیعی مایع «ام السلال» خود در "
-    },
     {
       "h": [
         "اعمل",
@@ -5349,26 +5335,31 @@
       ],
       "t": 1796779996.7237842,
       "title": "تلاش جمهوری خواهان آمریکا برای تمدید بودجه و جلوگیری از تعطیلی دولت ⚡️ مجلس نمایندگان آمریکا تحت کنترل جمهوری خواهان تلا"
+    },
+    {
+      "h": [
+        "برج",
+        "برز",
+        "حث",
+        "خسر",
+        "رض",
+        "سختم",
+        "سعد",
+        "شهر",
+        "مجرح",
+        "مد",
+        "مرکز",
+        "مشک",
+        "منجر",
+        "نفر",
+        "پتخت",
+        "کنگدم"
+      ],
+      "t": 1796783600.2212598,
+      "title": "حمله موشکی حوثی ها به برج «کینگدام» در ریاض با ۱۳ مجروح ⚡️ حمله موشکی حوثی ها به برج «کینگدام» در مرکز شهر ریاض، پایتخت "
     }
   ],
   "_published_incidents": [
-    {
-      "a": [
-        "اطلعت",
-        "افغ",
-        "افغنست",
-        "سختم",
-        "نمرز",
-        "ولت"
-      ],
-      "cities": [],
-      "kind": "attack",
-      "places": [],
-      "regions": [],
-      "t": 1796699109.248644,
-      "title": "ساختمان اطلاعاتی ولایت نیمروز در غرب افغانستان هدف حمله هوایی قرار گرفت ⚡️ یک منبع امنیتی افغان اعلام کرد ساختمان اطلاعا",
-      "toll": 0
-    },
     {
       "a": [
         "بخشدر",
@@ -5538,103 +5529,35 @@
       "t": 1796754874.6752996,
       "title": "افزایش ذخایر پهپادهای آرش در نیروی زمینی ارتش ⚡️ امیر علی جهانشاهی فرمانده نیروی زمینی ارتش اعلام کرد ذخیره عملیاتی پهپا",
       "toll": 0
+    },
+    {
+      "a": [
+        "برج",
+        "برز",
+        "خسر",
+        "سختم",
+        "سعد",
+        "منجر",
+        "پتخت",
+        "کنگدم"
+      ],
+      "cities": [
+        "ریاض"
+      ],
+      "kind": "attack",
+      "places": [
+        "ریاض"
+      ],
+      "regions": [
+        "gulf"
+      ],
+      "t": 1796783600.2319007,
+      "title": "حمله موشکی حوثی ها به برج «کینگدام» در ریاض با ۱۳ مجروح ⚡️ حمله موشکی حوثی ها به برج «کینگدام» در مرکز شهر ریاض، پایتخت ",
+      "toll": 13
     }
   ],
   "_published_incidents_v2": true,
   "_published_stories": [
-    {
-      "k": [
-        "اجد",
-        "احتمل",
-        "اختلف",
-        "ادع",
-        "ار",
-        "ازنکت",
-        "اسرل",
-        "اشترک",
-        "اقدم",
-        "امر",
-        "امنت",
-        "تسع",
-        "تشکل",
-        "تغر",
-        "تفت",
-        "تلش",
-        "جر",
-        "جلگر",
-        "جنگ",
-        "حزب",
-        "حمت",
-        "حمل",
-        "حکم",
-        "خرج",
-        "دخل",
-        "دخلت",
-        "زر",
-        "زمن",
-        "سخنگ",
-        "سس",
-        "طرق",
-        "طلب",
-        "مبن",
-        "مسل",
-        "مشترک",
-        "ملحظ",
-        "منع",
-        "نسل",
-        "نظم",
-        "نقط",
-        "وزر",
-        "وزرت",
-        "کبن",
-        "کش",
-        "یشر"
-      ],
-      "s": "حزب آیزنکوت",
-      "t": 1796650535.564876,
-      "title": "حزب آیزنکوت: تشکیل کابینه مانع حمله به ایران نمی شود ⚡️ حزب یاشار ادعای وزیر جنگ اسرائیل مبنی بر تلاش آیزنکوت برای جلوگی"
-    },
-    {
-      "k": [
-        "اتم",
-        "ار",
-        "ارد",
-        "ارنم",
-        "اسلم",
-        "امرک",
-        "انرژ",
-        "اژنس",
-        "بزرس",
-        "بهشت",
-        "تفق",
-        "تلش",
-        "جنگ",
-        "حضر",
-        "خرج",
-        "دجنب",
-        "دنشج",
-        "دنشگ",
-        "رز",
-        "رس",
-        "سز",
-        "سزد",
-        "سزم",
-        "غن",
-        "فعلت",
-        "قرردد",
-        "محدد",
-        "محمد",
-        "مرسم",
-        "منط",
-        "ندرد",
-        "هست",
-        "هچ",
-        "وشنگتن",
-        "کشر"
-      ],
-      "t": 1796652431.0240517,
-      "title": "رئیس سازمان انرژی اتمی: در حال حاضر هیچ بازرسی در ایران حضور ندارد ⚡️ محمد اسلامی، رئیس سازمان انرژی اتمی در مراسم روز د"
-    },
     {
       "k": [
         "انگلس",
@@ -7717,6 +7640,51 @@
       ],
       "t": 1796779996.716254,
       "title": "تلاش جمهوری خواهان آمریکا برای تمدید بودجه و جلوگیری از تعطیلی دولت ⚡️ مجلس نمایندگان آمریکا تحت کنترل جمهوری خواهان تلا"
+    },
+    {
+      "k": [
+        "اتلف",
+        "اصبت",
+        "الملک",
+        "انهدم",
+        "برج",
+        "برز",
+        "بلستک",
+        "تبع",
+        "تحت",
+        "تد",
+        "ترک",
+        "حث",
+        "حضر",
+        "حمل",
+        "خرج",
+        "خسر",
+        "درند",
+        "دفع",
+        "رض",
+        "رهبر",
+        "رهگر",
+        "سختم",
+        "سخنگ",
+        "سعد",
+        "شلک",
+        "شهر",
+        "شهرند",
+        "عربست",
+        "غرنظم",
+        "مجرح",
+        "مد",
+        "مرکز",
+        "مشک",
+        "مقم",
+        "منجر",
+        "نفر",
+        "هفت",
+        "پتخت",
+        "کنگدم"
+      ],
+      "t": 1796783600.1995692,
+      "title": "حمله موشکی حوثی ها به برج «کینگدام» در ریاض با ۱۳ مجروح ⚡️ حمله موشکی حوثی ها به برج «کینگدام» در مرکز شهر ریاض، پایتخت "
     }
   ],
   "_telegram_errors": [
@@ -8330,7 +8298,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1796781675
+    "at": 1796783480
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -8343,6 +8311,11 @@
     "last_error": "HTTP 402 payment required (no free quota on this account)",
     "last_failure": 1791935762,
     "last_status": 402
+  },
+  "gemini:gemini-3.5-flash-lite": {
+    "disabled_until": 1796783934.0,
+    "last_failure": 1796783634,
+    "last_status": 503
   },
   "gemini:gemini-3.6-flash": {
     "disabled_until": 1796781177,
