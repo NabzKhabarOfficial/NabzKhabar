@@ -1,26 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR BATCH: 3/3 via gemini/gemini-3.5-flash-lite",
-      "t": 1796765618
-    },
-    {
-      "e": "AI PACE: groq:openai/gpt-oss-120b held 5x, groq:openai/gpt-oss-20b held 3x",
-      "t": 1796765627
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
-      "t": 1796767416
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1796767417
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1796767417
-    },
-    {
       "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
       "t": 1796767417
     },
@@ -159,32 +139,52 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 1x",
       "t": 1796774628
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
+      "t": 1796776385
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1796776386
+    },
+    {
+      "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1796776387
+    },
+    {
+      "e": "EDITOR BATCH: 2/2 via groq/openai/gpt-oss-20b",
+      "t": 1796776389
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 7x, groq:openai/gpt-oss-20b held 3x",
+      "t": 1796776415
     }
   ],
   "_ai_pace": {
     "gemini:gemini-3.1-flash-lite": {
       "day": "2026-12-08",
-      "n": 93
+      "n": 94
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-08",
-      "n": 159
+      "n": 161
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-08",
-      "n": 71
+      "n": 72
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-12-08",
-      "n": 71
+      "n": 72
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-09",
-      "n": 4
+      "n": 6
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-12-09",
-      "n": 1
+      "n": 6
     },
     "openrouter:*": {
       "day": "2026-12-08",
@@ -497,44 +497,51 @@
       }
     },
     "2026-12-09": {
-      "gemini:gemini-3.5-flash-lite": {
+      "gemini:gemini-3.1-flash-lite": {
         "429": 0,
         "calls": 1,
         "ok": 1,
         "other": 0
       },
+      "gemini:gemini-3.5-flash-lite": {
+        "429": 0,
+        "calls": 3,
+        "ok": 3,
+        "other": 0
+      },
       "gemini:gemini-3.6-flash": {
-        "429": 1,
-        "calls": 1,
+        "429": 2,
+        "calls": 2,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "ok": 0,
         "other": 0
       },
       "gemini:gemini-3.8-flash": {
-        "429": 1,
-        "calls": 1,
+        "429": 2,
+        "calls": 2,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "ok": 0,
         "other": 0
       },
       "groq:openai/gpt-oss-120b": {
         "429": 0,
-        "calls": 4,
-        "ok": 4,
-        "other": 0
+        "calls": 6,
+        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"ma",
+        "ok": 5,
+        "other": 1
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 1,
+        "calls": 6,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 0,
+        "ok": 5,
         "other": 1
       },
       "mistral:open-mistral-nemo": {
-        "429": 1,
-        "calls": 3,
+        "429": 3,
+        "calls": 7,
         "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "ok": 2,
+        "ok": 4,
         "other": 0
       }
     }
@@ -1215,6 +1222,12 @@
       "topic": "سیاست",
       "until": 1796790892.8583276
     },
+    "v5|iran war live: us tightens sanctions; houthi missile hits tower in riyadh": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=8 happened=True scope=world: US sanctions, Houthi missile strike in Riyadh",
+      "topic": "نظامی",
+      "until": 1796862789.4968998
+    },
     "v5|is rodri barca's missing piece of champions league jigsaw?": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=False scope=world: Speculative sports analysis, not a match result.",
@@ -1226,6 +1239,12 @@
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: Kenyan court voids U.S. health data sharing agreement",
       "topic": "قضایی",
       "until": 1796852003.8950799
+    },
+    "v5|loss to barca shows how man city have fallen behind - and they could fall further": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b score=3 happened=True scope=world: Manchester City lost to Barcelona in Champions League match",
+      "topic": "ورزش",
+      "until": 1796862787.3032136
     },
     "v5|magic: the gathering is getting a star wars collab in 2027": {
       "ok": false,
@@ -2361,6 +2380,12 @@
       "topic": "ورزش",
       "until": 1796817916.54025
     },
+    "v5|رمزگشایی از یک میلیارد سال تاریخ گمشده زمین؛ شواهدی از بالاآمدگی و فرونشست قاره های باستانی": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=2 happened=False scope=local: Geology research, no first-tier news",
+      "topic": "سیاست",
+      "until": 1796862789.508432
+    },
     "v5|رهاسازی۳۰۰ خودروی گرفتار در برف درمحور پیرانشهر به پایانه مرزی تمرچین": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite score=2 happened=True scope=local: خبر محلی و عادی مربوط به امدادرسانی جاده‌ای در یک محور خاص.",
@@ -3042,6 +3067,12 @@
       "topic": "سیاست",
       "until": 1796823229.3763244
     },
+    "v5|می توانیم بلغارستان را در جام جهانی والیبال شکست دهیم/ آلبرتو جولیانی رزومه خوبی دارد": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=False scope=local: Speculative comment, no concrete event occurred",
+      "topic": "ورزش",
+      "until": 1796862786.6562777
+    },
     "v5|میدان داری مردم دیّر در شب دویست وهشتادوسوم": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite score=1 happened=True scope=local: Routine local religious ceremony with no national strategic impact.",
@@ -3414,6 +3445,12 @@
       "topic": "سیاست",
       "until": 1796814309.1242697
     },
+    "v5|پزشکیان: هیچ قله ای با تکیه بر استعداد جوانان ایران دست نیافتنی نیست": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=iran_national: President congratulates student athletes at Rio 2026 gymnastics",
+      "topic": "ورزش",
+      "until": 1796862785.8793077
+    },
     "v5|پشتیبانی نرم افزاری گوگل از ۲ مدل پیکسل متوقف شد": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=True scope=world: Routine end-of-life software support for consumer electronics.",
@@ -3770,10 +3807,10 @@
     }
   },
   "_editorial_blocks": {
-    "ethiopian athlete gesese killed and body hidden under bed": {
-      "at": 1796749617.4341304,
-      "reason": "policy_scope_blocked",
-      "until": 1796771217.4341304
+    "iran war live: us tightens sanctions; houthi missile hits tower in riyadh": {
+      "at": 1796776415.8638775,
+      "reason": "final_guard:headline-body-gap",
+      "until": 1796798015.8638775
     },
     "uk to implement under-16 social media ban in may 2027": {
       "reason": "content_duplicate",
@@ -3795,10 +3832,6 @@
       "reason": "content_duplicate",
       "until": 1796794462.8689682
     },
-    "توقف فعالیت یک ایستگاه گاز در جنوب عربستان در پی حمله پهپادی": {
-      "reason": "content_duplicate",
-      "until": 1796774822.3704448
-    },
     "حملات هوایی عربستان به یمن؛ ۶ شهید و ۸۱ زخمی در ۲۴ ساعت": {
       "reason": "content_duplicate",
       "until": 1796781978.489902
@@ -3812,15 +3845,14 @@
       "reason": "content_duplicate",
       "until": 1796792665.0547266
     },
+    "شنیده شدن صدای چند انفجار در پایتخت عربستان": {
+      "reason": "content_duplicate",
+      "until": 1796798015.8472407
+    },
     "عراقچی: درباره توافق نامه امنیتی با بغداد در حال رایزنی هستیم؛ برخی از بندهای آن اجرا شده/ در امور داخلی عراق دخالت نمی کنیم؛ اما اگر توانایی کمک داشته باشیم در ارائه آن تردید نخوا": {
       "at": 1796769233.1346543,
       "reason": "final_guard:media-source",
       "until": 1796790833.1346543
-    },
-    "علت صدای انفجار عصر امروز در مسعودیه تهران؛ آتش نشانی: در این محل، سه ساختمان مسکونی در کنار هم بصورت بلوک به بلوک ساخته شده بود که در یکی از منازل طبقات میانی انفجار گاز روی می ده": {
-      "at": 1796753237.7711053,
-      "reason": "policy_scope_blocked",
-      "until": 1796774837.7711053
     },
     "مشاور ترامپ: برای نهایی کردن توافق تبادل اسرا میان روسیه و اوکراین قبل از کریسمس در تلاشیم": {
       "reason": "content_duplicate",
@@ -3832,24 +3864,6 @@
     }
   },
   "_event_judge_log": [
-    {
-      "head": "توافق اعضای دیوان کیفری بین المللی برای مقابله با تحریم های آمریکا ⚡️ کشورهای عضو دیوان کیفری بین المللی روز د",
-      "id": "55f9e94c4d",
-      "match": "",
-      "model": "mistral/open-mistral-nemo",
-      "t": 1796672324,
-      "verdict": "new",
-      "why": "مذاکرات دیپلماتیک جدید دیوان کیفری بین‌المللی با آمریکا"
-    },
-    {
-      "head": "موافقت آمریکا با فروش ۴۳۲ میلیون دلاری موشک های سایدوایندر به قطر ⚡️ وزارت امور خارجه آمریکا با فروش احتمالی م",
-      "id": "3dc5ab1813",
-      "match": "",
-      "model": "mistral/open-mistral-nemo",
-      "t": 1796672350,
-      "verdict": "new",
-      "why": "فروش موشک سایدوایندر به قطر، موضوع جدید"
-    },
     {
       "head": "ونس: آمریکا درگیر عملیات گسترده رزمی در منطقه نیست ⚡️ جی دی ونس، معاون رئیس جمهور آمریکا، با اشاره به سقوط یک ",
       "id": "35cdf88304",
@@ -4374,30 +4388,27 @@
       "t": 1796774626,
       "verdict": "new",
       "why": "This is a new legislative event involving the US and Saudi Arabia."
+    },
+    {
+      "head": "وقوع چند انفجار در ریاض ⚡️ رسانه های عربی از شنیده شدن صدای چند انفجار مهیب در شهر ریاض خبر دادند.",
+      "id": "85a072ca08",
+      "match": "درخواست تهران برای توافق صلح واقعی و انهدام یک موشک بر فراز ریاض",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "t": 1796776403,
+      "verdict": "repeat",
+      "why": "Both posts report the same explosions in Riyadh."
+    },
+    {
+      "head": "وقوع چند انفجار در ریاض ⚡️ رسانه های عربی از شنیده شدن صدای چند انفجار مهیب در شهر ریاض خبر دادند.",
+      "id": "85a072ca08",
+      "match": "درخواست تهران برای توافق صلح واقعی و انهدام یک موشک بر فراز ریاض",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "t": 1796776415,
+      "verdict": "repeat",
+      "why": "Reports explosions in Riyadh, matching the earlier missile interception report."
     }
   ],
   "_importance_rescue_log": [
-    {
-      "ai": "ai groq/openai/gpt-oss-120b score=3 happened=True scope=world: Diplomatic comment, no concrete policy change",
-      "rescued": false,
-      "rule": "no-concrete-event",
-      "t": 1796738745,
-      "title": "شی در دیدار با تاسک: اختلافات چین و اروپا موقتی است"
-    },
-    {
-      "ai": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=local: کشف کالای قاچاق در یک شهرستان، محلی محسوب می شود.",
-      "rescued": false,
-      "rule": "strict-source-below-importance(9<10)",
-      "t": 1796738748,
-      "title": "کشف ۶۰۹ قلم کالای قاچاق در پوشش مرسولات پستی در بندرعباس"
-    },
-    {
-      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: مدارس استثنایی در سمنان، پیگیری مطالبات معلولان",
-      "rescued": false,
-      "rule": "foreign-local-preselection",
-      "t": 1796738748,
-      "title": "فعالیت ۲۳ مدرسه استثنایی در سمنان؛ مطالبات معلولان پیگیری می شود"
-    },
     {
       "ai": "ai gemini/gemini-3.5-flash-lite score=4 happened=True scope=world: اظهارنظر مقام سابق لبنان درباره حزب‌الله و سلاح",
       "rescued": false,
@@ -4936,6 +4947,27 @@
       "rule": "foreign-local-preselection",
       "t": 1796772775,
       "title": "افشای اطلاعات شخصی پنج میلیون مشتری پست استرالیا در پی حمله سایبری"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=iran_national: President congratulates student athletes at Rio 2026 gymnastics",
+      "rescued": false,
+      "rule": "no-concrete-event",
+      "t": 1796776385,
+      "title": "پزشکیان: هیچ قله ای با تکیه بر استعداد جوانان ایران دست نیافتنی نیست"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=False scope=local: Speculative comment, no concrete event occurred",
+      "rescued": false,
+      "rule": "below-event-threshold",
+      "t": 1796776386,
+      "title": "می توانیم بلغارستان را در جام جهانی والیبال شکست دهیم/ آلبرتو جولیانی رزومه خوبی دارد"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-20b score=3 happened=True scope=world: Manchester City lost to Barcelona in Champions League match",
+      "rescued": false,
+      "rule": "no-concrete-event",
+      "t": 1796776387,
+      "title": "Loss to Barca shows how Man City have fallen behind - and they could fall further"
     }
   ],
   "_join_button_cleanup_done": true,
@@ -8268,7 +8300,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1796774488
+    "at": 1796776281
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
