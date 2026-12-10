@@ -1,18 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR BATCH groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1796859195
-    },
-    {
-      "e": "EDITOR BATCH: 3/3 via gemini/gemini-3.5-flash-lite",
-      "t": 1796859200
-    },
-    {
-      "e": "AI PACE: groq:openai/gpt-oss-120b held 5x, groq:openai/gpt-oss-20b held 5x",
-      "t": 1796859211
-    },
-    {
       "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
       "t": 1796860988
     },
@@ -159,6 +147,18 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 5x",
       "t": 1796873630
+    },
+    {
+      "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1796875411
+    },
+    {
+      "e": "EDITOR BATCH: 2/2 via groq/openai/gpt-oss-20b",
+      "t": 1796875413
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 3x, groq:openai/gpt-oss-20b held 1x",
+      "t": 1796875446
     }
   ],
   "_ai_pace": {
@@ -168,23 +168,23 @@
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-09",
-      "n": 202
+      "n": 203
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-09",
-      "n": 82
+      "n": 83
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-12-09",
-      "n": 82
+      "n": 83
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-10",
-      "n": 18
+      "n": 20
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-12-10",
-      "n": 17
+      "n": 19
     },
     "openrouter:*": {
       "day": "2026-12-09",
@@ -505,13 +505,13 @@
       },
       "gemini:gemini-3.5-flash-lite": {
         "429": 0,
-        "calls": 8,
-        "ok": 8,
+        "calls": 9,
+        "ok": 9,
         "other": 0
       },
       "gemini:gemini-3.6-flash": {
-        "429": 3,
-        "calls": 4,
+        "429": 4,
+        "calls": 5,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "ok": 1,
         "other": 0
@@ -525,22 +525,22 @@
       },
       "groq:openai/gpt-oss-120b": {
         "429": 0,
-        "calls": 18,
+        "calls": 20,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 14,
+        "ok": 16,
         "other": 4
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 17,
+        "calls": 19,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 8,
+        "ok": 10,
         "other": 9
       },
       "mistral:open-mistral-nemo": {
         "429": 0,
-        "calls": 8,
-        "ok": 8,
+        "calls": 10,
+        "ok": 10,
         "other": 0
       }
     }
@@ -1223,6 +1223,12 @@
       "topic": "فناوری",
       "until": 1796942018.014079
     },
+    "v5|air strikes intensify on sanaa as saudi arabia, houthis trade harsher blows": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=8 happened=True scope=world: 133 air strikes in Sanaa, Saudi-Houthi conflict",
+      "topic": "نظامی",
+      "until": 1796961813.0036645
+    },
     "v5|americans have majorly soured on ai this year, pew poll finds": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=False scope=world: Public opinion poll results, not a concrete policy event.",
@@ -1252,12 +1258,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=2 happened=True scope=world: اعطای جایزه سینمایی به یک فیلمساز، رویداد فرهنگی درجه دو.",
       "topic": "جامعه",
       "until": 1796891744.4126678
-    },
-    "v5|british troops dig trenches on estonia's border to counter possible russian attacks": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=world: اقدام نظامی ناتو و بریتانیا در مرز استونی و روسیه.",
-      "topic": "نظامی",
-      "until": 1796873626.5419774
     },
     "v5|cases of dengue increase by 40 percent in andean countries, including peru": {
       "ok": false,
@@ -1907,6 +1907,12 @@
       "topic": "سیاست",
       "until": 1796882667.365208
     },
+    "v5|انتقاد از وجود داروهای کمیاب در بازار غیررسمی": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: MP criticizes rare drugs in informal market, no concrete action",
+      "topic": "سلامت",
+      "until": 1796961811.4880095
+    },
     "v5|انتقاد معاون پیشین ترامپ از ادامه ندادن جنگ علیه ایران": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=True scope=world: Opinion of a former official, not a current policy decision.",
@@ -2399,12 +2405,6 @@
       "topic": "فناوری",
       "until": 1796929487.018354
     },
-    "v5|حمله سایبری، دانشگاه بروکسل را به خاموشی دیجیتال کشاند": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=4 happened=True scope=world: حمله سایبری به یک دانشگاه خارجی، فاقد اهمیت راهبردی جهانی.",
-      "topic": "فناوری",
-      "until": 1796873626.5505695
-    },
     "v5|حمله مرگبار ۳ مرد نقابدار با شمشیر به یک مغازه در مشهد": {
       "ok": true,
       "reason": "ai mistral/open-mistral-nemo batch score=8 happened=True scope=iran_national: قتل مشتری در مشهد؛ امنیت ملی با تلفات",
@@ -2894,6 +2894,12 @@
       "topic": "سیاست",
       "until": 1796940217.9210112
     },
+    "v5|سناتور آمریکایی: نمی خواهم چک سفید امضای دیگری برای ادامه جنگ با ایران بدهم": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=8 happened=True scope=world: Senator opposes new sanctions bill",
+      "topic": "سیاست",
+      "until": 1796961813.0168295
+    },
     "v5|سنجش ۳۲۹۵ نازل بنزین و گاز cng آذربایجان غربی در هشت ماه اخیر": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=1 happened=True scope=local: Routine administrative report on fuel nozzle inspections in a province.",
@@ -3104,12 +3110,6 @@
       "topic": "قضایی",
       "until": 1796916833.026924
     },
-    "v5|طرح پایان دادن به نقش آمریکا در جنگ های اوکراین و ایران در کنگره ارائه شد": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=world: ارائه طرح رسمی در کنگره آمریکا درباره جنگ و ایران.",
-      "topic": "سیاست",
-      "until": 1796873626.5678487
-    },
     "v5|ظرفیت انتقال گاز شرق کشور روزانه ۱۰ میلیون مترمکعب افزایش یافت": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=True scope=local: Routine infrastructure development project at the provincial level.",
@@ -3283,12 +3283,6 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=7 happened=True scope=iran_national: Official Central Bank decision regulating the national gold market.",
       "topic": "اقتصاد",
       "until": 1796902500.799681
-    },
-    "v5|قتل به خاطر ۵۰۰ هزارتومان / پول ساندویچی را که برایش خریده بودم نداد، با چاقو به او حمله کردم": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=2 happened=True scope=local: جنایت و قتل فردی محلی و خرد.",
-      "topic": "قضایی",
-      "until": 1796873626.5592186
     },
     "v5|قتل به خاطر ۵۰۰ هزارتومان؛ پول ساندویچی را که برایش خریده بودم نداد، با چاقو به او حمله کردم": {
       "ok": false,
@@ -3596,12 +3590,6 @@
       "topic": "فناوری",
       "until": 1796904255.3460648
     },
-    "v5|میزبانی کرمانشاه از لیگ آیندگان هندبال با حضور ۱۲ تیم": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: محلی، لیگ داخلی هندبال، اهمیت ملی کم",
-      "topic": "ورزش",
-      "until": 1796875404.2189412
-    },
     "v5|ناریشکین: تماس ها بین سرویس اطلاعات خارجی روسیه و آمریکا ادامه دارد": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite score=5 happened=True scope=world: اعلام استمرار تماس‌های اطلاعاتی روسیه و آمریکا",
@@ -3742,12 +3730,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=8 happened=True scope=world: آتش‌سوزی نفتکش و برخورد مین در تنگه هرمز رویداد مهم منطقه‌ای است.",
       "topic": "نظامی",
       "until": 1796911518.3776317
-    },
-    "v5|هانتر بایدن: ترامپ تهدیدی بزرگ تر از گروه های تروریستی است": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=3 happened=True scope=world: نظر شخصی فرزند رئیس‌جمهور سابق آمریکا درباره ترامپ.",
-      "topic": "سیاست",
-      "until": 1796873626.5331082
     },
     "v5|هشدار افزایش مصرف گاز در کرمانشاه؛ ۸۳ درصد گاز در بخش خانگی و تجاری": {
       "ok": false,
@@ -4339,6 +4321,10 @@
     }
   },
   "_editorial_blocks": {
+    "air strikes intensify on sanaa as saudi arabia, houthis trade harsher blows": {
+      "reason": "content_duplicate",
+      "until": 1796897046.1036577
+    },
     "iran declares public holiday, govt shutdown amid energy shortages": {
       "reason": "content_duplicate",
       "until": 1796848517.8256514
@@ -4388,6 +4374,10 @@
       "at": 1796848475.5056593,
       "reason": "final_guard:headline-body-gap",
       "until": 1796870075.5056593
+    },
+    "سناتور آمریکایی: نمی خواهم چک سفید امضای دیگری برای ادامه جنگ با ایران بدهم": {
+      "reason": "content_duplicate",
+      "until": 1796897020.5104697
     },
     "سپاه: دو فروند نفتکش متخلف در تنگه هرمز، هنگام اجرای عملیات انتقال نفت خام به روش کشتی به کشتی دچار آتش سوزی شدید شدند": {
       "reason": "content_duplicate",
@@ -4966,13 +4956,6 @@
   ],
   "_importance_rescue_log": [
     {
-      "ai": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=world: مواضع و اظهارات مقام‌های اطلاعاتی روسیه درباره اروپا اهمیت درجه یک ندارد",
-      "rescued": false,
-      "rule": "no-concrete-event",
-      "t": 1796837655,
-      "title": "مسکو: آمریکا از استثمار اروپا دست برنخواهد داشت"
-    },
-    {
       "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=iran_national: قیمت خودرو ۳۶٪ افزایش، رانت ۲۸٪ پابرجا",
       "rescued": false,
       "rule": "routine-metaphorical-topic",
@@ -5524,6 +5507,13 @@
       "rule": "strict-source-below-importance(9<10)",
       "t": 1796873607,
       "title": "آنفلوآنزا تا بهمن مهمان جامعه است؛ هشدار درباره عوارض خطرناک بیماری"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: MP criticizes rare drugs in informal market, no concrete action",
+      "rescued": false,
+      "rule": "no-concrete-event",
+      "t": 1796875411,
+      "title": "انتقاد از وجود داروهای کمیاب در بازار غیررسمی"
     }
   ],
   "_join_button_cleanup_done": true,
@@ -9747,7 +9737,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1796873483
+    "at": 1796875283
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -9762,8 +9752,8 @@
     "last_status": 402
   },
   "gemini:gemini-3.6-flash": {
-    "disabled_until": 1796874214,
-    "last_failure": 1796873614,
+    "disabled_until": 1796876035,
+    "last_failure": 1796875435,
     "last_status": 429
   },
   "gemini:gemini-3.8-flash": {
@@ -9782,10 +9772,6 @@
     "last_error": "bad body JSONDecodeError: OK\r\n",
     "last_failure": 1791936876,
     "last_status": 599
-  },
-  "groq:openai/gpt-oss-20b": {
-    "last_quality_failure": 1796873629,
-    "last_status": 422
   },
   "groq:qwen/qwen3-32b": {
     "disabled_until": 1792151656.0,
