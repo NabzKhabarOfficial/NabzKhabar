@@ -1,10 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1796855607
-    },
-    {
       "e": "EDITOR BATCH groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
       "t": 1796855607
     },
@@ -159,6 +155,10 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 2x",
       "t": 1796862809
+    },
+    {
+      "e": "EDITOR BATCH: 3/3 via groq/openai/gpt-oss-120b",
+      "t": 1796864603
     }
   ],
   "_ai_pace": {
@@ -180,7 +180,7 @@
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-10",
-      "n": 6
+      "n": 8
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-12-10",
@@ -519,9 +519,9 @@
       },
       "groq:openai/gpt-oss-120b": {
         "429": 0,
-        "calls": 6,
+        "calls": 8,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 5,
+        "ok": 7,
         "other": 1
       },
       "groq:openai/gpt-oss-20b": {
@@ -1453,6 +1453,12 @@
       "topic": "حادثه",
       "until": 1796891742.863304
     },
+    "v5|nvidia just issued a slew of new warnings about problems with its business": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=2 happened=True scope=world: Company filing warnings, not major market shock",
+      "topic": "فناوری",
+      "until": 1796951003.2865534
+    },
     "v5|one killed in drone attack that colombian president says targeted him": {
       "happened": true,
       "ok": true,
@@ -1515,6 +1521,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=True scope=world: Routine legislative proposal; not a major or finalized policy decision.",
       "topic": "سیاست",
       "until": 1796936646.052925
+    },
+    "v5|serbia’s students pick medical doctor as pm candidate": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: انتخاب نامزد سیاسی داخلی سرزمین خارجی، تأثیر کم",
+      "topic": "سیاست",
+      "until": 1796951000.791571
     },
     "v5|shakedowns and threats: a revived hamas tries to show who’s boss": {
       "ok": false,
@@ -2065,6 +2077,12 @@
       "topic": "اقتصاد",
       "until": 1796884478.6057358
     },
+    "v5|تأمین داروهای حج ۱۴۰۶ در ۳ گروه / هشدار درباره داروهای ممنوعه در عربستان": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=1 happened=True scope=local: Warning about prohibited drugs for pilgrims",
+      "topic": "سلامت",
+      "until": 1796951003.273279
+    },
     "v5|تأکید عضو خبرگان رهبری بر تلاش اصحاب رسانه برای روایت مستند دستاوردها و تقویت امید اجتماعی": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite score=1 happened=True scope=local: Routine statement by a local official regarding media and social hope.",
@@ -2487,6 +2505,12 @@
       "reason": "ai gemini/gemini-3.6-flash score=2 happened=True scope=iran_national: اظهارات و برنامه‌ریزی عمومی رئیس فدراسیون اسکیت برای مسابقات آتی",
       "topic": "ورزش",
       "until": 1796911467.116932
+    },
+    "v5|دادستان کل آمریکا: سفر پاتل به روسیه با موضوع مبارزه با تروریسم مرتبط بود": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=2 happened=True scope=world: Official statement, limited impact",
+      "topic": "قضایی",
+      "until": 1796951003.2598464
     },
     "v5|داده و انرژی، دو پایه قدرت در تمدن دیجیتال": {
       "ok": false,
@@ -4974,13 +4998,6 @@
   ],
   "_importance_rescue_log": [
     {
-      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Club match, not major national/international significance",
-      "rescued": false,
-      "rule": "below-event-threshold",
-      "t": 1796832248,
-      "title": "گل گهر در قعر جدول به کار خود در آسیا پایان داد"
-    },
-    {
       "ai": "ai gemini/gemini-3.1-flash-lite score=3 happened=True scope=local: نتیجه مسابقه باشگاهی غیرحساس و حذف از رقابت‌های سطح پایین آسیایی",
       "rescued": false,
       "rule": "below-event-threshold",
@@ -5532,6 +5549,13 @@
       "rule": "no-concrete-event",
       "t": 1796862798,
       "title": "How Liverpool's comeback kings were dethroned"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: انتخاب نامزد سیاسی داخلی سرزمین خارجی، تأثیر کم",
+      "rescued": false,
+      "rule": "routine-metaphorical-topic",
+      "t": 1796864600,
+      "title": "Serbia’s students pick medical doctor as PM candidate"
     }
   ],
   "_join_button_cleanup_done": true,
@@ -9856,7 +9880,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1796862684
+    "at": 1796864487
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
