@@ -1,26 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1796943828
-    },
-    {
-      "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1796943837
-    },
-    {
-      "e": "EDITOR BATCH groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1796943837
-    },
-    {
-      "e": "EDITOR BATCH gemini/gemini-3.5-flash-lite: no usable verdict",
-      "t": 1796943839
-    },
-    {
-      "e": "EDITOR BATCH: 5/5 via gemini/gemini-3.1-flash-lite",
-      "t": 1796943857
-    },
-    {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 11x, groq:openai/gpt-oss-20b held 10x",
       "t": 1796943920
     },
@@ -159,32 +139,52 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 6x, groq:openai/gpt-oss-20b held 5x",
       "t": 1796952827
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1796954583
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
+      "t": 1796954584
+    },
+    {
+      "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1796954585
+    },
+    {
+      "e": "EDITOR BATCH: 4/4 via groq/openai/gpt-oss-20b",
+      "t": 1796954587
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 6x, groq:openai/gpt-oss-20b held 4x",
+      "t": 1796954631
     }
   ],
   "_ai_pace": {
     "gemini:gemini-3.1-flash-lite": {
       "day": "2026-12-10",
-      "n": 119
+      "n": 121
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-10",
-      "n": 204
+      "n": 208
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-10",
-      "n": 91
+      "n": 92
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-12-10",
-      "n": 91
+      "n": 92
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-11",
-      "n": 10
+      "n": 12
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-12-11",
-      "n": 10
+      "n": 12
     },
     "openrouter:*": {
       "day": "2026-12-10",
@@ -492,50 +492,50 @@
     "2026-12-11": {
       "gemini:gemini-3.1-flash-lite": {
         "429": 0,
-        "calls": 6,
-        "ok": 6,
+        "calls": 7,
+        "ok": 7,
         "other": 0
       },
       "gemini:gemini-3.5-flash-lite": {
         "429": 0,
-        "calls": 10,
+        "calls": 14,
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 9,
+        "ok": 13,
         "other": 1
       },
       "gemini:gemini-3.6-flash": {
-        "429": 4,
-        "calls": 5,
+        "429": 5,
+        "calls": 6,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "ok": 1,
         "other": 0
       },
       "gemini:gemini-3.8-flash": {
-        "429": 3,
-        "calls": 3,
+        "429": 4,
+        "calls": 4,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "ok": 0,
         "other": 0
       },
       "groq:openai/gpt-oss-120b": {
         "429": 0,
-        "calls": 10,
+        "calls": 12,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 8,
+        "ok": 10,
         "other": 2
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 10,
+        "calls": 12,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 8,
-        "other": 2
+        "ok": 9,
+        "other": 3
       },
       "mistral:open-mistral-nemo": {
-        "429": 7,
-        "calls": 16,
+        "429": 9,
+        "calls": 20,
         "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "ok": 9,
+        "ok": 11,
         "other": 0
       }
     }
@@ -1303,6 +1303,20 @@
       "t": 1796952798.8827362,
       "title": "دعوت ترامپ از نخست وزیر جدید اسرائیل برای سفر به آمریکا",
       "urgent": false
+    },
+    {
+      "label": "نظامی",
+      "level": 4,
+      "t": 1796954599.217362,
+      "title": "درخواست چهار سناتور آمریکایی برای توقف کمک های نظامی به اسرائیل",
+      "urgent": false
+    },
+    {
+      "label": "ورزش",
+      "level": 4,
+      "t": 1796954630.4195852,
+      "title": "جواهیر سیداروف در ۲۱ سالگی قهرمان شطرنج جهان شد",
+      "urgent": false
     }
   ],
   "_digest_last_date": "2026-12-10",
@@ -1369,15 +1383,6 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=True scope=world: Individual resignation is not a top-tier global event.",
       "topic": "فناوری",
       "until": 1797024837.2110054
-    },
-    "v5|hezbollah supporters clash with riot police on ninth day of protests": {
-      "happened": true,
-      "ok": true,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=7 happened=True scope=world: درگیری هواداران حزب‌الله با پلیس ضدشورش در بیروت",
-      "scope": "world",
-      "score": 7,
-      "topic": "نظامی",
-      "until": 1796952790.0138252
     },
     "v5|how the u.s. economic war broke iran’s once-praised health system": {
       "ok": false,
@@ -1538,11 +1543,23 @@
       "topic": "فناوری",
       "until": 1797017645.9453597
     },
+    "v5|us lawmakers blast nvidia ceo after classified hearing": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=2 happened=True scope=world: جلسه، بدون تصمیم",
+      "topic": "فناوری",
+      "until": 1797040987.0685997
+    },
     "v5|us secretary of state rubio calls for immediate 90-day ceasefire in sudan": {
       "ok": true,
       "reason": "ai groq/openai/gpt-oss-120b batch score=8 happened=True scope=world: Current official calls ceasefire, concrete diplomatic stance",
       "topic": "سیاست",
       "until": 1796958193.2376163
+    },
+    "v5|uzbekistan’s javokhir sindarov wins world chess championship at 21": {
+      "ok": true,
+      "reason": "ai gemini/gemini-3.5-flash-lite score=8 happened=True scope=world: پیروزی در فینال مسابقات جهانی شطرنج رویداد مهم ورزشی بین‌المللی است.",
+      "topic": "ورزش",
+      "until": 1797040985.5934968
     },
     "v5|what’s behind growing us-ukraine tensions?": {
       "ok": false,
@@ -1855,15 +1872,6 @@
       "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Health advisory, not a concrete major event",
       "topic": "سلامت",
       "until": 1797039187.203982
-    },
-    "v5|اعتراف ارتش رژیم اسرائیل به شهادت جوان بازداشت شده فلسطینی به دست یک صهیونیست مسلح": {
-      "happened": true,
-      "ok": false,
-      "reason": "ai gemini/gemini-3.6-flash score=3 happened=True scope=world: کشته شدن یک فلسطینی در حادثه‌ای محلی و تک‌تلفات",
-      "scope": "world",
-      "score": 3,
-      "topic": "نظامی",
-      "until": 1796954582.391222
     },
     "v5|اعتراف مدیرعامل انویدیا به انتقال تراشه های این شرکت به چین": {
       "ok": true,
@@ -2255,12 +2263,6 @@
       "topic": "سیاست",
       "until": 1797021257.7758229
     },
-    "v5|تلاش دموکرات ها برای استیضاح ترامپ رأی نیاورد": {
-      "ok": true,
-      "reason": "ai groq/openai/gpt-oss-120b score=8 happened=True scope=world: US House drops impeachment over Iran war",
-      "topic": "سیاست",
-      "until": 1796954572.636624
-    },
     "v5|تماس تلفنی ترامپ با آیزنکوت": {
       "ok": true,
       "reason": "ai gemini/gemini-3.5-flash-lite score=8 happened=True scope=world: تماس تلفنی ترامپ و تبریک به نخست‌وزیر جدید اسرائیل",
@@ -2555,6 +2557,12 @@
       "topic": "اقتصاد",
       "until": 1797026602.5174525
     },
+    "v5|درخواست سناتورهای آمریکایی برای توقف کمک های نظامی به اسرائیل": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=8 happened=True scope=world: درخواست قطع کمک‌های نظامی",
+      "topic": "سیاست",
+      "until": 1797040987.0767038
+    },
     "v5|دستگیری کارشناس رسمی دادگستری حین دریافت رشوه در اردبیل": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: دستگیری محلی در اردبیل",
@@ -2755,6 +2763,12 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=2 happened=True scope=local: زلزله ضعیف محلی بدون خسارت و تلفات.",
       "topic": "آب و هوا",
       "until": 1796976280.3683608
+    },
+    "v5|زلزله ۴.۲ ریشتری در آذربایجان شرقی": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=2 happened=True scope=local: مقدار کم، منطقه‌ای",
+      "topic": "آب و هوا",
+      "until": 1797040987.0510972
     },
     "v5|زنگ خطر در اروپا؛ شاهد ظهور نازی های جدید خواهیم بود؟": {
       "ok": false,
@@ -3242,6 +3256,12 @@
       "topic": "جامعه",
       "until": 1796974492.018299
     },
+    "v5|ماجرای مواضع متفاوت جواد لاریجانی در دو یادداشت، قبل و بعد از حمله آمریکا به عراق برای آزادسازی کویت از اشغال": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=2 happened=False scope=iran_national: تحلیل، بدون رویداد",
+      "topic": "سیاست",
+      "until": 1797040987.0602481
+    },
     "v5|مازندرانی ها هفت میلیون مترمکعب در مصرف گاز صرفه جویی کردند": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=2 happened=True scope=local: گزارش استانی صرفه‌جویی گاز در مازندران.",
@@ -3542,6 +3562,12 @@
       "topic": "سلامت",
       "until": 1796974475.9642885
     },
+    "v5|هشدار اضافه وزن در نیمی از جمعیت کشور / ضرورت مقابله با روش های غیرعلمی لاغری": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: بیانیه علمی، اثر فوری یا سیاست کلان نیست",
+      "topic": "سلامت",
+      "until": 1797040983.0400913
+    },
     "v5|هشدار درباره گرانی بنزین به اسم مقابله با قاچاق سوخت": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=6 happened=True scope=iran_national: اظهارنظر مقام رسمی درباره وضعیت تولید بنزین و قاچاق سوخت.",
@@ -3796,6 +3822,12 @@
       "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=world: Minor corporate bonus offer, not major economic impact",
       "topic": "اقتصاد",
       "until": 1797024821.0068798
+    },
+    "v5|چرا رد مواد رادیواکتیو ماری کوری هنوز در محل کارش دیده می شود؟": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=False scope=local: Historical curiosity, no significant current impact",
+      "topic": "سلامت",
+      "until": 1797040983.8626835
     },
     "v5|چراغ سبز گروسی به غنی سازی ۶۰ درصدی ایران؟": {
       "ok": false,
@@ -4109,24 +4141,6 @@
     }
   },
   "_event_judge_log": [
-    {
-      "head": "به صدا درآمدن آژیرهای هشدار در مناطق جنوب غربی عربستان ⚡️ سازمان دفاع مدنی عربستان سعودی درباره احتمال وقوع خط",
-      "id": "c42427f05d",
-      "match": "",
-      "model": "mistral/open-mistral-nemo",
-      "t": 1796888115,
-      "verdict": "new",
-      "why": "هشدار جدید منطقه‌ای عربستان سعودی"
-    },
-    {
-      "head": "طوفان سهمگین در پاراگوئه دست کم ۱۲ کشته برجا گذاشت ⚡️ وقوع طوفان سهمگین در مرکز پاراگوئه و پایتخت این کشور دست",
-      "id": "2e1ef3bc93",
-      "match": "",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "t": 1796888159,
-      "verdict": "new",
-      "why": "This is a new storm event in Paraguay."
-    },
     {
       "head": "حملات هوش مصنوعی به سامانه های بیمه بیکاری در حداقل ۱۷ ایالت آمریکا ⚡️ حملات مبتنی بر هوش مصنوعی طی شش روز گذش",
       "id": "2ce95d09e9",
@@ -4655,30 +4669,27 @@
       "t": 1796952827,
       "verdict": "repeat",
       "why": "گادی ایزنکوت جایگزین نتانیاهو شد پیشتر گزارش شده بود"
+    },
+    {
+      "head": "درخواست چهار سناتور آمریکایی برای توقف کمک های نظامی به اسرائیل ⚡️ برنی سندرز به همراه سه سناتور دموکرات در نا",
+      "id": "c317f6d455",
+      "match": "",
+      "model": "mistral/open-mistral-nemo",
+      "t": 1796954598,
+      "verdict": "new",
+      "why": "موضوع جدید: کمک‌های نظامی آمریکا به اسرائیل و فشار سیاسی"
+    },
+    {
+      "head": "جواهیر سیداروف در ۲۱ سالگی قهرمان شطرنج جهان شد ⚡️ جواهیر سیداروف، استادبزرگ شطرنج از ازبکستان، با متوقف کردن ",
+      "id": "467c21fb84",
+      "match": "",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "t": 1796954629,
+      "verdict": "new",
+      "why": "This is a new report about a chess championship."
     }
   ],
   "_importance_rescue_log": [
-    {
-      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=local: پروژه‌ی راه‌سازی در استان",
-      "rescued": false,
-      "rule": "below-event-threshold",
-      "t": 1796924047,
-      "title": "بزرگراه دالکی ـ کنارتخته تا پایان سال تکمیل می شود"
-    },
-    {
-      "ai": "ai gemini/gemini-3.5-flash-lite score=8 happened=True scope=world: تصمیمات و تحولات سیاسی کلیدی دولت اسرائیل",
-      "rescued": true,
-      "rule": "no-concrete-event",
-      "t": 1796924052,
-      "title": "Live Updates: Eisenkot Makes Case to Israel’s Parliament Before Vote on New Government"
-    },
-    {
-      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=iran_national: Political statement, no concrete event",
-      "rescued": false,
-      "rule": "no-concrete-event",
-      "t": 1796925820,
-      "title": "عراقچی: توهم تسلیم ایران ناشی از نفوذ اسرائیل در ساختار دولت آمریکاست"
-    },
     {
       "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Cultural festival, low national relevance",
       "rescued": false,
@@ -5217,75 +5228,33 @@
       "rule": "below-event-threshold",
       "t": 1796952789,
       "title": "حماس: تغییر کابینه در تل آویو تغییری در ماهیت اشغالگری ایجاد نمی کند"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: بیانیه علمی، اثر فوری یا سیاست کلان نیست",
+      "rescued": false,
+      "rule": "no-concrete-event",
+      "t": 1796954583,
+      "title": "هشدار اضافه وزن در نیمی از جمعیت کشور / ضرورت مقابله با روش های غیرعلمی لاغری"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=False scope=local: Historical curiosity, no significant current impact",
+      "rescued": false,
+      "rule": "foreign-local-preselection",
+      "t": 1796954583,
+      "title": "چرا رد مواد رادیواکتیو ماری کوری هنوز در محل کارش دیده می شود؟"
+    },
+    {
+      "ai": "ai gemini/gemini-3.5-flash-lite score=8 happened=True scope=world: پیروزی در فینال مسابقات جهانی شطرنج رویداد مهم ورزشی بین‌المللی است.",
+      "rescued": true,
+      "rule": "foreign-local-preselection",
+      "t": 1796954585,
+      "title": "Uzbekistan’s Javokhir Sindarov wins World Chess Championship at 21"
     }
   ],
   "_join_button_cleanup_done": true,
   "_mistral_nemo_purge_v1": 1792089848,
   "_mistral_nemo_purge_v2": 1792091005,
   "_published_heads": [
-    {
-      "h": [
-        "اختلف",
-        "استن",
-        "بدج",
-        "تصب",
-        "تعطل",
-        "حزب",
-        "خه",
-        "در",
-        "دلل",
-        "سن",
-        "لح",
-        "محصر",
-        "نتنست",
-        "پشنهد",
-        "کشند"
-      ],
-      "t": 1796909687.2467718,
-      "title": "جنگ علیه ایران، دولت ترامپ را تا آستانه تعطیلی کشاند ⚡️ سنای آمریکا به دلیل اختلاف دو حزب بر سر بودجه ادامه جنگ علیه ایر"
-    },
-    {
-      "h": [
-        "انرژ",
-        "بدن",
-        "تج",
-        "خرج",
-        "خهد",
-        "زمن",
-        "سست",
-        "شرط",
-        "صرف",
-        "مسک",
-        "نظر",
-        "همکر",
-        "ولدمر",
-        "پتن",
-        "کنفرنس",
-        "یبد",
-        "یفت"
-      ],
-      "t": 1796909725.425549,
-      "title": "پوتین: همکاری های هسته ای مسکو و تهران بدون توجه به شرایط ادامه می یابد ⚡️ ولادیمیر پوتین، رئیس جمهور روسیه در کنفرانس خ"
-    },
-    {
-      "h": [
-        "اختلف",
-        "اخرج",
-        "ارتر",
-        "بر",
-        "برتن",
-        "تمم",
-        "سفر",
-        "شهرند",
-        "صدر",
-        "ممنع",
-        "نخستن",
-        "وز",
-        "پنهج"
-      ],
-      "t": 1796909814.1085901,
-      "title": "بریتانیا صدور ویزای سفر برای اریتره را ممنوع کرد ⚡️ بریتانیا در پی اختلاف بر سر اخراج پناهجویان، برای نخستین بار صدور وی"
-    },
     {
       "h": [
         "اند",
@@ -5764,6 +5733,62 @@
       ],
       "t": 1796952798.8705935,
       "title": "دعوت ترامپ از نخست وزیر جدید اسرائیل برای سفر به آمریکا ⚡️ رئیس جمهور آمریکا گفت وگوی تلفنی خود با نخست وزیر جدید اسرائی"
+    },
+    {
+      "h": [
+        "برن",
+        "بشردستن",
+        "تدم",
+        "تقف",
+        "تمم",
+        "تهدد",
+        "خرج",
+        "خستر",
+        "درخست",
+        "دمکر",
+        "رب",
+        "سنتر",
+        "سندرز",
+        "شدند",
+        "صرت",
+        "مرک",
+        "ممنعت",
+        "نم",
+        "همر",
+        "ورد",
+        "چهر",
+        "کمک"
+      ],
+      "t": 1796954599.209116,
+      "title": "درخواست چهار سناتور آمریکایی برای توقف کمک های نظامی به اسرائیل ⚡️ برنی سندرز به همراه سه سناتور دموکرات در نامه ای به م"
+    },
+    {
+      "h": [
+        "ارد",
+        "ازبکست",
+        "استدبزرگ",
+        "بز",
+        "جهر",
+        "جهن",
+        "دست",
+        "دمرج",
+        "سدرف",
+        "سزدهم",
+        "سلگ",
+        "شطرنج",
+        "قهرم",
+        "قهرمن",
+        "متقف",
+        "مدفع",
+        "مسبق",
+        "نزدهمن",
+        "هند",
+        "وچر",
+        "ژن",
+        "گکش"
+      ],
+      "t": 1796954630.4113123,
+      "title": "جواهیر سیداروف در ۲۱ سالگی قهرمان شطرنج جهان شد ⚡️ جواهیر سیداروف، استادبزرگ شطرنج از ازبکستان، با متوقف کردن گوکش دومار"
     }
   ],
   "_published_incidents": [
@@ -5996,91 +6021,6 @@
   ],
   "_published_incidents_v2": true,
   "_published_stories": [
-    {
-      "k": [
-        "امنت",
-        "تنگ",
-        "تهر",
-        "تکد",
-        "جنگ",
-        "خرج",
-        "درم",
-        "درگر",
-        "رسد",
-        "سست",
-        "عض",
-        "مجلس",
-        "محدد",
-        "محمدصدق",
-        "مل",
-        "هرمز",
-        "همچن",
-        "وضعت",
-        "کثر",
-        "کشر",
-        "کمسن"
-      ],
-      "s": "کوثری",
-      "t": 1796823921.5005445,
-      "title": "کوثری: همچنان در وضعیت جنگی قرار داریم و درگیری ها به تنگه هرمز رسیده است ⚡️ محمدصادق کوثری، عضو کمیسیون امنیت ملی و سیا"
-    },
-    {
-      "k": [
-        "اتهم",
-        "استرل",
-        "استفد",
-        "اغز",
-        "افرق",
-        "افغنست",
-        "امنت",
-        "انتقم",
-        "اهدف",
-        "تز",
-        "جرت",
-        "جنب",
-        "حمل",
-        "حکم",
-        "خرج",
-        "خست",
-        "خهد",
-        "دخل",
-        "دلل",
-        "رر",
-        "رکدک",
-        "زد",
-        "زمن",
-        "سخنگ",
-        "شهرند",
-        "طرح",
-        "طلب",
-        "قطعن",
-        "متهم",
-        "مستقم",
-        "مشرف",
-        "مشکل",
-        "معدن",
-        "نخست",
-        "ندشتن",
-        "نظم",
-        "نمرز",
-        "نکند",
-        "هت",
-        "همکر",
-        "هند",
-        "وزر",
-        "وزرت",
-        "ولت",
-        "پشبرد",
-        "پنه",
-        "پکست",
-        "پکستن",
-        "کر",
-        "کشت",
-        "کشر"
-      ],
-      "t": 1796823939.537363,
-      "title": "پاکستان درباره حمله به نیمروز: این تازه آغاز کار است ⚡️ مشرف زیدی، سخنگوی نخست وزیر پاکستان اعلام کرد که حمله نظامی این "
-    },
     {
       "k": [
         "ار",
@@ -8898,6 +8838,100 @@
       ],
       "t": 1796952798.8575032,
       "title": "دعوت ترامپ از نخست وزیر جدید اسرائیل برای سفر به آمریکا ⚡️ رئیس جمهور آمریکا گفت وگوی تلفنی خود با نخست وزیر جدید اسرائی"
+    },
+    {
+      "k": [
+        "ارسل",
+        "استند",
+        "اسرل",
+        "امرک",
+        "انتقل",
+        "انچ",
+        "برن",
+        "بشد",
+        "بشردستن",
+        "تجهز",
+        "تدم",
+        "تفق",
+        "تقف",
+        "تمم",
+        "تهدد",
+        "جلگر",
+        "خرج",
+        "خستر",
+        "خند",
+        "درخست",
+        "دلت",
+        "دمکر",
+        "رب",
+        "زده",
+        "سل",
+        "سنتر",
+        "سندرز",
+        "شدند",
+        "صرت",
+        "ضرر",
+        "غزه",
+        "قنن",
+        "متهم",
+        "مرک",
+        "ممنعت",
+        "منطق",
+        "نبد",
+        "نسل",
+        "نظم",
+        "نقض",
+        "نم",
+        "هشدر",
+        "همدست",
+        "همر",
+        "ورد",
+        "وزر",
+        "چدر",
+        "چهر",
+        "کش",
+        "کمک"
+      ],
+      "t": 1796954599.2001858,
+      "title": "درخواست چهار سناتور آمریکایی برای توقف کمک های نظامی به اسرائیل ⚡️ برنی سندرز به همراه سه سناتور دموکرات در نامه ای به م"
+    },
+    {
+      "k": [
+        "ارد",
+        "ازبکست",
+        "استدبزرگ",
+        "اهل",
+        "بز",
+        "ترخ",
+        "ترن",
+        "جن",
+        "جهر",
+        "جهن",
+        "در",
+        "دست",
+        "دمرج",
+        "رقم",
+        "زدند",
+        "سدرف",
+        "سزدهم",
+        "سل",
+        "سلگ",
+        "شطرنج",
+        "قهرم",
+        "قهرمن",
+        "متقف",
+        "مدفع",
+        "مسبق",
+        "نزدهمن",
+        "هند",
+        "وچر",
+        "پدشه",
+        "پرز",
+        "ژن",
+        "گکش"
+      ],
+      "t": 1796954630.4027312,
+      "title": "جواهیر سیداروف در ۲۱ سالگی قهرمان شطرنج جهان شد ⚡️ جواهیر سیداروف، استادبزرگ شطرنج از ازبکستان، با متوقف کردن گوکش دومار"
     }
   ],
   "_telegram_errors": [
@@ -9511,7 +9545,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1796952681
+    "at": 1796954493
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -9526,13 +9560,13 @@
     "last_status": 402
   },
   "gemini:gemini-3.6-flash": {
-    "disabled_until": 1796949821,
-    "last_failure": 1796949220,
+    "disabled_until": 1796955206,
+    "last_failure": 1796954606,
     "last_status": 429
   },
   "gemini:gemini-3.8-flash": {
-    "disabled_until": 1796953401,
-    "last_failure": 1796952801,
+    "disabled_until": 1796955202,
+    "last_failure": 1796954602,
     "last_status": 429
   },
   "github:openai/gpt-4.1-mini": {
