@@ -1,18 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1796942000
-    },
-    {
-      "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1796942004
-    },
-    {
-      "e": "EDITOR BATCH groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1796942004
-    },
-    {
       "e": "EDITOR BATCH gemini/gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=40)",
       "t": 1796942047
     },
@@ -159,32 +147,44 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 15x, groq:openai/gpt-oss-20b held 15x",
       "t": 1796945747
+    },
+    {
+      "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1796947383
+    },
+    {
+      "e": "EDITOR BATCH: 4/4 via groq/openai/gpt-oss-20b",
+      "t": 1796947385
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 7x, groq:openai/gpt-oss-20b held 3x",
+      "t": 1796947444
     }
   ],
   "_ai_pace": {
     "gemini:gemini-3.1-flash-lite": {
       "day": "2026-12-10",
-      "n": 113
+      "n": 115
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-10",
-      "n": 194
+      "n": 196
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-10",
-      "n": 86
+      "n": 87
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-12-10",
-      "n": 86
+      "n": 87
     },
     "groq:openai/gpt-oss-120b": {
-      "day": "2026-12-10",
-      "n": 90
+      "day": "2026-12-11",
+      "n": 5
     },
     "groq:openai/gpt-oss-20b": {
-      "day": "2026-12-10",
-      "n": 90
+      "day": "2026-12-11",
+      "n": 4
     },
     "openrouter:*": {
       "day": "2026-12-10",
@@ -192,112 +192,6 @@
     }
   },
   "_ai_usage": {
-    "2026-12-07": {
-      "gemini:gemini-3.1-flash-lite": {
-        "429": 0,
-        "calls": 116,
-        "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 73,
-        "other": 43
-      },
-      "gemini:gemini-3.5-flash-lite": {
-        "429": 0,
-        "calls": 227,
-        "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 207,
-        "other": 20
-      },
-      "gemini:gemini-3.6-flash": {
-        "429": 56,
-        "calls": 76,
-        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
-        "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 19,
-        "other": 1
-      },
-      "gemini:gemini-3.8-flash": {
-        "429": 55,
-        "calls": 84,
-        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
-        "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 0,
-        "other": 29
-      },
-      "groq:openai/gpt-oss-120b": {
-        "429": 0,
-        "calls": 90,
-        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 72,
-        "other": 18
-      },
-      "groq:openai/gpt-oss-20b": {
-        "429": 0,
-        "calls": 90,
-        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 63,
-        "other": 27
-      },
-      "mistral:ministral-8b-latest": {
-        "429": 28,
-        "calls": 38,
-        "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "ok": 10,
-        "other": 0
-      },
-      "mistral:open-mistral-nemo": {
-        "429": 155,
-        "calls": 318,
-        "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "ok": 163,
-        "other": 0
-      },
-      "openrouter:baidu/ernie-5.5-flash-preview:free": {
-        "429": 1,
-        "calls": 1,
-        "last_429": "{\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"baidu/ernie-5.5-flash-preview:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrout",
-        "ok": 0,
-        "other": 0
-      },
-      "openrouter:google/gemma-4-26b-a4b-it:free": {
-        "429": 7,
-        "calls": 8,
-        "last_429": "{\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.a",
-        "ok": 1,
-        "other": 0
-      },
-      "openrouter:google/gemma-4-31b-it:free": {
-        "429": 5,
-        "calls": 5,
-        "last_429": "{\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/wo",
-        "ok": 0,
-        "other": 0
-      },
-      "openrouter:liquid/lfm-3-1.7b:free": {
-        "429": 0,
-        "calls": 1,
-        "ok": 1,
-        "other": 0
-      },
-      "openrouter:nvidia/nemotron-3.5-super-vl:free": {
-        "429": 0,
-        "calls": 1,
-        "ok": 1,
-        "other": 0
-      },
-      "openrouter:openrouter/free": {
-        "429": 0,
-        "calls": 19,
-        "ok": 19,
-        "other": 0
-      },
-      "openrouter:particle-ai/particle-1:free": {
-        "429": 1,
-        "calls": 1,
-        "last_429": "{\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"particle-ai/particle-1:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/w",
-        "ok": 0,
-        "other": 0
-      }
-    },
     "2026-12-08": {
       "gemini:gemini-3.1-flash-lite": {
         "429": 0,
@@ -592,6 +486,54 @@
         "429": 0,
         "calls": 13,
         "ok": 13,
+        "other": 0
+      }
+    },
+    "2026-12-11": {
+      "gemini:gemini-3.1-flash-lite": {
+        "429": 0,
+        "calls": 2,
+        "ok": 2,
+        "other": 0
+      },
+      "gemini:gemini-3.5-flash-lite": {
+        "429": 0,
+        "calls": 2,
+        "ok": 2,
+        "other": 0
+      },
+      "gemini:gemini-3.6-flash": {
+        "429": 1,
+        "calls": 1,
+        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
+        "ok": 0,
+        "other": 0
+      },
+      "gemini:gemini-3.8-flash": {
+        "429": 1,
+        "calls": 1,
+        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
+        "ok": 0,
+        "other": 0
+      },
+      "groq:openai/gpt-oss-120b": {
+        "429": 0,
+        "calls": 5,
+        "ok": 5,
+        "other": 0
+      },
+      "groq:openai/gpt-oss-20b": {
+        "429": 0,
+        "calls": 4,
+        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
+        "ok": 3,
+        "other": 1
+      },
+      "mistral:open-mistral-nemo": {
+        "429": 3,
+        "calls": 5,
+        "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
+        "ok": 2,
         "other": 0
       }
     }
@@ -1352,6 +1294,13 @@
       "t": 1796945665.736733,
       "title": "تحریم های جدید کانادا علیه ایران",
       "urgent": false
+    },
+    {
+      "label": "اقتصاد",
+      "level": 3,
+      "t": 1796947417.0073187,
+      "title": "حجم مبادلات تجاری ایران و اوراسیا نزدیک پنج میلیارد دلار",
+      "urgent": false
     }
   ],
   "_digest_last_date": "2026-12-10",
@@ -1554,6 +1503,18 @@
       "topic": "اقتصاد",
       "until": 1796997895.892247
     },
+    "v5|raging floods deluge parts of northeast afghanistan": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=7 happened=True scope=world: Floods kill many in Afghanistan",
+      "topic": "آب و هوا",
+      "until": 1797033784.9727218
+    },
+    "v5|san siro day out turns into nightmare, but sunderland 'still growing'": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Minor friendly match, not top-tier news",
+      "topic": "ورزش",
+      "until": 1797033783.1844237
+    },
     "v5|serbia’s students pick medical doctor as pm candidate": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: انتخاب نامزد سیاسی داخلی سرزمین خارجی، تأثیر کم",
@@ -1571,6 +1532,12 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=3 happened=False scope=iran_national: مقاله تحلیلی و کلی درباره بحران پزشکی تحت تحریم‌ها بدون رویداد مشخص.",
       "topic": "سلامت",
       "until": 1796967267.3081875
+    },
+    "v5|trump awarded honorary fbi agent title despite felony convictions": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=2 happened=True scope=world: Trump receives honorary FBI title",
+      "topic": "سیاست",
+      "until": 1797033784.9832659
     },
     "v5|u.k. bans travel visas for eritreans over deportation dispute": {
       "ok": true,
@@ -2247,6 +2214,12 @@
       "topic": "سیاست",
       "until": 1796972654.7590373
     },
+    "v5|ترامپ: بزودی با نخست وزیر اسرائیل دیدار خواهم کرد": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-120b score=8 happened=True scope=world: US‑Israel leader meeting announced, high diplomatic significance",
+      "topic": "سیاست",
+      "until": 1797033779.9586895
+    },
     "v5|ترامپ: توافق تجاری موقت با چین را تمدید خواهیم کرد": {
       "ok": true,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=8 happened=True scope=world: تصمیم رسمی رئیس جمهور آمریکا درباره توافق تجاری با چین",
@@ -2480,6 +2453,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite score=1 happened=True scope=local: این خبر مربوط به یک رویداد فرهنگی و هنری است.",
       "topic": "جامعه",
       "until": 1797019455.3025613
+    },
+    "v5|حجم مبادلات تجاری ایران و اتحادیه اوراسیا در آستانه گذر از پنج میلیارد دلار": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=7 happened=True scope=iran_national: Iran trade with Eurasia near $5B",
+      "topic": "اقتصاد",
+      "until": 1797033785.0033884
     },
     "v5|حمل ۱۰ تن بار با پهپاد چینی تا ۲۵۰۰ کیلومتر": {
       "ok": false,
@@ -3108,6 +3087,12 @@
       "topic": "جامعه",
       "until": 1796974495.5006323
     },
+    "v5|عهد مردم اردکان با رهبر شهید؛ پیمانی ناگسستنی": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=1 happened=True scope=local: محلی، مراسم وفاداری، اثر محدود",
+      "topic": "سیاست",
+      "until": 1797033782.0877042
+    },
     "v5|فراخوان حزب الله برای برگزاری تظاهرات گسترده ضد دولتی در بیروت": {
       "ok": false,
       "reason": "ai gemini/gemini-3.6-flash batch score=4 happened=False scope=world: فراخوان برای تظاهرات آتی و عدم وقوع رخداد نهایی",
@@ -3281,6 +3266,12 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=2 happened=False scope=world: مقاله تفسیری و تبلیغاتی درباره جنگ غزه",
       "topic": "سیاست",
       "until": 1797019467.7012732
+    },
+    "v5|مجلس نمایندگان آمریکا برای چهارمین بار قطعنامه محدود کردن اختیارات ترامپ در جنگ ایران را تصویب کرد": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=8 happened=True scope=world: US House limits Trump's Iran war powers",
+      "topic": "سیاست",
+      "until": 1797033784.9933531
     },
     "v5|محسنی بندپی: تداوم جشنواره اقوام ایرانی در دستور کار است": {
       "ok": false,
@@ -3957,6 +3948,12 @@
       "topic": "سیاست",
       "until": 1797024837.223342
     },
+    "v5|گفتگوی ترامپ با نخست وزیر جدید رژیم صهیونیستی": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=False scope=world: Trump no longer president; event unverified",
+      "topic": "سیاست",
+      "until": 1797033780.9919908
+    },
     "v5|گورهای کودکان ۶۳۰۰ ساله در جنوب تهران کشف شد": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: Archaeological discovery, low national significance",
@@ -4072,6 +4069,11 @@
       "reason": "final_guard:ai-contradiction",
       "until": 1796965520.0278816
     },
+    "ترامپ: بزودی با نخست وزیر اسرائیل دیدار خواهم کرد": {
+      "at": 1796947444.3456151,
+      "reason": "final_guard:ai-contradiction",
+      "until": 1796969044.3456151
+    },
     "ترامپ: هیئت مدیره فدرال رزرو همین الان باعث سقوط ۲.۳ تریلیون دلاری بازار سهام شد؛ سیاست نرخ بهره آن ها دیوانه وار است/ این طور به نظر می رسد که آن ها می خواهند کشور ما عملکرد بدی د": {
       "reason": "content_duplicate",
       "until": 1796955232.1395664
@@ -4099,6 +4101,10 @@
     "عربستان طی ۲۴ ساعت ۸۰ حمله به یمن انجام داد": {
       "reason": "content_duplicate",
       "until": 1796958265.4883327
+    },
+    "مجلس نمایندگان آمریکا برای چهارمین بار قطعنامه محدود کردن اختیارات ترامپ در جنگ ایران را تصویب کرد": {
+      "reason": "content_duplicate",
+      "until": 1796968989.2739828
     },
     "مسکو: حمله پهپادی اوکراین به منطقه «تاگانروگ» روسیه ۱۴ کشته بر جای گذاشت/ از سرنوشت ۹ تن اطلاعی در دست نیست/ که این حمله به ۹ ساختمان مسکونی، یک خانه شخصی، ۱۱ واحد تجاری و ۷۸ خودرو": {
       "reason": "content_duplicate",
@@ -4140,15 +4146,6 @@
     }
   },
   "_event_judge_log": [
-    {
-      "head": "پارلمان اسرائیل از نتانیاهو خواست دفتر نخست وزیری را تخلیه کند ⚡️ پارلمان اسرائیل به بنیامین نتانیاهو اعلام کر",
-      "id": "9203aac4b0",
-      "match": "",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "t": 1796880943,
-      "verdict": "new",
-      "why": "This is a new political development regarding Netanyahu and Gadi Eisenkot."
-    },
     {
       "head": "هشدار فرمانده سنتکام به ترامپ پیش از جنگ با ایران ⚡️ فرمانده ستاد فرماندهی مرکزی ارتش آمریکا پیش از آغاز جنگ ا",
       "id": "6bfa88ec28",
@@ -4686,37 +4683,18 @@
       "t": 1796945724,
       "verdict": "repeat",
       "why": "The post reports the same political event regarding Gadi Eisenkot replacing Netanyahu."
+    },
+    {
+      "head": "حجم مبادلات تجاری ایران و اوراسیا نزدیک پنج میلیارد دلار ⚡️ در 9 ماه نخست سال 2026، حجم مبادلات تجاری میان پنج",
+      "id": "eb3c44853d",
+      "match": "",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "t": 1796947415,
+      "verdict": "new",
+      "why": "This is a unique economic report regarding Iran-Eurasia trade statistics."
     }
   ],
   "_importance_rescue_log": [
-    {
-      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: Archaeological discovery, low national significance",
-      "rescued": false,
-      "rule": "no-concrete-event",
-      "t": 1796915019,
-      "title": "گورهای کودکان ۶۳۰۰ ساله در جنوب تهران کشف شد"
-    },
-    {
-      "ai": "ai gemini/gemini-3.5-flash-lite score=3 happened=False scope=iran_national: سخنان مقام رسمی و ادای احترام، فاقد تصمیم مشخص یا رویداد جدید.",
-      "rescued": false,
-      "rule": "below-event-threshold",
-      "t": 1796915027,
-      "title": "پزشکیان: شهادت رهبر انقلاب سند رسوایی یاوه گویانی بود که سعی در تشویش اذهان مردم داشتند"
-    },
-    {
-      "ai": "ai groq/openai/gpt-oss-20b score=8 happened=True scope=world: Trump acknowledges support for anti‑Iran separatist groups",
-      "rescued": true,
-      "rule": "foreign-local-preselection",
-      "t": 1796916842,
-      "title": "اذعان دوباره ترامپ به حمایت از گروه های جدایی طلب ضد ایرانی"
-    },
-    {
-      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: President's cultural speech lacks concrete policy impact",
-      "rescued": false,
-      "rule": "strict-source-below-importance(7<10)",
-      "t": 1796916843,
-      "title": "پزشکیان: انتقال هنرمندانه فرهنگ مقاومت به نسل های جدید ضروری است"
-    },
     {
       "ai": "ai groq/openai/gpt-oss-20b score=3 happened=True scope=iran_national: هفتگی لیگ برتر هندبال مردان",
       "rescued": false,
@@ -5248,34 +5226,40 @@
       "rule": "final-scope-preselection",
       "t": 1796945646,
       "title": "سیل معدن طلای بدخشان افغانستان را با خود برد"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=8 happened=True scope=world: US‑Israel leader meeting announced, high diplomatic significance",
+      "rescued": true,
+      "rule": "routine-statement",
+      "t": 1796947379,
+      "title": "ترامپ: بزودی با نخست وزیر اسرائیل دیدار خواهم کرد"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=False scope=world: Trump no longer president; event unverified",
+      "rescued": false,
+      "rule": "foreign-local-preselection",
+      "t": 1796947381,
+      "title": "گفتگوی ترامپ با نخست وزیر جدید رژیم صهیونیستی"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=1 happened=True scope=local: محلی، مراسم وفاداری، اثر محدود",
+      "rescued": false,
+      "rule": "below-event-threshold",
+      "t": 1796947382,
+      "title": "عهد مردم اردکان با رهبر شهید؛ پیمانی ناگسستنی"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Minor friendly match, not top-tier news",
+      "rescued": false,
+      "rule": "foreign-local-preselection",
+      "t": 1796947383,
+      "title": "San Siro day out turns into nightmare, but Sunderland 'still growing'"
     }
   ],
   "_join_button_cleanup_done": true,
   "_mistral_nemo_purge_v1": 1792089848,
   "_mistral_nemo_purge_v2": 1792091005,
   "_published_heads": [
-    {
-      "h": [
-        "ارک",
-        "افزش",
-        "تلد",
-        "تلش",
-        "تنست",
-        "زمست",
-        "زمستن",
-        "صنعت",
-        "فصل",
-        "محقق",
-        "مختلف",
-        "همکر",
-        "وزرت",
-        "وعد",
-        "کرکن",
-        "گز"
-      ],
-      "t": 1796902488.8844724,
-      "title": "محقق شدن وعده وزارت نفت برای افزایش تولید گاز زمستانه ⚡️ وزارت نفت با همکاری ارکان مختلف کشور و تلاش کارکنان صنعت نفت تو"
-    },
     {
       "h": [
         "برنز",
@@ -5826,6 +5810,27 @@
       ],
       "t": 1796945665.7244506,
       "title": "تحریم های جدید کانادا علیه ایران ⚡️ وزارت خارجه کانادا پنج فرد و نهاد ایرانی را به فهرست تحریم های خود اضافه کرد."
+    },
+    {
+      "h": [
+        "ارس",
+        "افزش",
+        "تجر",
+        "حجم",
+        "درصد",
+        "دلر",
+        "رسد",
+        "عض",
+        "قبل",
+        "مبدل",
+        "ملرد",
+        "نخست",
+        "نزدک",
+        "نسبت",
+        "پنج"
+      ],
+      "t": 1796947416.9965408,
+      "title": "حجم مبادلات تجاری ایران و اوراسیا نزدیک پنج میلیارد دلار ⚡️ در 9 ماه نخست سال 2026، حجم مبادلات تجاری میان پنج کشور عضو "
     }
   ],
   "_published_incidents": [
@@ -6062,114 +6067,6 @@
   ],
   "_published_incidents_v2": true,
   "_published_stories": [
-    {
-      "k": [
-        "ار",
-        "اشر",
-        "افزش",
-        "اند",
-        "انرژ",
-        "انک",
-        "بخش",
-        "برق",
-        "برنم",
-        "ترکب",
-        "تقض",
-        "تلد",
-        "جر",
-        "حمل",
-        "درصد",
-        "دست",
-        "دشمن",
-        "دهم",
-        "دهه",
-        "رجب",
-        "رسد",
-        "رشد",
-        "رفت",
-        "رفتن",
-        "سختم",
-        "سلن",
-        "سکل",
-        "صنعت",
-        "ظرفت",
-        "مدر",
-        "مشهد",
-        "مصرف",
-        "مصطف",
-        "معن",
-        "مگ",
-        "نر",
-        "نرخ",
-        "نرگ",
-        "نم",
-        "هزر",
-        "هزن",
-        "هشتصد",
-        "هفت",
-        "همت",
-        "ورد",
-        "وزر",
-        "پنج",
-        "کشر",
-        "گذشت",
-        "گز",
-        "یبد",
-        "یفت"
-      ],
-      "t": 1796816126.5568442,
-      "title": "از دست رفتن ۲ هزار مگاوات ظرفیت تولید برق در حمله دشمن و رشد سالانه تقاضا ⚡️ مصطفی رجبی مشهدی، معاون برق و انرژی وزیر نی"
-    },
-    {
-      "k": [
-        "اختر",
-        "ار",
-        "ارتبط",
-        "ازد",
-        "اسلم",
-        "اقتبس",
-        "انجم",
-        "انحصر",
-        "بشند",
-        "بنک",
-        "بهر",
-        "تلد",
-        "جمهر",
-        "رسم",
-        "سکه",
-        "شمل",
-        "شکل",
-        "صرف",
-        "ضرب",
-        "طل",
-        "عر",
-        "عرض",
-        "غرقنن",
-        "محصل",
-        "مدر",
-        "مرکز",
-        "مسم",
-        "مسکک",
-        "مشب",
-        "مصنع",
-        "ممنعت",
-        "منند",
-        "نبد",
-        "ندرند",
-        "نم",
-        "هرگن",
-        "هزر",
-        "وزن",
-        "وژگ",
-        "پرس",
-        "پسرگد",
-        "پلک",
-        "کشر",
-        "گذر"
-      ],
-      "t": 1796816193.3914108,
-      "title": "انحصار ضرب سکه بهار آزادی در اختیار بانک مرکزی است ⚡️ بانک مرکزی جمهوری اسلامی ایران اعلام کرد ضرب سکه طلای بهار آزادی د"
-    },
     {
       "k": [
         "انتحر",
@@ -9107,6 +9004,37 @@
       ],
       "t": 1796945665.710756,
       "title": "تحریم های جدید کانادا علیه ایران ⚡️ وزارت خارجه کانادا پنج فرد و نهاد ایرانی را به فهرست تحریم های خود اضافه کرد."
+    },
+    {
+      "k": [
+        "اتحد",
+        "اجر",
+        "ار",
+        "ارس",
+        "افزش",
+        "تجر",
+        "حجم",
+        "ددر",
+        "درصد",
+        "دلر",
+        "رس",
+        "رسد",
+        "صمت",
+        "عض",
+        "قبل",
+        "مبدل",
+        "مسک",
+        "ملرد",
+        "نخست",
+        "نزدک",
+        "نسبت",
+        "هت",
+        "وزر",
+        "پنج",
+        "کشر"
+      ],
+      "t": 1796947416.9837232,
+      "title": "حجم مبادلات تجاری ایران و اوراسیا نزدیک پنج میلیارد دلار ⚡️ در 9 ماه نخست سال 2026، حجم مبادلات تجاری میان پنج کشور عضو "
     }
   ],
   "_telegram_errors": [
@@ -9720,7 +9648,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1796945496
+    "at": 1796947294
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
