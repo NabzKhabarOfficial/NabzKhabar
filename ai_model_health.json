@@ -1,18 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR GATE gemini/gemini-3.8-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
-      "t": 1797031987
-    },
-    {
-      "e": "EDITOR GATE gemini/gemini-3.6-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
-      "t": 1797031991
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1797031996
-    },
-    {
       "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
       "t": 1797031996
     },
@@ -159,32 +147,44 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 10x, groq:openai/gpt-oss-20b held 8x",
       "t": 1797037495
+    },
+    {
+      "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1797039186
+    },
+    {
+      "e": "EDITOR BATCH: 3/3 via groq/openai/gpt-oss-20b",
+      "t": 1797039188
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 3x, groq:openai/gpt-oss-20b held 1x",
+      "t": 1797039212
     }
   ],
   "_ai_pace": {
     "gemini:gemini-3.1-flash-lite": {
       "day": "2026-12-11",
-      "n": 116
+      "n": 117
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-11",
-      "n": 198
+      "n": 199
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-11",
-      "n": 88
+      "n": 89
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-12-11",
-      "n": 88
+      "n": 89
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-12",
-      "n": 8
+      "n": 10
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-12-12",
-      "n": 8
+      "n": 10
     },
     "openrouter:*": {
       "day": "2026-12-11",
@@ -491,61 +491,54 @@
     "2026-12-12": {
       "gemini:gemini-3.1-flash-lite": {
         "429": 0,
-        "calls": 6,
-        "ok": 6,
+        "calls": 7,
+        "ok": 7,
         "other": 0
       },
       "gemini:gemini-3.5-flash-lite": {
         "429": 0,
-        "calls": 11,
-        "ok": 11,
+        "calls": 12,
+        "ok": 12,
         "other": 0
       },
       "gemini:gemini-3.6-flash": {
-        "429": 4,
-        "calls": 4,
+        "429": 5,
+        "calls": 5,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "ok": 0,
         "other": 0
       },
       "gemini:gemini-3.8-flash": {
-        "429": 4,
-        "calls": 5,
+        "429": 5,
+        "calls": 6,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "ok": 1,
         "other": 0
       },
       "groq:openai/gpt-oss-120b": {
         "429": 0,
-        "calls": 8,
+        "calls": 10,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"ma",
-        "ok": 5,
+        "ok": 7,
         "other": 3
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 8,
-        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"ma",
-        "ok": 5,
-        "other": 3
+        "calls": 10,
+        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
+        "ok": 6,
+        "other": 4
       },
       "mistral:open-mistral-nemo": {
         "429": 4,
-        "calls": 10,
+        "calls": 12,
         "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "ok": 6,
+        "ok": 8,
         "other": 0
       }
     }
   },
   "_daily_items": [
-    {
-      "label": "انتظامی",
-      "level": 3,
-      "t": 1796866401.0296476,
-      "title": "درگیری حامیان حزب الله با پلیس ضدشورش در روز نهم اعتراضات",
-      "urgent": false
-    },
     {
       "label": "سیاست",
       "level": 4,
@@ -1315,6 +1308,13 @@
       "t": 1797037491.155856,
       "title": "اصابت پرتابه به یک نفتکش در تنگه هرمز",
       "urgent": false
+    },
+    {
+      "label": "موضع‌گیری",
+      "level": 3,
+      "t": 1797039211.2142544,
+      "title": "سردار شکارچی: سقوط نتانیاهو مقدمه فروپاشی اسرائیل است",
+      "urgent": false
     }
   ],
   "_digest_last_date": "2026-12-11",
@@ -1384,6 +1384,12 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=world: کشته شدن ۲۰ شورشی در حمله به اردوگاه.",
       "topic": "نظامی",
       "until": 1797077049.2513225
+    },
+    "v5|cordina ends year with win on fury-joshua undercard": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Minor foreign boxing win, no national significance",
+      "topic": "ورزش",
+      "until": 1797125586.1927128
     },
     "v5|deadly attacks on ukraine kill at least 25 including senior military figures": {
       "ok": true,
@@ -1492,6 +1498,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: موضع‌گیری رسمی وزیر خارجه فرانسه و حملات موشکی گسترده در اوکراین",
       "topic": "سیاست",
       "until": 1797055444.568988
+    },
+    "v5|police: milwaukee shooting a ‘targeted attack on muslim community’": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=3 happened=True scope=local: Targeted attack on mosque, one killed.",
+      "topic": "قضایی",
+      "until": 1797125588.3905013
     },
     "v5|putin and zelenskyy support proposal for russia-ukraine holiday ceasefire": {
       "ok": true,
@@ -1916,12 +1928,6 @@
       "topic": "نظامی",
       "until": 1797123844.9546797
     },
-    "v5|اطلاعیه مهم آنفلوانزایی؛ محدودیت تجمعات در فضاهای بسته": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Health advisory, not a concrete major event",
-      "topic": "سلامت",
-      "until": 1797039187.203982
-    },
     "v5|اطلاعیه های اسکان، تغذیه و حمل ونقل دانشجویان دانشگاه علوم پزشکی تهران": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: اطلاعیه‌های اسکان، تغذیه و حمل و نقل دانشجویان دانشگاه علوم پزشکی تهران",
@@ -1987,6 +1993,12 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=6 happened=True scope=world: حمله سایبری به ایرلاین بزرگ و افشای داده‌های نیم میلیون مسافر.",
       "topic": "فناوری",
       "until": 1797109438.1529167
+    },
+    "v5|اقتصاددان آمریکایی: چندین کشور اروپایی در معرض بحران بدهی هستند": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=2 happened=False scope=world: Economist warns European debt crisis.",
+      "topic": "اقتصاد",
+      "until": 1797125588.403901
     },
     "v5|السید: کنار رفتن نتانیاهو به نفع همه است": {
       "ok": false,
@@ -3125,6 +3137,12 @@
       "topic": "سیاست",
       "until": 1797082440.84812
     },
+    "v5|سردار شکارچی: سقوط نتانیاهو مقدمه فروپاشی رژیم کودک کش اسرائیل است": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=8 happened=True scope=iran_national: Iranian military spokesman predicts Netanyahu collapse.",
+      "topic": "سیاست",
+      "until": 1797125588.416749
+    },
     "v5|سردار طلایی نیک: کارنامه ننگین نتانیاهو چیزی جز جهش جنایات جنگی نداشته است": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=iran_national: بیان سیاسی، بدون رویداد واقعی",
@@ -4067,6 +4085,12 @@
       "topic": "اقتصاد",
       "until": 1797091447.890311
     },
+    "v5|چشم هوشمند دولت روی زمین های کشور": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=3 happened=True scope=iran_national: New land‑management system, domestic policy, limited national impact",
+      "topic": "اقتصاد",
+      "until": 1797125585.050361
+    },
     "v5|چهار کشته بر اثر انفجار یک خودرو در اوکراین": {
       "ok": false,
       "reason": "ai gemini/gemini-3.6-flash batch score=4 happened=True scope=world: انفجار خودرو در کی‌یف با ۴ کشته، زیر حد ۱۱۰ کشته.",
@@ -4489,15 +4513,6 @@
     }
   },
   "_event_judge_log": [
-    {
-      "head": "مجلس نمایندگان آمریکا قطعنامه محدود کردن اختیارات جنگی ترامپ را تصویب کرد ⚡️ مجلس نمایندگان آمریکا قطعنامه اخت",
-      "id": "95d4d579b4",
-      "match": "تصویب قطعنامه پایان جنگ ایران در کنگره آمریکا و تغییر نخست وزیر اسرائیل",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "t": 1796972705,
-      "verdict": "repeat",
-      "why": "Both report the US Congress passing a resolution limiting war powers."
-    },
     {
       "head": "سقوط بالگرد در نیویورک بر اثر برخورد با غاز ⚡️ هیئت ملی ایمنی حمل ونقل آمریکا در گزارش نهایی خود اعلام کرد برخ",
       "id": "aad1067718",
@@ -5035,23 +5050,18 @@
       "t": 1797037490,
       "verdict": "new",
       "why": "Target tanker near Oman is a distinct incident from past maritime news."
+    },
+    {
+      "head": "سردار شکارچی: سقوط نتانیاهو مقدمه فروپاشی اسرائیل است ⚡️ سردار ابوالفضل شکارچی، سخنگوی ارشد نیروهای مسلح جمهور",
+      "id": "ec42b657b3",
+      "match": "",
+      "model": "mistral/open-mistral-nemo",
+      "t": 1797039210,
+      "verdict": "new",
+      "why": "سقوط نتانیاهو و تحلیل سیاسی ایران"
     }
   ],
   "_importance_rescue_log": [
-    {
-      "ai": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=local: لیگ داخلی بسکتبال بانوان اهمیت ملی ندارد و امتیاز پایینی دارد",
-      "rescued": false,
-      "rule": "foreign-local-preselection",
-      "t": 1797005059,
-      "title": "لیگ برتر بسکتبال بانوان؛ پالایش نفت آبادان برنده بازی بزرگ هفته"
-    },
-    {
-      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: آتش سوزی محلی، بدون تلفات جدی",
-      "rescued": false,
-      "rule": "final-scope-preselection",
-      "t": 1797006832,
-      "title": "آتش سوزی در مجتمع مسکونی ۸۰ واحدی در خانی آباد تهران / نجات حدود ۳۰ نفر از ساکنان"
-    },
     {
       "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: اطلاعیه‌های اسکان، تغذیه و حمل و نقل دانشجویان دانشگاه علوم پزشکی تهران",
       "rescued": false,
@@ -5597,34 +5607,26 @@
       "rule": "strict-source-below-importance(8<10)",
       "t": 1797037406,
       "title": "دبیرکل جبهه پایداری: استیضاح رئیس جمهور مورد قبول و تایید نیست/ حتی طرح مساله را در شرایط فعلی به مصلحت نمی دانیم"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=3 happened=True scope=iran_national: New land‑management system, domestic policy, limited national impact",
+      "rescued": false,
+      "rule": "strict-source-below-importance(7<10)",
+      "t": 1797039185,
+      "title": "چشم هوشمند دولت روی زمین های کشور"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Minor foreign boxing win, no national significance",
+      "rescued": false,
+      "rule": "foreign-local-preselection",
+      "t": 1797039186,
+      "title": "Cordina ends year with win on Fury-Joshua undercard"
     }
   ],
   "_join_button_cleanup_done": true,
   "_mistral_nemo_purge_v1": 1792089848,
   "_mistral_nemo_purge_v2": 1792091005,
   "_published_heads": [
-    {
-      "h": [
-        "انلن",
-        "ثبت",
-        "جمع",
-        "خدم",
-        "درخست",
-        "رنندگ",
-        "سبر",
-        "شنس",
-        "عمم",
-        "فلج",
-        "مختل",
-        "هت",
-        "وزرت",
-        "کرت",
-        "گذرنم",
-        "گهنم"
-      ],
-      "t": 1796994313.9836295,
-      "title": "فلج شدن خدمات هویتی و گذرنامه جمهوری چک در پی حمله سایبری ⚡️ حمله سایبری به وزارت کشور جمهوری چک در روز جمعه، خدمات آنلا"
-    },
     {
       "h": [
         "انجم",
@@ -6146,6 +6148,26 @@
       ],
       "t": 1797037491.13622,
       "title": "اصابت پرتابه به یک نفتکش در تنگه هرمز ⚡️ یک فروند نفتکش در تنگه هرمز و در نزدیکی سواحل عمان با یک پرتابه ناشناس هدف قرار"
+    },
+    {
+      "h": [
+        "ابلفضل",
+        "ارشد",
+        "اسلم",
+        "بربر",
+        "دنست",
+        "سخنگ",
+        "سردر",
+        "شکرچ",
+        "فرپش",
+        "محر",
+        "مسلح",
+        "مقدم",
+        "مقمت",
+        "نتنه"
+      ],
+      "t": 1797039211.2016516,
+      "title": "سردار شکارچی: سقوط نتانیاهو مقدمه فروپاشی اسرائیل است ⚡️ سردار ابوالفضل شکارچی، سخنگوی ارشد نیروهای مسلح جمهوری اسلامی ا"
     }
   ],
   "_published_incidents": [
@@ -6516,27 +6538,6 @@
   ],
   "_published_incidents_v2": true,
   "_published_stories": [
-    {
-      "k": [
-        "ادع",
-        "ار",
-        "تهر",
-        "جمهر",
-        "خرد",
-        "دعت",
-        "دنست",
-        "رس",
-        "زمن",
-        "سمن",
-        "غرضرر",
-        "پتن",
-        "پدفند",
-        "پشتر"
-      ],
-      "s": "پوتین",
-      "t": 1796908079.1740854,
-      "title": "پوتین: ایران پیشتر خرید سامانه های پدافند هوایی روسیه را غیرضروری دانست ⚡️ رئیس جمهور روسیه، پوتین، ادعا کرد که پیشتر ای"
-    },
     {
       "k": [
         "اختلف",
@@ -9313,6 +9314,42 @@
       ],
       "t": 1797037491.1266572,
       "title": "اصابت پرتابه به یک نفتکش در تنگه هرمز ⚡️ یک فروند نفتکش در تنگه هرمز و در نزدیکی سواحل عمان با یک پرتابه ناشناس هدف قرار"
+    },
+    {
+      "k": [
+        "ابلفضل",
+        "ار",
+        "ارد",
+        "ارشد",
+        "اسرل",
+        "اسلم",
+        "بدن",
+        "بربر",
+        "بشتر",
+        "تسلم",
+        "تکد",
+        "جمهر",
+        "دنست",
+        "رژم",
+        "زل",
+        "سخنگ",
+        "سردر",
+        "سرعت",
+        "سقط",
+        "شکرچ",
+        "فرپش",
+        "محر",
+        "مسلح",
+        "مقدم",
+        "مقم",
+        "مقمت",
+        "نتنه",
+        "نر",
+        "کر"
+      ],
+      "s": "سردار شکارچی",
+      "t": 1797039211.1884964,
+      "title": "سردار شکارچی: سقوط نتانیاهو مقدمه فروپاشی اسرائیل است ⚡️ سردار ابوالفضل شکارچی، سخنگوی ارشد نیروهای مسلح جمهوری اسلامی ا"
     }
   ],
   "_telegram_errors": [
@@ -9926,7 +9963,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1797037305
+    "at": 1797039077
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -9941,13 +9978,13 @@
     "last_status": 402
   },
   "gemini:gemini-3.6-flash": {
-    "disabled_until": 1797038002,
-    "last_failure": 1797037402,
+    "disabled_until": 1797039802,
+    "last_failure": 1797039202,
     "last_status": 429
   },
   "gemini:gemini-3.8-flash": {
-    "disabled_until": 1797038010,
-    "last_failure": 1797037410,
+    "disabled_until": 1797039798,
+    "last_failure": 1797039198,
     "last_status": 429
   },
   "github:openai/gpt-4.1-mini": {
@@ -9961,6 +9998,10 @@
     "last_error": "bad body JSONDecodeError: OK\r\n",
     "last_failure": 1791936876,
     "last_status": 599
+  },
+  "groq:openai/gpt-oss-20b": {
+    "last_quality_failure": 1797039191,
+    "last_status": 422
   },
   "groq:qwen/qwen3-32b": {
     "disabled_until": 1792151656.0,
