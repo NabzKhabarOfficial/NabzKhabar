@@ -1,10 +1,11 @@
 {
   "ai_pool": {},
-  "all_selected_blocked": true,
+  "all_selected_blocked": false,
   "ambiguous_publications": 0,
-  "checked_at": "2026-12-12T02:33:23.779102+00:00",
+  "checked_at": "2026-12-12T03:03:57.101577+00:00",
   "diagnostics": [
-    "All selected stories were blocked or reconciled without a confirmed publication.",
+    "Selected stories did not reach confirmed publication.",
+    "Publication attempts failed or raised exceptions.",
     "Editorial gate blocked one or more candidates."
   ],
   "editorial_blocked": [
@@ -34,41 +35,59 @@
     },
     {
       "error": "",
+      "reason": "editor_gate: ai gemini/gemini-3.1-flash-lite score=1 happened=False scope=iran_national: تحلیل و نظر شخصی یک کارشناس درباره سیاست‌های آمریکا است.",
+      "result": "editorial_blocked",
+      "source": "",
+      "title": "قنادباشی: هرکس بخواهد رئیس جمهور آمریکا شود، باید همراهی و فرمان پذیری خود از صهیونیست ها را اثبات کند/ حکومت آمریکا برای جنگ علیه ایران آمادگی نداشت",
+      "url": ""
+    },
+    {
+      "error": "",
       "reason": "editor_gate: cached:ai gemini/gemini-3.5-flash-lite batch score=2 happened=True scope=world: تحلیل و نظر یک خبرنگار خارجی درباره تحولات سیاسی است.",
       "result": "editorial_blocked",
       "source": "",
       "title": "پاتریک وینتور دبیر دیپلماتیک روزنامه گاردین: فکر نمی کنم آیزنکوت در گوش ترامپ برای شروع جنگ بخواند",
       "url": ""
-    },
-    {
-      "error": "",
-      "reason": "editor_gate: ai gemini/gemini-3.1-flash-lite score=2 happened=True scope=local: گزارش وضعیت محیط‌زیستی پارک‌های تهران موضوعی محلی و غیرفوری است.",
-      "result": "editorial_blocked",
-      "source": "",
-      "title": "پارک های جنگلی تهران گرفتار خشکیدگی؛ مدیریت دوگانه یا کم آبی؟",
-      "url": ""
     }
   ],
-  "failed_publication_attempts": [],
-  "failed_publications": 0,
+  "failed_publication_attempts": [
+    {
+      "error": "",
+      "result": "failed",
+      "source": "yjc.ir",
+      "started_at": "2026-12-12T03:03:48.751928+00:00",
+      "title": "صفحه نخست روزنامه ها – شنبه ۲۱ آذر",
+      "url": "https://yjc.ir/fa/news/9157668/صفحه-نخست-روزنامه‌ها-–-شنبه-۲۱-آذر"
+    }
+  ],
+  "failed_publications": 1,
   "feed_summary": {},
   "important_missed": [],
-  "missed_selected_stories": [],
+  "missed_selected_stories": [
+    {
+      "intelligence_score": 14,
+      "monitor_reason": "selected-but-not-published",
+      "publication_tier": 4,
+      "source": "yjc.ir",
+      "title": "صفحه نخست روزنامه ها – شنبه ۲۱ آذر",
+      "url": "https://yjc.ir/fa/news/9157668/صفحه-نخست-روزنامه‌ها-–-شنبه-۲۱-آذر"
+    }
+  ],
   "no_publication_candidate": false,
-  "publication_gap": true,
-  "published": 0,
+  "publication_gap": false,
+  "published": 1,
   "run_status": "success",
-  "selected_for_publication": 6,
+  "selected_for_publication": 8,
   "skipped_duplicate": [
     {
       "error": "",
       "reason": "recent-semantic-history",
       "result": "skipped_duplicate",
       "source": "nytimes.com",
-      "started_at": "2026-12-12T02:33:11.347249+00:00",
+      "started_at": "2026-12-12T03:03:43.361758+00:00",
       "title": "Trump and Putin Announce Holiday Cease-Fire in Ukraine War",
       "url": "https://nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html"
     }
   ],
-  "status": "editorial_blocked"
+  "status": "publication_failure"
 }
