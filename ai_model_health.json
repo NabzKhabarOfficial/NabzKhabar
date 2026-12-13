@@ -1,26 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR GATE gemini/gemini-3.8-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
-      "t": 1797116600
-    },
-    {
-      "e": "EDITOR GATE gemini/gemini-3.6-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
-      "t": 1797116604
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1797116609
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1797116609
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1797116613
-    },
-    {
       "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
       "t": 1797116613
     },
@@ -159,16 +139,36 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 1x",
       "t": 1797127396
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
+      "t": 1797129207
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1797129208
+    },
+    {
+      "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1797129208
+    },
+    {
+      "e": "EDITOR BATCH: 2/2 via groq/openai/gpt-oss-20b",
+      "t": 1797129210
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 4x, groq:openai/gpt-oss-20b held 2x",
+      "t": 1797129231
     }
   ],
   "_ai_pace": {
     "gemini:gemini-3.1-flash-lite": {
       "day": "2026-12-12",
-      "n": 109
+      "n": 110
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-12",
-      "n": 187
+      "n": 189
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-12",
@@ -180,11 +180,11 @@
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-13",
-      "n": 12
+      "n": 14
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-12-13",
-      "n": 11
+      "n": 14
     },
     "openrouter:*": {
       "day": "2026-12-12",
@@ -495,8 +495,8 @@
       },
       "gemini:gemini-3.5-flash-lite": {
         "429": 0,
-        "calls": 7,
-        "ok": 7,
+        "calls": 9,
+        "ok": 9,
         "other": 0
       },
       "gemini:gemini-3.6-flash": {
@@ -515,16 +515,16 @@
       },
       "groq:openai/gpt-oss-120b": {
         "429": 0,
-        "calls": 12,
-        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"ma",
-        "ok": 11,
-        "other": 1
+        "calls": 14,
+        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
+        "ok": 12,
+        "other": 2
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 11,
+        "calls": 14,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 7,
+        "ok": 10,
         "other": 4
       },
       "mistral:ministral-8b-latest": {
@@ -536,9 +536,9 @@
       },
       "mistral:open-mistral-nemo": {
         "429": 4,
-        "calls": 11,
+        "calls": 13,
         "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "ok": 7,
+        "ok": 9,
         "other": 0
       }
     }
@@ -1246,15 +1246,6 @@
       "topic": "ورزش",
       "until": 1797206596.1799102
     },
-    "v5|eyewitness recounts surviving the milwaukee mosque shooting": {
-      "happened": true,
-      "ok": false,
-      "reason": "ai gemini/gemini-3.1-flash-lite score=3 happened=True scope=local: Minor incident with no mass casualties or significant national impact.",
-      "scope": "local",
-      "score": 3,
-      "topic": "حادثه",
-      "until": 1797127403.5462477
-    },
     "v5|four killed in drone attack on coastguard hq in yemen’s aden: authorities": {
       "ok": true,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=world: حمله پهپادی مرگبار به مقر گارد ساحلی در عدن",
@@ -1440,12 +1431,6 @@
       "score": 9,
       "topic": "سیاست",
       "until": 1797136512.4581814
-    },
-    "v5|ryanair confirms data breach affecting 500,000 customers": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=5 happened=True scope=world: هک و درز اطلاعات نیم میلیون مسافر رایان‌ایر",
-      "topic": "فناوری",
-      "until": 1797129186.4886508
     },
     "v5|serbia explosion survivors describe waking to screams and blasts rocking homes": {
       "ok": true,
@@ -2095,12 +2080,6 @@
       "topic": "سیاست",
       "until": 1797143715.9422054
     },
-    "v5|با افزایش تعرفه، کیفیت اینترنت بهتر شد؟": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=iran_national: Tariff hike, no immediate quality improvement.",
-      "topic": "اقتصاد",
-      "until": 1797129185.994824
-    },
     "v5|با بودجه تارا ۳٫۹ میلیاردی چه خودرویی می توان وارد کرد؟ از نیسان سانی تا برقی های چین": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=2 happened=False scope=iran_national: بررسی و راهنمای خرید خودرو و محصولات تجاری",
@@ -2443,6 +2422,12 @@
       "topic": "نظامی",
       "until": 1797152690.8719797
     },
+    "v5|تولید برق ۳ کشور بیشتر از تولید کل جهان شد": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=3 happened=True scope=world: Statistical report, not a major event",
+      "topic": "اقتصاد",
+      "until": 1797215606.7323983
+    },
     "v5|تیراندازی در مرکز اسلامی میلواکی دو کشته بر جا گذاشت": {
       "ok": true,
       "reason": "ai groq/openai/gpt-oss-20b score=7 happened=True scope=iran_national: shooting at Islamic Center kills 2, injures 1",
@@ -2782,6 +2767,12 @@
       "topic": "حادثه",
       "until": 1797138284.068111
     },
+    "v5|دهیاران ساری برای صیانت از منابع طبیعی پای کار آمدند": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: Local cooperation for natural resource protection",
+      "topic": "جامعه",
+      "until": 1797215608.6928344
+    },
     "v5|دو کودک خردسال از آتش سوزی منزل مسکونی در زنجان نجات یافتند": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: Local fire incident, two children rescued",
@@ -2862,12 +2853,6 @@
       "score": 3,
       "topic": "جامعه",
       "until": 1797210245.4599712
-    },
-    "v5|رای تاریخی دادگاه آفریقای جنوبی به نفع آزادی دانشگاهی": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: حکم دادگاه در مورد آزادی دانشگاهی، تأثیر محدود",
-      "topic": "قضایی",
-      "until": 1797129185.4770308
     },
     "v5|رایزنی آمریکا و کره جنوبی درباره انتقال کنترل عملیاتی زمان جنگ": {
       "ok": false,
@@ -3102,6 +3087,12 @@
       "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: محلی، اثر محدود، هشدار انرژی",
       "topic": "آب و هوا",
       "until": 1797140043.9730875
+    },
+    "v5|سرنگونی ۱۷ پهپاد عربستان طی سه روز در یمن": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=8 happened=True scope=world: 17 Saudi drones destroyed in Yemen",
+      "topic": "نظامی",
+      "until": 1797215610.3574803
     },
     "v5|سقوط بالگرد نظامی در سومالی ۱۳ کشته بر جای گذاشت": {
       "ok": true,
@@ -3529,6 +3520,12 @@
       "topic": "فناوری",
       "until": 1797149084.438999
     },
+    "v5|فیدان: اسرائیل با ناامن کردن ثبات همسایگان به دنبال امنیت خود است": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=world: تصریح نظر وزیر، بدون اقدام عملی",
+      "topic": "سیاست",
+      "until": 1797215608.2721477
+    },
     "v5|قتل هولناک به سبک سریال دکستر؛ دانشجوی علوم جنایی به حبس ابد محکوم شد/ عکس": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=world: قتل و محاکمه جنایی انفرادی در خارج از کشور، خبری محلی یا حوادث خرد محسوب می شود.",
@@ -3699,6 +3696,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=False scope=iran_national: اظهارنظر شخصی و تحلیل یک مقام سابق، فاقد ارزش خبری فوری.",
       "topic": "سیاست",
       "until": 1797141938.640985
+    },
+    "v5|مشاور قالیباف: سیاست های ارزی روسیه در سال اول جنگ مطلوب دلارزدایان است و در سال دوم به بعد مطلوب شوک درمان ها است": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=2 happened=False scope=iran_national: Consultant statement, no concrete event",
+      "topic": "سیاست",
+      "until": 1797215610.3438385
     },
     "v5|مشترکان کم مصرف از تخفیف ۳۰ درصدی گازبها بهره مند می شوند": {
       "ok": false,
@@ -4078,12 +4081,6 @@
       "topic": "اقتصاد",
       "until": 1797156315.9336295
     },
-    "v5|وابستگی سبد انرژی ایران به گاز حاصل چند دهه سیاست گذاری نادرست است": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=False scope=local: نظر کارشناسی، رویداد ملموسی رخ نداده",
-      "topic": "سیاست",
-      "until": 1797129184.9189224
-    },
     "v5|واردات خودرو به مناطق آزاد ممنوع شد": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=6 happened=True scope=iran_national: تصمیم رسمی شورای عالی مناطق آزاد درباره ممنوعیت واردات خودرو",
@@ -4107,12 +4104,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=world: گزارش مهم درباره عملیات خرابکارانه فضایی انگلیس علیه روسیه.",
       "topic": "نظامی",
       "until": 1797194069.4178777
-    },
-    "v5|وال استریت ژورنال: حمله سایبری احتمالی خدمات بیمه درمانی در ۹ ایالت آمریکا را مختل کرد": {
-      "ok": true,
-      "reason": "ai groq/openai/gpt-oss-120b score=7 happened=True scope=world: حمله سایبری گسترده به سامانه‌های بیمه‌درمانی آمریکا",
-      "topic": "فناوری",
-      "until": 1797129183.9985876
     },
     "v5|وال استریت ژورنال: حمله سایبری خدمات بیمه درمانی آمریکا را فلج کرد": {
       "ok": false,
@@ -4221,15 +4212,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=1 happened=False scope=local: رپورتاژ آگهی تجاری و تبلیغاتی بازار دوربین‌های عکاسی.",
       "topic": "فناوری",
       "until": 1797163503.0708964
-    },
-    "v5|پارک های جنگلی تهران گرفتار خشکیدگی؛ مدیریت دوگانه یا کم آبی؟": {
-      "happened": true,
-      "ok": false,
-      "reason": "ai gemini/gemini-3.1-flash-lite score=2 happened=True scope=local: گزارش وضعیت محیط‌زیستی پارک‌های تهران موضوعی محلی و غیرفوری است.",
-      "scope": "local",
-      "score": 2,
-      "topic": "جامعه",
-      "until": 1797129191.0557
     },
     "v5|پازوکی: ذخایر دارویی کشور در وضعیت مطلوبی قرار دارد": {
       "ok": false,
@@ -4661,7 +4643,7 @@
   "_editorial_blocks": {
     "blast at serbia explosives factory kills 11 and injures more than 1,700": {
       "reason": "content_duplicate",
-      "until": 1797132818.9228115
+      "until": 1797150831.4793031
     },
     "blasts at serbian explosives factory kill at least 11 and injure hundreds": {
       "reason": "content_duplicate",
@@ -4724,6 +4706,10 @@
     "ترامپ: پوتین بالاخره متوقف خواهد شد": {
       "reason": "content_duplicate",
       "until": 1797129348.626366
+    },
+    "سرنگونی ۱۷ پهپاد عربستان طی سه روز در یمن": {
+      "reason": "content_duplicate",
+      "until": 1797150827.848624
     },
     "سپاه: انهدام پنجاه ونهمین فروند پهپاد پیشرفته mq-۹ آمریکا در آسمان جنوب بوشهر": {
       "reason": "content_duplicate",
@@ -5306,27 +5292,6 @@
   ],
   "_importance_rescue_log": [
     {
-      "ai": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=local: برف‌روبی جاده‌ای در خوزستان خبری استانی و روتین است.",
-      "rescued": false,
-      "rule": "strict-source-below-importance(8<10)",
-      "t": 1797095059,
-      "title": "برف روبی و نمک پاشی در ۹۰کیلومتر از محورهای کوهستانی خوزستان"
-    },
-    {
-      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=iran_national: اطلاعیه وزارت علوم درباره ادامه آموزش مجازی",
-      "rescued": false,
-      "rule": "routine-metaphorical-topic",
-      "t": 1797096839,
-      "title": "تداوم آموزش مجازی در دانشگاه ها؛ خوابگاه ها آماده پذیرش دانشجویان"
-    },
-    {
-      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=iran_national: Orange warning issued, no disaster yet.",
-      "rescued": false,
-      "rule": "strict-source-below-importance(9<10)",
-      "t": 1797096841,
-      "title": "هشدار نارنجی هواشناسی در ۶ استان"
-    },
-    {
       "ai": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=local: خبر پلیس راهور استانی درباره جریمه خودروها محلی و کم‌اهمیت است",
       "rescued": false,
       "rule": "no-concrete-event",
@@ -5864,6 +5829,27 @@
       "rule": "routine-statement",
       "t": 1797127396,
       "title": "واکنش میرباقری به ماجرای دف زنی در اجلاس اکو: شان زن در تراز اسلام و جمهوری اسلامی این نیست که جلوی رجال سیاسی خودنمایی "
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=3 happened=True scope=world: Statistical report, not a major event",
+      "rescued": false,
+      "rule": "strict-source-below-importance(7<10)",
+      "t": 1797129206,
+      "title": "تولید برق ۳ کشور بیشتر از تولید کل جهان شد"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=world: تصریح نظر وزیر، بدون اقدام عملی",
+      "rescued": false,
+      "rule": "strict-source-below-importance(8<10)",
+      "t": 1797129208,
+      "title": "فیدان: اسرائیل با ناامن کردن ثبات همسایگان به دنبال امنیت خود است"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: Local cooperation for natural resource protection",
+      "rescued": false,
+      "rule": "below-event-threshold",
+      "t": 1797129208,
+      "title": "دهیاران ساری برای صیانت از منابع طبیعی پای کار آمدند"
     }
   ],
   "_join_button_cleanup_done": true,
@@ -9266,7 +9252,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1797127279
+    "at": 1797129079
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
