@@ -1,14 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR GATE gemini/gemini-3.8-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
-      "t": 1797113012
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1797113018
-    },
-    {
       "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
       "t": 1797113018
     },
@@ -159,6 +151,14 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 11x, groq:openai/gpt-oss-20b held 11x",
       "t": 1797118513
+    },
+    {
+      "e": "EDITOR BATCH: 4/4 via groq/openai/gpt-oss-120b",
+      "t": 1797120199
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 2x",
+      "t": 1797120220
     }
   ],
   "_ai_pace": {
@@ -168,7 +168,7 @@
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-12",
-      "n": 180
+      "n": 181
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-12",
@@ -179,12 +179,12 @@
       "n": 80
     },
     "groq:openai/gpt-oss-120b": {
-      "day": "2026-12-12",
-      "n": 90
+      "day": "2026-12-13",
+      "n": 4
     },
     "groq:openai/gpt-oss-20b": {
-      "day": "2026-12-12",
-      "n": 90
+      "day": "2026-12-13",
+      "n": 2
     },
     "openrouter:*": {
       "day": "2026-12-12",
@@ -192,104 +192,6 @@
     }
   },
   "_ai_usage": {
-    "2026-12-09": {
-      "gemini:gemini-3.1-flash-lite": {
-        "429": 0,
-        "calls": 137,
-        "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 123,
-        "other": 14
-      },
-      "gemini:gemini-3.5-flash-lite": {
-        "429": 0,
-        "calls": 251,
-        "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 231,
-        "other": 20
-      },
-      "gemini:gemini-3.6-flash": {
-        "429": 63,
-        "calls": 94,
-        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
-        "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 26,
-        "other": 5
-      },
-      "gemini:gemini-3.8-flash": {
-        "429": 61,
-        "calls": 81,
-        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
-        "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 0,
-        "other": 20
-      },
-      "groq:openai/gpt-oss-120b": {
-        "429": 0,
-        "calls": 90,
-        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 65,
-        "other": 25
-      },
-      "groq:openai/gpt-oss-20b": {
-        "429": 0,
-        "calls": 90,
-        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 57,
-        "other": 33
-      },
-      "mistral:ministral-8b-latest": {
-        "429": 13,
-        "calls": 17,
-        "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "ok": 4,
-        "other": 0
-      },
-      "mistral:open-mistral-nemo": {
-        "429": 133,
-        "calls": 297,
-        "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "ok": 164,
-        "other": 0
-      },
-      "openrouter:google/gemma-4-26b-a4b-it:free": {
-        "429": 7,
-        "calls": 7,
-        "last_429": "{\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.a",
-        "ok": 0,
-        "other": 0
-      },
-      "openrouter:google/gemma-4-31b-it:free": {
-        "429": 6,
-        "calls": 6,
-        "last_429": "{\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/wo",
-        "ok": 0,
-        "other": 0
-      },
-      "openrouter:liquid/lfm-3-1.7b:free": {
-        "429": 0,
-        "calls": 2,
-        "ok": 2,
-        "other": 0
-      },
-      "openrouter:meta/muse-ember-1.1:free": {
-        "429": 0,
-        "calls": 2,
-        "ok": 2,
-        "other": 0
-      },
-      "openrouter:nvidia/nemotron-3.5-super-vl:free": {
-        "429": 0,
-        "calls": 1,
-        "ok": 1,
-        "other": 0
-      },
-      "openrouter:openrouter/free": {
-        "429": 0,
-        "calls": 19,
-        "ok": 19,
-        "other": 0
-      }
-    },
     "2026-12-10": {
       "gemini:gemini-3.1-flash-lite": {
         "429": 0,
@@ -581,6 +483,34 @@
         "429": 0,
         "calls": 3,
         "ok": 3,
+        "other": 0
+      }
+    },
+    "2026-12-13": {
+      "gemini:gemini-3.5-flash-lite": {
+        "429": 0,
+        "calls": 1,
+        "ok": 1,
+        "other": 0
+      },
+      "groq:openai/gpt-oss-120b": {
+        "429": 0,
+        "calls": 4,
+        "ok": 4,
+        "other": 0
+      },
+      "groq:openai/gpt-oss-20b": {
+        "429": 0,
+        "calls": 2,
+        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
+        "ok": 1,
+        "other": 1
+      },
+      "mistral:open-mistral-nemo": {
+        "429": 1,
+        "calls": 3,
+        "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
+        "ok": 2,
         "other": 0
       }
     }
@@ -1236,6 +1166,13 @@
       "t": 1797118512.2418773,
       "title": "پزشکان در غزه نوزادی را از رحم مادر جان باخته در حمله اسرائیل نجات دادند",
       "urgent": false
+    },
+    {
+      "label": "نظامی",
+      "level": 5,
+      "t": 1797120208.0424542,
+      "title": "چین استقرار موشک های دوربرد ژاپن را به شدت محکوم کرد",
+      "urgent": false
     }
   ],
   "_digest_last_date": "2026-12-12",
@@ -1275,6 +1212,12 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=8 happened=True scope=world: اعلام توافق تجاری تاریخی میان کانادا و هند.",
       "topic": "اقتصاد",
       "until": 1797204843.3279972
+    },
+    "v5|carrington wins shoot out for first ranking title": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Snooker win, minor international sports event",
+      "topic": "ورزش",
+      "until": 1797206596.1799102
     },
     "v5|cordina ends year with win on fury-joshua undercard": {
       "ok": false,
@@ -1546,6 +1489,12 @@
       "topic": "سیاست",
       "until": 1797195820.959217
     },
+    "v5|trump condemns milwaukee mosque shooting": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=2 happened=True scope=world: Trump condemns US mosque shooting",
+      "topic": "سیاست",
+      "until": 1797206599.5356522
+    },
     "v5|trump urges zelenskyy to make deal to end ukraine war": {
       "ok": true,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: US President's official stance on ending the Ukraine war.",
@@ -1563,6 +1512,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: Mass casualty disaster with over 10 deaths and widespread damage.",
       "topic": "حادثه",
       "until": 1797170703.4575481
+    },
+    "v5|«الاخبار»: قاهره از ریاض خواست که حملات به یمن را متوقف کند": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=4 happened=True scope=world: Cairo asks Riyadh to stop Yemen attacks",
+      "topic": "سیاست",
+      "until": 1797206599.5556772
     },
     "v5|«سایه»؛ پیشبرد پدافندی علیه پهپادها زیر سایه جنگ/ شکارچی ریزپرنده های مهاجم در ابعاد کوچک و کم هزینه": {
       "ok": false,
@@ -3322,6 +3277,12 @@
       "topic": "نظامی",
       "until": 1797179625.7184536
     },
+    "v5|شکار ۱۷ پهپاد سعودی به دست یمنی ها": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=8 happened=True scope=world: Yemen downed 17 Saudi drones",
+      "topic": "نظامی",
+      "until": 1797206599.5649781
+    },
     "v5|شکست فشار آمریکا بر همسایگان ایران": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=False scope=iran_national: Opinion piece by an analyst, not a concrete event.",
@@ -4441,6 +4402,12 @@
       "topic": "سیاست",
       "until": 1797170702.7235916
     },
+    "v5|چین استقرار موشک های دوربرد توسط ژاپن را به شدت محکوم کرد": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=7 happened=True scope=world: China condemns Japan missile deployment",
+      "topic": "نظامی",
+      "until": 1797206599.546022
+    },
     "v5|چین قابلیت تازه ای از پیشرفته ترین ناو هواپیمابر خود را به نمایش گذاشت/ پرواز همزمان سه جنگنده ممکن شد": {
       "ok": false,
       "reason": "ai gemini/gemini-3.8-flash batch score=4 happened=True scope=world: نمایش و آزمایش قابلیت نظامی جدید، فاقد فوریت بحرانی فوری است",
@@ -4823,22 +4790,16 @@
       "reason": "content_duplicate",
       "until": 1797127512.6506503
     },
+    "شکار ۱۷ پهپاد سعودی به دست یمنی ها": {
+      "reason": "content_duplicate",
+      "until": 1797141819.9939518
+    },
     "فایننشال تایمز: ترامپ از زلنسکی خواسته برای دیدار با پوتین، به مسکو برود": {
       "reason": "content_duplicate",
       "until": 1797123382.259086
     }
   },
   "_event_judge_log": [
-    {
-      "confirm": "gemini/gemini-3.5-flash-lite:repeat",
-      "head": "واکنش مقام های ایران و آمریکا به تحولات اخیر و ادعای ارسال دارو ⚡️ سخنگوی وزارت خارجه ادعای آمریکا درباره آماد",
-      "id": "03cc895599",
-      "match": "پیشنهاد دولت ترامپ برای ارسال دارو و بنزین به ایران از سوی تهران رد شد",
-      "model": "mistral/open-mistral-nemo",
-      "t": 1797053675,
-      "verdict": "repeat",
-      "why": "ادعای آمریکا درباره ارسال دارو رد شد"
-    },
     {
       "confirm": "mistral/open-mistral-nemo:repeat",
       "head": "واکنش مقام های ایران و آمریکا به تحولات اخیر و ادعای ارسال دارو ⚡️ سخنگوی وزارت خارجه ادعای آمریکا درباره آماد",
@@ -5390,16 +5351,18 @@
       "t": 1797118510,
       "verdict": "new",
       "why": "This specific baby rescue event is not in the list."
+    },
+    {
+      "head": "چین استقرار موشک های دوربرد ژاپن را به شدت محکوم کرد ⚡️ این بیانیه نشان دهنده مخالفت شدید چین با استقرار موشک ",
+      "id": "2b78e662b3",
+      "match": "هشدار کره شمالی به ژاپن درباره استقرار موشک های دوربرد",
+      "model": "groq/openai/gpt-oss-120b",
+      "t": 1797120206,
+      "verdict": "reaction",
+      "why": "Different actor condemns same missile deployment"
     }
   ],
   "_importance_rescue_log": [
-    {
-      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Academic lecture series, no national or international impact",
-      "rescued": false,
-      "rule": "routine-statement",
-      "t": 1797091446,
-      "title": "متعمدنژاد در گفته های شکرخواه، خانیکی، علی آبادی و شهشهانی"
-    },
     {
       "ai": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=local: بیان دیدگاه دینی، بدون اقدام عملی",
       "rescued": false,
@@ -5952,6 +5915,13 @@
       "rule": "no-concrete-event",
       "t": 1797118440,
       "title": "How to find and launch Googlebook's hidden Glowbar Disco app"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Snooker win, minor international sports event",
+      "rescued": false,
+      "rule": "no-concrete-event",
+      "t": 1797120196,
+      "title": "Carrington wins Shoot Out for first ranking title"
     }
   ],
   "_join_button_cleanup_done": true,
@@ -6357,6 +6327,22 @@
       ],
       "t": 1797118512.2160108,
       "title": "پزشکان در غزه نوزادی را از رحم مادر جان باخته در حمله اسرائیل نجات دادند ⚡️ پزشکان بیمارستانی در جنوب غزه اعلام کردند که"
+    },
+    {
+      "h": [
+        "استقرر",
+        "دربرد",
+        "دهند",
+        "شدت",
+        "شدد",
+        "محکم",
+        "مخلفت",
+        "مشک",
+        "نشن",
+        "ژپن"
+      ],
+      "t": 1797120208.033115,
+      "title": "چین استقرار موشک های دوربرد ژاپن را به شدت محکوم کرد ⚡️ این بیانیه نشان دهنده مخالفت شدید چین با استقرار موشک های دوربرد"
     }
   ],
   "_published_incidents": [
@@ -6591,96 +6577,6 @@
   ],
   "_published_incidents_v2": true,
   "_published_stories": [
-    {
-      "k": [
-        "اتخذ",
-        "اجتمع",
-        "اخذ",
-        "اذن",
-        "ارن",
-        "ال",
-        "امنت",
-        "امک",
-        "بخشنم",
-        "بدن",
-        "برز",
-        "تصمم",
-        "تمدد",
-        "خرج",
-        "زنن",
-        "سرسر",
-        "سس",
-        "سند",
-        "شهر",
-        "صدر",
-        "صرف",
-        "قض",
-        "قنن",
-        "قه",
-        "متهل",
-        "مجدد",
-        "مجز",
-        "مربط",
-        "مرجع",
-        "مرحل",
-        "معضل",
-        "معن",
-        "مغرت",
-        "مفقت",
-        "مقرر",
-        "مقم",
-        "ندرد",
-        "نز",
-        "نش",
-        "نظر",
-        "هت",
-        "هدف",
-        "پذر",
-        "پشگر",
-        "کتب",
-        "کشر",
-        "گذرنم"
-      ],
-      "t": 1796988947.4939852,
-      "title": "تمدید گذرنامه زنان متأهل ایرانی مقیم خارج از کشور بدون اذن شوهر مجاز شد ⚡️ معاون اول قوه قضاییه در بخشنامه ای به مراجع ق"
-    },
-    {
-      "k": [
-        "ابعد",
-        "انجم",
-        "انفجر",
-        "اکرن",
-        "بررس",
-        "جر",
-        "جمهر",
-        "حدث",
-        "حمل",
-        "خدر",
-        "درخست",
-        "درفت",
-        "دنپر",
-        "رس",
-        "زلنسک",
-        "زمن",
-        "سم",
-        "سمن",
-        "شبن",
-        "شدند",
-        "شهر",
-        "شهردر",
-        "مرکز",
-        "مشک",
-        "منطق",
-        "نفر",
-        "ولدمر",
-        "پدفند",
-        "پهپد",
-        "چهر",
-        "کشت"
-      ],
-      "t": 1796988965.7692208,
-      "title": "انفجار خودرو در کی یف با چهار کشته و حملات پهپادی و موشکی روسیه به اوکراین ⚡️ شهردار کی یف اعلام کرد که در پی انفجار یک "
-    },
     {
       "k": [
         "ابحمز",
@@ -8824,6 +8720,39 @@
       ],
       "t": 1797118512.202768,
       "title": "پزشکان در غزه نوزادی را از رحم مادر جان باخته در حمله اسرائیل نجات دادند ⚡️ پزشکان بیمارستانی در جنوب غزه اعلام کردند که"
+    },
+    {
+      "k": [
+        "استقرر",
+        "اقدمت",
+        "امر",
+        "بن",
+        "تشدد",
+        "تنش",
+        "تهدد",
+        "ثبت",
+        "خرج",
+        "دربرد",
+        "دهند",
+        "رر",
+        "سخنگ",
+        "سزد",
+        "شدت",
+        "شدد",
+        "صلح",
+        "فر",
+        "محکم",
+        "مخلفت",
+        "مشک",
+        "منطق",
+        "نشن",
+        "نظم",
+        "وزرت",
+        "چن",
+        "ژپن"
+      ],
+      "t": 1797120208.0234911,
+      "title": "چین استقرار موشک های دوربرد ژاپن را به شدت محکوم کرد ⚡️ این بیانیه نشان دهنده مخالفت شدید چین با استقرار موشک های دوربرد"
     }
   ],
   "_telegram_errors": [
@@ -9437,7 +9366,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1797118288
+    "at": 1797120125
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -9474,7 +9403,7 @@
     "last_status": 599
   },
   "groq:openai/gpt-oss-20b": {
-    "last_quality_failure": 1797048251,
+    "last_quality_failure": 1797120214,
     "last_status": 422
   },
   "groq:qwen/qwen3-32b": {
