@@ -1,21 +1,13 @@
 {
   "ai_pool": {},
-  "all_selected_blocked": false,
+  "all_selected_blocked": true,
   "ambiguous_publications": 0,
-  "checked_at": "2026-12-13T00:34:44.454495+00:00",
+  "checked_at": "2026-12-13T01:04:49.209693+00:00",
   "diagnostics": [
+    "All selected stories were blocked or reconciled without a confirmed publication.",
     "Editorial gate blocked one or more candidates."
   ],
   "editorial_blocked": [
-    {
-      "error": "",
-      "reason": "final_guard:ai-contradiction",
-      "result": "editorial_blocked",
-      "source": "aljazeera.com",
-      "started_at": "2026-12-13T00:34:20.372504+00:00",
-      "title": "Iran war live: Tehran says air defences rebuilt; Israel kills 9 in Gaza",
-      "url": "https://aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza?traffic_source=rss"
-    },
     {
       "error": "",
       "reason": "editor_gate: cached:ai gemini/gemini-3.1-flash-lite batch score=3 happened=False scope=iran_national: Speculative claim about past internal Israeli decision-making process.",
@@ -42,6 +34,14 @@
     },
     {
       "error": "",
+      "reason": "editor_gate: cached:ai gemini/gemini-3.1-flash-lite batch score=3 happened=True scope=local: Local community reaction to a specific incident, lacks national impact.",
+      "result": "editorial_blocked",
+      "source": "",
+      "title": "Milwaukee Muslim leaders speak out after shooting: ‘Faiths are in danger’",
+      "url": ""
+    },
+    {
+      "error": "",
       "reason": "editor_gate: cached:ai gemini/gemini-3.1-flash-lite batch score=2 happened=False scope=iran_national: Speculative claim regarding past military decisions in a hypothetical timeline.",
       "result": "editorial_blocked",
       "source": "",
@@ -50,10 +50,10 @@
     },
     {
       "error": "",
-      "reason": "editor_gate: cached:ai gemini/gemini-3.1-flash-lite batch score=3 happened=False scope=world: Speculative report on internal disagreements; no official decision or event.",
+      "reason": "editor_gate: ai gemini/gemini-3.1-flash-lite score=3 happened=True scope=world: اعتراضات اجتماعی محلی در آمریکا فاقد اهمیت استراتژیک برای مخاطب ایرانی است.",
       "result": "editorial_blocked",
       "source": "",
-      "title": "اختلاف نتانیاهو و آیزنکوت بر سر حمله فوری به ایران",
+      "title": "راهپیمایی هزاران آمریکایی در اعتراض به کشته شدن مهاجر چینی در نیویورک",
       "url": ""
     },
     {
@@ -71,10 +71,20 @@
   "important_missed": [],
   "missed_selected_stories": [],
   "no_publication_candidate": false,
-  "publication_gap": false,
-  "published": 1,
+  "publication_gap": true,
+  "published": 0,
   "run_status": "success",
   "selected_for_publication": 8,
-  "skipped_duplicate": [],
-  "status": "healthy"
+  "skipped_duplicate": [
+    {
+      "error": "",
+      "reason": "recent-semantic-history",
+      "result": "skipped_duplicate",
+      "source": "entekhab.ir",
+      "started_at": "2026-12-13T01:04:06.064814+00:00",
+      "title": "ترامپ: به محض اینکه صلح برقرار شود، به اوکراین خواهم رفت؛ زلنسکی باید صلح کند / تشدید حملات خرابکارانه پوتین علیه اروپا؟ او متوقف خواهد شد",
+      "url": "https://entekhab.ir/fa/news/952258/ترامپ-به-محض-اینکه-صلح-برقرار-شود-به-اوکراین-خواهم-رفت-زلنسکی-باید-صلح-کند-تشدید-حملات-خرابکارانه-پوتین-علیه-اروپا-او-متوقف-خواهد-شد"
+    }
+  ],
+  "status": "editorial_blocked"
 }
