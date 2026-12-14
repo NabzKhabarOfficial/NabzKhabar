@@ -1,14 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR GATE gemini/gemini-3.6-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
-      "t": 1797204825
-    },
-    {
-      "e": "EDITOR GATE gemini/gemini-3.8-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
-      "t": 1797204829
-    },
-    {
       "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
       "t": 1797204834
     },
@@ -159,32 +151,40 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 4x, groq:openai/gpt-oss-20b held 2x",
       "t": 1797212045
+    },
+    {
+      "e": "EDITOR BATCH: 3/3 via groq/openai/gpt-oss-120b",
+      "t": 1797213806
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 2x",
+      "t": 1797213828
     }
   ],
   "_ai_pace": {
     "gemini:gemini-3.1-flash-lite": {
       "day": "2026-12-13",
-      "n": 103
+      "n": 104
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-13",
-      "n": 176
+      "n": 177
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-13",
-      "n": 75
+      "n": 76
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-12-13",
-      "n": 76
+      "n": 77
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-14",
-      "n": 10
+      "n": 12
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-12-14",
-      "n": 10
+      "n": 12
     },
     "openrouter:*": {
       "day": "2026-12-14",
@@ -488,44 +488,44 @@
     "2026-12-14": {
       "gemini:gemini-3.1-flash-lite": {
         "429": 0,
-        "calls": 7,
-        "ok": 7,
+        "calls": 8,
+        "ok": 8,
         "other": 0
       },
       "gemini:gemini-3.5-flash-lite": {
         "429": 0,
-        "calls": 13,
+        "calls": 14,
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 11,
+        "ok": 12,
         "other": 2
       },
       "gemini:gemini-3.6-flash": {
+        "429": 5,
+        "calls": 6,
+        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
+        "ok": 1,
+        "other": 0
+      },
+      "gemini:gemini-3.8-flash": {
         "429": 5,
         "calls": 5,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "ok": 0,
         "other": 0
       },
-      "gemini:gemini-3.8-flash": {
-        "429": 4,
-        "calls": 4,
-        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
-        "ok": 0,
-        "other": 0
-      },
       "groq:openai/gpt-oss-120b": {
         "429": 0,
-        "calls": 10,
+        "calls": 12,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 9,
+        "ok": 11,
         "other": 1
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 10,
+        "calls": 12,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 6,
-        "other": 4
+        "ok": 7,
+        "other": 5
       },
       "mistral:ministral-8b-latest": {
         "429": 1,
@@ -536,9 +536,9 @@
       },
       "mistral:open-mistral-nemo": {
         "429": 2,
-        "calls": 13,
+        "calls": 14,
         "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "ok": 11,
+        "ok": 12,
         "other": 0
       },
       "openrouter:google/gemma-4-26b-a4b-it:free": {
@@ -1204,6 +1204,12 @@
       "topic": "سیاست",
       "until": 1797264313.2810438
     },
+    "v5|elephant deaths raise alarm over kenya’s shrinking wildlife habitats": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=2 happened=True scope=world: environmental issue, limited global impact",
+      "topic": "آب و هوا",
+      "until": 1797300206.4699955
+    },
     "v5|eu leaders press xi for ‘tangible and lasting’ trade results ahead of g20 summit": {
       "ok": true,
       "reason": "ai groq/openai/gpt-oss-20b score=8 happened=True scope=world: EU leaders demand tangible trade results from China",
@@ -1290,12 +1296,6 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: Official decision to launch a major inquiry into a war event.",
       "topic": "سیاست",
       "until": 1797260687.1880639
-    },
-    "v5|nearly 1,000 santas take over london streets for charity ride": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Charity Santa ride in London, not nationally significant",
-      "topic": "جامعه",
-      "until": 1797213796.1126537
     },
     "v5|never do these 10 things while on public wi-fi": {
       "ok": false,
@@ -1398,6 +1398,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=False scope=world: Explainer/speculation on an existing event, not a new development.",
       "topic": "حادثه",
       "until": 1797280474.226158
+    },
+    "v5|«بازمهاجرت» چیست؛ طرح جنجالی اخراج میلیون ها مهاجر که در اروپا طرفدار پیدا کرده است؟": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=world: طرح پیشنهادی، نه تصمیم اجرایی؛ اثر محدود",
+      "topic": "سیاست",
+      "until": 1797300204.1837766
     },
     "v5|آتش بس موقت کریسمس در راه است؟": {
       "ok": false,
@@ -1663,6 +1669,12 @@
       "topic": "جامعه",
       "until": 1797282248.1876168
     },
+    "v5|از ترور علمای اهل سنت تا پروژه جنگ داخلی؛ رد پای آمریکا در نقشه تفرقه": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=5 happened=True scope=iran_national: Supreme Leader’s anti‑US, sectarian unity statement",
+      "topic": "سیاست",
+      "until": 1797300206.4880636
+    },
     "v5|از طلای جهان تا شکست های سریالی؛ کامران قاسم پور به کجا می رود؟": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite score=3 happened=True scope=iran_national: تحلیل ورزشی وضعیت کشتی‌گیر؛ رویداد عاجل و تصمیم رسمی محسوب نمی‌شود.",
@@ -1692,12 +1704,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=3 happened=True scope=local: انتقاد از بودجه استانی تهران، خبری محلی و غیرمرتبط با سطح اول",
       "topic": "اقتصاد",
       "until": 1797248112.019622
-    },
-    "v5|استفاده از سمعک می تواند خطر زوال عقل را کاهش دهد": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=False scope=local: Health claim article, not a concrete event",
-      "topic": "سلامت",
-      "until": 1797213794.9782283
     },
     "v5|اشرفی اصفهانی: اگر آیت الله هاشمی رفسنجانی بود، تلاش می کرد جنگی رخ ندهد": {
       "ok": false,
@@ -1806,6 +1812,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=1 happened=True scope=local: Routine controlled industrial explosion in a specific city.",
       "topic": "حادثه",
       "until": 1797249858.2912426
+    },
+    "v5|انهدام بیست ویکمین پهپاد mq-1 ارتش آمریکا در جنوب قشم، گورستان پهپادهای آمریکا": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=9 happened=True scope=iran_national: US MQ‑1 drone destroyed, national security event",
+      "topic": "نظامی",
+      "until": 1797300206.4791431
     },
     "v5|انهدام بیست ویکمین پهپاد mq-۱ ارتش آمریکا در جنوب قشم": {
       "ok": true,
@@ -3721,12 +3733,6 @@
       "topic": "سیاست",
       "until": 1797222897.7566416
     },
-    "v5|واکنش میرباقری به ماجرای دف زنی در اجلاس اکو: شان زن در تراز اسلام و جمهوری اسلامی این نیست که جلوی رجال سیاسی خودنمایی کنند تا آن ها خوششان بیایید": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=iran_national: Statement on women's status at ECO summit",
-      "topic": "سیاست",
-      "until": 1797213796.6323879
-    },
     "v5|واکنش کاربران به احتمال قطع گاز در سه استان/ چه اشکالی دارد از وسایل گرمایشی قدیمی استفاده کنیم؟": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=False scope=local: Speculation and social media reactions are not first-tier news.",
@@ -4310,6 +4316,10 @@
     "انفجار پنجمین نفتکش متخلف در تنگه هرمز؛ دو نفتکش دیگر گرفتار آتش شدند": {
       "reason": "content_duplicate",
       "until": 1797231846.3808973
+    },
+    "انهدام بیست ویکمین پهپاد mq-1 ارتش آمریکا در جنوب قشم، گورستان پهپادهای آمریکا": {
+      "reason": "content_duplicate",
+      "until": 1797235428.8132992
     },
     "انهدام پهپاد mq-9 آمریکایی در شرق تنگه هرمز توسط پدافند ارتش": {
       "reason": "content_duplicate",
@@ -4916,13 +4926,6 @@
   ],
   "_importance_rescue_log": [
     {
-      "ai": "ai gemini/gemini-3.5-flash-lite score=3 happened=True scope=world: نتیجه بازی فوتبال خارجی در سطح اول نیست",
-      "rescued": false,
-      "rule": "foreign-local-preselection",
-      "t": 1797177903,
-      "title": "توپچی ها و ۴ شلیک موفق؛ ادامه صدرنشینی شاگردان آرتتا"
-    },
-    {
       "ai": "ai groq/openai/gpt-oss-120b score=3 happened=True scope=iran_national: Minister forms groups for national digital roadmap",
       "rescued": false,
       "rule": "strict-source-below-importance(7<10)",
@@ -5474,6 +5477,13 @@
       "rule": "no-concrete-event",
       "t": 1797212016,
       "title": "EU leaders press Xi for ‘tangible and lasting’ trade results ahead of G20 summit"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=world: طرح پیشنهادی، نه تصمیم اجرایی؛ اثر محدود",
+      "rescued": false,
+      "rule": "foreign-local-preselection",
+      "t": 1797213804,
+      "title": "«بازمهاجرت» چیست؛ طرح جنجالی اخراج میلیون ها مهاجر که در اروپا طرفدار پیدا کرده است؟"
     }
   ],
   "_join_button_cleanup_done": true,
@@ -8810,7 +8820,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1797211879
+    "at": 1797213703
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -8825,17 +8835,21 @@
     "last_status": 402
   },
   "gemini:gemini-3.1-flash-lite": {
-    "last_quality_failure": 1797210253,
+    "last_quality_failure": 1797213825,
+    "last_status": 422
+  },
+  "gemini:gemini-3.5-flash-lite": {
+    "last_quality_failure": 1797213821,
     "last_status": 422
   },
   "gemini:gemini-3.6-flash": {
-    "disabled_until": 1797212622,
-    "last_failure": 1797212022,
-    "last_status": 429
+    "disabled_until": 1797213875,
+    "last_failure": 1797213815,
+    "last_status": 422
   },
   "gemini:gemini-3.8-flash": {
-    "disabled_until": 1797212626,
-    "last_failure": 1797212026,
+    "disabled_until": 1797214416,
+    "last_failure": 1797213816,
     "last_status": 429
   },
   "github:openai/gpt-4.1-mini": {
@@ -8851,7 +8865,7 @@
     "last_status": 599
   },
   "groq:openai/gpt-oss-20b": {
-    "last_quality_failure": 1797188642,
+    "last_quality_failure": 1797213811,
     "last_status": 422
   },
   "groq:qwen/qwen3-32b": {
@@ -8956,11 +8970,6 @@
     "disabled_until": 1797190566,
     "last_failure": 1797190506,
     "last_status": 422
-  },
-  "openrouter:open-mistral-nemo": {
-    "disabled_until": 1797210856,
-    "last_failure": 1797210256,
-    "last_status": 429
   },
   "openrouter:openrouter/free": {
     "disabled_until": 1797210335,
