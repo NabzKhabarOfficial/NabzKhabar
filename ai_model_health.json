@@ -1,22 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1797203039
-    },
-    {
-      "e": "AI PACE: groq:openai/gpt-oss-120b held 9x, groq:openai/gpt-oss-20b held 9x",
-      "t": 1797203068
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1797204825
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1797204825
-    },
-    {
       "e": "EDITOR GATE gemini/gemini-3.6-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
       "t": 1797204825
     },
@@ -159,6 +143,22 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 6x, groq:openai/gpt-oss-20b held 4x, openrouter:* held 2x",
       "t": 1797210280
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1797212016
+    },
+    {
+      "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1797212017
+    },
+    {
+      "e": "EDITOR BATCH: 4/4 via groq/openai/gpt-oss-20b",
+      "t": 1797212018
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 4x, groq:openai/gpt-oss-20b held 2x",
+      "t": 1797212045
     }
   ],
   "_ai_pace": {
@@ -168,23 +168,23 @@
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-13",
-      "n": 174
+      "n": 176
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-13",
-      "n": 74
+      "n": 75
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-12-13",
-      "n": 75
+      "n": 76
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-14",
-      "n": 8
+      "n": 10
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-12-14",
-      "n": 8
+      "n": 10
     },
     "openrouter:*": {
       "day": "2026-12-14",
@@ -494,37 +494,37 @@
       },
       "gemini:gemini-3.5-flash-lite": {
         "429": 0,
-        "calls": 11,
+        "calls": 13,
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 9,
+        "ok": 11,
         "other": 2
       },
       "gemini:gemini-3.6-flash": {
+        "429": 5,
+        "calls": 5,
+        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
+        "ok": 0,
+        "other": 0
+      },
+      "gemini:gemini-3.8-flash": {
         "429": 4,
         "calls": 4,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "ok": 0,
         "other": 0
       },
-      "gemini:gemini-3.8-flash": {
-        "429": 3,
-        "calls": 3,
-        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
-        "ok": 0,
-        "other": 0
-      },
       "groq:openai/gpt-oss-120b": {
         "429": 0,
-        "calls": 8,
+        "calls": 10,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 7,
+        "ok": 9,
         "other": 1
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 8,
+        "calls": 10,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 4,
+        "ok": 6,
         "other": 4
       },
       "mistral:ministral-8b-latest": {
@@ -536,9 +536,9 @@
       },
       "mistral:open-mistral-nemo": {
         "429": 2,
-        "calls": 9,
+        "calls": 13,
         "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "ok": 7,
+        "ok": 11,
         "other": 0
       },
       "openrouter:google/gemma-4-26b-a4b-it:free": {
@@ -570,20 +570,6 @@
     }
   },
   "_daily_items": [
-    {
-      "label": "نظامی",
-      "level": 4,
-      "t": 1797037491.155856,
-      "title": "اصابت پرتابه به یک نفتکش در تنگه هرمز",
-      "urgent": false
-    },
-    {
-      "label": "موضع‌گیری",
-      "level": 3,
-      "t": 1797039211.2142544,
-      "title": "سردار شکارچی: سقوط نتانیاهو مقدمه فروپاشی اسرائیل است",
-      "urgent": false
-    },
     {
       "label": "اقتصاد",
       "level": 4,
@@ -1122,6 +1108,20 @@
       "t": 1797208434.8378465,
       "title": "تصویب بودجه ۱۱۰ میلیارد دلاری دوبی در میان تنش های منطقه ای",
       "urgent": false
+    },
+    {
+      "label": "خبر",
+      "level": 5,
+      "t": 1797212036.4710953,
+      "title": "۱۴ کشته در زمین لرزه چین",
+      "urgent": false
+    },
+    {
+      "label": "سیاست",
+      "level": 4,
+      "t": 1797212044.4853444,
+      "title": "پل مارتین، نخست وزیر پیشین کانادا و از بنیان گذاران گروه ۲۰ درگذشت",
+      "urgent": false
     }
   ],
   "_digest_last_date": "2026-12-13",
@@ -1174,6 +1174,12 @@
       "topic": "حادثه",
       "until": 1797242694.2598445
     },
+    "v5|australia remembers bondi beach mass shooting a year after tragedy": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=2 happened=True scope=local: Australia holds memorial for Bondi shooting",
+      "topic": "جامعه",
+      "until": 1797298418.7256153
+    },
     "v5|chawinga voted bbc women's footballer of the year": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=True scope=world: Individual award for a football player, not a major tournament result.",
@@ -1198,6 +1204,12 @@
       "topic": "سیاست",
       "until": 1797264313.2810438
     },
+    "v5|eu leaders press xi for ‘tangible and lasting’ trade results ahead of g20 summit": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-20b score=8 happened=True scope=world: EU leaders demand tangible trade results from China",
+      "topic": "سیاست",
+      "until": 1797298416.896191
+    },
     "v5|family of chinese chef killed in subway attack arrive in us, trump confirms": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=5 happened=True scope=world: رویداد بین‌المللی مرتبط با جرم و جنایت و واکنش مقام عالی آمریکا",
@@ -1209,6 +1221,12 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=world: تحلیل بازار و ترس از حباب هوش مصنوعی",
       "topic": "اقتصاد",
       "until": 1797294800.957569
+    },
+    "v5|former canadian prime minister and g20 pioneer paul martin dies at 88": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-120b score=8 happened=True scope=world: مرگ نخست‌وزیر پیشین کانادا، شخصیت جهانی",
+      "topic": "سیاست",
+      "until": 1797298416.435698
     },
     "v5|how much faster is an apple tv over your smart tv's built-in hardware?": {
       "ok": false,
@@ -1272,12 +1290,6 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: Official decision to launch a major inquiry into a war event.",
       "topic": "سیاست",
       "until": 1797260687.1880639
-    },
-    "v5|kick bans violent extremism, so how was a mosque attack livestreamed?": {
-      "ok": true,
-      "reason": "ai groq/openai/gpt-oss-120b batch score=7 happened=True scope=world: US mosque shooting livestreamed, many casualties",
-      "topic": "جامعه",
-      "until": 1797211994.480808
     },
     "v5|nearly 1,000 santas take over london streets for charity ride": {
       "ok": false,
@@ -1386,12 +1398,6 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=False scope=world: Explainer/speculation on an existing event, not a new development.",
       "topic": "حادثه",
       "until": 1797280474.226158
-    },
-    "v5|which nvidia gpu is closest to the xbox series x? the answer isn't that simple": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=world: Tech comparison, not a major event.",
-      "topic": "فناوری",
-      "until": 1797210242.0105062
     },
     "v5|آتش بس موقت کریسمس در راه است؟": {
       "ok": false,
@@ -1887,6 +1893,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=True scope=local: Provincial administrative action regarding gas consumption.",
       "topic": "اقتصاد",
       "until": 1797226502.6498928
+    },
+    "v5|با ایجاد محدودیت در موتورسواری کام زنان را تلخ نکنیم": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=False scope=local: Activist criticism, no official decision or event",
+      "topic": "جامعه",
+      "until": 1797298415.611072
     },
     "v5|با دستور وزیر اقتصاد؛ واردات خودرو به مناطق آزاد ممنوع شد": {
       "ok": true,
@@ -2650,15 +2662,6 @@
       "topic": "ورزش",
       "until": 1797242638.0624542
     },
-    "v5|راهپیمایی هزاران آمریکایی در اعتراض به کشته شدن مهاجر چینی در نیویورک": {
-      "happened": true,
-      "ok": false,
-      "reason": "ai gemini/gemini-3.1-flash-lite score=3 happened=True scope=world: اعتراضات اجتماعی محلی در آمریکا فاقد اهمیت استراتژیک برای مخاطب ایرانی است.",
-      "scope": "world",
-      "score": 3,
-      "topic": "جامعه",
-      "until": 1797210245.4599712
-    },
     "v5|رایزنی تلفنی آیزنکوت با رئیس کمیسیون اروپا برای لغو پیشنهادهای تحریمی علیه اسرائیل": {
       "ok": true,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=world: درخواست مقام ارشد اسرائیل از رئیس کمیسیون اروپا درباره تحریم‌ها",
@@ -3087,12 +3090,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=1 happened=False scope=local: یادداشت و تحلیل درباره استفاده صداوسیما از چهره‌ها ارزش خبری درجه یک ندارد",
       "topic": "جامعه",
       "until": 1797219262.238719
-    },
-    "v5|صدها هزار نفر در سراسر آمریکا در اعتراض به قتل یک مهاجر چینی تظاهرات کردند": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b batch score=3 happened=True scope=world: Mass US protests over Chinese immigrant killing",
-      "topic": "جامعه",
-      "until": 1797211994.4918885
     },
     "v5|صرفه جویی ۴ میلیون مترمکعبی گاز و قطع انشعاب بیش از ۳ هزار مشترک پرمصرف در اصفهان": {
       "ok": false,
@@ -3565,6 +3562,12 @@
       "topic": "اقتصاد",
       "until": 1797242694.2857585
     },
+    "v5|نسخه جدید مخابرات ایران برای درآمدزایی": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=2 happened=False scope=iran_national: Iran telecom plans revenue boost",
+      "topic": "فناوری",
+      "until": 1797298418.7498505
+    },
     "v5|نشست ایران و میراث کوهستان؛ زارعی: جامعه کوهنوردی امیدوار به نسل های بعدی است": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=1 happened=True scope=local: Routine cultural event and discussion with no national strategic impact.",
@@ -3589,18 +3592,6 @@
       "topic": "سیاست",
       "until": 1797280424.191677
     },
-    "v5|نماینده مجلس: آمریکا در اسناد امنیتی خود طی دو دهه اخیر تصریح کرده که اگر تا سال ۲۰۳۰ مشکلات داخلی و جهانی را حل نکند، ابرقدرتی اش در دنیا تمام می شود": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=world: MP's claim, not concrete decision",
-      "topic": "سیاست",
-      "until": 1797210240.9030867
-    },
-    "v5|نماینده مجلس: استیضاح میدری بر عملکرد کلی دولت در دو سال باقیمانده اثر مستقیم دارد/ استیضاح حکم طلاق را در رابطه دولت و مجلس دارد": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=iran_national: Statement on minister resignation impact",
-      "topic": "سیاست",
-      "until": 1797210241.3644512
-    },
     "v5|نماینده مردم ایلام: هاکی استان حمایت مالی می شود": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: پیشنهاد حمایت مالی برای هاکی ایلام",
@@ -3618,6 +3609,12 @@
       "reason": "ai groq/openai/gpt-oss-120b score=3 happened=True scope=iran_national: تغییر نوع آنفلوآنزا، اثر محدود، نه بحران",
       "topic": "سلامت",
       "until": 1797296616.0869193
+    },
+    "v5|نیویورک پست: نتانیاهو می تواند ظرف ۱۱۱ روز به نخست وزیری اسرائیل بازگردد": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=3 happened=False scope=world: Speculation on Netanyahu's return",
+      "topic": "سیاست",
+      "until": 1797298418.7379856
     },
     "v5|هشدار عضو پارلمان اروپا درباره خطر جنگ هسته ای بین مسکو و بروکسل": {
       "ok": false,
@@ -3730,12 +3727,6 @@
       "topic": "سیاست",
       "until": 1797213796.6323879
     },
-    "v5|واکنش نماینده مجلس به دف زدن زنان در اکو: مدیر تشریفات را باید با اردنگ بیرون کرد که چنین فیلمی درست می کند": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: اظهار نظر شخصی، نه تصمیم یا حادثه مهم",
-      "topic": "سیاست",
-      "until": 1797211992.49746
-    },
     "v5|واکنش کاربران به احتمال قطع گاز در سه استان/ چه اشکالی دارد از وسایل گرمایشی قدیمی استفاده کنیم؟": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=False scope=local: Speculation and social media reactions are not first-tier news.",
@@ -3789,12 +3780,6 @@
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=iran_national: Minister's statement on dialogue at university",
       "topic": "سیاست",
       "until": 1797275012.749535
-    },
-    "v5|وزیران دفاع ترکیه و عربستان درباره گسترش همکاری های نظامی گفتگو کردند": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: گفتگو بدون تصمیم ملموس",
-      "topic": "نظامی",
-      "until": 1797210239.7408452
     },
     "v5|وزیرخارجه وارد طرابلس شد/ از لیبی تا نیجر؛ مأموریت تازه عراقچی در آفریقا": {
       "ok": false,
@@ -4207,6 +4192,12 @@
       "topic": "نظامی",
       "until": 1797278656.7359207
     },
+    "v5|۱۴ کشته در زلزله چین": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=7 happened=True scope=world: 14 killed in China earthquake",
+      "topic": "حادثه",
+      "until": 1797298418.713151
+    },
     "v5|۲۲ آذر ۱۳۸۲؛ روزی که صدام را از مخفیگاه زیرزمینی بیرون کشیدند": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=False scope=world: Historical anniversary review, not a current first-tier event.",
@@ -4366,24 +4357,6 @@
     }
   },
   "_event_judge_log": [
-    {
-      "head": "پزشکان در غزه نوزادی را از رحم مادر جان باخته در حمله اسرائیل نجات دادند ⚡️ پزشکان بیمارستانی در جنوب غزه اعلا",
-      "id": "c726994d64",
-      "match": "",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "t": 1797118510,
-      "verdict": "new",
-      "why": "This specific baby rescue event is not in the list."
-    },
-    {
-      "head": "چین استقرار موشک های دوربرد ژاپن را به شدت محکوم کرد ⚡️ این بیانیه نشان دهنده مخالفت شدید چین با استقرار موشک ",
-      "id": "2b78e662b3",
-      "match": "هشدار کره شمالی به ژاپن درباره استقرار موشک های دوربرد",
-      "model": "groq/openai/gpt-oss-120b",
-      "t": 1797120206,
-      "verdict": "reaction",
-      "why": "Different actor condemns same missile deployment"
-    },
     {
       "head": "اوپک پلاس در پیچ حساس ⚡️ وزیران کشورهای عضو اوپک پلاس در آیین دهمین سالروز تصویب بیانیه همکاری بر دستاوردهای ی",
       "id": "22887a3f33",
@@ -4921,30 +4894,27 @@
       "t": 1797208433,
       "verdict": "new",
       "why": "بدنه بودجه و تصویب آن در دوبی"
+    },
+    {
+      "head": "۱۴ کشته در زمین لرزه چین ⚡️ زمین لرزه ای در استان گانسو چین رخ داد که بر اثر آن ۱۴ نفر جان باختند.",
+      "id": "2bf1c02d9c",
+      "match": "",
+      "model": "mistral/open-mistral-nemo",
+      "t": 1797212035,
+      "verdict": "new",
+      "why": "earthquake in Gansu, China distinct event"
+    },
+    {
+      "head": "پل مارتین، نخست وزیر پیشین کانادا و از بنیان گذاران گروه ۲۰ درگذشت ⚡️ پل مارتین، نخست وزیر پیشین کانادا و از چ",
+      "id": "757d93ac70",
+      "match": "",
+      "model": "mistral/open-mistral-nemo",
+      "t": 1797212043,
+      "verdict": "new",
+      "why": "different event, unrelated to published topics"
     }
   ],
   "_importance_rescue_log": [
-    {
-      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: عضویت در کمیته فنی، رویداد ورزشی کم‌اهمیت",
-      "rescued": false,
-      "rule": "below-event-threshold",
-      "t": 1797177878,
-      "title": "سلیمی عضو کمیته فنی فدراسیون وزنه برداری آسیا شد"
-    },
-    {
-      "ai": "ai gemini/gemini-3.1-flash-lite score=2 happened=True scope=world: رویداد فرهنگی و ادبی که در اولویت اخبار فوری قرار ندارد.",
-      "rescued": false,
-      "rule": "no-concrete-event",
-      "t": 1797177899,
-      "title": "معرفی هیئت داوران جایزه بوکر ۲۰۲۷؛ نویسنده آمریکایی در رأس نشست"
-    },
-    {
-      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: مدارس و دانشگاه‌ها در غرب آذربایجان تمدید آموزش غیرحضوری",
-      "rescued": false,
-      "rule": "routine-metaphorical-topic",
-      "t": 1797177899,
-      "title": "آموزش غیرحضوری مدارس و دانشگاه های آذربایجان غربی تا پنجم دی ماه تمدید شد"
-    },
     {
       "ai": "ai gemini/gemini-3.5-flash-lite score=3 happened=True scope=world: نتیجه بازی فوتبال خارجی در سطح اول نیست",
       "rescued": false,
@@ -5483,28 +5453,33 @@
       "rule": "local-routine-low-value",
       "t": 1797210226,
       "title": "Democratic socialist Nithya Raman Nithya Raman sworn in as Los Angeles mayor"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=False scope=local: Activist criticism, no official decision or event",
+      "rescued": false,
+      "rule": "strict-source-below-importance(7<10)",
+      "t": 1797212015,
+      "title": "با ایجاد محدودیت در موتورسواری کام زنان را تلخ نکنیم"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=8 happened=True scope=world: مرگ نخست‌وزیر پیشین کانادا، شخصیت جهانی",
+      "rescued": true,
+      "rule": "no-concrete-event",
+      "t": 1797212016,
+      "title": "Former Canadian Prime Minister and G20 pioneer Paul Martin dies at 88"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-20b score=8 happened=True scope=world: EU leaders demand tangible trade results from China",
+      "rescued": true,
+      "rule": "no-concrete-event",
+      "t": 1797212016,
+      "title": "EU leaders press Xi for ‘tangible and lasting’ trade results ahead of G20 summit"
     }
   ],
   "_join_button_cleanup_done": true,
   "_mistral_nemo_purge_v1": 1792089848,
   "_mistral_nemo_purge_v2": 1792091005,
   "_published_heads": [
-    {
-      "h": [
-        "اژر",
-        "خطر",
-        "درمد",
-        "شهر",
-        "صد",
-        "فعل",
-        "مسلح",
-        "نجر",
-        "هشدر",
-        "یمن"
-      ],
-      "t": 1797165352.934508,
-      "title": "فعال شدن آژیرهای خطر در نجران عربستان ⚡️ آژیرهای هشدار در شهر نجران عربستان در پی حمله نیروهای مسلح یمن به صدا درآمد."
-    },
     {
       "h": [
         "اتم",
@@ -5850,26 +5825,41 @@
       ],
       "t": 1797208434.830269,
       "title": "تصویب بودجه ۱۱۰ میلیارد دلاری دوبی در میان تنش های منطقه ای ⚡️ حاکم دوبی بودجه سه ساله ۲۰۲۷ تا ۲۰۲۹ این امارت را با مجمو"
+    },
+    {
+      "h": [
+        "اثر",
+        "است",
+        "بختند",
+        "جن",
+        "زمن",
+        "لرز",
+        "نفر",
+        "گنس"
+      ],
+      "t": 1797212036.4475372,
+      "title": "۱۴ کشته در زمین لرزه چین ⚡️ زمین لرزه ای در استان گانسو چین رخ داد که بر اثر آن ۱۴ نفر جان باختند."
+    },
+    {
+      "h": [
+        "بست",
+        "تسس",
+        "درگذشت",
+        "سلگ",
+        "مرتن",
+        "نخست",
+        "پشن",
+        "چهر",
+        "کلد",
+        "کند",
+        "گذر",
+        "گر"
+      ],
+      "t": 1797212044.473351,
+      "title": "پل مارتین، نخست وزیر پیشین کانادا و از بنیان گذاران گروه ۲۰ درگذشت ⚡️ پل مارتین، نخست وزیر پیشین کانادا و از چهره های کل"
     }
   ],
   "_published_incidents": [
-    {
-      "a": [
-        "بزرگر",
-        "لجستک",
-        "مرپل",
-        "نرس",
-        "کمن",
-        "گرفتن"
-      ],
-      "cities": [],
-      "kind": "attack",
-      "places": [],
-      "regions": [],
-      "t": 1797143691.0773244,
-      "title": "هدف قرار گرفتن کامیون لجستیکی روسیه با پهپاد انفجاری در ماریوپل ⚡️ یک پهپاد انفجاری اوکراینی از نوع اف پی وی، کامیون بار",
-      "toll": 0
-    },
     {
       "a": [
         "اسر",
@@ -6180,85 +6170,25 @@
       "t": 1797206635.7570724,
       "title": "عربستان دو پایگاه سوخت در الحدیده و شبکه مخابرات تعز را بمباران کرد ⚡️ عربستان سعودی در بامداد دوشنبه حملات هوایی خود را",
       "toll": 0
+    },
+    {
+      "a": [
+        "اثر",
+        "بختند",
+        "لرز",
+        "گنس"
+      ],
+      "cities": [],
+      "kind": "quake",
+      "places": [],
+      "regions": [],
+      "t": 1797212036.4594376,
+      "title": "۱۴ کشته در زمین لرزه چین ⚡️ زمین لرزه ای در استان گانسو چین رخ داد که بر اثر آن ۱۴ نفر جان باختند.",
+      "toll": 14
     }
   ],
   "_published_incidents_v2": true,
   "_published_stories": [
-    {
-      "k": [
-        "ارتش",
-        "اسرل",
-        "جنب",
-        "جنگند",
-        "حمل",
-        "شنب",
-        "لبن",
-        "منطق",
-        "هدف"
-      ],
-      "t": 1797078863.415094,
-      "title": "حمله جنگنده های اسرائیل به جنوب لبنان ⚡️ جنگنده های ارتش اسرائیل امروز شنبه مناطقی را در جنوب لبنان هدف قرار دادند."
-    },
-    {
-      "k": [
-        "اتش",
-        "اسر",
-        "ال",
-        "ام",
-        "امد",
-        "امرک",
-        "اکرن",
-        "بزرگ",
-        "تبدل",
-        "ترمپ",
-        "ترن",
-        "تصمم",
-        "تعطل",
-        "تفق",
-        "تلفن",
-        "تمس",
-        "جمهر",
-        "جنگ",
-        "خشن",
-        "دست",
-        "دنلد",
-        "رز",
-        "رس",
-        "رهبر",
-        "شمل",
-        "متحد",
-        "مسک",
-        "مفقت",
-        "پدرمن",
-        "پنجم",
-        "کت",
-        "کرسمس",
-        "کشر",
-        "یک"
-      ],
-      "t": 1797078916.5623667,
-      "title": "توافق روسیه و اوکراین بر سر آتش بس های تعطیلات با پادرمیانی آمریکا ⚡️ روسیه و اوکراین پس از تماس های تلفنی دونالد ترامپ،"
-    },
-    {
-      "k": [
-        "ار",
-        "ارن",
-        "بردر",
-        "ثبت",
-        "دختر",
-        "رقبت",
-        "رکردشکن",
-        "سل",
-        "قطرکپ",
-        "مسبق",
-        "مفق",
-        "وزن",
-        "پگر",
-        "گن"
-      ],
-      "t": 1797080655.8673096,
-      "title": "رکوردشکنی سه گانه دختر ۱۸ ساله وزنه برداری ایران در قطرکاپ ⚡️ مسابقات وزنه برداری قطرکاپ با رکوردشکنی دختر ۱۸ ساله ایران"
-    },
     {
       "k": [
         "ار",
@@ -8224,6 +8154,49 @@
       ],
       "t": 1797208434.8224154,
       "title": "تصویب بودجه ۱۱۰ میلیارد دلاری دوبی در میان تنش های منطقه ای ⚡️ حاکم دوبی بودجه سه ساله ۲۰۲۷ تا ۲۰۲۹ این امارت را با مجمو"
+    },
+    {
+      "k": [
+        "اثر",
+        "است",
+        "بختند",
+        "جن",
+        "زمن",
+        "لرز",
+        "نفر",
+        "چن",
+        "کشت",
+        "گنس"
+      ],
+      "t": 1797212036.4350276,
+      "title": "۱۴ کشته در زمین لرزه چین ⚡️ زمین لرزه ای در استان گانسو چین رخ داد که بر اثر آن ۱۴ نفر جان باختند."
+    },
+    {
+      "k": [
+        "بست",
+        "بن",
+        "تسس",
+        "خند",
+        "در",
+        "درگذشت",
+        "رسدن",
+        "سلگ",
+        "فعلت",
+        "مرتن",
+        "مقم",
+        "نخست",
+        "وزر",
+        "پشن",
+        "چهر",
+        "کلد",
+        "کند",
+        "گذر",
+        "گر",
+        "یکشنب",
+        "یکمن"
+      ],
+      "t": 1797212044.4611747,
+      "title": "پل مارتین، نخست وزیر پیشین کانادا و از بنیان گذاران گروه ۲۰ درگذشت ⚡️ پل مارتین، نخست وزیر پیشین کانادا و از چهره های کل"
     }
   ],
   "_telegram_errors": [
@@ -8837,7 +8810,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1797210088
+    "at": 1797211879
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -8855,18 +8828,14 @@
     "last_quality_failure": 1797210253,
     "last_status": 422
   },
-  "gemini:gemini-3.5-flash-lite": {
-    "last_quality_failure": 1797210248,
-    "last_status": 422
-  },
   "gemini:gemini-3.6-flash": {
-    "disabled_until": 1797210817,
-    "last_failure": 1797210217,
+    "disabled_until": 1797212622,
+    "last_failure": 1797212022,
     "last_status": 429
   },
   "gemini:gemini-3.8-flash": {
-    "disabled_until": 1797210821,
-    "last_failure": 1797210221,
+    "disabled_until": 1797212626,
+    "last_failure": 1797212026,
     "last_status": 429
   },
   "github:openai/gpt-4.1-mini": {
