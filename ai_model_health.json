@@ -2,18 +2,6 @@
   "_ai_extra_log": [
     {
       "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1797286023
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1797286024
-    },
-    {
-      "e": "AI PACE: groq:openai/gpt-oss-120b held 2x",
-      "t": 1797286039
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
       "t": 1797287643
     },
     {
@@ -159,6 +147,18 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 4x, groq:openai/gpt-oss-20b held 2x",
       "t": 1797296696
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
+      "t": 1797298482
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1797298483
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 3x, groq:openai/gpt-oss-20b held 2x",
+      "t": 1797298492
     }
   ],
   "_ai_pace": {
@@ -168,7 +168,7 @@
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-14",
-      "n": 172
+      "n": 174
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-14",
@@ -180,11 +180,11 @@
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-15",
-      "n": 8
+      "n": 10
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-12-15",
-      "n": 8
+      "n": 10
     },
     "openrouter:*": {
       "day": "2026-12-14",
@@ -495,9 +495,9 @@
       },
       "gemini:gemini-3.5-flash-lite": {
         "429": 0,
-        "calls": 8,
+        "calls": 10,
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 7,
+        "ok": 9,
         "other": 1
       },
       "gemini:gemini-3.6-flash": {
@@ -516,15 +516,16 @@
       },
       "groq:openai/gpt-oss-120b": {
         "429": 0,
-        "calls": 8,
-        "ok": 8,
-        "other": 0
+        "calls": 10,
+        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
+        "ok": 9,
+        "other": 1
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 8,
+        "calls": 10,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 6,
+        "ok": 8,
         "other": 2
       },
       "mistral:open-mistral-nemo": {
@@ -1224,12 +1225,6 @@
       "topic": "حادثه",
       "until": 1797314660.9051552
     },
-    "v5|australia remembers bondi beach mass shooting a year after tragedy": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-20b batch score=2 happened=True scope=local: Australia holds memorial for Bondi shooting",
-      "topic": "جامعه",
-      "until": 1797298418.7256153
-    },
     "v5|australia’s albanese calls for human oversight as ai cyberattacks escalate": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=6 happened=True scope=world: اعلام موضع نخست‌وزیر استرالیا درباره حملات سایبری هوش مصنوعی.",
@@ -1302,6 +1297,15 @@
       "topic": "حادثه",
       "until": 1797320091.1681883
     },
+    "v5|earthquake in northwestern china kills scores": {
+      "happened": true,
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-20b score=7 happened=True scope=world: Earthquake kills 61 in China, global disaster",
+      "scope": "world",
+      "score": 7,
+      "topic": "آب و هوا",
+      "until": 1797384884.1113572
+    },
     "v5|elephant deaths raise alarm over kenya’s shrinking wildlife habitats": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-120b batch score=2 happened=True scope=world: environmental issue, limited global impact",
@@ -1314,12 +1318,6 @@
       "topic": "جامعه",
       "until": 1797332376.233713
     },
-    "v5|eu leaders press xi for ‘tangible and lasting’ trade results ahead of g20 summit": {
-      "ok": true,
-      "reason": "ai groq/openai/gpt-oss-20b score=8 happened=True scope=world: EU leaders demand tangible trade results from China",
-      "topic": "سیاست",
-      "until": 1797298416.896191
-    },
     "v5|eu sanctions include russian athlete bans": {
       "ok": true,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=world: تصویب تحریم‌های جدید اتحادیه اروپا علیه روسیه.",
@@ -1331,12 +1329,6 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: Official EU sanctions against an Iranian military unit.",
       "topic": "سیاست",
       "until": 1797339946.139737
-    },
-    "v5|former canadian prime minister and g20 pioneer paul martin dies at 88": {
-      "ok": true,
-      "reason": "ai groq/openai/gpt-oss-120b score=8 happened=True scope=world: مرگ نخست‌وزیر پیشین کانادا، شخصیت جهانی",
-      "topic": "سیاست",
-      "until": 1797298416.435698
     },
     "v5|former politicians to be investigated over beirut port explosion": {
       "happened": true,
@@ -1700,6 +1692,12 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=6 happened=True scope=iran_national: تصویب و ابلاغ آیین‌نامه معاملات نفت توسط معاون اول رئیس‌جمهور.",
       "topic": "اقتصاد",
       "until": 1797312914.8745003
+    },
+    "v5|ابومسلم ثامن پشت درهای بسته ورزشگاه امام رضا!": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: محلی، تغییر مکان مسابقه بدون اثر ملی",
+      "topic": "ورزش",
+      "until": 1797384883.3729165
     },
     "v5|اتاق دیجیتال تهران، بستری یکپارچه برای تسهیل فعالان اقتصادی است": {
       "ok": false,
@@ -2072,12 +2070,6 @@
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=iran_national: سازماندهی 135k پرونده رسوبی با سیستم هوشمند",
       "topic": "قضایی",
       "until": 1797321845.6325843
-    },
-    "v5|با ایجاد محدودیت در موتورسواری کام زنان را تلخ نکنیم": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=False scope=local: Activist criticism, no official decision or event",
-      "topic": "جامعه",
-      "until": 1797298415.611072
     },
     "v5|بازگشت قیمت نفت از کف ۴ ماهه": {
       "ok": true,
@@ -2603,6 +2595,12 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=3 happened=True scope=iran_national: دیدار و سخنان کلی رئیس‌جمهور پیشین درباره اصلاحات، واجد ارزش خبری رده‌اول نیست.",
       "topic": "سیاست",
       "until": 1797327287.4507432
+    },
+    "v5|خروج فرصت های شغلی از تهران/فیبرنوری معادلات را تغییر می دهد": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=iran_national: Potential job shift from Tehran via fiber coverage",
+      "topic": "فناوری",
+      "until": 1797384882.7626386
     },
     "v5|داستان موزه هنرهای معاصر غم انگیز است!": {
       "ok": false,
@@ -3720,12 +3718,6 @@
       "topic": "نظامی",
       "until": 1797374048.3724937
     },
-    "v5|نسخه جدید مخابرات ایران برای درآمدزایی": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-20b batch score=2 happened=False scope=iran_national: Iran telecom plans revenue boost",
-      "topic": "فناوری",
-      "until": 1797298418.7498505
-    },
     "v5|نسخه عبور از رکود تورمی در بودجه ۱۴۰۶ چیست؟": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=False scope=iran_national: تحلیل و نظر کارشناسی درباره بودجه‌ریزی بدون تصمیم اجرایی.",
@@ -3779,12 +3771,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=3 happened=False scope=world: اظهارنظر نماینده پارلمان لبنان، شعار و موضع سیاسی است نه رویداد قطعی.",
       "topic": "سیاست",
       "until": 1797329096.9520648
-    },
-    "v5|نیویورک پست: نتانیاهو می تواند ظرف ۱۱۱ روز به نخست وزیری اسرائیل بازگردد": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-20b batch score=3 happened=False scope=world: Speculation on Netanyahu's return",
-      "topic": "سیاست",
-      "until": 1797298418.7379856
     },
     "v5|نیکفر: ترجیح می دهیم که میزبان داربی نباشیم/ قهرمانی در کشتی برای ما افتخار است": {
       "ok": false,
@@ -4259,12 +4245,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=8 happened=True scope=world: حمله به نفتکش در منطقه راهبردی خاورمیانه و ایجاد آتش‌سوزی",
       "topic": "حادثه",
       "until": 1797305599.659534
-    },
-    "v5|۱۴ کشته در زلزله چین": {
-      "ok": true,
-      "reason": "ai groq/openai/gpt-oss-20b batch score=7 happened=True scope=world: 14 killed in China earthquake",
-      "topic": "حادثه",
-      "until": 1797298418.713151
     },
     "v5|۱۷۴ حمله عربستان به یمن طی ۲۴ ساعت گذشته": {
       "ok": true,
@@ -4977,20 +4957,6 @@
   ],
   "_importance_rescue_log": [
     {
-      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: Fire damaged historic churches in England and Scotland",
-      "rescued": false,
-      "rule": "final-scope-preselection",
-      "t": 1797262579,
-      "title": "دو کلیسای تاریخی در انگلیس و اسکاتلند طعمه حریق شدند"
-    },
-    {
-      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: تدريب تیم ملی ترامپولین در کیش",
-      "rescued": false,
-      "rule": "strict-source-below-importance(8<10)",
-      "t": 1797262580,
-      "title": "اردوی آماده سازی تیم ملی ترامپولین ایران در کیش برگزار شد"
-    },
-    {
       "ai": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=iran_national: دیدار دیپلماتیک و گفتگوی دانشگاهی اخبار سطح پایین محسوب می‌شود.",
       "rescued": false,
       "rule": "strict-source-below-importance(8<10)",
@@ -5535,6 +5501,20 @@
       "rule": "no-concrete-event",
       "t": 1797296642,
       "title": "Oracle thumbs its nose at AI bears, says its ‘fully funded’ through 2030 for its AI build out"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=iran_national: Potential job shift from Tehran via fiber coverage",
+      "rescued": false,
+      "rule": "strict-source-below-importance(8<10)",
+      "t": 1797298482,
+      "title": "خروج فرصت های شغلی از تهران/فیبرنوری معادلات را تغییر می دهد"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: محلی، تغییر مکان مسابقه بدون اثر ملی",
+      "rescued": false,
+      "rule": "routine-metaphorical-topic",
+      "t": 1797298483,
+      "title": "ابومسلم ثامن پشت درهای بسته ورزشگاه امام رضا!"
     }
   ],
   "_join_button_cleanup_done": true,
@@ -8891,7 +8871,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1797296477
+    "at": 1797298287
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -8907,10 +8887,6 @@
   },
   "gemini:gemini-3.1-flash-lite": {
     "last_quality_failure": 1797296672,
-    "last_status": 422
-  },
-  "gemini:gemini-3.5-flash-lite": {
-    "last_quality_failure": 1797296671,
     "last_status": 422
   },
   "gemini:gemini-3.6-flash": {
