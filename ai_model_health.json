@@ -1,30 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR BATCH: 5/5 via gemini/gemini-3.1-flash-lite",
-      "t": 1797282333
-    },
-    {
-      "e": "AI PACE: groq:openai/gpt-oss-120b held 14x, groq:openai/gpt-oss-20b held 13x",
-      "t": 1797282438
-    },
-    {
-      "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
-      "t": 1797285977
-    },
-    {
-      "e": "EDITOR BATCH groq/openai/gpt-oss-20b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
-      "t": 1797285979
-    },
-    {
-      "e": "EDITOR BATCH gemini/gemini-3.8-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
-      "t": 1797285979
-    },
-    {
-      "e": "EDITOR BATCH gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=40)",
-      "t": 1797286023
-    },
-    {
       "e": "EDITOR BATCH: no verdict for 7 stories",
       "t": 1797286023
     },
@@ -159,6 +135,30 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 4x",
       "t": 1797293057
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1797294881
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1797294882
+    },
+    {
+      "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1797294883
+    },
+    {
+      "e": "EDITOR BATCH groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1797294883
+    },
+    {
+      "e": "EDITOR BATCH: 2/2 via gemini/gemini-3.5-flash-lite",
+      "t": 1797294884
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 6x, groq:openai/gpt-oss-20b held 4x",
+      "t": 1797294919
     }
   ],
   "_ai_pace": {
@@ -168,23 +168,23 @@
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-14",
-      "n": 164
+      "n": 168
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-14",
-      "n": 74
+      "n": 75
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-12-14",
-      "n": 74
+      "n": 75
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-15",
-      "n": 5
+      "n": 6
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-12-15",
-      "n": 4
+      "n": 6
     },
     "openrouter:*": {
       "day": "2026-12-14",
@@ -487,35 +487,48 @@
       }
     },
     "2026-12-15": {
-      "groq:openai/gpt-oss-120b": {
-        "429": 0,
-        "calls": 5,
-        "ok": 5,
-        "other": 0
-      },
-      "groq:openai/gpt-oss-20b": {
+      "gemini:gemini-3.5-flash-lite": {
         "429": 0,
         "calls": 4,
         "ok": 4,
         "other": 0
       },
+      "gemini:gemini-3.6-flash": {
+        "429": 1,
+        "calls": 1,
+        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
+        "ok": 0,
+        "other": 0
+      },
+      "gemini:gemini-3.8-flash": {
+        "429": 1,
+        "calls": 1,
+        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
+        "ok": 0,
+        "other": 0
+      },
+      "groq:openai/gpt-oss-120b": {
+        "429": 0,
+        "calls": 6,
+        "ok": 6,
+        "other": 0
+      },
+      "groq:openai/gpt-oss-20b": {
+        "429": 0,
+        "calls": 6,
+        "ok": 6,
+        "other": 0
+      },
       "mistral:open-mistral-nemo": {
         "429": 1,
-        "calls": 5,
+        "calls": 9,
         "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "ok": 4,
+        "ok": 8,
         "other": 0
       }
     }
   },
   "_daily_items": [
-    {
-      "label": "اقتصاد",
-      "level": 4,
-      "t": 1797122083.2687578,
-      "title": "اوپک پلاس در پیچ حساس",
-      "urgent": false
-    },
     {
       "label": "موضع‌گیری",
       "level": 3,
@@ -1124,6 +1137,20 @@
       "t": 1797293056.0279386,
       "title": "انصارالله: از بندر جده دور شوید",
       "urgent": false
+    },
+    {
+      "label": "نظامی",
+      "level": 5,
+      "t": 1797294894.9447718,
+      "title": "بمباران مجدد بندر رأس عیسی یمن",
+      "urgent": false
+    },
+    {
+      "label": "سیاست",
+      "level": 4,
+      "t": 1797294918.054612,
+      "title": "امضای توافق نامه تجاری میان آمریکا و هند",
+      "urgent": false
     }
   ],
   "_digest_last_date": "2026-12-14",
@@ -1296,12 +1323,6 @@
       "topic": "سیاست",
       "until": 1797339946.139737
     },
-    "v5|fears of an ai bubble have waned, but not gone away, as 2027 nears": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=world: تحلیل بازار و ترس از حباب هوش مصنوعی",
-      "topic": "اقتصاد",
-      "until": 1797294800.957569
-    },
     "v5|former canadian prime minister and g20 pioneer paul martin dies at 88": {
       "ok": true,
       "reason": "ai groq/openai/gpt-oss-120b score=8 happened=True scope=world: مرگ نخست‌وزیر پیشین کانادا، شخصیت جهانی",
@@ -1340,15 +1361,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=world: لیگ برتر فوتبال انگلیس جزو تورنمنت‌های درجه یک نیست.",
       "topic": "ورزش",
       "until": 1797375908.6062768
-    },
-    "v5|iran war live: araghchi says tehran will never surrender to us pressure": {
-      "happened": true,
-      "ok": true,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=8 happened=True scope=world: موضع‌گیری وزیر خارجه درباره فشار آمریکا و درگیری‌های منطقه‌ای",
-      "scope": "world",
-      "score": 8,
-      "topic": "سیاست",
-      "until": 1797294805.358255
     },
     "v5|iran war live: trump says us ‘may go offensive’ and ‘finish it all off’": {
       "ok": true,
@@ -1403,12 +1415,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=8 happened=True scope=world: موضع‌گیری رئیس‌جمهور آمریکا در نشست جی۲۰ درباره جنگ اوکراین.",
       "topic": "سیاست",
       "until": 1797374048.380365
-    },
-    "v5|never do these 10 things while on public wi-fi": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=local: General safety advice, not a news event.",
-      "topic": "فناوری",
-      "until": 1797294801.8674836
     },
     "v5|nigeria is world's second-deadliest conflict nation after ukraine - report": {
       "ok": false,
@@ -1469,12 +1475,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=world: اعلام رسمی آتش‌بس‌های تعطیلات از سوی روسیه.",
       "topic": "نظامی",
       "until": 1797349037.1428914
-    },
-    "v5|satellite images show devastation of serbia blast": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-20b batch score=2 happened=True scope=local: Local blast at Serbian explosives factory.",
-      "topic": "حادثه",
-      "until": 1797294804.0912945
     },
     "v5|scores dead as powerful earthquake strikes north-western china": {
       "ok": true,
@@ -1637,6 +1637,12 @@
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: بررسی بازار شب یلدا در همدان",
       "topic": "سلامت",
       "until": 1797320075.0308545
+    },
+    "v5|آمریکا و هند توافق نامه تجاری امضا کردند": {
+      "ok": true,
+      "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=world: امضای توافق تجاری بزرگ بین آمریکا و هند در نشست جی ۲۰.",
+      "topic": "اقتصاد",
+      "until": 1797381284.4454014
     },
     "v5|آیا ترامپ همچنان می خواهد جهان را غافلگیر کند؟": {
       "ok": false,
@@ -1923,15 +1929,6 @@
       "topic": "جامعه",
       "until": 1797309230.5266361
     },
-    "v5|اعلام آمادگی مجدد روسیه برای میانجیگری بین ایران و آمریکا": {
-      "happened": true,
-      "ok": true,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=7 happened=True scope=world: اعلام رسمی آمادگی روسیه برای میانجیگری بین ایران و آمریکا",
-      "scope": "world",
-      "score": 7,
-      "topic": "سیاست",
-      "until": 1797294824.5842433
-    },
     "v5|اعلام آمادگی مجدد مسکو برای میانجیگری میان تهران و واشنگتن": {
       "ok": true,
       "reason": "ai groq/openai/gpt-oss-120b score=8 happened=True scope=world: Russia offers mediation between Iran and US",
@@ -2076,6 +2073,12 @@
       "topic": "اقتصاد",
       "until": 1797312914.8614624
     },
+    "v5|برخورد پلیس راهور با تخلفات میدانی شبانه": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: Police crackdown on nighttime traffic violations in Tehran",
+      "topic": "قضایی",
+      "until": 1797381282.9371982
+    },
     "v5|برد چهارم استقلال و باخت غیرمنتظره سپاهان در والیبال زنان": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite score=2 happened=True scope=local: نتایج لیگ برتر والیبال زنان در اولویت خبری نبز خبر نیست.",
@@ -2118,20 +2121,17 @@
       "topic": "سیاست",
       "until": 1797329105.6902032
     },
+    "v5|بمباران مجدد بندر رأس عیسی یمن": {
+      "ok": true,
+      "reason": "ai gemini/gemini-3.5-flash-lite batch score=8 happened=True scope=world: حمله هوایی در منطقه جنگی یمن و خاورمیانه خبر مهم جهانی است.",
+      "topic": "نظامی",
+      "until": 1797381284.4311018
+    },
     "v5|به هر پایگاهی که از آن برای حمله به ایران استفاده شود، حمله می کنیم": {
       "ok": true,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=9 happened=True scope=iran_national: Official threat by top security official regarding military escalation.",
       "topic": "نظامی",
       "until": 1797361523.484335
-    },
-    "v5|بودجه ۱۱۰ میلیارد دلاری دوبی در سایه جنگ با ایران؛ پول ها کجا هزینه می شوند؟": {
-      "happened": true,
-      "ok": true,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=7 happened=True scope=world: تصویب بودجه ۱۱۰ میلیارد دلاری دوبی در سایه تنش‌های منطقه",
-      "scope": "world",
-      "score": 7,
-      "topic": "اقتصاد",
-      "until": 1797294809.5341995
     },
     "v5|بورس همچنان ارزنده/ سهامداران از رفتار هیجانی پرهیز کنند": {
       "ok": false,
@@ -2246,15 +2246,6 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=9 happened=True scope=world: Official threat of military escalation by a head of state.",
       "topic": "سیاست",
       "until": 1797311074.8625932
-    },
-    "v5|ترامپ: در اجلاس گروه ۲۰ بر تجارت، جنگ و صلح، تمرکز می کنیم": {
-      "happened": true,
-      "ok": false,
-      "reason": "ai gemini/gemini-3.1-flash-lite score=3 happened=True scope=world: اظهارات کلی و تبلیغاتی ترامپ درباره اجلاس گروه ۲۰ فاقد تصمیم اجرایی",
-      "scope": "world",
-      "score": 3,
-      "topic": "سیاست",
-      "until": 1797294814.459041
     },
     "v5|ترامپ: رهبران روسیه و اوکراین خواهان دستیابی به توافق هستند": {
       "ok": false,
@@ -3018,6 +3009,12 @@
       "topic": "نظامی",
       "until": 1797359703.2954974
     },
+    "v5|سرلشکر وحیدی: سپاه با تمام ظرفیت های خود، پشتیبان دولت و خدمتگزار ملت مبعوث شده خواهد بود": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=iran_national: IRGC commander declares support for government and people",
+      "topic": "سیاست",
+      "until": 1797381282.110595
+    },
     "v5|سرنگونی پهپاد جاسوسی عربستان در آسمان یمن": {
       "ok": true,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: درگیری نظامی در منطقه جنگی خاورمیانه جزو اخبار مهم جهانی است.",
@@ -3191,12 +3188,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=2 happened=False scope=iran_national: Parliament research center report and proposal, not a binding law.",
       "topic": "جامعه",
       "until": 1797366970.8968723
-    },
-    "v5|طاقت فرساترین مشاغل در آمریکا معرفی شدند": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: US job stress study, limited relevance",
-      "topic": "اقتصاد",
-      "until": 1797294780.3335454
     },
     "v5|طرح انفجار تأسیسات راه آهن در روسیه خنثی شد": {
       "ok": false,
@@ -3662,6 +3653,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite score=2 happened=True scope=local: Routine provincial administrative order regarding electricity consumption in Mazandaran.",
       "topic": "جامعه",
       "until": 1797321853.9389327
+    },
+    "v5|مودی: هند به سریع ترین اقتصاد بزرگ جهان تبدیل شده است": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=world: Modi's claim, no concrete policy change",
+      "topic": "اقتصاد",
+      "until": 1797381281.6057885
     },
     "v5|موضع سران مصر، کانادا و امارات در نشست گروه ۲۰ درباره جنگ اوکراین": {
       "ok": false,
@@ -4439,25 +4436,6 @@
   "_event_judge_log": [
     {
       "confirm": "gemini/gemini-3.5-flash-lite:repeat",
-      "head": "پدافند هوایی ارتش پهپاد آمریکایی را در تنگه هرمز منهدم کرد ⚡️ نیروی پدافند هوایی ارتش در چارچوب شبکه یکپارچه پ",
-      "id": "ae7f05f450",
-      "match": "سپاه: پهپاد آمریکایی در آسمان جنوب قشم غنیمت گرفته شد",
-      "model": "mistral/open-mistral-nemo",
-      "t": 1797201308,
-      "verdict": "repeat",
-      "why": "same American drone destroyed, same region"
-    },
-    {
-      "head": "فؤاد حسین: قصد بستن مرزهای خود با ایران را نداریم و نیروی نظامی آمریکا در عراق حضور ندارد ⚡️ وزیر خارجه عراق ت",
-      "id": "6e87d8efc6",
-      "match": "",
-      "model": "mistral/open-mistral-nemo",
-      "t": 1797203053,
-      "verdict": "new",
-      "why": "موضوع جدید: سیاست خارجی عراق و حضور نظامی آمریکا"
-    },
-    {
-      "confirm": "gemini/gemini-3.5-flash-lite:repeat",
       "head": "بمباران جایگاه های سوخت الحدیده و شبکه مخابرات تعز توسط عربستان ⚡️ در جریان این حملات، دو جایگاه سوخت در الحدی",
       "id": "a790b3b695",
       "match": "چهار حمله هوایی عربستان به شبکه مخابراتی در یمن",
@@ -4986,30 +4964,28 @@
       "t": 1797293055,
       "verdict": "new",
       "why": "هشدار تخلیه بندر جده توسط یمن، موضوع جدید"
+    },
+    {
+      "confirm": "gemini/gemini-3.5-flash-lite:new",
+      "head": "بمباران مجدد بندر رأس عیسی یمن ⚡️ جنگنده های عربستان بندر رأس عیسی در استان الحدیده یمن را مجدداً بمباران کردن",
+      "id": "47bb3ad9e3",
+      "match": "سرنگونی پهپاد جاسوسی عربستان در آسمان یمن",
+      "model": "mistral/open-mistral-nemo",
+      "t": 1797294892,
+      "verdict": "unconfirmed-repeat",
+      "why": "بمباران مجدد بندر رأس عیسی یمن و سرنگونی پهپاد جاسوسی عربستان در یمن"
+    },
+    {
+      "head": "امضای توافق نامه تجاری میان آمریکا و هند ⚡️ آمریکا و هند در حاشیه نشست گروه ۲۰ در شهر دورال ایالت فلوریدا تواف",
+      "id": "e3f3abca7f",
+      "match": "",
+      "model": "mistral/open-mistral-nemo",
+      "t": 1797294917,
+      "verdict": "new",
+      "why": "توافق تجاری جدید آمریکا و هند در جی۲۰"
     }
   ],
   "_importance_rescue_log": [
-    {
-      "ai": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=iran_national: نشست وزرای خارجه و توافق برای برگزاری نشست آینده",
-      "rescued": false,
-      "rule": "no-concrete-event",
-      "t": 1797260662,
-      "title": "نشست بعدی کشورهای منطقه ساحل سال آینده در تهران برگزار می شود"
-    },
-    {
-      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: تصمیم اداری محلی، اهمیت کم",
-      "rescued": false,
-      "rule": "local-routine-low-value",
-      "t": 1797260662,
-      "title": "شهرداری تهران متولی دبیرخانه سالگرد شهادت رهبر انقلاب شد"
-    },
-    {
-      "ai": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=iran_national: اظهارنظر روتین مقام دولتی درباره استفاده از ظرفیت اهل سنت",
-      "rescued": false,
-      "rule": "routine-statement",
-      "t": 1797260674,
-      "title": "دولت بر استفاده از ظرفیت زنان و مردان توانمند اهل سنت تاکید جدی دارد"
-    },
     {
       "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: routine gas supply announcement, no major impact",
       "rescued": false,
@@ -5548,27 +5524,33 @@
       "rule": "foreign-local-preselection",
       "t": 1797293021,
       "title": "اولریش زیگموند کیست؟؛ مردی که راست افراطی را در آلمان به قدرت رساند"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=world: Modi's claim, no concrete policy change",
+      "rescued": false,
+      "rule": "foreign-local-preselection",
+      "t": 1797294881,
+      "title": "مودی: هند به سریع ترین اقتصاد بزرگ جهان تبدیل شده است"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=iran_national: IRGC commander declares support for government and people",
+      "rescued": false,
+      "rule": "strict-source-below-importance(7<10)",
+      "t": 1797294882,
+      "title": "سرلشکر وحیدی: سپاه با تمام ظرفیت های خود، پشتیبان دولت و خدمتگزار ملت مبعوث شده خواهد بود"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: Police crackdown on nighttime traffic violations in Tehran",
+      "rescued": false,
+      "rule": "local-routine-low-value",
+      "t": 1797294882,
+      "title": "برخورد پلیس راهور با تخلفات میدانی شبانه"
     }
   ],
   "_join_button_cleanup_done": true,
   "_mistral_nemo_purge_v1": 1792089848,
   "_mistral_nemo_purge_v2": 1792091005,
   "_published_heads": [
-    {
-      "h": [
-        "اسم",
-        "جسس",
-        "سخنگ",
-        "سرنگن",
-        "سعد",
-        "فرند",
-        "مسلح",
-        "پهپد",
-        "یمن"
-      ],
-      "t": 1797250030.3041825,
-      "title": "سرنگونی پهپاد جاسوسی عربستان در آسمان یمن ⚡️ سخنگوی نیروهای مسلح یمن از سرنگونی یک فروند پهپاد جاسوسی و مسلح عربستان سعو"
-    },
     {
       "h": [
         "اذرم",
@@ -6053,181 +6035,41 @@
       ],
       "t": 1797293056.0186749,
       "title": "انصارالله: از بندر جده دور شوید ⚡️ سخنگوی نیروهای مسلح یمن از کارکنان، کارگران و افراد حاضر در بندر جده خواستند فوراً بن"
+    },
+    {
+      "h": [
+        "است",
+        "الحدد",
+        "بمبر",
+        "بندر",
+        "جنگند",
+        "عس",
+        "مجدد",
+        "یمن"
+      ],
+      "t": 1797294894.924505,
+      "title": "بمباران مجدد بندر رأس عیسی یمن ⚡️ جنگنده های عربستان بندر رأس عیسی در استان الحدیده یمن را مجدداً بمباران کردند."
+    },
+    {
+      "h": [
+        "الت",
+        "امض",
+        "تجر",
+        "تفق",
+        "حش",
+        "درل",
+        "شهر",
+        "فلرد",
+        "نشست",
+        "نم",
+        "هند",
+        "گر"
+      ],
+      "t": 1797294918.0445707,
+      "title": "امضای توافق نامه تجاری میان آمریکا و هند ⚡️ آمریکا و هند در حاشیه نشست گروه ۲۰ در شهر دورال ایالت فلوریدا توافق نامه تجا"
     }
   ],
   "_published_incidents": [
-    {
-      "a": [
-        "الت",
-        "بنگل",
-        "حبس",
-        "زرزمن",
-        "زغل",
-        "سنگ",
-        "معدن",
-        "معدنچ",
-        "منجر",
-        "هند"
-      ],
-      "cities": [],
-      "kind": "attack",
-      "places": [],
-      "regions": [],
-      "t": 1797197704.181835,
-      "title": "حبس حدود ۴۰ معدنچی در پی انفجار در هند ⚡️ انفجار در یک معدن زغال سنگ زیرزمینی در ایالت بنگال غربی هند، منجر به حبس حدود ",
-      "toll": 0
-    },
-    {
-      "a": [
-        "الحدد",
-        "تعز",
-        "دشنب",
-        "سخت",
-        "سعد",
-        "شبک",
-        "مخبر"
-      ],
-      "cities": [
-        "تعز"
-      ],
-      "kind": "attack",
-      "places": [
-        "تعز"
-      ],
-      "regions": [
-        "yemen"
-      ],
-      "t": 1797206635.7570724,
-      "title": "عربستان دو پایگاه سوخت در الحدیده و شبکه مخابرات تعز را بمباران کرد ⚡️ عربستان سعودی در بامداد دوشنبه حملات هوایی خود را",
-      "toll": 0
-    },
-    {
-      "a": [
-        "اثر",
-        "بختند",
-        "لرز",
-        "گنس"
-      ],
-      "cities": [],
-      "kind": "quake",
-      "places": [],
-      "regions": [],
-      "t": 1797212036.4594376,
-      "title": "۱۴ کشته در زمین لرزه چین ⚡️ زمین لرزه ای در استان گانسو چین رخ داد که بر اثر آن ۱۴ نفر جان باختند.",
-      "toll": 14
-    },
-    {
-      "a": [
-        "رشتر",
-        "زلزل"
-      ],
-      "cities": [],
-      "kind": "quake",
-      "places": [],
-      "regions": [],
-      "t": 1797219229.7459004,
-      "title": "شمار کشته های زلزله چین به ۳۹ نفر رسید ⚡️ شمار کشته های زلزله ۵.۸ ریشتری در شمال غربی چین به ۳۹ نفر افزایش یافت.",
-      "toll": 39
-    },
-    {
-      "a": [
-        "اتش",
-        "دچر",
-        "سحل",
-        "عمن",
-        "نشنس",
-        "نفتکش",
-        "پرتب",
-        "گرفتن"
-      ],
-      "cities": [],
-      "kind": "fire",
-      "places": [],
-      "regions": [],
-      "t": 1797219272.3295283,
-      "title": "هدف قرار گرفتن یک نفتکش در نزدیک سواحل عمان با پرتابه ناشناس ⚡️ یک نفتکش در نزدیک سواحل عمان هدف اصابت یک پرتابه ناشناس ",
-      "toll": 0
-    },
-    {
-      "a": [
-        "اطرف",
-        "دمشق"
-      ],
-      "cities": [
-        "دمشق"
-      ],
-      "kind": "attack",
-      "places": [
-        "دمشق"
-      ],
-      "regions": [
-        "syria_west"
-      ],
-      "t": 1797219322.5117097,
-      "title": "حمله نظامیان اسرائیلی به اطراف دمشق ⚡️ نیروهای ارتش اسرائیل به اطراف دمشق در سوریه حمله کردند.",
-      "toll": 0
-    },
-    {
-      "a": [
-        "ارتبط",
-        "السلم",
-        "ترکب",
-        "عمل",
-        "هفض",
-        "پسدر"
-      ],
-      "cities": [
-        "کویت"
-      ],
-      "kind": "attack",
-      "places": [
-        "کویت"
-      ],
-      "regions": [
-        "gulf"
-      ],
-      "t": 1797221058.3808386,
-      "title": "جزئیات حملات موشکی و پهپادی سپاه به پایگاه علی السالم کویت ⚡️ نیروی هوافضای سپاه پاسداران طی یک عملیات ترکیبی موشکی و په",
-      "toll": 0
-    },
-    {
-      "a": [
-        "اتبس",
-        "برج",
-        "برجن",
-        "دستگ",
-        "رست",
-        "لردگ",
-        "محدد",
-        "محر",
-        "وژگن",
-        "گردبش"
-      ],
-      "cities": [],
-      "kind": "crash",
-      "places": [],
-      "regions": [],
-      "t": 1797222876.260104,
-      "title": "واژگونی اتوبوس در محور بروجن به لردگان با یک کشته و ۲۷ مصدوم ⚡️ واژگونی یک دستگاه اتوبوس در محور بروجن به لردگان، محدوده",
-      "toll": 27
-    },
-    {
-      "a": [
-        "احتمل",
-        "برج",
-        "بزرگ",
-        "لرز",
-        "وجد",
-        "گنس"
-      ],
-      "cities": [],
-      "kind": "quake",
-      "places": [],
-      "regions": [],
-      "t": 1797226526.445406,
-      "title": "افزایش تلفات زمین لرزه در شمال غرب چین ⚡️ زمین لرزه ای با بزرگی ۵.۸ در استان گانسو در شمال غرب چین رخ داد که بیش از ۶۰ ک",
-      "toll": 60
-    },
     {
       "a": [
         "بندر",
@@ -6351,43 +6193,26 @@
       "t": 1797260818.8385265,
       "title": "گروه های مسلح به دو خط لوله نفت کلمبیا حمله کردند ⚡️ دو خط لوله نفت در مناطق فورتول و آرائوئکیتا کلمبیا در حملاتی جداگان",
       "toll": 0
+    },
+    {
+      "a": [
+        "الحدد",
+        "بندر",
+        "جنگند",
+        "مجدد",
+        "یمن"
+      ],
+      "cities": [],
+      "kind": "attack",
+      "places": [],
+      "regions": [],
+      "t": 1797294894.934624,
+      "title": "بمباران مجدد بندر رأس عیسی یمن ⚡️ جنگنده های عربستان بندر رأس عیسی در استان الحدیده یمن را مجدداً بمباران کردند.",
+      "toll": 0
     }
   ],
   "_published_incidents_v2": true,
   "_published_stories": [
-    {
-      "k": [
-        "ابلغ",
-        "اجر",
-        "ار",
-        "اسلم",
-        "الحق",
-        "امر",
-        "جمهر",
-        "خرج",
-        "ددگستر",
-        "دلت",
-        "رس",
-        "سزم",
-        "عض",
-        "فسد",
-        "قنن",
-        "مبرز",
-        "مجر",
-        "مسعد",
-        "معهد",
-        "مکرم",
-        "مکه",
-        "نهد",
-        "همکر",
-        "وزرتخن",
-        "پزشک",
-        "کشر",
-        "کننسن"
-      ],
-      "t": 1797163476.9720757,
-      "title": "ابلاغ قانون الحاق ایران به کنوانسیون مبارزه با فساد سازمان همکاری اسلامی توسط پزشکیان ⚡️ مسعود پزشکیان رئیس جمهوری، قانو"
-    },
     {
       "k": [
         "احتمل",
@@ -8415,6 +8240,54 @@
       "s": "انصارالله",
       "t": 1797293056.0089989,
       "title": "انصارالله: از بندر جده دور شوید ⚡️ سخنگوی نیروهای مسلح یمن از کارکنان، کارگران و افراد حاضر در بندر جده خواستند فوراً بن"
+    },
+    {
+      "k": [
+        "است",
+        "الحدد",
+        "بمبر",
+        "بندر",
+        "جنگند",
+        "رس",
+        "عربست",
+        "عس",
+        "مجدد",
+        "یمن"
+      ],
+      "t": 1797294894.9141695,
+      "title": "بمباران مجدد بندر رأس عیسی یمن ⚡️ جنگنده های عربستان بندر رأس عیسی در استان الحدیده یمن را مجدداً بمباران کردند."
+    },
+    {
+      "k": [
+        "الت",
+        "امرک",
+        "امض",
+        "انرژ",
+        "بدند",
+        "تجر",
+        "ترمپ",
+        "تفق",
+        "جمهر",
+        "حش",
+        "درل",
+        "دفع",
+        "دنلد",
+        "ربط",
+        "رس",
+        "شهر",
+        "فلرد",
+        "مد",
+        "نخست",
+        "نرندر",
+        "نشست",
+        "نم",
+        "هند",
+        "وزر",
+        "گر",
+        "گفتگ"
+      ],
+      "t": 1797294918.0342531,
+      "title": "امضای توافق نامه تجاری میان آمریکا و هند ⚡️ آمریکا و هند در حاشیه نشست گروه ۲۰ در شهر دورال ایالت فلوریدا توافق نامه تجا"
     }
   ],
   "_telegram_errors": [
@@ -9028,7 +8901,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1797292924
+    "at": 1797294685
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -9046,19 +8919,14 @@
     "last_quality_failure": 1797291368,
     "last_status": 422
   },
-  "gemini:gemini-3.5-flash-lite": {
-    "disabled_until": 1797291604.0,
-    "last_failure": 1797291304,
-    "last_status": 503
-  },
   "gemini:gemini-3.6-flash": {
-    "disabled_until": 1797291599.0,
-    "last_failure": 1797291299,
-    "last_status": 599
+    "disabled_until": 1797295504,
+    "last_failure": 1797294904,
+    "last_status": 429
   },
   "gemini:gemini-3.8-flash": {
-    "disabled_until": 1797291880,
-    "last_failure": 1797291280,
+    "disabled_until": 1797295500,
+    "last_failure": 1797294900,
     "last_status": 429
   },
   "github:openai/gpt-4.1-mini": {
