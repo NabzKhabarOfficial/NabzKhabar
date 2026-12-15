@@ -1,10 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR BATCH: no verdict for 7 stories",
-      "t": 1797286023
-    },
-    {
       "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
       "t": 1797286023
     },
@@ -159,32 +155,36 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 6x, groq:openai/gpt-oss-20b held 4x",
       "t": 1797294919
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 4x, groq:openai/gpt-oss-20b held 2x",
+      "t": 1797296696
     }
   ],
   "_ai_pace": {
     "gemini:gemini-3.1-flash-lite": {
       "day": "2026-12-14",
-      "n": 101
+      "n": 103
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-14",
-      "n": 168
+      "n": 172
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-14",
-      "n": 75
+      "n": 77
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-12-14",
-      "n": 75
+      "n": 77
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-15",
-      "n": 6
+      "n": 8
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-12-15",
-      "n": 6
+      "n": 8
     },
     "openrouter:*": {
       "day": "2026-12-14",
@@ -487,43 +487,51 @@
       }
     },
     "2026-12-15": {
-      "gemini:gemini-3.5-flash-lite": {
+      "gemini:gemini-3.1-flash-lite": {
         "429": 0,
-        "calls": 4,
-        "ok": 4,
+        "calls": 2,
+        "ok": 2,
         "other": 0
       },
+      "gemini:gemini-3.5-flash-lite": {
+        "429": 0,
+        "calls": 8,
+        "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
+        "ok": 7,
+        "other": 1
+      },
       "gemini:gemini-3.6-flash": {
-        "429": 1,
-        "calls": 1,
+        "429": 3,
+        "calls": 3,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "ok": 0,
         "other": 0
       },
       "gemini:gemini-3.8-flash": {
-        "429": 1,
-        "calls": 1,
+        "429": 2,
+        "calls": 2,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "ok": 0,
         "other": 0
       },
       "groq:openai/gpt-oss-120b": {
         "429": 0,
-        "calls": 6,
-        "ok": 6,
+        "calls": 8,
+        "ok": 8,
         "other": 0
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 6,
+        "calls": 8,
+        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
         "ok": 6,
-        "other": 0
+        "other": 2
       },
       "mistral:open-mistral-nemo": {
-        "429": 1,
-        "calls": 9,
+        "429": 2,
+        "calls": 12,
         "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "ok": 8,
+        "ok": 10,
         "other": 0
       }
     }
@@ -1151,6 +1159,13 @@
       "t": 1797294918.054612,
       "title": "امضای توافق نامه تجاری میان آمریکا و هند",
       "urgent": false
+    },
+    {
+      "label": "اقتصاد",
+      "level": 3,
+      "t": 1797296695.6917996,
+      "title": "اوراکل: سرمایه گذاری میلیاردی در زیرساخت های هوش مصنوعی تا سال ۲۰۳۰ تأمین مالی شده است",
+      "urgent": false
     }
   ],
   "_digest_last_date": "2026-12-14",
@@ -1263,12 +1278,6 @@
       "topic": "حادثه",
       "until": 1797312914.8077643
     },
-    "v5|democratic socialist nithya raman nithya raman sworn in as los angeles mayor": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=5 happened=True scope=world: سوگند خوردن شهردار جدید لس‌آنجلس",
-      "topic": "سیاست",
-      "until": 1797296626.3101454
-    },
     "v5|dozens dead as powerful earthquake strikes north-western china": {
       "ok": true,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: Major natural disaster with significant casualties.",
@@ -1350,6 +1359,15 @@
       "topic": "سیاست",
       "until": 1797366970.8581269
     },
+    "v5|houthis claim dozens killed in saudi-led strike on prison": {
+      "happened": true,
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-120b score=8 happened=True scope=world: Saudi-led strike kills dozens, escalates Yemen war",
+      "scope": "world",
+      "score": 8,
+      "topic": "نظامی",
+      "until": 1797383043.2060926
+    },
     "v5|how eisenkot could break with netanyahu on israel’s approach to iran": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-120b score=2 happened=False scope=world: Analyst speculation, no official decision yet",
@@ -1428,12 +1446,6 @@
       "topic": "جامعه",
       "until": 1797325481.519666
     },
-    "v5|one leftover folder could be hogging gigabytes after a windows 11 update": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=local: Windows.old folder hogs space after update",
-      "topic": "فناوری",
-      "until": 1797296617.2791827
-    },
     "v5|opec can deal with instability from conflict in iran and yemen: al ghais": {
       "ok": true,
       "reason": "ai groq/openai/gpt-oss-20b score=7 happened=True scope=world: OPEC chief dismisses 2027 demand drop forecast",
@@ -1446,11 +1458,11 @@
       "topic": "فناوری",
       "until": 1797365432.9315288
     },
-    "v5|paul martin, canadian prime minister in the 2000s, dies at 88": {
+    "v5|oracle thumbs its nose at ai bears, says its ‘fully funded’ through 2030 for its ai build out": {
       "ok": true,
-      "reason": "ai groq/openai/gpt-oss-20b score=8 happened=True scope=world: Former Canadian PM Paul Martin dies at 88",
-      "topic": "سیاست",
-      "until": 1797296616.73512
+      "reason": "ai groq/openai/gpt-oss-120b score=7 happened=True scope=world: Oracle announces AI funding through 2030",
+      "topic": "فناوری",
+      "until": 1797383042.2485101
     },
     "v5|perplexity raises at $35 billion valuation with participation from nvidia": {
       "ok": true,
@@ -2150,12 +2162,6 @@
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: کشت کلزا در اراضی رومشکان",
       "topic": "اقتصاد",
       "until": 1797363277.8865988
-    },
-    "v5|تاب آوری بنگاه های اقتصادی با توصیه و حمایت مقطعی محقق نمی شود": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=False scope=local: Commentary, no concrete event or official decision",
-      "topic": "اقتصاد",
-      "until": 1797296615.348471
     },
     "v5|تاج پاداش نگرفت که بخواهد برگرداند؛فدراسیون یک نهاد مستقل غیردولتی است": {
       "ok": false,
@@ -3774,12 +3780,6 @@
       "topic": "سیاست",
       "until": 1797329096.9520648
     },
-    "v5|نوع «a» آنفلوآنزا جایگزین «b» شد / سرعت سرایت بیشتر تایپ «a» نسبت به «b»": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=3 happened=True scope=iran_national: تغییر نوع آنفلوآنزا، اثر محدود، نه بحران",
-      "topic": "سلامت",
-      "until": 1797296616.0869193
-    },
     "v5|نیویورک پست: نتانیاهو می تواند ظرف ۱۱۱ روز به نخست وزیری اسرائیل بازگردد": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-20b batch score=3 happened=False scope=world: Speculation on Netanyahu's return",
@@ -4170,15 +4170,6 @@
       "topic": "سلامت",
       "until": 1797338064.360327
     },
-    "v5|کنفرانس لندن درباره تبدیل هوش مصنوعی به ابزار جنگ شناختی علیه مسلمانان هشدار داد": {
-      "happened": true,
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=world: هشدار در کنفرانس بین‌المللی اسلام‌هراسی، رویداد درجه یک نیست",
-      "scope": "world",
-      "score": 2,
-      "topic": "جامعه",
-      "until": 1797296630.6915298
-    },
     "v5|کوهستان الوند از جلوه های ارزشمند طبیعی و سرمایه های محیط زیست": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite score=1 happened=False scope=local: پیام مناسبتی روز کوهستان و ارزش‌های زیست‌محیطی",
@@ -4434,16 +4425,6 @@
     }
   },
   "_event_judge_log": [
-    {
-      "confirm": "gemini/gemini-3.5-flash-lite:repeat",
-      "head": "بمباران جایگاه های سوخت الحدیده و شبکه مخابرات تعز توسط عربستان ⚡️ در جریان این حملات، دو جایگاه سوخت در الحدی",
-      "id": "a790b3b695",
-      "match": "چهار حمله هوایی عربستان به شبکه مخابراتی در یمن",
-      "model": "mistral/open-mistral-nemo",
-      "t": 1797204853,
-      "verdict": "repeat",
-      "why": "مباران شبکه مخابراتی یمن توسط عربستان"
-    },
     {
       "confirm": "gemini/gemini-3.1-flash-lite:repeat",
       "head": "بمباران جایگاه های سوخت الحدیده و شبکه مخابرات تعز توسط عربستان ⚡️ در جریان این حملات، دو جایگاه سوخت در الحدی",
@@ -4983,16 +4964,18 @@
       "t": 1797294917,
       "verdict": "new",
       "why": "توافق تجاری جدید آمریکا و هند در جی۲۰"
+    },
+    {
+      "head": "اوراکل: سرمایه گذاری میلیاردی در زیرساخت های هوش مصنوعی تا سال ۲۰۳۰ تأمین مالی شده است ⚡️ اوراکل در گزارش مالی",
+      "id": "a173231164",
+      "match": "",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "t": 1797296694,
+      "verdict": "new",
+      "why": "Oracle's AI infrastructure financing report is a distinct economic news item."
     }
   ],
   "_importance_rescue_log": [
-    {
-      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: routine gas supply announcement, no major impact",
-      "rescued": false,
-      "rule": "routine-metaphorical-topic",
-      "t": 1797262577,
-      "title": "گازرسانی به خانه های محل سکونت دائم مردم در سراسر کشور برقرار است"
-    },
     {
       "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: Fire damaged historic churches in England and Scotland",
       "rescued": false,
@@ -5545,38 +5528,19 @@
       "rule": "local-routine-low-value",
       "t": 1797294882,
       "title": "برخورد پلیس راهور با تخلفات میدانی شبانه"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=7 happened=True scope=world: Oracle announces AI funding through 2030",
+      "rescued": true,
+      "rule": "no-concrete-event",
+      "t": 1797296642,
+      "title": "Oracle thumbs its nose at AI bears, says its ‘fully funded’ through 2030 for its AI build out"
     }
   ],
   "_join_button_cleanup_done": true,
   "_mistral_nemo_purge_v1": 1792089848,
   "_mistral_nemo_purge_v2": 1792091005,
   "_published_heads": [
-    {
-      "h": [
-        "اذرم",
-        "افزش",
-        "ال",
-        "الن",
-        "بر",
-        "برگزر",
-        "بنزن",
-        "تلد",
-        "جلس",
-        "رند",
-        "عرف",
-        "فررد",
-        "متقف",
-        "محمدرض",
-        "مد",
-        "مز",
-        "مصرف",
-        "معن",
-        "پش",
-        "کرگر"
-      ],
-      "t": 1797251779.207582,
-      "title": "روند افزایشی مصرف بنزین متوقف شد و میزان تولید از مصرف پیشی گرفت ⚡️ در جلسه کارگروه ماده ۸ فرآورده های نفتی که در ۲۳ آذر"
-    },
     {
       "h": [
         "اتحد",
@@ -6067,6 +6031,27 @@
       ],
       "t": 1797294918.0445707,
       "title": "امضای توافق نامه تجاری میان آمریکا و هند ⚡️ آمریکا و هند در حاشیه نشست گروه ۲۰ در شهر دورال ایالت فلوریدا توافق نامه تجا"
+    },
+    {
+      "h": [
+        "ارکل",
+        "بزر",
+        "تمن",
+        "تکد",
+        "دمن",
+        "زرسخت",
+        "زمن",
+        "سرم",
+        "فصل",
+        "مصنع",
+        "مل",
+        "ملرد",
+        "هش",
+        "پش",
+        "گذر"
+      ],
+      "t": 1797296695.6839101,
+      "title": "اوراکل: سرمایه گذاری میلیاردی در زیرساخت های هوش مصنوعی تا سال ۲۰۳۰ تأمین مالی شده است ⚡️ اوراکل در گزارش مالی دومین فصل"
     }
   ],
   "_published_incidents": [
@@ -6213,38 +6198,6 @@
   ],
   "_published_incidents_v2": true,
   "_published_stories": [
-    {
-      "k": [
-        "احتمل",
-        "اژر",
-        "اگ",
-        "تد",
-        "حمل",
-        "خطر",
-        "درمد",
-        "دفع",
-        "زدهنگم",
-        "سز",
-        "سزم",
-        "سمن",
-        "سکن",
-        "شهر",
-        "صد",
-        "عربست",
-        "فعل",
-        "مدن",
-        "مسلح",
-        "منطق",
-        "نجر",
-        "نر",
-        "نسبت",
-        "هدف",
-        "هشدر",
-        "یمن"
-      ],
-      "t": 1797165352.9218357,
-      "title": "فعال شدن آژیرهای خطر در نجران عربستان ⚡️ آژیرهای هشدار در شهر نجران عربستان در پی حمله نیروهای مسلح یمن به صدا درآمد. ▫️"
-    },
     {
       "k": [
         "اتم",
@@ -8288,6 +8241,43 @@
       ],
       "t": 1797294918.0342531,
       "title": "امضای توافق نامه تجاری میان آمریکا و هند ⚡️ آمریکا و هند در حاشیه نشست گروه ۲۰ در شهر دورال ایالت فلوریدا توافق نامه تجا"
+    },
+    {
+      "k": [
+        "ابلن",
+        "ارکل",
+        "اشر",
+        "بزر",
+        "بن",
+        "تحللگر",
+        "تمن",
+        "تکد",
+        "تکمل",
+        "تگزس",
+        "حمت",
+        "دد",
+        "دمن",
+        "زرسخت",
+        "زمن",
+        "سرم",
+        "شرکت",
+        "فصل",
+        "مشتر",
+        "مصنع",
+        "مل",
+        "ملرد",
+        "نشن",
+        "هش",
+        "وبست",
+        "پش",
+        "کمپس",
+        "کنتر",
+        "کنندگ",
+        "گذر"
+      ],
+      "s": "اوراکل",
+      "t": 1797296695.6753418,
+      "title": "اوراکل: سرمایه گذاری میلیاردی در زیرساخت های هوش مصنوعی تا سال ۲۰۳۰ تأمین مالی شده است ⚡️ اوراکل در گزارش مالی دومین فصل"
     }
   ],
   "_telegram_errors": [
@@ -8901,7 +8891,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1797294685
+    "at": 1797296477
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -8916,12 +8906,16 @@
     "last_status": 402
   },
   "gemini:gemini-3.1-flash-lite": {
-    "last_quality_failure": 1797291368,
+    "last_quality_failure": 1797296672,
+    "last_status": 422
+  },
+  "gemini:gemini-3.5-flash-lite": {
+    "last_quality_failure": 1797296671,
     "last_status": 422
   },
   "gemini:gemini-3.6-flash": {
-    "disabled_until": 1797295504,
-    "last_failure": 1797294904,
+    "disabled_until": 1797297263,
+    "last_failure": 1797296663,
     "last_status": 429
   },
   "gemini:gemini-3.8-flash": {
@@ -8940,6 +8934,10 @@
     "last_error": "bad body JSONDecodeError: OK\r\n",
     "last_failure": 1791936876,
     "last_status": 599
+  },
+  "groq:openai/gpt-oss-20b": {
+    "last_quality_failure": 1797296650,
+    "last_status": 422
   },
   "groq:qwen/qwen3-32b": {
     "disabled_until": 1792151656.0,
@@ -8961,10 +8959,9 @@
     "last_status": 429
   },
   "mistral:open-mistral-nemo": {
-    "disabled_until": 1797259558,
     "last_failure": 1797258958,
-    "last_quality_failure": 1797239138,
-    "last_status": 429
+    "last_quality_failure": 1797296675,
+    "last_status": 422
   },
   "openrouter:apodex/apodex-1.1-mini:free": {
     "disabled_until": 1794550102,
