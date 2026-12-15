@@ -1,14 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR BATCH gemini/gemini-3.6-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
-      "t": 1797282318
-    },
-    {
-      "e": "EDITOR BATCH gemini/gemini-3.5-flash-lite: no usable verdict",
-      "t": 1797282326
-    },
-    {
       "e": "EDITOR BATCH: 5/5 via gemini/gemini-3.1-flash-lite",
       "t": 1797282333
     },
@@ -159,6 +151,14 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 13x, groq:openai/gpt-oss-20b held 13x",
       "t": 1797291394
+    },
+    {
+      "e": "EDITOR BATCH: 5/5 via groq/openai/gpt-oss-120b",
+      "t": 1797293025
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 4x",
+      "t": 1797293057
     }
   ],
   "_ai_pace": {
@@ -179,12 +179,12 @@
       "n": 74
     },
     "groq:openai/gpt-oss-120b": {
-      "day": "2026-12-14",
-      "n": 90
+      "day": "2026-12-15",
+      "n": 5
     },
     "groq:openai/gpt-oss-20b": {
-      "day": "2026-12-14",
-      "n": 90
+      "day": "2026-12-15",
+      "n": 4
     },
     "openrouter:*": {
       "day": "2026-12-14",
@@ -192,105 +192,6 @@
     }
   },
   "_ai_usage": {
-    "2026-12-11": {
-      "gemini:gemini-3.1-flash-lite": {
-        "429": 0,
-        "calls": 141,
-        "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 117,
-        "other": 24
-      },
-      "gemini:gemini-3.5-flash-lite": {
-        "429": 0,
-        "calls": 247,
-        "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 236,
-        "other": 11
-      },
-      "gemini:gemini-3.6-flash": {
-        "429": 62,
-        "calls": 90,
-        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
-        "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 25,
-        "other": 3
-      },
-      "gemini:gemini-3.8-flash": {
-        "429": 60,
-        "calls": 91,
-        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
-        "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 1,
-        "other": 30
-      },
-      "groq:openai/gpt-oss-120b": {
-        "429": 0,
-        "calls": 90,
-        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 66,
-        "other": 24
-      },
-      "groq:openai/gpt-oss-20b": {
-        "429": 0,
-        "calls": 90,
-        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 62,
-        "other": 28
-      },
-      "mistral:ministral-8b-latest": {
-        "429": 9,
-        "calls": 10,
-        "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "ok": 1,
-        "other": 0
-      },
-      "mistral:open-mistral-nemo": {
-        "429": 86,
-        "calls": 235,
-        "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "ok": 149,
-        "other": 0
-      },
-      "openrouter:google/gemma-4-26b-a4b-it:free": {
-        "429": 5,
-        "calls": 5,
-        "last_429": "{\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.a",
-        "ok": 0,
-        "other": 0
-      },
-      "openrouter:google/gemma-4-31b-it:free": {
-        "429": 5,
-        "calls": 5,
-        "last_429": "{\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/wo",
-        "ok": 0,
-        "other": 0
-      },
-      "openrouter:liquid/lfm-3-1.7b:free": {
-        "429": 5,
-        "calls": 5,
-        "last_429": "{\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"liquid/lfm-3-1.7b:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/worksp",
-        "ok": 0,
-        "other": 0
-      },
-      "openrouter:meta/muse-ember-1.1:free": {
-        "429": 0,
-        "calls": 5,
-        "ok": 5,
-        "other": 0
-      },
-      "openrouter:nvidia/nemotron-3.5-super-vl:free": {
-        "429": 0,
-        "calls": 5,
-        "ok": 5,
-        "other": 0
-      },
-      "openrouter:openrouter/free": {
-        "429": 0,
-        "calls": 9,
-        "ok": 9,
-        "other": 0
-      }
-    },
     "2026-12-12": {
       "gemini:gemini-3.1-flash-lite": {
         "429": 0,
@@ -584,16 +485,30 @@
         "ok": 13,
         "other": 0
       }
+    },
+    "2026-12-15": {
+      "groq:openai/gpt-oss-120b": {
+        "429": 0,
+        "calls": 5,
+        "ok": 5,
+        "other": 0
+      },
+      "groq:openai/gpt-oss-20b": {
+        "429": 0,
+        "calls": 4,
+        "ok": 4,
+        "other": 0
+      },
+      "mistral:open-mistral-nemo": {
+        "429": 1,
+        "calls": 5,
+        "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
+        "ok": 4,
+        "other": 0
+      }
     }
   },
   "_daily_items": [
-    {
-      "label": "نظامی",
-      "level": 5,
-      "t": 1797120208.0424542,
-      "title": "چین استقرار موشک های دوربرد ژاپن را به شدت محکوم کرد",
-      "urgent": false
-    },
     {
       "label": "اقتصاد",
       "level": 4,
@@ -1195,6 +1110,20 @@
       "t": 1797291364.8461783,
       "title": "واکنش سخنگوی سپاه به ادعای فرماندهی مرکزی ارتش آمریکا درباره امنیت تنگه هرمز",
       "urgent": false
+    },
+    {
+      "label": "موضع‌گیری",
+      "level": 4,
+      "t": 1797293040.4048707,
+      "title": "اولریش زیگموند: نخستین راست افراطی در قدرت زاکسن-آنهالت",
+      "urgent": false
+    },
+    {
+      "label": "موضع‌گیری",
+      "level": 4,
+      "t": 1797293056.0279386,
+      "title": "انصارالله: از بندر جده دور شوید",
+      "urgent": false
     }
   ],
   "_digest_last_date": "2026-12-14",
@@ -1294,6 +1223,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=7 happened=True scope=world: Major natural disaster with significant casualties and international news value.",
       "topic": "حادثه",
       "until": 1797330905.9266078
+    },
+    "v5|de zerbi's january dilemma as tottenham striker problems laid bare": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=2 happened=False scope=local: Transfer speculation, no decisive sports result",
+      "topic": "ورزش",
+      "until": 1797379425.5165663
     },
     "v5|death tolls rises after earthquake hits northwest china": {
       "ok": true,
@@ -2081,6 +2016,12 @@
       "topic": "سلامت",
       "until": 1797321909.8408318
     },
+    "v5|اولریش زیگموند کیست؟؛ مردی که راست افراطی را در آلمان به قدرت رساند": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-120b score=8 happened=True scope=world: Far‑right politician assumes German state leadership",
+      "topic": "سیاست",
+      "until": 1797379421.7996264
+    },
     "v5|اولین تصاویر از لحظه انهدام پهپاد mq-9 آمریکایی در آسمان شرق تنگه هرمز": {
       "ok": true,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=9 happened=True scope=world: Destruction of a US military drone in the Strait of Hormuz.",
@@ -2315,12 +2256,6 @@
       "topic": "سیاست",
       "until": 1797294814.459041
     },
-    "v5|ترامپ: در نشست گروه ۲۰ به جای جنگ بر صلح تمرکز می کنیم": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b batch score=2 happened=True scope=world: Former US president's comment, no concrete policy",
-      "topic": "سیاست",
-      "until": 1797293008.2828593
-    },
     "v5|ترامپ: رهبران روسیه و اوکراین خواهان دستیابی به توافق هستند": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=4 happened=True scope=world: Speculative opinion by a political leader, not a concrete policy decision.",
@@ -2380,6 +2315,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite score=1 happened=True scope=local: خبر محلی و روتین مربوط به تعویض فیوزهای برق در یک استان",
       "topic": "جامعه",
       "until": 1797314655.383528
+    },
+    "v5|تقدیر رسمی آیمو از فرمانده و خدمه کشتی ایرانی ناجی ۷۳ نفر در مدیترانه": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=2 happened=True scope=world: IMO honors Iranian crew, ceremonial recognition",
+      "topic": "جامعه",
+      "until": 1797379425.5435112
     },
     "v5|تقی پور: افت کیفیت اینترنت نتیجه سال ها کمبود سرمایه گذاری است": {
       "ok": false,
@@ -2654,12 +2595,6 @@
       "topic": "نظامی",
       "until": 1797321903.2602954
     },
-    "v5|حمله پهپادی به ۲ کشتی ترکیه ای در دریای سیاه": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b batch score=3 happened=True scope=world: Drone attack on Turkish vessels, no casualties reported",
-      "topic": "نظامی",
-      "until": 1797293008.2692957
-    },
     "v5|حوزه های علمیه قدردان پایمردی ۹ ماهه ملت ایران و نیروهای مسلح هستند": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=True scope=iran_national: Routine statement/PR by religious official; lacks concrete policy decision.",
@@ -2786,6 +2721,12 @@
       "topic": "سیاست",
       "until": 1797347074.3912735
     },
+    "v5|دویست و هشتاد و نهمین شب تجمعات مردم زنجان در میدان": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: محلی، تظاهرات بدون پیامدهای ملی",
+      "topic": "جامعه",
+      "until": 1797379420.672176
+    },
     "v5|دویست و هشتاد و نهمین شب تجمعات مردم هشتگرد": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: محلی، تکراری، اثر ملی کم",
@@ -2809,6 +2750,12 @@
       "reason": "ai groq/openai/gpt-oss-20b score=3 happened=True scope=iran_national: توزیع سوخت جایگزین در سه استان شمالی",
       "topic": "اقتصاد",
       "until": 1797339905.2976725
+    },
+    "v5|رئیس جمهور پیشین تونس: حماس جنبشی ملی است": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=world: Former president's comment, not official policy, limited impact",
+      "topic": "سیاست",
+      "until": 1797379419.7615526
     },
     "v5|رئیس جمهور چین نگران است صنعت هوش مصنوعی از کنترل دولت خارج شود": {
       "ok": false,
@@ -3190,6 +3137,12 @@
       "reason": "ai groq/openai/gpt-oss-20b score=3 happened=False scope=iran_national: coach discusses friendly match plans",
       "topic": "ورزش",
       "until": 1797334468.456061
+    },
+    "v5|شهادت دو فلسطینی از جمله یک کودک در حمله به شهر غزه": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=8 happened=True scope=world: Israeli drone strike kills civilians in Gaza",
+      "topic": "نظامی",
+      "until": 1797379425.5071764
     },
     "v5|شهرداری تهران متولی دبیرخانه سالگرد شهادت رهبر انقلاب شد": {
       "ok": false,
@@ -3710,6 +3663,12 @@
       "topic": "جامعه",
       "until": 1797321853.9389327
     },
+    "v5|موضع سران مصر، کانادا و امارات در نشست گروه ۲۰ درباره جنگ اوکراین": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=3 happened=True scope=world: Leaders' G20 statements, not major decision",
+      "topic": "سیاست",
+      "until": 1797379425.5255642
+    },
     "v5|مکرون: روسیه برای لغو تحریم ها باید به جنگ در اوکراین پایان دهد": {
       "ok": true,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=world: مواضع رئیس‌جمهور فرانسه درباره جنگ اوکراین و تحریم‌های روسیه.",
@@ -3745,6 +3704,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=4 happened=True scope=world: Official diplomatic response to a speech at a summit.",
       "topic": "سیاست",
       "until": 1797365422.4766133
+    },
+    "v5|نخست وزیر کانادا: حملات سایبری مبتنی بر هوش مصنوعی به یک بحران تبدیل شده است": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=4 happened=True scope=world: PM warns AI cyber attacks, no concrete action",
+      "topic": "فناوری",
+      "until": 1797379425.5345676
     },
     "v5|نخستین حملات رژیم اسرائیل به لبنان پس از آغاز فعالیت کابینه آیزنکوت": {
       "ok": true,
@@ -4361,12 +4326,6 @@
       "topic": "اقتصاد",
       "until": 1797311078.6727514
     },
-    "v5|۵ اولویت پژوهشی برای آینده مطالعات مسکن در ایران": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b batch score=1 happened=True scope=local: Academic housing research priorities, no immediate impact",
-      "topic": "اقتصاد",
-      "until": 1797293008.2957819
-    },
     "v5|۵ مستند پرمخاطب «سینماحقیقت» معرفی شدند": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite score=1 happened=True scope=local: خبر فرهنگی مربوط به جشنواره فیلم مستند و فاقد اهمیت ملی است.",
@@ -4456,6 +4415,10 @@
       "reason": "content_duplicate",
       "until": 1797304016.1277676
     },
+    "شهادت دو فلسطینی از جمله یک کودک در حمله به شهر غزه": {
+      "reason": "content_duplicate",
+      "until": 1797314631.1983912
+    },
     "نخستین حملات رژیم اسرائیل به لبنان پس از آغاز فعالیت کابینه آیزنکوت": {
       "reason": "content_duplicate",
       "until": 1797311120.7196107
@@ -4474,26 +4437,6 @@
     }
   },
   "_event_judge_log": [
-    {
-      "confirm": "gemini/gemini-3.5-flash-lite:repeat",
-      "head": "پدافند هوایی ارتش، پهپاد آمریکایی را در آسمان شرق تنگه هرمز منهدم کرد ⚡️ نیروی پدافند هوایی ارتش با استفاده از",
-      "id": "5b3f8faadd",
-      "match": "سپاه: پهپاد آمریکایی در آسمان جنوب قشم غنیمت گرفته شد",
-      "model": "mistral/open-mistral-nemo",
-      "t": 1797199507,
-      "verdict": "repeat",
-      "why": "same US drone destroyed, same region (Hormuz/Qeshm)"
-    },
-    {
-      "confirm": "gemini/gemini-3.1-flash-lite:repeat",
-      "head": "پدافند هوایی ارتش پهپاد آمریکایی را در تنگه هرمز منهدم کرد ⚡️ نیروی پدافند هوایی ارتش در چارچوب شبکه یکپارچه پ",
-      "id": "ae7f05f450",
-      "match": "سپاه: پهپاد آمریکایی در آسمان جنوب قشم غنیمت گرفته شد",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "t": 1797201294,
-      "verdict": "repeat",
-      "why": "انهحام یا غنیمت گرفتن پهپاد آمریکایی در تنگه هرمز و قشم یک رویداد واحد است."
-    },
     {
       "confirm": "gemini/gemini-3.5-flash-lite:repeat",
       "head": "پدافند هوایی ارتش پهپاد آمریکایی را در تنگه هرمز منهدم کرد ⚡️ نیروی پدافند هوایی ارتش در چارچوب شبکه یکپارچه پ",
@@ -5025,30 +4968,27 @@
       "t": 1797291364,
       "verdict": "reaction",
       "why": "This is a new reaction by the IRGC spokesman to a previously published US CENTCOM claim."
+    },
+    {
+      "head": "اولریش زیگموند: نخستین راست افراطی در قدرت زاکسن-آنهالت ⚡️ اولریش زیگموند، ۳۶ ساله، نخستین سیاستمدار راست افرا",
+      "id": "bcc1688221",
+      "match": "",
+      "model": "groq/openai/gpt-oss-20b",
+      "t": 1797293039,
+      "verdict": "new",
+      "why": "No matching event"
+    },
+    {
+      "head": "انصارالله: از بندر جده دور شوید ⚡️ سخنگوی نیروهای مسلح یمن از کارکنان، کارگران و افراد حاضر در بندر جده خواستن",
+      "id": "cb2485b0b9",
+      "match": "",
+      "model": "mistral/open-mistral-nemo",
+      "t": 1797293055,
+      "verdict": "new",
+      "why": "هشدار تخلیه بندر جده توسط یمن، موضوع جدید"
     }
   ],
   "_importance_rescue_log": [
-    {
-      "ai": "ai groq/openai/gpt-oss-20b score=3 happened=True scope=iran_national: حمایت از واحدهای فناور متوسط و کوچک اعلام شد",
-      "rescued": false,
-      "rule": "no-concrete-event",
-      "t": 1797258953,
-      "title": "معاون وزیر علوم: از واحدهای فناور متوسط و کوچک ویژه حمایت می شود"
-    },
-    {
-      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=False scope=local: Cultural commentary, no significant national impact",
-      "rescued": false,
-      "rule": "below-event-threshold",
-      "t": 1797260643,
-      "title": "استاد پردیس هنرهای زیبای دانشگاه تهران: تئاتر چراغ و آینه فرهنگ و تمدن یک جامعه است"
-    },
-    {
-      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=False scope=local: تحلیل نظری، نه رویداد واقعی",
-      "rescued": false,
-      "rule": "strict-source-below-importance(8<10)",
-      "t": 1797260644,
-      "title": "مرشایمر: چتر امنیتی آمریکا در منطقه فروریخته است/ آمدن آیزنکوت تغییر اساسی ایجاد نمی کند"
-    },
     {
       "ai": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=iran_national: نشست وزرای خارجه و توافق برای برگزاری نشست آینده",
       "rescued": false,
@@ -5587,49 +5527,33 @@
       "rule": "foreign-local-preselection",
       "t": 1797291319,
       "title": "Former winners Smith and Cross progress to second round"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=world: Former president's comment, not official policy, limited impact",
+      "rescued": false,
+      "rule": "no-concrete-event",
+      "t": 1797293019,
+      "title": "رئیس جمهور پیشین تونس: حماس جنبشی ملی است"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: محلی، تظاهرات بدون پیامدهای ملی",
+      "rescued": false,
+      "rule": "local-routine-low-value",
+      "t": 1797293020,
+      "title": "دویست و هشتاد و نهمین شب تجمعات مردم زنجان در میدان"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=8 happened=True scope=world: Far‑right politician assumes German state leadership",
+      "rescued": true,
+      "rule": "foreign-local-preselection",
+      "t": 1797293021,
+      "title": "اولریش زیگموند کیست؟؛ مردی که راست افراطی را در آلمان به قدرت رساند"
     }
   ],
   "_join_button_cleanup_done": true,
   "_mistral_nemo_purge_v1": 1792089848,
   "_mistral_nemo_purge_v2": 1792091005,
   "_published_heads": [
-    {
-      "h": [
-        "اندز",
-        "اکتبر",
-        "تحقق",
-        "تصب",
-        "دشنب",
-        "رسند",
-        "ره",
-        "شکست",
-        "فجع",
-        "مستقل",
-        "منجر",
-        "هفتم"
-      ],
-      "t": 1797248169.3633482,
-      "title": "دولت جدید اسرائیل تحقیقات درباره فجایع هفتم اکتبر را تصویب کرد ⚡️ دولت جدید اسرائیل روز دوشنبه راه اندازی یک تحقیق مستقل"
-    },
-    {
-      "h": [
-        "ابعد",
-        "بررس",
-        "بلگرد",
-        "صربست",
-        "صربستن",
-        "علت",
-        "مد",
-        "مرگبر",
-        "منفجر",
-        "نزدک",
-        "نشر",
-        "چست",
-        "کرخن"
-      ],
-      "t": 1797248193.7569785,
-      "title": "علت انفجار مرگبار کارخانه صربستان چیست؟ ⚡️ نشریات صربستانی و بین المللی ابعاد انفجار مرگبار در کارخانه مواد منفجره در نز"
-    },
     {
       "h": [
         "اسم",
@@ -6083,6 +6007,52 @@
       ],
       "t": 1797291364.8337288,
       "title": "واکنش سخنگوی سپاه به ادعای فرماندهی مرکزی ارتش آمریکا درباره امنیت تنگه هرمز ⚡️ سردار حسین محبی سخنگوی سپاه پاسداران انق"
+    },
+    {
+      "h": [
+        "افرط",
+        "الرش",
+        "انهلت",
+        "رست",
+        "زکسن",
+        "زگمند",
+        "سستمدر",
+        "سل",
+        "شکست",
+        "قدرت",
+        "نخستن",
+        "نز"
+      ],
+      "t": 1797293040.3958313,
+      "title": "اولریش زیگموند: نخستین راست افراطی در قدرت زاکسن-آنهالت ⚡️ اولریش زیگموند، ۳۶ ساله، نخستین سیاستمدار راست افراطی که پس ا"
+    },
+    {
+      "h": [
+        "افرد",
+        "انصرلل",
+        "بندر",
+        "بگرند",
+        "تبدل",
+        "تخل",
+        "جده",
+        "حضر",
+        "خستند",
+        "در",
+        "زر",
+        "سخنگ",
+        "شد",
+        "فر",
+        "فصل",
+        "محدد",
+        "مسلح",
+        "مشرع",
+        "هدف",
+        "کرکن",
+        "کرگر",
+        "یمن"
+      ],
+      "t": 1797293056.0186749,
+      "title": "انصارالله: از بندر جده دور شوید ⚡️ سخنگوی نیروهای مسلح یمن از کارکنان، کارگران و افراد حاضر در بندر جده خواستند فوراً بن"
     }
   ],
   "_published_incidents": [
@@ -6385,29 +6355,6 @@
   ],
   "_published_incidents_v2": true,
   "_published_stories": [
-    {
-      "k": [
-        "احسس",
-        "ادر",
-        "ارپ",
-        "انرژ",
-        "انفجر",
-        "تثر",
-        "ترتم",
-        "جنگ",
-        "جهن",
-        "خرمن",
-        "قمت",
-        "مجب",
-        "مدر",
-        "مردم",
-        "هشدر",
-        "هنرک",
-        "کمسن"
-      ],
-      "t": 1797161773.1727862,
-      "title": "هشدار کمیسیون اروپا درباره تأثیر جنگ خاورمیانه بر قیمت انرژی ⚡️ هنریکه تراوتمان، مدیر اداره خاورمیانه در کمیسیون اروپا، "
-    },
     {
       "k": [
         "ابلغ",
@@ -8406,6 +8353,68 @@
       ],
       "t": 1797291364.820724,
       "title": "واکنش سخنگوی سپاه به ادعای فرماندهی مرکزی ارتش آمریکا درباره امنیت تنگه هرمز ⚡️ سردار حسین محبی سخنگوی سپاه پاسداران انق"
+    },
+    {
+      "k": [
+        "افرط",
+        "الرش",
+        "انهلت",
+        "رست",
+        "زکسن",
+        "زگمند",
+        "سستمدر",
+        "سل",
+        "شکست",
+        "قدرت",
+        "نخستن",
+        "نز"
+      ],
+      "s": "اولریش زیگموند",
+      "t": 1797293040.386042,
+      "title": "اولریش زیگموند: نخستین راست افراطی در قدرت زاکسن-آنهالت ⚡️ اولریش زیگموند، ۳۶ ساله، نخستین سیاستمدار راست افراطی که پس ا"
+    },
+    {
+      "k": [
+        "افرد",
+        "امنت",
+        "انصرلل",
+        "بندر",
+        "بگرند",
+        "تبدل",
+        "تخل",
+        "تکد",
+        "جده",
+        "حضر",
+        "حفظ",
+        "حمل",
+        "خستند",
+        "ددن",
+        "در",
+        "درخست",
+        "دشمن",
+        "رس",
+        "زر",
+        "سخنگ",
+        "سعد",
+        "شد",
+        "شرکت",
+        "عس",
+        "فر",
+        "فصل",
+        "محدد",
+        "مسلح",
+        "مشرع",
+        "نر",
+        "نقل",
+        "هدف",
+        "پسخ",
+        "کرکن",
+        "کرگر",
+        "یمن"
+      ],
+      "s": "انصارالله",
+      "t": 1797293056.0089989,
+      "title": "انصارالله: از بندر جده دور شوید ⚡️ سخنگوی نیروهای مسلح یمن از کارکنان، کارگران و افراد حاضر در بندر جده خواستند فوراً بن"
     }
   ],
   "_telegram_errors": [
@@ -9019,7 +9028,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1797291080
+    "at": 1797292924
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
