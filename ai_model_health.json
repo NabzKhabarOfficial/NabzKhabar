@@ -1,14 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR GATE gemini/gemini-3.6-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
-      "t": 1797375835
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1797375841
-    },
-    {
       "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
       "t": 1797375841
     },
@@ -159,6 +151,14 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 2x, groq:openai/gpt-oss-20b held 2x",
       "t": 1797381306
+    },
+    {
+      "e": "EDITOR BATCH: 2/2 via groq/openai/gpt-oss-120b",
+      "t": 1797383034
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 1x",
+      "t": 1797383040
     }
   ],
   "_ai_pace": {
@@ -180,11 +180,11 @@
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-16",
-      "n": 6
+      "n": 8
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-12-16",
-      "n": 6
+      "n": 7
     },
     "openrouter:*": {
       "day": "2026-12-15",
@@ -519,23 +519,23 @@
       },
       "groq:openai/gpt-oss-120b": {
         "429": 0,
-        "calls": 6,
+        "calls": 8,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 3,
+        "ok": 5,
         "other": 3
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 6,
+        "calls": 7,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 1,
+        "ok": 2,
         "other": 5
       },
       "mistral:open-mistral-nemo": {
         "429": 3,
-        "calls": 5,
+        "calls": 6,
         "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "ok": 2,
+        "ok": 3,
         "other": 0
       }
     }
@@ -1317,6 +1317,12 @@
       "reason": "ai gemini/gemini-3.6-flash batch score=3 happened=True scope=world: رد اتهام رزمی‌کاران سابق در دادگاه، فاقد اهمیت درجه یک.",
       "topic": "قضایی",
       "until": 1797408363.8358974
+    },
+    "v5|fighting for home: palestinian activist mohsen mahdawi returns to us court": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Low impact legal case, not major national/international event",
+      "topic": "قضایی",
+      "until": 1797469433.0953913
     },
     "v5|full speech: putin tells g20 ukraine war was not an ‘invasion’": {
       "happened": true,
@@ -2464,6 +2470,12 @@
       "topic": "اقتصاد",
       "until": 1797422674.8671281
     },
+    "v5|حمدان: هدف از حمله به ایران، جلوگیری از شکل گیری قدرت های مستقل است": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=2 happened=True scope=iran_national: Political claim, no concrete event",
+      "topic": "سیاست",
+      "until": 1797469434.9771838
+    },
     "v5|حملات روسیه به زیرساخت های انرژی و حمل ونقل اوکراین": {
       "ok": true,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: Military escalation and strikes on critical infrastructure in an active war zone.",
@@ -2892,6 +2904,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: Official statement by a head of state regarding military aid.",
       "topic": "سیاست",
       "until": 1797413667.4519277
+    },
+    "v5|زلنسکی: اگر روسیه جنگ را متوقف کند، کناره گیری خواهم کرد": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=8 happened=True scope=world: Head of state conditional resignation announcement",
+      "topic": "سیاست",
+      "until": 1797469434.9847443
     },
     "v5|زمستان و آزمون مدیریت مصرف در کردستان؛ برق، گاز و آب زیر ذره بین نظارت": {
       "ok": false,
@@ -4416,6 +4434,10 @@
       "reason": "content_duplicate",
       "until": 1797368749.3818192
     },
+    "زلنسکی: اگر روسیه جنگ را متوقف کند، کناره گیری خواهم کرد": {
+      "reason": "content_duplicate",
+      "until": 1797404640.8782384
+    },
     "سخنگوی نیروهای مسلح یمن: انجام ۶ عملیات نظامی علیه اهدافی در خاک عربستان/ این حملات به اهداف خود اصابت کرده و خساراتی بر جای گذاشته/ اهداف مذکور شامل برج الفیصلیه، بندر جده، نیروگا": {
       "reason": "content_duplicate",
       "until": 1797384914.3849766
@@ -4987,13 +5009,6 @@
   ],
   "_importance_rescue_log": [
     {
-      "ai": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=iran_national: اظهارنظر روتین مقام وزارت بهداشت درباره مسئولیت صنایع",
-      "rescued": false,
-      "rule": "below-event-threshold",
-      "t": 1797345292,
-      "title": "معاون وزیر بهداشت: صنایع باید آسیب های زیست محیطی و سلامت مردم را جبران کنند"
-    },
-    {
       "ai": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=iran_national: Prediction, no concrete event.",
       "rescued": false,
       "rule": "no-concrete-event",
@@ -5545,6 +5560,13 @@
       "rule": "final-scope-preselection",
       "t": 1797381301,
       "title": "Apartment evictions spark violent clashes in Berlin"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Low impact legal case, not major national/international event",
+      "rescued": false,
+      "rule": "no-concrete-event",
+      "t": 1797383033,
+      "title": "Fighting for home: Palestinian activist Mohsen Mahdawi returns to US court"
     }
   ],
   "_join_button_cleanup_done": true,
@@ -9853,7 +9875,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1797381086
+    "at": 1797382873
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
