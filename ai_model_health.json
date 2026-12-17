@@ -1,26 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
-      "t": 1797462237
-    },
-    {
-      "e": "EDITOR GATE gemini/gemini-3.8-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
-      "t": 1797462237
-    },
-    {
-      "e": "EDITOR GATE gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=15)",
-      "t": 1797462256
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1797462259
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1797462259
-    },
-    {
       "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
       "t": 1797462264
     },
@@ -159,6 +139,26 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 8x, groq:openai/gpt-oss-20b held 6x",
       "t": 1797467722
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
+      "t": 1797469451
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
+      "t": 1797469452
+    },
+    {
+      "e": "EDITOR GATE gemini/gemini-3.8-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
+      "t": 1797469452
+    },
+    {
+      "e": "EDITOR GATE gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=15)",
+      "t": 1797469471
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 3x, groq:openai/gpt-oss-20b held 2x",
+      "t": 1797469517
     }
   ],
   "_ai_pace": {
@@ -168,23 +168,23 @@
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-16",
-      "n": 169
+      "n": 172
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-16",
-      "n": 71
+      "n": 73
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-12-16",
-      "n": 71
+      "n": 73
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-17",
-      "n": 6
+      "n": 8
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-12-17",
-      "n": 6
+      "n": 8
     },
     "openrouter:*": {
       "day": "2026-12-16",
@@ -503,9 +503,9 @@
       },
       "gemini:gemini-3.5-flash-lite": {
         "429": 0,
-        "calls": 8,
+        "calls": 11,
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 7,
+        "ok": 10,
         "other": 1
       },
       "gemini:gemini-3.6-flash": {
@@ -516,43 +516,36 @@
         "other": 0
       },
       "gemini:gemini-3.8-flash": {
-        "429": 3,
-        "calls": 3,
+        "429": 4,
+        "calls": 4,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "ok": 0,
         "other": 0
       },
       "groq:openai/gpt-oss-120b": {
         "429": 0,
-        "calls": 6,
-        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"ma",
-        "ok": 4,
-        "other": 2
+        "calls": 8,
+        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
+        "ok": 5,
+        "other": 3
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 6,
+        "calls": 8,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 4,
-        "other": 2
+        "ok": 5,
+        "other": 3
       },
       "mistral:open-mistral-nemo": {
         "429": 1,
-        "calls": 6,
+        "calls": 9,
         "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "ok": 5,
+        "ok": 8,
         "other": 0
       }
     }
   },
   "_daily_items": [
-    {
-      "label": "اقتصاد",
-      "level": 3,
-      "t": 1797296695.6917996,
-      "title": "اوراکل: سرمایه گذاری میلیاردی در زیرساخت های هوش مصنوعی تا سال ۲۰۳۰ تأمین مالی شده است",
-      "urgent": false
-    },
     {
       "label": "سیاست",
       "level": 4,
@@ -1287,6 +1280,13 @@
       "t": 1797467721.7491472,
       "title": "مبهم بودن هویت مهاجمان به سه کشتی و ادعای مشارکت کشورهای عربی در حمله به ایران",
       "urgent": false
+    },
+    {
+      "label": "نظامی",
+      "level": 4,
+      "t": 1797469516.2832897,
+      "title": "درخواست معاون نخست وزیر ایتالیا برای توقف ارسال تسلیحات به اوکراین",
+      "urgent": false
     }
   ],
   "_digest_last_date": "2026-12-16",
@@ -1308,12 +1308,6 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=True scope=world: Routine political discourse regarding Islamophobia; lacks major national or international impact.",
       "topic": "جامعه",
       "until": 1797478516.6731832
-    },
-    "v5|apartment evictions spark violent clashes in berlin": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=3 happened=True scope=world: درگیری محلی در آلمان، اهمیت درجه یک جهانی ندارد",
-      "topic": "جامعه",
-      "until": 1797467701.964024
     },
     "v5|argentina’s milei rejects ai regulation at g20, backs trump’s stance": {
       "ok": true,
@@ -1338,15 +1332,6 @@
       "reason": "ai groq/openai/gpt-oss-120b score=7 happened=True scope=world: PM declares independence from US influence",
       "topic": "سیاست",
       "until": 1797552276.2700667
-    },
-    "v5|cctv footage of teen suspects on subway before fatal attack on chinese immi": {
-      "happened": true,
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=local: خبر جنایت و قتل فردی محلی محسوب میشود",
-      "scope": "local",
-      "score": 2,
-      "topic": "حادثه",
-      "until": 1797467706.2429268
     },
     "v5|conjoined babies die as israeli restrictions delay gaza evacuation": {
       "ok": false,
@@ -1383,12 +1368,6 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=True scope=world: Administrative decision regarding a minor award, lacks major global impact.",
       "topic": "ورزش",
       "until": 1797525319.3727083
-    },
-    "v5|fighting for home: palestinian activist mohsen mahdawi returns to us court": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Low impact legal case, not major national/international event",
-      "topic": "قضایی",
-      "until": 1797469433.0953913
     },
     "v5|florida couple charged after pet raccoon kills baby at nursery": {
       "ok": false,
@@ -2182,6 +2161,12 @@
       "topic": "فناوری",
       "until": 1797487532.9077115
     },
+    "v5|اکسیوس: تاجر هندی متهم به کلاهبرداری و واسطه تهران و واشنگتن، با ونس و بسنت دیدار کرد": {
+      "ok": true,
+      "reason": "ai gemini/gemini-3.5-flash-lite score=7 happened=True scope=world: دیدار تاجر جنجالی واسطه تهران و واشنگتن با مقام‌های ارشد آمریکا",
+      "topic": "سیاست",
+      "until": 1797555874.0424623
+    },
     "v5|اگر اینفانتینو بماند، فینال در اسپانیا برگزار نمی شود": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=True scope=world: Speculative statement by a sports official regarding future event locations.",
@@ -2761,12 +2746,6 @@
       "topic": "ورزش",
       "until": 1797545082.627269
     },
-    "v5|جهاد اسلامی: برگزاری کنفرانس «تورنتو» شکستی برای سیاست های غرب در سرکوب حامیان فلسطین است": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=world: واکنش یک گروه به کنفرانس خارجی اهمیت درجه یک ندارد",
-      "topic": "سیاست",
-      "until": 1797467697.7393398
-    },
     "v5|جی ۲۰ و بازآرایی نظم اقتصادی، امنیتی و سیاسی جهان": {
       "ok": false,
       "reason": "ai gemini/gemini-3.6-flash score=2 happened=False scope=world: یادداشت تحلیلی و مقاله نظری؛ فاقد ارزش خبری فوری",
@@ -2862,12 +2841,6 @@
       "reason": "ai gemini/gemini-3.1-flash-lite score=3 happened=True scope=world: Routine statement by Hamas on anniversary; lacks new concrete policy shift.",
       "topic": "سیاست",
       "until": 1797494695.1955204
-    },
-    "v5|حمدان: هدف از حمله به ایران، جلوگیری از شکل گیری قدرت های مستقل است": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b batch score=2 happened=True scope=iran_national: Political claim, no concrete event",
-      "topic": "سیاست",
-      "until": 1797469434.9771838
     },
     "v5|حمله اسراییل به نیروهای سازمان ملل در سوریه؛ شماری کشته و زخمی شدند": {
       "ok": true,
@@ -3189,12 +3162,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=8 happened=True scope=world: شرط مهم رئیس جمهور اوکراین برای برگزاری انتخابات و آتش بس",
       "topic": "سیاست",
       "until": 1797489321.917494
-    },
-    "v5|زلنسکی: اگر روسیه جنگ را متوقف کند، کناره گیری خواهم کرد": {
-      "ok": true,
-      "reason": "ai groq/openai/gpt-oss-120b batch score=8 happened=True scope=world: Head of state conditional resignation announcement",
-      "topic": "سیاست",
-      "until": 1797469434.9847443
     },
     "v5|زلنسکی: تلاش هایی برای ترور من انجام شده است!": {
       "ok": true,
@@ -3684,6 +3651,15 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=True scope=local: Provincial report on gas consumption statistics.",
       "topic": "جامعه",
       "until": 1797516321.1697006
+    },
+    "v5|معاون نخست وزیر ایتالیا خواستار توقف ارسال تسلیحات به اوکراین شد": {
+      "happened": true,
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-120b score=8 happened=True scope=world: Italian deputy PM calls to halt Ukraine arms shipments",
+      "scope": "world",
+      "score": 8,
+      "topic": "سیاست",
+      "until": 1797555875.163258
     },
     "v5|معاون وزیر بهداشت: بوشهر در اجرای پزشک خانواده و محله محوری پیشرو است": {
       "ok": false,
@@ -4527,6 +4503,10 @@
       "reason": "content_duplicate",
       "until": 1797451537.9091396
     },
+    "وزرای جنگ آمریکا و اسرائیل تلفنی گفت وگو کردند": {
+      "reason": "content_duplicate",
+      "until": 1797491105.2844875
+    },
     "چهار صلح بان سازمان ملل در پی آتش توپخانه اسرائیل در جنوب سوریه کشته شدند": {
       "reason": "content_duplicate",
       "until": 1797487489.268266
@@ -4537,15 +4517,6 @@
     }
   },
   "_event_judge_log": [
-    {
-      "head": "کوچک شدن ۷.۸ درصدی اقتصاد حوزه خلیج فارس به دلیل جنگ آمریکا علیه ایران ⚡️ صندوق بین المللی پول پیش بینی کرد که",
-      "id": "1cfad1b5d9",
-      "match": "",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "t": 1797384868,
-      "verdict": "new",
-      "why": "IMF GDP forecast is a new economic report."
-    },
     {
       "head": "تداوم حملات اسرائیل به جنوب لبنان؛ حملات توپخانه ای و انفجارهای پیاپی ⚡️ اسرائیل در جنوب لبنان حملات توپخانه ا",
       "id": "c3cc2b5cd5",
@@ -5075,16 +5046,18 @@
       "t": 1797467721,
       "verdict": "new",
       "why": "حمله به سه کشتی و ادعای جدید مشارکت کشورهای عربی خبر تازه ای است."
+    },
+    {
+      "head": "درخواست معاون نخست وزیر ایتالیا برای توقف ارسال تسلیحات به اوکراین ⚡️ ماتئو سالوینی معاون نخست وزیر ایتالیا خو",
+      "id": "25bc6ef90f",
+      "match": "",
+      "model": "mistral/open-mistral-nemo",
+      "t": 1797469515,
+      "verdict": "new",
+      "why": "موضوع جدید: تسلیحات اوکراین، بدون تکرار پیشین"
     }
   ],
   "_importance_rescue_log": [
-    {
-      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Academic cooperation, not top‑tier news",
-      "rescued": false,
-      "rule": "no-concrete-event",
-      "t": 1797435283,
-      "title": "داغستان روسیه، عرصه گفت وگوی علمی با محوریت پیوندهای دیرین با ایران"
-    },
     {
       "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: سخنرانی رئیس‌جمهور، تصمیم‌گیری ملموس نیست",
       "rescued": false,
@@ -5637,57 +5610,19 @@
       "rule": "no-concrete-event",
       "t": 1797467683,
       "title": "Why Arsenal & Man City enter play-offs without fear"
+    },
+    {
+      "ai": "ai gemini/gemini-3.5-flash-lite score=7 happened=True scope=world: دیدار تاجر جنجالی واسطه تهران و واشنگتن با مقام‌های ارشد آمریکا",
+      "rescued": true,
+      "rule": "routine-statement",
+      "t": 1797469474,
+      "title": "اکسیوس: تاجر هندی متهم به کلاهبرداری و واسطه تهران و واشنگتن، با ونس و بسنت دیدار کرد"
     }
   ],
   "_join_button_cleanup_done": true,
   "_mistral_nemo_purge_v1": 1792089848,
   "_mistral_nemo_purge_v2": 1792091005,
   "_published_heads": [
-    {
-      "h": [
-        "استن",
-        "بدج",
-        "بست",
-        "ترلن",
-        "تصب",
-        "تقف",
-        "دفع",
-        "دلر",
-        "رند",
-        "سل",
-        "سلن",
-        "شکست",
-        "قنن",
-        "لح",
-        "مقدمت",
-        "نمندگ",
-        "گر"
-      ],
-      "t": 1797424603.5842514,
-      "title": "بن بست در تصویب بودجه دفاعی آمریکا بر سر جنگ ایران ⚡️ مجلس نمایندگان آمریکا با شکست در رأی گیری مقدماتی برای تصویب لایحه"
-    },
-    {
-      "h": [
-        "اجر",
-        "احتمل",
-        "اند",
-        "تحقق",
-        "تهجم",
-        "دستن",
-        "رهبرد",
-        "شنر",
-        "عمل",
-        "مرکز",
-        "مطلع",
-        "ممکن",
-        "نزدک",
-        "هدف",
-        "پردست",
-        "گرند"
-      ],
-      "t": 1797424637.035485,
-      "title": "پوردستان: احتمال حمله پیش دستانه به شناورهای آمریکایی ⚡️ امیر پوردستان، رئیس مرکز مطالعات و تحقیقات راهبردی ارتش، احتمال"
-    },
     {
       "h": [
         "بلستک",
@@ -6212,6 +6147,22 @@
       ],
       "t": 1797467721.7357903,
       "title": "مبهم بودن هویت مهاجمان به سه کشتی و ادعای مشارکت کشورهای عربی در حمله به ایران ⚡️ عاملان حمله به سه کشتی در شب تشییع مشخ"
+    },
+    {
+      "h": [
+        "اتل",
+        "ارسل",
+        "تسلح",
+        "تقف",
+        "خستر",
+        "درخست",
+        "سلن",
+        "مت",
+        "معن",
+        "نخست"
+      ],
+      "t": 1797469516.2730343,
+      "title": "درخواست معاون نخست وزیر ایتالیا برای توقف ارسال تسلیحات به اوکراین ⚡️ ماتئو سالوینی معاون نخست وزیر ایتالیا خواستار توقف"
     }
   ],
   "_published_incidents": [
@@ -6536,116 +6487,6 @@
   ],
   "_published_incidents_v2": true,
   "_published_stories": [
-    {
-      "k": [
-        "احقق",
-        "ار",
-        "افرن",
-        "الملل",
-        "بپردزند",
-        "تجز",
-        "تحمل",
-        "تصب",
-        "تکد",
-        "جن",
-        "جنگ",
-        "حقق",
-        "خستر",
-        "خسرت",
-        "دخل",
-        "ددست",
-        "درفت",
-        "دنست",
-        "سرع",
-        "ضرر",
-        "ضررت",
-        "لح",
-        "مستندسز",
-        "ملت",
-        "نشست",
-        "نقش",
-        "هرچ",
-        "پگر",
-        "کشر"
-      ],
-      "s": "دادستان کل کشور",
-      "t": 1797338142.0645912,
-      "title": "دادستان کل کشور: کشورهای نقش آفرین در جنگ علیه ایران باید خسارت بپردازند ⚡️ دادستان کل کشور در نشست پیگیری و مستندسازی خ"
-    },
-    {
-      "k": [
-        "اخر",
-        "افزش",
-        "بحر",
-        "برف",
-        "ترن",
-        "تصب",
-        "تکس",
-        "درصد",
-        "سمن",
-        "سنگن",
-        "شر",
-        "شهر",
-        "مجلس",
-        "مدرت",
-        "مصب",
-        "هشدر",
-        "همزم",
-        "ورد",
-        "پنج",
-        "کر",
-        "کشر"
-      ],
-      "t": 1797338169.8141396,
-      "title": "مصوبات مجلس، افزایش کرایه تاکسی و ورود سامانه برفی به کشور ⚡️ همزمان با هشدار مدیریت بحران برای ورود سنگین ترین سامانه ب"
-    },
-    {
-      "k": [
-        "اجر",
-        "احکم",
-        "ارد",
-        "اسلم",
-        "اصلح",
-        "اقدم",
-        "الثر",
-        "ان",
-        "بخش",
-        "بدج",
-        "بدن",
-        "بند",
-        "تبصر",
-        "تخر",
-        "تقف",
-        "تکد",
-        "جمهر",
-        "خدر",
-        "خستر",
-        "خهند",
-        "دلت",
-        "دلل",
-        "دنست",
-        "رس",
-        "سلن",
-        "شر",
-        "صرت",
-        "عدم",
-        "فر",
-        "قلبف",
-        "قنن",
-        "مجلس",
-        "محمدبقر",
-        "مسعد",
-        "مصب",
-        "مغر",
-        "ملغ",
-        "مهلت",
-        "نم",
-        "ورد",
-        "پزشک"
-      ],
-      "t": 1797339911.3772368,
-      "title": "قالیباف خواستار توقف فوری مصوبه دولت درباره واردات خودرو شد ⚡️ محمدباقر قالیباف رئیس مجلس شورای اسلامی در نامه ای به مسع"
-    },
     {
       "k": [
         "اجر",
@@ -9511,6 +9352,24 @@
       ],
       "t": 1797467721.7197769,
       "title": "مبهم بودن هویت مهاجمان به سه کشتی و ادعای مشارکت کشورهای عربی در حمله به ایران ⚡️ عاملان حمله به سه کشتی در شب تشییع مشخ"
+    },
+    {
+      "k": [
+        "اتل",
+        "ارسل",
+        "اکرن",
+        "تسلح",
+        "تقف",
+        "خستر",
+        "درخست",
+        "سلن",
+        "مت",
+        "معن",
+        "نخست",
+        "وزر"
+      ],
+      "t": 1797469516.260428,
+      "title": "درخواست معاون نخست وزیر ایتالیا برای توقف ارسال تسلیحات به اوکراین ⚡️ ماتئو سالوینی معاون نخست وزیر ایتالیا خواستار توقف"
     }
   ],
   "_telegram_errors": [
@@ -10124,7 +9983,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1797467485
+    "at": 1797469295
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -10139,13 +9998,13 @@
     "last_status": 402
   },
   "gemini:gemini-3.6-flash": {
-    "disabled_until": 1797468274,
-    "last_failure": 1797467674,
-    "last_status": 429
+    "disabled_until": 1797469771.0,
+    "last_failure": 1797469471,
+    "last_status": 599
   },
   "gemini:gemini-3.8-flash": {
-    "disabled_until": 1797468270,
-    "last_failure": 1797467670,
+    "disabled_until": 1797470052,
+    "last_failure": 1797469452,
     "last_status": 429
   },
   "github:openai/gpt-4.1-mini": {
@@ -10159,10 +10018,6 @@
     "last_error": "bad body JSONDecodeError: OK\r\n",
     "last_failure": 1791936876,
     "last_status": 599
-  },
-  "groq:openai/gpt-oss-20b": {
-    "last_quality_failure": 1797465892,
-    "last_status": 422
   },
   "groq:qwen/qwen3-32b": {
     "disabled_until": 1792151656.0,
