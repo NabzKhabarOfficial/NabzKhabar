@@ -1,34 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR BATCH gemini/gemini-3.5-flash-lite: HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"statu",
-      "t": 1797462283
-    },
-    {
-      "e": "EDITOR BATCH: 2/2 via gemini/gemini-3.1-flash-lite",
-      "t": 1797462285
-    },
-    {
-      "e": "AI PACE: groq:openai/gpt-oss-120b held 9x, groq:openai/gpt-oss-20b held 9x",
-      "t": 1797462337
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1797464036
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1797464036
-    },
-    {
-      "e": "EDITOR GATE gemini/gemini-3.8-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
-      "t": 1797464036
-    },
-    {
-      "e": "EDITOR GATE gemini/gemini-3.6-flash: HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"statu",
-      "t": 1797464046
-    },
-    {
       "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
       "t": 1797464051
     },
@@ -159,6 +131,34 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 3x, groq:openai/gpt-oss-20b held 1x",
       "t": 1797471209
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
+      "t": 1797473002
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
+      "t": 1797473003
+    },
+    {
+      "e": "EDITOR GATE gemini/gemini-3.8-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
+      "t": 1797473003
+    },
+    {
+      "e": "EDITOR GATE gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=15)",
+      "t": 1797473022
+    },
+    {
+      "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1797473024
+    },
+    {
+      "e": "EDITOR BATCH: 3/3 via groq/openai/gpt-oss-20b",
+      "t": 1797473025
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 4x, groq:openai/gpt-oss-20b held 3x",
+      "t": 1797473057
     }
   ],
   "_ai_pace": {
@@ -168,23 +168,23 @@
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-16",
-      "n": 174
+      "n": 178
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-16",
-      "n": 74
+      "n": 76
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-12-16",
-      "n": 74
+      "n": 76
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-17",
-      "n": 10
+      "n": 12
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-12-17",
-      "n": 10
+      "n": 12
     },
     "openrouter:*": {
       "day": "2026-12-16",
@@ -503,44 +503,44 @@
       },
       "gemini:gemini-3.5-flash-lite": {
         "429": 0,
-        "calls": 13,
+        "calls": 17,
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 12,
+        "ok": 16,
         "other": 1
       },
       "gemini:gemini-3.6-flash": {
-        "429": 4,
-        "calls": 4,
-        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
-        "ok": 0,
-        "other": 0
-      },
-      "gemini:gemini-3.8-flash": {
         "429": 5,
         "calls": 5,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "ok": 0,
         "other": 0
       },
+      "gemini:gemini-3.8-flash": {
+        "429": 6,
+        "calls": 6,
+        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
+        "ok": 0,
+        "other": 0
+      },
       "groq:openai/gpt-oss-120b": {
         "429": 0,
-        "calls": 10,
+        "calls": 12,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 7,
-        "other": 3
+        "ok": 8,
+        "other": 4
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 10,
+        "calls": 12,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 6,
-        "other": 4
+        "ok": 7,
+        "other": 5
       },
       "mistral:open-mistral-nemo": {
-        "429": 1,
-        "calls": 9,
+        "429": 2,
+        "calls": 13,
         "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "ok": 8,
+        "ok": 11,
         "other": 0
       }
     }
@@ -1287,6 +1287,20 @@
       "t": 1797469516.2832897,
       "title": "درخواست معاون نخست وزیر ایتالیا برای توقف ارسال تسلیحات به اوکراین",
       "urgent": false
+    },
+    {
+      "label": "خبر",
+      "level": 4,
+      "t": 1797473032.2430713,
+      "title": "تصویب طرح ممنوعیت فعالیت خودروسازان چینی در آمریکا تا سال ۲۰۴۲ در سنا",
+      "urgent": false
+    },
+    {
+      "label": "فناوری",
+      "level": 5,
+      "t": 1797473056.0240452,
+      "title": "وزارت دادگستری آمریکا هدف یک سایبرحمله مبتنی بر هوش مصنوعی قرار گرفت",
+      "urgent": false
     }
   ],
   "_digest_last_date": "2026-12-16",
@@ -1386,6 +1400,12 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=5 happened=True scope=world: محرومیت مدیر سابق تنیس به دلیل تبانی",
       "topic": "ورزش",
       "until": 1797489321.8869357
+    },
+    "v5|fragile coral reefs face mass bleaching as el nino fuels ocean warming": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=3 happened=False scope=world: El Nino predicted bleaching, not yet occurred",
+      "topic": "آب و هوا",
+      "until": 1797559425.943386
     },
     "v5|g20 exposes rifts between trump and allies on russia": {
       "ok": true,
@@ -1537,6 +1557,12 @@
       "topic": "فناوری",
       "until": 1797482036.7442863
     },
+    "v5|the justice department was targeted in an ai-powered cyberattack": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=8 happened=True scope=world: US DOJ AI cyberattack breach",
+      "topic": "فناوری",
+      "until": 1797559425.924025
+    },
     "v5|the latest lawsuit against ai companies claims frontier models can cause 'ultrahazardous activity'": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=4 happened=True scope=world: Legal developments regarding AI regulation are ongoing and not yet decisive.",
@@ -1584,6 +1610,12 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=7 happened=True scope=world: نمایندگان ویژه ترامپ نظاره‌گر تبادل اسرای روسیه و اوکراین بودند.",
       "topic": "سیاست",
       "until": 1797550452.1247633
+    },
+    "v5|two catchy songs, one familiar tune and a $10m dispute": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Copyright lawsuit, minor entertainment news",
+      "topic": "قضایی",
+      "until": 1797559424.2220757
     },
     "v5|two un peacekeepers killed by israeli artillery fire in southern syria, guterres says": {
       "ok": true,
@@ -1843,12 +1875,6 @@
       "topic": "اقتصاد",
       "until": 1797532471.5543945
     },
-    "v5|ادعای سخنگوی وزارت خارجه آمریکا: ما اقدامات ملموسی برای جلوگیری از دستیابی ایران به سلاح هسته ای انجام می دهیم/ به اعمال فشار اقتصادی بر تهران ادامه می دهیم/ نفت و گاز از تنگه هرمز": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=8 happened=True scope=world: موضع‌گیری رسمی مقام ارشد آمریکا درباره امنیت تنگه هرمز و برنامه هسته‌ای",
-      "topic": "سیاست",
-      "until": 1797471211.83408
-    },
     "v5|ادعای وزیر انرژی آمریکا درباره انتقال نفت از منطقه": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite score=3 happened=True scope=world: تکرار ادعاهای مقام آمریکایی بدون تصمیم یا رویداد جدید",
@@ -1860,12 +1886,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=world: موضع مقام ارشد درباره نفت و خلیج فارس",
       "topic": "اقتصاد",
       "until": 1797489321.8560421
-    },
-    "v5|ادعای کانال ۱۴ عبری به نقل از منبع امنیتی: اینکه آیزنکوت بدون دستیابی به توافقی درباره زمان حمله به ایران، از آمریکا بازگردد، یک شکست برای اسرائیل خواهد بود": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=3 happened=False scope=world: ادعای رسانه‌ای درباره گمانه‌زنی امنیتی و فاقد تصمیم قطعی دولتی",
-      "topic": "سیاست",
-      "until": 1797471211.805836
     },
     "v5|اذعان عربستان به کشته شدن یکی از سربازانش در حملات یمن": {
       "ok": true,
@@ -2328,12 +2348,6 @@
       "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: تهران: غیرمجاز ساخت وساز، اجرای حکم تخریب کم",
       "topic": "قضایی",
       "until": 1797474849.3000076
-    },
-    "v5|بلومبرگ: پوتین انتظار دارد نیرو های روسیه تا سال ۲۰۲۷، بخش باقی مانده منطقه دونباس را به کنترل خود درآورند و سپس، او آماده مذاکره برای پایان دادن به جنگ در اوکراین خواهد بود": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=3 happened=False scope=world: گمانه‌زنی رسانه‌ای و پیش‌بینی بلندمدت درباره جنگ اوکراین",
-      "topic": "سیاست",
-      "until": 1797471211.8249385
     },
     "v5|بلیط فوریو؛ تجربه ای جدید از خرید اینترنتی بلیط اتوبوس": {
       "ok": false,
@@ -3232,6 +3246,18 @@
       "topic": "حادثه",
       "until": 1797478516.698451
     },
+    "v5|سنا طرح ممنوعیت فعالیت خودروسازان چینی در آمریکا را تا سال ۲۰۴۲ تصویب کرد": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=9 happened=True scope=world: US Senate bans Chinese car imports until 2042",
+      "topic": "اقتصاد",
+      "until": 1797559425.9340782
+    },
+    "v5|سناتور آمریکایی درباره مراودات خارجی کوشنر و ویتکاف تحقیق می کند": {
+      "ok": false,
+      "reason": "ai gemini/gemini-3.5-flash-lite score=5 happened=True scope=world: تحقیق سناتور آمریکایی درباره فرستادگان ترامپ اهمیت متوسطی دارد",
+      "topic": "سیاست",
+      "until": 1797559423.3848362
+    },
     "v5|سند توسعه گردشگری عشایری فارس تصویب شد": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=1 happened=True scope=local: Provincial development plan, lacks national or international strategic significance.",
@@ -3375,12 +3401,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=local: کاهش ترافیک در مرز بازرگان خبر محلی و کم‌اهمیت است.",
       "topic": "اقتصاد",
       "until": 1797491095.0541663
-    },
-    "v5|صندوق بین المللی پول: اقتصاد کشورهای حوزه خلیج فارس در پی جنگ آمریکا علیه ایران ۷.۸ درصد کوچک می شود/ انتظار می رود میانگین نرخ تورم در این کشورها از ۱.۲ درصد در سال ۲۰۲۵، به ۲.۹ د": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=world: گزارش رسمی صندوق بین‌المللی پول درباره شوک بزرگ اقتصادی در خلیج فارس",
-      "topic": "اقتصاد",
-      "until": 1797471211.8154562
     },
     "v5|ضرب الاجل ۳ ماهه برای تدوین سند دیپلماسی سلامت / اقدامات ایران در واکسیناسیون اتباع افغان": {
       "ok": false,
@@ -4533,25 +4553,6 @@
   },
   "_event_judge_log": [
     {
-      "head": "تداوم حملات اسرائیل به جنوب لبنان؛ حملات توپخانه ای و انفجارهای پیاپی ⚡️ اسرائیل در جنوب لبنان حملات توپخانه ا",
-      "id": "c3cc2b5cd5",
-      "match": "",
-      "model": "mistral/open-mistral-nemo",
-      "t": 1797386637,
-      "verdict": "new",
-      "why": "گزارش جدید از حملات اسرائیل به جنوب لبنان، بدون اشاره به یک رویداد خاص قبلی"
-    },
-    {
-      "confirm": "gemini/gemini-3.5-flash-lite:repeat",
-      "head": "حملات مرگبار هوایی روسیه به کی یف همزمان با تبادل زندانیان ⚡️ این حملات همزمان با اجرای توافق تبادل زندانیان م",
-      "id": "49ce5f11b8",
-      "match": "تبادل بزرگ ۵۰۰ اسیر جنگی میان روسیه و اوکراین",
-      "model": "mistral/open-mistral-nemo",
-      "t": 1797388472,
-      "verdict": "repeat",
-      "why": "تبادل زندانیان روسیه و اوکراین با حمایت آمریکا"
-    },
-    {
       "confirm": "gemini/gemini-3.1-flash-lite:update",
       "head": "حملات مرگبار هوایی روسیه به کی یف همزمان با تبادل زندانیان ⚡️ این حملات همزمان با اجرای توافق تبادل زندانیان م",
       "id": "49ce5f11b8",
@@ -5070,23 +5071,27 @@
       "t": 1797469515,
       "verdict": "new",
       "why": "موضوع جدید: تسلیحات اوکراین، بدون تکرار پیشین"
+    },
+    {
+      "head": "تصویب طرح ممنوعیت فعالیت خودروسازان چینی در آمریکا تا سال ۲۰۴۲ در سنا ⚡️ سنای آمریکا در روز چهارشنبه طرحی را ب",
+      "id": "6ea3ecefe3",
+      "match": "",
+      "model": "mistral/open-mistral-nemo",
+      "t": 1797473030,
+      "verdict": "new",
+      "why": "موضوع جدید: سیاست تجاری آمریکا و چین"
+    },
+    {
+      "head": "وزارت دادگستری آمریکا هدف یک سایبرحمله مبتنی بر هوش مصنوعی قرار گرفت ⚡️ وزارت دادگستری آمریکا تأیید کرد که یک ",
+      "id": "2d142d1a72",
+      "match": "",
+      "model": "mistral/open-mistral-nemo",
+      "t": 1797473054,
+      "verdict": "new",
+      "why": "سایبرحمله جدید به وزارت دادگستری آمریکا"
     }
   ],
   "_importance_rescue_log": [
-    {
-      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: President's statement, no concrete action taken",
-      "rescued": false,
-      "rule": "below-event-threshold",
-      "t": 1797437135,
-      "title": "آینده فناوری های نوین کشور در شیراز رقم می خورد"
-    },
-    {
-      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: کلاسیک تیم هندبال، پیروزی محلی",
-      "rescued": false,
-      "rule": "foreign-local-preselection",
-      "t": 1797437135,
-      "title": "سومین پیروزی متوالی تیم هندبال نام آوران مشهد"
-    },
     {
       "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: Vaccination teams sent to nomadic areas",
       "rescued": false,
@@ -5632,71 +5637,26 @@
       "rule": "no-concrete-event",
       "t": 1797471203,
       "title": "Baghdad’s balancing act: Iraq targets armed groups, courts US oil giants"
+    },
+    {
+      "ai": "ai gemini/gemini-3.5-flash-lite score=5 happened=True scope=world: تحقیق سناتور آمریکایی درباره فرستادگان ترامپ اهمیت متوسطی دارد",
+      "rescued": false,
+      "rule": "foreign-local-preselection",
+      "t": 1797473023,
+      "title": "سناتور آمریکایی درباره مراودات خارجی کوشنر و ویتکاف تحقیق می کند"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Copyright lawsuit, minor entertainment news",
+      "rescued": false,
+      "rule": "no-concrete-event",
+      "t": 1797473024,
+      "title": "Two catchy songs, one familiar tune and a $10m dispute"
     }
   ],
   "_join_button_cleanup_done": true,
   "_mistral_nemo_purge_v1": 1792089848,
   "_mistral_nemo_purge_v2": 1792091005,
   "_published_heads": [
-    {
-      "h": [
-        "بلستک",
-        "جنب",
-        "در",
-        "شلک",
-        "شمل",
-        "فرند",
-        "مشک",
-        "کره"
-      ],
-      "t": 1797426383.0803127,
-      "title": "شلیک موشک بالستیک کره شمالی به سمت دریا ⚡️ ارتش کره جنوبی اعلام کرد که کره شمالی یک فروند موشک بالستیک به سمت دریا شلیک "
-    },
-    {
-      "h": [
-        "تد",
-        "جر",
-        "سربز",
-        "سعد",
-        "عربستن",
-        "چهرشنب",
-        "یمن",
-        "یک"
-      ],
-      "t": 1797426412.708695,
-      "title": "تأیید کشته شدن یک سرباز عربستانی در حملات یمن ⚡️ عربستان سعودی روز چهارشنبه از کشته شدن یکی از نیروهای نظامی خود در جریا"
-    },
-    {
-      "h": [
-        "بدن",
-        "تعمل",
-        "تکد",
-        "ختم",
-        "خرج",
-        "رب",
-        "ضررت",
-        "مذکر",
-        "مرک",
-        "ممکن"
-      ],
-      "t": 1797428119.1073403,
-      "title": "مارکو روبیو: پایان جنگ اوکراین بدون مذاکره با روسیه ممکن نیست ⚡️ مارکو روبیو وزیر امور خارجه آمریکا بر ضرورت تعامل با رو"
-    },
-    {
-      "h": [
-        "ارض",
-        "ازنکت",
-        "اشغل",
-        "ددر",
-        "سفر",
-        "مک",
-        "نخست",
-        "هکب",
-        "گد"
-      ],
-      "t": 1797428165.4545074,
-      "title": "دیدار سفیر آمریکا با گادی آیزنکوت در اراضی اشغالی ⚡️ مایک هاکابی، سفیر آمریکا در اراضی اشغالی، با گادی آیزنکوت، نخست وزی"
-    },
     {
       "h": [
         "اسپس",
@@ -6178,32 +6138,50 @@
       ],
       "t": 1797469516.2730343,
       "title": "درخواست معاون نخست وزیر ایتالیا برای توقف ارسال تسلیحات به اوکراین ⚡️ ماتئو سالوینی معاون نخست وزیر ایتالیا خواستار توقف"
+    },
+    {
+      "h": [
+        "ال",
+        "تصب",
+        "تلد",
+        "حدقل",
+        "خدر",
+        "خدرسز",
+        "رسند",
+        "سن",
+        "طرح",
+        "فرش",
+        "فعلت",
+        "متحد",
+        "ممنع",
+        "ممنعت",
+        "ورد",
+        "چهرشنب"
+      ],
+      "t": 1797473032.2337196,
+      "title": "تصویب طرح ممنوعیت فعالیت خودروسازان چینی در آمریکا تا سال ۲۰۴۲ در سنا ⚡️ سنای آمریکا در روز چهارشنبه طرحی را به تصویب رس"
+    },
+    {
+      "h": [
+        "تد",
+        "ددگستر",
+        "سبر",
+        "سبرحمل",
+        "سمن",
+        "قدم",
+        "مبتن",
+        "مصنع",
+        "نفذ",
+        "نهد",
+        "هدف",
+        "هش",
+        "وزرت"
+      ],
+      "t": 1797473056.0048192,
+      "title": "وزارت دادگستری آمریکا هدف یک سایبرحمله مبتنی بر هوش مصنوعی قرار گرفت ⚡️ وزارت دادگستری آمریکا تأیید کرد که یک سامانه قدی"
     }
   ],
   "_published_incidents": [
-    {
-      "a": [
-        "ارزش",
-        "اسپن",
-        "الم",
-        "اژنس",
-        "تدرک",
-        "خرد",
-        "خردر",
-        "قرردد",
-        "ملرد",
-        "هلند",
-        "پترت",
-        "پشتبن"
-      ],
-      "cities": [],
-      "kind": "attack",
-      "places": [],
-      "regions": [],
-      "t": 1797397612.2017007,
-      "title": "خرید موشک های پاتریوت توسط آلمان و سه کشور اروپایی به ارزش ۲.۴۲ میلیارد یورو ⚡️ آلمان، هلند، اسپانیا و سوئد در قراردادی ",
-      "toll": 0
-    },
     {
       "a": [
         "اعتمد",
@@ -6498,96 +6476,30 @@
       "t": 1797462336.6769073,
       "title": "حمله اسرائیل به نزدیکی یک مدرسه دخترانه در غزه ⚡️ حمله هوایی اسرائیل به یک آشپزخانه خیریه در مجاورت یک مدرسه دخترانه در ",
       "toll": 0
+    },
+    {
+      "a": [
+        "ددگستر",
+        "سبر",
+        "سبرحمل",
+        "قدم",
+        "مبتن",
+        "مصنع",
+        "نفذ",
+        "نهد",
+        "وزرت"
+      ],
+      "cities": [],
+      "kind": "cyber",
+      "places": [],
+      "regions": [],
+      "t": 1797473056.0145733,
+      "title": "وزارت دادگستری آمریکا هدف یک سایبرحمله مبتنی بر هوش مصنوعی قرار گرفت ⚡️ وزارت دادگستری آمریکا تأیید کرد که یک سامانه قدی",
+      "toll": 0
     }
   ],
   "_published_incidents_v2": true,
   "_published_stories": [
-    {
-      "k": [
-        "اجر",
-        "ار",
-        "اقتصد",
-        "بخش",
-        "برنم",
-        "بنک",
-        "تحقق",
-        "تسع",
-        "تنع",
-        "جهت",
-        "حمد",
-        "خصص",
-        "خم",
-        "درفت",
-        "دلت",
-        "دنبل",
-        "رش",
-        "سرم",
-        "سزم",
-        "سست",
-        "شرکت",
-        "طرح",
-        "فرش",
-        "مجلس",
-        "مدر",
-        "مردم",
-        "مرکز",
-        "مشرکت",
-        "معمل",
-        "مقس",
-        "مقمت",
-        "مل",
-        "نفت",
-        "همهنگ",
-        "ورد",
-        "وزرت",
-        "وکر",
-        "پشتبن",
-        "کسب",
-        "گذر"
-      ],
-      "t": 1797341774.1269677,
-      "title": "طرح ورود بخش خصوصی به معاملات نفت خام پشتیبانی اجرایی دریافت کرد ⚡️ حمید مقیسه، مدیر سرمایه گذاری و توسعه کسب وکار شرکت "
-    },
-    {
-      "k": [
-        "ابظب",
-        "اتش",
-        "اسر",
-        "اغز",
-        "امد",
-        "انجم",
-        "اکرن",
-        "برقرر",
-        "بزرگترن",
-        "بلرس",
-        "تبدل",
-        "ترمپ",
-        "تفق",
-        "جنب",
-        "جنگ",
-        "دنلد",
-        "ردد",
-        "رس",
-        "زندن",
-        "صرت",
-        "عمل",
-        "مبدل",
-        "مذکر",
-        "مفقت",
-        "مقت",
-        "منسبت",
-        "نفر",
-        "هزر",
-        "هستند",
-        "همزم",
-        "ولدمر",
-        "پتن",
-        "کشر",
-        "گفتگ"
-      ],
-      "t": 1797341786.1648676,
-      "title": "روسیه و اوکراین برای بزرگترین تبادل اسیران جنگی آماده می شوند ⚡️ روسیه و اوکراین در حال انجام بزرگترین عملیات تبادل زندا"
-    },
     {
       "k": [
         "اتش",
@@ -9385,6 +9297,73 @@
       ],
       "t": 1797469516.260428,
       "title": "درخواست معاون نخست وزیر ایتالیا برای توقف ارسال تسلیحات به اوکراین ⚡️ ماتئو سالوینی معاون نخست وزیر ایتالیا خواستار توقف"
+    },
+    {
+      "k": [
+        "ال",
+        "امرک",
+        "تصب",
+        "تلد",
+        "حدقل",
+        "خدر",
+        "خدرسز",
+        "رسند",
+        "سن",
+        "طرح",
+        "فرش",
+        "فعلت",
+        "متحد",
+        "ممنع",
+        "ممنعت",
+        "ورد",
+        "چن",
+        "چهرشنب"
+      ],
+      "t": 1797473032.2238538,
+      "title": "تصویب طرح ممنوعیت فعالیت خودروسازان چینی در آمریکا تا سال ۲۰۴۲ در سنا ⚡️ سنای آمریکا در روز چهارشنبه طرحی را به تصویب رس"
+    },
+    {
+      "k": [
+        "اخر",
+        "اسب",
+        "استفد",
+        "افزر",
+        "ال",
+        "امرک",
+        "انجم",
+        "بخش",
+        "تحلل",
+        "تد",
+        "حدث",
+        "حمل",
+        "دد",
+        "ددگستر",
+        "دلت",
+        "سبر",
+        "سبرحمل",
+        "سستفد",
+        "سمن",
+        "فل",
+        "قدم",
+        "مبتن",
+        "متحد",
+        "مج",
+        "محسب",
+        "مصنع",
+        "مکرسفت",
+        "نرم",
+        "نفذ",
+        "نهد",
+        "هدف",
+        "هش",
+        "هکر",
+        "وزرت",
+        "وزرتخن",
+        "پذر",
+        "پگ"
+      ],
+      "t": 1797473055.9950337,
+      "title": "وزارت دادگستری آمریکا هدف یک سایبرحمله مبتنی بر هوش مصنوعی قرار گرفت ⚡️ وزارت دادگستری آمریکا تأیید کرد که یک سامانه قدی"
     }
   ],
   "_telegram_errors": [
@@ -9998,7 +9977,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1797471096
+    "at": 1797472917
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -10013,13 +9992,13 @@
     "last_status": 402
   },
   "gemini:gemini-3.6-flash": {
-    "disabled_until": 1797471797,
-    "last_failure": 1797471197,
-    "last_status": 429
+    "disabled_until": 1797473322.0,
+    "last_failure": 1797473022,
+    "last_status": 599
   },
   "gemini:gemini-3.8-flash": {
-    "disabled_until": 1797471793,
-    "last_failure": 1797471193,
+    "disabled_until": 1797473603,
+    "last_failure": 1797473003,
     "last_status": 429
   },
   "github:openai/gpt-4.1-mini": {
