@@ -1,26 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1797545103
-    },
-    {
-      "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1797545107
-    },
-    {
-      "e": "EDITOR BATCH groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1797545107
-    },
-    {
-      "e": "EDITOR BATCH: 5/5 via gemini/gemini-3.5-flash-lite",
-      "t": 1797545112
-    },
-    {
-      "e": "AI PACE: groq:openai/gpt-oss-120b held 9x, groq:openai/gpt-oss-20b held 8x",
-      "t": 1797545174
-    },
-    {
       "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
       "t": 1797548615
     },
@@ -159,32 +139,52 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 7x, groq:openai/gpt-oss-20b held 7x",
       "t": 1797550429
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1797554079
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1797554079
+    },
+    {
+      "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1797554080
+    },
+    {
+      "e": "EDITOR BATCH: 3/3 via groq/openai/gpt-oss-20b",
+      "t": 1797554082
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 7x, groq:openai/gpt-oss-20b held 1x",
+      "t": 1797554156
     }
   ],
   "_ai_pace": {
     "gemini:gemini-3.1-flash-lite": {
       "day": "2026-12-17",
-      "n": 105
+      "n": 106
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-17",
-      "n": 180
+      "n": 182
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-17",
-      "n": 73
+      "n": 76
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-12-17",
-      "n": 74
+      "n": 77
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-18",
-      "n": 5
+      "n": 6
     },
     "groq:openai/gpt-oss-20b": {
-      "day": "2026-12-17",
-      "n": 90
+      "day": "2026-12-18",
+      "n": 6
     },
     "openrouter:*": {
       "day": "2026-12-17",
@@ -493,16 +493,50 @@
       }
     },
     "2026-12-18": {
-      "groq:openai/gpt-oss-120b": {
-        "429": 0,
-        "calls": 5,
-        "ok": 5,
-        "other": 0
-      },
-      "mistral:open-mistral-nemo": {
+      "gemini:gemini-3.1-flash-lite": {
         "429": 0,
         "calls": 1,
         "ok": 1,
+        "other": 0
+      },
+      "gemini:gemini-3.5-flash-lite": {
+        "429": 0,
+        "calls": 2,
+        "ok": 2,
+        "other": 0
+      },
+      "gemini:gemini-3.6-flash": {
+        "429": 2,
+        "calls": 2,
+        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
+        "ok": 0,
+        "other": 0
+      },
+      "gemini:gemini-3.8-flash": {
+        "429": 3,
+        "calls": 3,
+        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
+        "ok": 0,
+        "other": 0
+      },
+      "groq:openai/gpt-oss-120b": {
+        "429": 0,
+        "calls": 6,
+        "ok": 6,
+        "other": 0
+      },
+      "groq:openai/gpt-oss-20b": {
+        "429": 0,
+        "calls": 6,
+        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
+        "ok": 4,
+        "other": 2
+      },
+      "mistral:open-mistral-nemo": {
+        "429": 1,
+        "calls": 4,
+        "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
+        "ok": 3,
         "other": 0
       }
     }
@@ -1336,6 +1370,12 @@
       "topic": "آب و هوا",
       "until": 1797559425.943386
     },
+    "v5|google knew schools and parents wouldn't like gemini being forced on kids, report says": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=world: Google knew parents disliked forced AI, report claims",
+      "topic": "فناوری",
+      "until": 1797640480.3398902
+    },
     "v5|google restricts how many search results logged-out users can see on desktop": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=True scope=world: Minor product update; does not constitute a global-scale tech event.",
@@ -1353,6 +1393,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=True scope=local: Local collapse of health response in a specific Congolese town.",
       "topic": "سلامت",
       "until": 1797590133.5670629
+    },
+    "v5|iran war live: eight oil tankers hit in hormuz in record single-day toll": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=9 happened=True scope=world: Eight tankers hit in Hormuz, record daily toll",
+      "topic": "نظامی",
+      "until": 1797640482.1646523
     },
     "v5|iran war pushed global coal use to a record high": {
       "ok": true,
@@ -2167,6 +2213,12 @@
       "topic": "آب و هوا",
       "until": 1797590119.5973856
     },
+    "v5|بازار مسکن ترکیه خلوت شد": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: کاهش فروش خانه در ترکیه",
+      "topic": "اقتصاد",
+      "until": 1797640479.6952252
+    },
     "v5|بازتاب سفر وزیر خارجه؛ دیپلماسی اقتصادی و تقویت همکاری های سیاسی و امنیتی ایران با آفریقا": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=iran_national: سفر وزیر خارجه به آفریقا، بدون توافق مهم",
@@ -2709,12 +2761,6 @@
       "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: روند عادی سفر رئیس‌جمهور، تصمیم مهمی نیست",
       "topic": "سیاست",
       "until": 1797618864.9922664
-    },
-    "v5|دگرگونی سهم تولیدکنندگان بزرگ در بازار نفت": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=5 happened=True scope=world: پیش‌بینی اداره انرژی آمریکا درباره سهم تولید نفت",
-      "topic": "اقتصاد",
-      "until": 1797554081.9509764
     },
     "v5|دیدار تیم های دیدار تراکتور و نساجی": {
       "ok": false,
@@ -3724,6 +3770,12 @@
       "topic": "سیاست",
       "until": 1797636361.310907
     },
+    "v5|نماینده کنگره آمریکا: ترامپ و همسرش از افشای اسناد پرونده اپستین وحشت دارند": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=world: speculative political comment, no concrete decision",
+      "topic": "سیاست",
+      "until": 1797640479.1596735
+    },
     "v5|نپال خواستار تحقیقات بین المللی درباره کشته شدن نظامیانش در جنوب سوریه شد": {
       "ok": true,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=world: درخواست رسمی یک کشور برای تحقیقات درباره کشته شدن نظامیان.",
@@ -4186,11 +4238,23 @@
       "topic": "ورزش",
       "until": 1797615309.9303005
     },
+    "v5|کمیته های مقاومت فلسطین: شورای صلح مسئول تداوم فاجعه انسانی در غزه است": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=2 happened=False scope=world: Palestinian groups blame peace council",
+      "topic": "سیاست",
+      "until": 1797640482.1873333
+    },
     "v5|کنار رفتن نتانیاهو چه تغییری در روابط آمریکا و اسرائیل ایجاد می کند؟": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=False scope=world: Speculative analysis piece regarding political changes and future relations.",
       "topic": "سیاست",
       "until": 1797608083.7439766
+    },
+    "v5|گرانی دارو و کاهش کیفیت خوراک بر سلامت دام تأثیر گذاشته است": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=2 happened=False scope=local: Drug price hike hurts livestock health",
+      "topic": "اقتصاد",
+      "until": 1797640482.1772523
     },
     "v5|گردشگری بوشهر؛ از زخم جنگ تا فرصت احیا": {
       "ok": false,
@@ -4340,6 +4404,10 @@
       "reason": "content_duplicate",
       "until": 1797572006.5566342
     },
+    "انفجار چهارمین نفتکش متخلف در تنگه هرمز؛ هشدار جدی به شناور های متخلف!": {
+      "reason": "content_duplicate",
+      "until": 1797575756.2332778
+    },
     "بودجه دفاعی آمریکا برای نخستین بار در ۶۵ سال اخیر در آستانه تصویب نشدن قرار گرفت": {
       "reason": "content_duplicate",
       "until": 1797550515.0549138
@@ -4404,24 +4472,6 @@
     }
   },
   "_event_judge_log": [
-    {
-      "head": "درخواست معاون نخست وزیر ایتالیا برای توقف ارسال تسلیحات به اوکراین ⚡️ ماتئو سالوینی معاون نخست وزیر ایتالیا خو",
-      "id": "25bc6ef90f",
-      "match": "",
-      "model": "mistral/open-mistral-nemo",
-      "t": 1797469515,
-      "verdict": "new",
-      "why": "موضوع جدید: تسلیحات اوکراین، بدون تکرار پیشین"
-    },
-    {
-      "head": "تصویب طرح ممنوعیت فعالیت خودروسازان چینی در آمریکا تا سال ۲۰۴۲ در سنا ⚡️ سنای آمریکا در روز چهارشنبه طرحی را ب",
-      "id": "6ea3ecefe3",
-      "match": "",
-      "model": "mistral/open-mistral-nemo",
-      "t": 1797473030,
-      "verdict": "new",
-      "why": "موضوع جدید: سیاست تجاری آمریکا و چین"
-    },
     {
       "head": "وزارت دادگستری آمریکا هدف یک سایبرحمله مبتنی بر هوش مصنوعی قرار گرفت ⚡️ وزارت دادگستری آمریکا تأیید کرد که یک ",
       "id": "2d142d1a72",
@@ -4949,30 +4999,28 @@
       "t": 1797550426,
       "verdict": "new",
       "why": "طرح موضوع جدید مربوط به فرمانده کنترل تردد تنگه هرمز است."
+    },
+    {
+      "confirm": "gemini/gemini-3.1-flash-lite:repeat",
+      "head": "انفجار چهارمین نفتکش متخلف در تنگه هرمز؛ هشدار جدی به شناور های متخلف! ⚡️ نفتکش متخلف در تنگه هرمز انفجار خورد",
+      "id": "0ddece8110",
+      "match": "حماس: طرح صلح بدون پایان بحران انسانی در غزه بی معناست",
+      "model": "mistral/open-mistral-nemo",
+      "t": 1797554133,
+      "verdict": "repeat",
+      "why": "نفتکش متخلف در تنگه هرمز انفجار کرد"
+    },
+    {
+      "head": "انفجار چهارمین نفتکش متخلف در تنگه هرمز؛ هشدار جدی به شناور های متخلف! ⚡️ نفتکش متخلف در تنگه هرمز انفجار خورد",
+      "id": "0ddece8110",
+      "match": "ایران: نفتکش های غیرقانونی در تنگه هرمز هدف حمله قرار گرفتند",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "t": 1797554156,
+      "verdict": "repeat",
+      "why": "رخداد انفجار و حمله به نفتکش‌ها در تنگه هرمز قبلاً پوشش داده شده است."
     }
   ],
   "_importance_rescue_log": [
-    {
-      "ai": "ai gemini/gemini-3.1-flash-lite score=2 happened=True scope=local: Routine remarks by a local official on national unity.",
-      "rescued": false,
-      "rule": "local-routine-low-value",
-      "t": 1797522065,
-      "title": "امام جمعه شیراز: انسجام ملی، خواسته رهبر انقلاب است و باید حفظ شود"
-    },
-    {
-      "ai": "ai gemini/gemini-3.1-flash-lite score=2 happened=True scope=local: موضوع محلی و تکراری مربوط به اراضی شهرک زیتون تهران",
-      "rescued": false,
-      "rule": "local-routine-low-value",
-      "t": 1797522068,
-      "title": "تشریح آخرین وضعیت حقوقی شهرک زیتون در محدوده پارک ملی سرخه حصار"
-    },
-    {
-      "ai": "ai gemini/gemini-3.1-flash-lite score=2 happened=True scope=iran_national: Routine administrative statement by a deputy minister regarding sports planning.",
-      "rescued": false,
-      "rule": "routine-metaphorical-topic",
-      "t": 1797522073,
-      "title": "معاون وزیر ورزش: نمی توان برای همه مناطق کشور نسخه یکسان توسعه ورزشی پیچید"
-    },
     {
       "ai": "ai gemini/gemini-3.5-flash-lite score=7 happened=True scope=iran_national: دستگیری باند قاچاق سلاح با هدف عملیات تروریستی",
       "rescued": true,
@@ -5511,6 +5559,27 @@
       "rule": "strict-source-below-importance(7<10)",
       "t": 1797552281,
       "title": "بیش از نیمی از شاغلان کشور در بخش خدمات فعالیت می کنند"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=world: speculative political comment, no concrete decision",
+      "rescued": false,
+      "rule": "foreign-local-preselection",
+      "t": 1797554079,
+      "title": "نماینده کنگره آمریکا: ترامپ و همسرش از افشای اسناد پرونده اپستین وحشت دارند"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: کاهش فروش خانه در ترکیه",
+      "rescued": false,
+      "rule": "foreign-local-preselection",
+      "t": 1797554079,
+      "title": "بازار مسکن ترکیه خلوت شد"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=world: Google knew parents disliked forced AI, report claims",
+      "rescued": false,
+      "rule": "routine-metaphorical-topic",
+      "t": 1797554080,
+      "title": "Google knew schools and parents wouldn't like Gemini being forced on kids, report says"
     }
   ],
   "_join_button_cleanup_done": true,
@@ -10401,7 +10470,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1797552104
+    "at": 1797553881
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -10421,8 +10490,8 @@
     "last_status": 429
   },
   "gemini:gemini-3.8-flash": {
-    "disabled_until": 1797550556,
-    "last_failure": 1797549956,
+    "disabled_until": 1797554698,
+    "last_failure": 1797554098,
     "last_status": 429
   },
   "github:openai/gpt-4.1-mini": {
