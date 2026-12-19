@@ -1,22 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1797636241
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1797636241
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1797636248
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1797636248
-    },
-    {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 6x, groq:openai/gpt-oss-20b held 6x",
       "t": 1797636262
     },
@@ -159,6 +143,22 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 2x",
       "t": 1797645875
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1797648015
+    },
+    {
+      "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1797648016
+    },
+    {
+      "e": "EDITOR BATCH: 2/2 via groq/openai/gpt-oss-20b",
+      "t": 1797648018
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 2x",
+      "t": 1797648018
     }
   ],
   "_ai_pace": {
@@ -180,11 +180,11 @@
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-19",
-      "n": 12
+      "n": 14
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-12-19",
-      "n": 12
+      "n": 14
     },
     "openrouter:*": {
       "day": "2026-12-18",
@@ -521,16 +521,16 @@
       },
       "groq:openai/gpt-oss-120b": {
         "429": 0,
-        "calls": 12,
+        "calls": 14,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 9,
+        "ok": 11,
         "other": 3
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 12,
+        "calls": 14,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 6,
+        "ok": 8,
         "other": 6
       },
       "mistral:open-mistral-nemo": {
@@ -1299,12 +1299,6 @@
       "topic": "قضایی",
       "until": 1797654850.855871
     },
-    "v5|board of peace and cairo sign deal to train new gaza police force in egypt": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.1-flash-lite score=7 happened=True scope=world: Significant international agreement regarding post-war governance and security in Gaza.",
-      "topic": "سیاست",
-      "until": 1797647638.1484191
-    },
     "v5|chinese chef liang jie cai, who was killed in subway attack, remembered at nyc memorial": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=3 happened=True scope=world: مراسم یادبود محلی برای قربانی یک حادثه.",
@@ -1530,6 +1524,12 @@
       "topic": "جامعه",
       "until": 1797670082.3188872
     },
+    "v5|«فرامرز صدیقی» درگذشت": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: Actor died of cardiac arrest at home.",
+      "topic": "سلامت",
+      "until": 1797734415.9840522
+    },
     "v5|«پس از این همه سال» روایت عشق بهزاد پروین قدس، عکاس پیشکسوت تبریزی به رهبر شهید": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=local: اکران مستند محلی و فرهنگی در تبریز اهمیت ملی ندارد.",
@@ -1541,6 +1541,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=4 happened=False scope=iran_national: Analysis and investigative reporting on economic trends, not a specific event.",
       "topic": "اقتصاد",
       "until": 1797671130.77672
+    },
+    "v5|آب گیری تالاب گاوخونی پس از ۲۰ سال": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Local wetland water project, not national significance",
+      "topic": "آب و هوا",
+      "until": 1797734415.3490407
     },
     "v5|آتش سوزی خودروی پژو پارس در بلوار هاشمیه مشهد": {
       "ok": false,
@@ -1937,12 +1943,6 @@
       "reason": "ai groq/openai/gpt-oss-120b batch score=1 happened=True scope=iran_national: political request, not concrete decision",
       "topic": "سلامت",
       "until": 1797649438.365582
-    },
-    "v5|انتقاد از آمریکا برای محدودیت در انتقال هوایی دارو به ایران": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-20b batch score=2 happened=False scope=iran_national: انتقاد برای محدودیت انتقال دارو",
-      "topic": "سلامت",
-      "until": 1797647639.0761287
     },
     "v5|اندریک خواهان جدایی از رئال مادرید؛ مخالفت مورینیو با انتقال ۸۰ میلیون": {
       "ok": false,
@@ -2421,6 +2421,12 @@
       "topic": "حادثه",
       "until": 1797674733.6170242
     },
+    "v5|جاخالی دادن راننده از پهپاد اوکراینی در جاده ای در لوگانسک": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=2 happened=True scope=world: Ukrainian drone narrowly missed car in Luhansk, no injuries.",
+      "topic": "نظامی",
+      "until": 1797734418.1200082
+    },
     "v5|جانشین فرمانده قرارگاه ثارالله: دشمن در حال طراحی اتفاقی مانند دی ماه ۱۴۰۴ است / برنامه ریزی کودتاچیان همان ۸۰ هزار کشته ای بود که الان مطرح می کنند": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=False scope=iran_national: Routine rhetoric and speculation about future threats without concrete action.",
@@ -2859,6 +2865,12 @@
       "topic": "آب و هوا",
       "until": 1797698141.4681401
     },
+    "v5|زلزله ۴.۸ ریشتری افغانستان را لرزاند": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=2 happened=True scope=world: 4.8 magnitude earthquake in Afghanistan, no casualties reported.",
+      "topic": "آب و هوا",
+      "until": 1797734418.1073494
+    },
     "v5|سامانه بارشی تا یکشنبه در کشور فعال است / تهران برفی می شود / پیش بینی کاهش دما تا منفی ۲ درجه": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=False scope=iran_national: Routine weather forecast; not a major disaster.",
@@ -3182,12 +3194,6 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=False scope=world: تحلیل و گمانه‌زنی یک پژوهشگر درباره آینده سیاسی.",
       "topic": "سیاست",
       "until": 1797698141.5422049
-    },
-    "v5|قانون جامع پرستاری در انتظار تصویب مجلس / تاکید بر ارتقای کیفیت خدمات و حفظ حقوق مردم": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-20b batch score=2 happened=False scope=iran_national: قانون در انتظار تصویب",
-      "topic": "سلامت",
-      "until": 1797647639.0681288
     },
     "v5|قدردانی فرمانده هوافضای سپاه از مردم کرمانشاه": {
       "ok": false,
@@ -3666,6 +3672,12 @@
       "topic": "ورزش",
       "until": 1797692673.0309083
     },
+    "v5|هلاکو: ۲۰ درصد غرفه های اکسپو گلستان به تعاونی ها اختصاص دارد": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Local expo booth allocation to cooperatives, limited impact",
+      "topic": "اقتصاد",
+      "until": 1797734414.7202785
+    },
     "v5|هوش مصنوعی با یکسان سازی فرهنگی، تفاوت های منحصربه فرد و انسانی را می بلعند/ تهاجم موذیانه زیستی هوش مصنوعی به فرهنگ متکثر": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=1 happened=False scope=world: Opinion piece and theoretical analysis on AI, not a concrete event.",
@@ -3953,12 +3965,6 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=False scope=world: Financial forecast and analysis, not a concrete policy decision.",
       "topic": "اقتصاد",
       "until": 1797660311.9681556
-    },
-    "v5|گوشی جدید شما ممکن است کاملا نو نباشد": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=1 happened=False scope=local: Consumer advice, no significant event",
-      "topic": "فناوری",
-      "until": 1797647627.1929052
     },
     "v5|گولان: نتانیاهو عامل تحریک خشونت های خیابانی است": {
       "ok": false,
@@ -4664,27 +4670,6 @@
   ],
   "_importance_rescue_log": [
     {
-      "ai": "ai groq/openai/gpt-oss-20b score=8 happened=True scope=world: Israeli PM declares nuclear prevention top priority",
-      "rescued": true,
-      "rule": "below-event-threshold",
-      "t": 1797617111,
-      "title": "لفاظی نخست وزیر رژیم صهیونیستی علیه ایران"
-    },
-    {
-      "ai": "ai groq/openai/gpt-oss-120b score=3 happened=True scope=iran_national: Minister announces steel sector reconstruction completed, limited national impact",
-      "rescued": false,
-      "rule": "below-event-threshold",
-      "t": 1797617112,
-      "title": "وزیر صمت: عمده بازسازی صنایع فولادی کشور تمام شده است"
-    },
-    {
-      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: Road blocked by landslide, caution advised",
-      "rescued": false,
-      "rule": "strict-source-below-importance(7<10)",
-      "t": 1797617113,
-      "title": "ریزش کوه در محور کوهسرخ ـ نیشابور"
-    },
-    {
       "ai": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=local: پیام تسلیت مقام دولتی برای درگذشت یک چهره علمی",
       "rescued": false,
       "rule": "low-value",
@@ -5222,6 +5207,27 @@
       "rule": "strict-source-below-importance(9<10)",
       "t": 1797645850,
       "title": "کیانمهر: اکسپو گلستان زمینه ساز نفوذ در بازار ۲ میلیارد نفری منطقه است"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Local expo booth allocation to cooperatives, limited impact",
+      "rescued": false,
+      "rule": "strict-source-below-importance(9<10)",
+      "t": 1797648014,
+      "title": "هلاکو: ۲۰ درصد غرفه های اکسپو گلستان به تعاونی ها اختصاص دارد"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Local wetland water project, not national significance",
+      "rescued": false,
+      "rule": "no-concrete-event",
+      "t": 1797648015,
+      "title": "آب گیری تالاب گاوخونی پس از ۲۰ سال"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: Actor died of cardiac arrest at home.",
+      "rescued": false,
+      "rule": "no-concrete-event",
+      "t": 1797648015,
+      "title": "«فرامرز صدیقی» درگذشت"
     }
   ],
   "_join_button_cleanup_done": true,
@@ -9308,7 +9314,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1797646970
+    "at": 1797647844
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
