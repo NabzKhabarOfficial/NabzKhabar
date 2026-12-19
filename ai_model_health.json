@@ -1,18 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR BATCH: 2/2 via gemini/gemini-3.1-flash-lite",
-      "t": 1797635094
-    },
-    {
-      "e": "AI PACE: groq:openai/gpt-oss-120b held 7x, groq:openai/gpt-oss-20b held 6x",
-      "t": 1797635111
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1797636224
-    },
-    {
       "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
       "t": 1797636224
     },
@@ -159,32 +147,44 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 5x, groq:openai/gpt-oss-20b held 4x",
       "t": 1797640496
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
+      "t": 1797644034
+    },
+    {
+      "e": "EDITOR BATCH: 3/3 via groq/openai/gpt-oss-120b",
+      "t": 1797644035
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 9x, groq:openai/gpt-oss-20b held 6x",
+      "t": 1797644138
     }
   ],
   "_ai_pace": {
     "gemini:gemini-3.1-flash-lite": {
       "day": "2026-12-18",
-      "n": 110
+      "n": 114
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-18",
-      "n": 187
+      "n": 192
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-18",
-      "n": 68
+      "n": 74
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-12-18",
-      "n": 68
+      "n": 74
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-19",
-      "n": 7
+      "n": 10
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-12-19",
-      "n": 6
+      "n": 10
     },
     "openrouter:*": {
       "day": "2026-12-18",
@@ -494,74 +494,55 @@
     "2026-12-19": {
       "gemini:gemini-3.1-flash-lite": {
         "429": 0,
-        "calls": 1,
-        "ok": 1,
+        "calls": 5,
+        "ok": 5,
         "other": 0
       },
       "gemini:gemini-3.5-flash-lite": {
         "429": 0,
-        "calls": 7,
-        "ok": 7,
-        "other": 0
+        "calls": 12,
+        "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
+        "ok": 11,
+        "other": 1
       },
       "gemini:gemini-3.6-flash": {
-        "429": 3,
-        "calls": 3,
+        "429": 9,
+        "calls": 9,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "ok": 0,
         "other": 0
       },
       "gemini:gemini-3.8-flash": {
-        "429": 3,
-        "calls": 3,
+        "429": 9,
+        "calls": 9,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "ok": 0,
         "other": 0
       },
       "groq:openai/gpt-oss-120b": {
         "429": 0,
-        "calls": 7,
+        "calls": 10,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 5,
-        "other": 2
+        "ok": 7,
+        "other": 3
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 6,
-        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 3,
-        "other": 3
+        "calls": 10,
+        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"ma",
+        "ok": 5,
+        "other": 5
       },
       "mistral:open-mistral-nemo": {
-        "429": 0,
-        "calls": 4,
-        "ok": 4,
+        "429": 3,
+        "calls": 10,
+        "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
+        "ok": 7,
         "other": 0
       }
     }
   },
   "_daily_items": [
-    {
-      "label": "خبر",
-      "level": 4,
-      "t": 1797467702.4508982,
-      "title": "تمدید ماموریت فرستاده ویژه آمریکا در عراق و سوریه",
-      "urgent": false
-    },
-    {
-      "label": "نظامی",
-      "level": 5,
-      "t": 1797467721.7491472,
-      "title": "مبهم بودن هویت مهاجمان به سه کشتی و ادعای مشارکت کشورهای عربی در حمله به ایران",
-      "urgent": false
-    },
-    {
-      "label": "نظامی",
-      "level": 4,
-      "t": 1797469516.2832897,
-      "title": "درخواست معاون نخست وزیر ایتالیا برای توقف ارسال تسلیحات به اوکراین",
-      "urgent": false
-    },
     {
       "label": "خبر",
       "level": 4,
@@ -1268,6 +1249,20 @@
       "t": 1797640495.41361,
       "title": "ایران آمریکا را به مسلح کردن مخالفان متهم کرد",
       "urgent": false
+    },
+    {
+      "label": "اقتصاد",
+      "level": 3,
+      "t": 1797644052.9748695,
+      "title": "نشست وزرای خارجه ۴+۴ در برلین؛ وزیر خارجه آلمان: ایران تجارت جهانی را به گروگان گرفته است",
+      "urgent": false
+    },
+    {
+      "label": "خبر",
+      "level": 3,
+      "t": 1797644093.023767,
+      "title": "مسمومیت ۵۱ نفر با گاز مونوکسیدکربن در تالاری در مینودشت",
+      "urgent": false
     }
   ],
   "_digest_last_date": "2026-12-18",
@@ -1346,6 +1341,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=7 happened=True scope=world: Official government decision regarding national defense against potential military intervention.",
       "topic": "نظامی",
       "until": 1797656702.8888035
+    },
+    "v5|death toll from mudslide in peruvian andes rises to 21": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=7 happened=True scope=world: Peruvian mudslide kills 21, major natural disaster",
+      "topic": "آب و هوا",
+      "until": 1797730435.9251535
     },
     "v5|eff calls on google to let everyone turn off ai in search, launches an ai-removing extension": {
       "ok": false,
@@ -1865,15 +1866,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=world: مرگ ۳۳ نفر در انفجار معدن هند، حادثه بزرگ جهانی.",
       "topic": "حادثه",
       "until": 1797658456.4190974
-    },
-    "v5|افزایش حملات ایران در تنگه هرمز؛ توقف ناو جورج بوش در تایلند برای تعطیلات کریسمس لغو شد": {
-      "happened": true,
-      "ok": true,
-      "reason": "ai gemini/gemini-3.1-flash-lite score=8 happened=True scope=world: لغو توقف ناو آمریکایی به دلیل افزایش تنش‌های نظامی در خاورمیانه",
-      "scope": "world",
-      "score": 8,
-      "topic": "نظامی",
-      "until": 1797642242.608191
     },
     "v5|افزایش ۵۴ درصدی بودجه نظامی ژاپن به رکورد ۴۱۰ میلیارد دلار / تقابل توکیو با قدرت نظامی چین و تهدیدهای روسیه و کره شمالی": {
       "ok": true,
@@ -3429,6 +3421,12 @@
       "topic": "حادثه",
       "until": 1797663848.9060588
     },
+    "v5|مسمومیت ۵۱ نفر با گاز مونوکسیدکربن در تالاری در مینودشت": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=7 happened=True scope=world: Mass poisoning kills dozens, major health disaster",
+      "topic": "حادثه",
+      "until": 1797730435.8884096
+    },
     "v5|مسکو شرط گسترش آتش بس موقت به منطقه دریای سیاه را اعلام کرد": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=True scope=world: Routine official remark; does not set a new strategic position.",
@@ -3590,6 +3588,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: Official diplomatic meeting regarding Iran's nuclear and regional security issues.",
       "topic": "سیاست",
       "until": 1797699975.4584093
+    },
+    "v5|نشست وزرای خارجه ۴+ ۴ در برلین؛ وزیر خارجه آلمان: ایران تجارت جهانی را به گروگان گرفته است": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=8 happened=True scope=world: Foreign ministers condemn shipping attacks, high international impact",
+      "topic": "سیاست",
+      "until": 1797730435.8757532
     },
     "v5|نظری: سفرهای استانی نباید به بازدید و وعده ختم شود": {
       "ok": false,
@@ -3825,6 +3829,12 @@
       "topic": "ورزش",
       "until": 1797662086.5756266
     },
+    "v5|پرونده اپستین؛ چرا جمهوری خواهان کنگره در برابر ترامپ ایستادند؟": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-20b score=8 happened=True scope=world: Legislative repeal of Epstein documents law",
+      "topic": "سیاست",
+      "until": 1797730434.6383693
+    },
     "v5|پرچم گردانی مردم خمین در شب ۲۹۳ تجدیدعهد با آرمان های انقلاب و رهبری": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=local: مراسم محلی پرچم‌گردانی در خمین فاقد اهمیت ملی است.",
@@ -4053,12 +4063,6 @@
       "topic": "حادثه",
       "until": 1797708886.437966
     },
-    "v5|۲۹۲ شب پایداری مردم چناران با وجود بارش شدید باران": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=local: خبر محلی و نمایشی از تجمع در چناران اهمیت ملی ندارد.",
-      "topic": "جامعه",
-      "until": 1797642238.5095036
-    },
     "v5|۳۵۰ تیم در مسابقات رباتیک شرق کشور شرکت کردند": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=1 happened=True scope=local: برگزاری مسابقات منطقه‌ای رباتیک در سطح محلی و استانی",
@@ -4109,86 +4113,22 @@
     }
   },
   "_editorial_blocks": {
-    "at least 15 migrants dead as dinghy hits rocks off italian island": {
-      "reason": "content_duplicate",
-      "until": 1797633386.7455306
-    },
-    "serbia raises death toll from arms factory explosions to 16 people": {
-      "at": 1797624357.6843903,
-      "reason": "ai_unavailable_foreign",
-      "until": 1797625557.6843903
-    },
-    "why iran is demanding compensation from five arab countries over iran war": {
-      "reason": "content_duplicate",
-      "until": 1797627931.2494316
+    "death toll from mudslide in peruvian andes rises to 21": {
+      "at": 1797644138.622205,
+      "reason": "final_guard:ai-contradiction",
+      "until": 1797665738.622205
     },
     "آتش سوزی نفتکش متخلف در شرق تنگه هرمز": {
       "reason": "content_duplicate",
       "until": 1797645851.2955253
     },
-    "آمریکا تحریم های جدید علیه ایران اعمال کرد": {
-      "reason": "content_duplicate",
-      "until": 1797642305.4796486
-    },
     "آیزنکوت جلوگیری از دستیابی ایران به سلاح هسته ای را اولویت اصلی رژیم اسرائیل دانست": {
       "reason": "content_duplicate",
       "until": 1797651310.7883086
     },
-    "اجماع بی سابقه کنگره آمریکا ضد ترامپ": {
-      "reason": "content_duplicate",
-      "until": 1797640528.9523451
-    },
-    "ادامه تروریسم اقتصادی آمریکا علیه ایران با اعمال تحریم های جدید": {
-      "reason": "content_duplicate",
-      "until": 1797638742.761835
-    },
-    "ایران حمله رژیم صهیونیستی به نیروهای حافظ صلح سازمان ملل در سوریه را به شدت محکوم کرد": {
-      "reason": "content_duplicate",
-      "until": 1797642312.18764
-    },
-    "بانوان آلیش کار ایران با ۷ مدال نایب قهرمان جهان شدند": {
-      "reason": "content_duplicate",
-      "until": 1797642347.9067757
-    },
-    "بانک مرکزی روسیه نرخ بهره را روی ۱۴ درصد نگه داشت / کاهش ظرفیت تولید اقتصاد روسیه در پی حملات اوکراین": {
-      "reason": "content_duplicate",
-      "until": 1797636904.7329528
-    },
-    "تصاویر و جزئیات ضبط تجهیزات جنگی حشدالشعبی توسط ارتش عراق": {
-      "reason": "content_duplicate",
-      "until": 1797627976.3162227
-    },
-    "تعداد جان باختگان حادثه تیراندازی نماز جمعه زیرکوه به چهار نفر افزایش یافت": {
-      "reason": "content_duplicate",
-      "until": 1797627941.9378164
-    },
-    "تیراندازی در نماز جمعه حاجی آباد در زیرکوه چهار کشته و شماری مجروح برجای گذاشت": {
-      "reason": "content_duplicate",
-      "until": 1797633366.857311
-    },
     "تیراندازی در نماز جمعه شهری در خراسان جنوبی؛ رئیس اداره ارشاد زیرکوه و سه نفر دیگر کشته شدند": {
       "reason": "content_duplicate",
-      "until": 1797642363.4977493
-    },
-    "حداقل حقوق کارکنان دولت در سال ۱۴۰۶ با افزایش ۶۰ درصدی به ۳۰ میلیون تومان می رسد": {
-      "reason": "content_duplicate",
-      "until": 1797626062.621651
-    },
-    "حزب الله لبنان: هر نیروی بین المللی خارج از چارچوب قطعنامه ۱۷۰۱ را نیروی اشغالگر می دانیم": {
-      "reason": "content_duplicate",
-      "until": 1797644094.3884346
-    },
-    "روایت شاهدان عینی از تیراندازی در حاجی آباد زیرکوه": {
-      "reason": "content_duplicate",
-      "until": 1797636916.415663
-    },
-    "رویترز: نفت در سایه نگرانی ها درباره عرضه، در مسیر ثبت رشد هفتگی بیش از ۵ درصدی": {
-      "reason": "content_duplicate",
-      "until": 1797624375.5683339
-    },
-    "شهادت ۲ کودک یمنی در حمله عربستان به منزلی در تعز": {
-      "reason": "content_duplicate",
-      "until": 1797626050.1067824
+      "until": 1797665708.8828197
     },
     "محکومیت حمله رژیم صهیونیستی به نیرو های حافظ صلح سازمان ملل در سوریه": {
       "reason": "content_duplicate",
@@ -4198,18 +4138,6 @@
       "reason": "content_duplicate",
       "until": 1797647715.5013163
     },
-    "مصر: نشست برلین بر بحران غزه و جنگ علیه ایران متمرکز است": {
-      "reason": "content_duplicate",
-      "until": 1797633362.9372942
-    },
-    "مصر: کاهش تنش و ازسرگیری مذاکرات ایران و آمریکا تنها راه پایان جنگ است": {
-      "reason": "content_duplicate",
-      "until": 1797633353.4774723
-    },
-    "نشست برلین پایان یافت/تاکید بر دیپلماسی و تکرار مطالبات غرب از ایران": {
-      "reason": "content_duplicate",
-      "until": 1797635218.2338686
-    },
     "واکنش حزب الله به قطعنامه شورای امنیت: به هر نیرویی جز یونیفل در جنوب لبنان حمله خواهیم کرد": {
       "reason": "content_duplicate",
       "until": 1797658411.4163296
@@ -4218,39 +4146,12 @@
       "reason": "content_duplicate",
       "until": 1797649503.0641577
     },
-    "گاردین: کنگره به ترامپ پشت کرد": {
-      "reason": "content_duplicate",
-      "until": 1797626053.4591293
-    },
     "گفت وگوی آیزنکوت و مودی درباره ایران": {
       "reason": "content_duplicate",
       "until": 1797647720.6217635
-    },
-    "۲۱ کشته بر اثر رانش زمین در پرو": {
-      "reason": "content_duplicate",
-      "until": 1797644101.9033818
     }
   },
   "_event_judge_log": [
-    {
-      "head": "فرمانده کنترل تردد تنگه هرمز: بازگشایی تنگه تنها با دستور فرمانده کل قوا ممکن است ⚡️ فرمانده کنترل تردد تنگه ه",
-      "id": "f6fb1ef58f",
-      "match": "",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "t": 1797550426,
-      "verdict": "new",
-      "why": "طرح موضوع جدید مربوط به فرمانده کنترل تردد تنگه هرمز است."
-    },
-    {
-      "confirm": "gemini/gemini-3.1-flash-lite:repeat",
-      "head": "انفجار چهارمین نفتکش متخلف در تنگه هرمز؛ هشدار جدی به شناور های متخلف! ⚡️ نفتکش متخلف در تنگه هرمز انفجار خورد",
-      "id": "0ddece8110",
-      "match": "حماس: طرح صلح بدون پایان بحران انسانی در غزه بی معناست",
-      "model": "mistral/open-mistral-nemo",
-      "t": 1797554133,
-      "verdict": "repeat",
-      "why": "نفتکش متخلف در تنگه هرمز انفجار کرد"
-    },
     {
       "head": "انفجار چهارمین نفتکش متخلف در تنگه هرمز؛ هشدار جدی به شناور های متخلف! ⚡️ نفتکش متخلف در تنگه هرمز انفجار خورد",
       "id": "0ddece8110",
@@ -4778,16 +4679,27 @@
       "t": 1797640493,
       "verdict": "new",
       "why": "نوشته جدید در مورد ادعای ایران است، بدون اشاره به یک رویداد قبلی"
+    },
+    {
+      "head": "نشست وزرای خارجه ۴+۴ در برلین؛ وزیر خارجه آلمان: ایران تجارت جهانی را به گروگان گرفته است ⚡️ وزیر خارجه آلمان،",
+      "id": "54a7cc8f15",
+      "match": "عراقچی: ادبیات تحریک آمیز مانع موفقیت نشست برلین است",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "t": 1797644051,
+      "verdict": "reaction",
+      "why": "German Foreign Minister's statement is a reaction to the Berlin meeting."
+    },
+    {
+      "head": "مسمومیت ۵۱ نفر با گاز مونوکسیدکربن در تالاری در مینودشت ⚡️ ۵۱ نفر به دلیل نشت گاز مونوکسیدکربن در تالار پذیرای",
+      "id": "d093c72db1",
+      "match": "",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "t": 1797644091,
+      "verdict": "new",
+      "why": "This is a new carbon monoxide poisoning incident in Minudasht."
     }
   ],
   "_importance_rescue_log": [
-    {
-      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: Local chess tournament, no national significance",
-      "rescued": false,
-      "rule": "routine-metaphorical-topic",
-      "t": 1797615277,
-      "title": "شطرنج سریع با حضور ۱۴۰ ورزشکار در کرج برگزار شد"
-    },
     {
       "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: Snowy roads reported in Khorasan Razavi.",
       "rescued": false,
@@ -5340,55 +5252,19 @@
       "rule": "low-value",
       "t": 1797642236,
       "title": "جشن تولد نوه رهبر شهید در دویست و نود و سومین اجتماع شبانه زنجانی ها"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-20b score=8 happened=True scope=world: Legislative repeal of Epstein documents law",
+      "rescued": true,
+      "rule": "foreign-local-preselection",
+      "t": 1797644034,
+      "title": "پرونده اپستین؛ چرا جمهوری خواهان کنگره در برابر ترامپ ایستادند؟"
     }
   ],
   "_join_button_cleanup_done": true,
   "_mistral_nemo_purge_v1": 1792089848,
   "_mistral_nemo_purge_v2": 1792091005,
   "_published_heads": [
-    {
-      "h": [
-        "الش",
-        "برنز",
-        "جهن",
-        "دمن",
-        "رقبت",
-        "شدند",
-        "قهرمن",
-        "مدل",
-        "مسبق",
-        "مفق",
-        "نقر",
-        "هند",
-        "کسب",
-        "گر"
-      ],
-      "t": 1797599158.8997223,
-      "title": "کسب دو مدال نقره و برنز توسط بانوان کشتی گیر ایران در مسابقات جهانی هند ⚡️ بانوان کشتی گیر ایران در دومین روز از رقابت ه"
-    },
-    {
-      "h": [
-        "احرز",
-        "اسسنم",
-        "انتخب",
-        "تثبت",
-        "ترندز",
-        "جهن",
-        "جگ",
-        "ددگر",
-        "رست",
-        "رشت",
-        "سختر",
-        "صلحت",
-        "عل",
-        "فدرسن",
-        "مجمع",
-        "مدرت",
-        "کمت"
-      ],
-      "t": 1797599167.3235152,
-      "title": "انتخاب علی دادگر به ریاست کمیته اساسنامه فدراسیون جهانی تیراندازی ⚡️ علی دادگر، رئیس فدراسیون تیراندازی ایران، با انتخاب"
-    },
     {
       "h": [
         "ادب",
@@ -5802,6 +5678,45 @@
       ],
       "t": 1797640495.4006033,
       "title": "ایران آمریکا را به مسلح کردن مخالفان متهم کرد ⚡️ تهران با متهم کردن واشینگتن به تجهیز مخالفان، از کشف و ضبط نزدیک به پان"
+    },
+    {
+      "h": [
+        "الم",
+        "برلن",
+        "تجرت",
+        "تنگ",
+        "جهن",
+        "خرج",
+        "نشست",
+        "هرمز",
+        "ودفل",
+        "گرگ",
+        "یه"
+      ],
+      "t": 1797644052.9651127,
+      "title": "نشست وزرای خارجه ۴+۴ در برلین؛ وزیر خارجه آلمان: ایران تجارت جهانی را به گروگان گرفته است ⚡️ وزیر خارجه آلمان، یوهان واد"
+    },
+    {
+      "h": [
+        "تلر",
+        "دزن",
+        "دلل",
+        "دچر",
+        "رست",
+        "شدند",
+        "شهرست",
+        "قم",
+        "مسممت",
+        "مندشت",
+        "منکسدکربن",
+        "نشت",
+        "نفر",
+        "وقع",
+        "پذر",
+        "گز"
+      ],
+      "t": 1797644093.0139577,
+      "title": "مسمومیت ۵۱ نفر با گاز مونوکسیدکربن در تالاری در مینودشت ⚡️ ۵۱ نفر به دلیل نشت گاز مونوکسیدکربن در تالار پذیرایی قائم واق"
     }
   ],
   "_published_incidents": [
@@ -6111,155 +6026,6 @@
   ],
   "_published_incidents_v2": true,
   "_published_stories": [
-    {
-      "k": [
-        "اخر",
-        "ار",
-        "استندرد",
-        "اسرل",
-        "انتقد",
-        "تت",
-        "تصف",
-        "حفظ",
-        "دپلم",
-        "دگن",
-        "سزم",
-        "سکت",
-        "شدند",
-        "شرم",
-        "صف",
-        "صلح",
-        "عل",
-        "محمد",
-        "ملل",
-        "مند",
-        "نر",
-        "همچن",
-        "پشن",
-        "چهر",
-        "کرکن",
-        "کشت",
-        "کمسر",
-        "یک"
-      ],
-      "t": 1797510969.428875,
-      "title": "دیپلمات پیشین سازمان ملل درباره کشته شدن یکی از کارکنان این سازمان انتقاد کرد ⚡️ محمد صفا، دیپلمات پیشین سازمان ملل، در "
-    },
-    {
-      "k": [
-        "ار",
-        "ارتش",
-        "ارش",
-        "اسلم",
-        "اقدم",
-        "امر",
-        "امرک",
-        "انتخب",
-        "اند",
-        "اکرم",
-        "تجز",
-        "تصرح",
-        "تکد",
-        "جغرف",
-        "جمهر",
-        "حمل",
-        "خط",
-        "خه",
-        "خهد",
-        "رست",
-        "رنم",
-        "سخنگ",
-        "سرتپ",
-        "شکست",
-        "صرت",
-        "فر",
-        "فرتر",
-        "قبلت",
-        "مجب",
-        "مجدد",
-        "محسبت",
-        "محمد",
-        "مصنع",
-        "منجر",
-        "منطق",
-        "نسبت",
-        "هرگن",
-        "هش",
-        "هشدر",
-        "وشنگتن",
-        "پسخ",
-        "پهپد",
-        "کبند"
-      ],
-      "s": "هشدار سخنگوی ارتش",
-      "t": 1797512708.6991374,
-      "title": "هشدار سخنگوی ارتش: هرگونه حمله آمریکا، به شکست جمهوری خواهان در انتخابات منجر خواهد شد ⚡️ امیر سرتیپ محمد اکرمی نیا سخنگ"
-    },
-    {
-      "k": [
-        "احتسب",
-        "ار",
-        "ارزش",
-        "افزد",
-        "اقتصد",
-        "ال",
-        "امر",
-        "بخش",
-        "بدن",
-        "تثر",
-        "تحت",
-        "ثبت",
-        "حسب",
-        "خدم",
-        "دخل",
-        "درصد",
-        "دفتر",
-        "رشد",
-        "صنع",
-        "محصل",
-        "مدرکل",
-        "مرکز",
-        "معدن",
-        "منف",
-        "مه",
-        "نخست",
-        "نخلص",
-        "نرخ",
-        "نفت",
-        "نم",
-        "کهش"
-      ],
-      "t": 1797512740.5149817,
-      "title": "ثبت نرخ رشد اقتصادی منفی در شش ماهه نخست سال ۱۴۰۵ ⚡️ مدیرکل دفتر حساب های اقتصادی مرکز آمار ایران از منفی شدن نرخ رشد مح"
-    },
-    {
-      "k": [
-        "اجد",
-        "اجر",
-        "اع",
-        "اقدم",
-        "انحلل",
-        "انگلس",
-        "تغر",
-        "جگزن",
-        "در",
-        "دلت",
-        "سختر",
-        "سن",
-        "طرح",
-        "قرن",
-        "مجلس",
-        "مردم",
-        "منتخب",
-        "نخست",
-        "هفت",
-        "وزر",
-        "پرلم",
-        "کنن"
-      ],
-      "t": 1797512771.1429524,
-      "title": "طرح نخست وزیر انگلیس برای انحلال مجلس اعیان و ایجاد مجلس سنا ⚡️ نخست وزیر انگلیس در اقدامی برای تغییر ساختار هفت قرنی پا"
-    },
     {
       "k": [
         "ازد",
@@ -8862,6 +8628,83 @@
       ],
       "t": 1797640495.387352,
       "title": "ایران آمریکا را به مسلح کردن مخالفان متهم کرد ⚡️ تهران با متهم کردن واشینگتن به تجهیز مخالفان، از کشف و ضبط نزدیک به پان"
+    },
+    {
+      "k": [
+        "ار",
+        "ارپ",
+        "الم",
+        "انتقد",
+        "برلن",
+        "برگزر",
+        "تجر",
+        "تجرت",
+        "تقف",
+        "تنگ",
+        "جلس",
+        "جهن",
+        "حمل",
+        "خرج",
+        "خرمن",
+        "خستر",
+        "خند",
+        "سگر",
+        "شدند",
+        "عبس",
+        "عرقچ",
+        "مخرب",
+        "نتج",
+        "نشست",
+        "هرمز",
+        "ودفل",
+        "وزر",
+        "چهر",
+        "کشت",
+        "کشر",
+        "گرگ",
+        "یه"
+      ],
+      "t": 1797644052.9546738,
+      "title": "نشست وزرای خارجه ۴+۴ در برلین؛ وزیر خارجه آلمان: ایران تجارت جهانی را به گروگان گرفته است ⚡️ وزیر خارجه آلمان، یوهان واد"
+    },
+    {
+      "k": [
+        "احمر",
+        "است",
+        "استفد",
+        "امدد",
+        "تجهز",
+        "تلر",
+        "حدث",
+        "حضر",
+        "دزن",
+        "دلل",
+        "دچر",
+        "رست",
+        "رسدگ",
+        "شدند",
+        "شدگ",
+        "شهرست",
+        "عملت",
+        "قم",
+        "محل",
+        "مسمم",
+        "مسممت",
+        "مندشت",
+        "منکسدکربن",
+        "نر",
+        "نشت",
+        "نفر",
+        "هلل",
+        "وضعت",
+        "وقع",
+        "پذر",
+        "گز",
+        "گلست",
+        "یفتند"
+      ],
+      "t": 1797644092.931048,
+      "title": "مسمومیت ۵۱ نفر با گاز مونوکسیدکربن در تالاری در مینودشت ⚡️ ۵۱ نفر به دلیل نشت گاز مونوکسیدکربن در تالار پذیرایی قائم واق"
     }
   ],
   "_telegram_errors": [
@@ -9475,7 +9318,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1797642082
+    "at": 1797643886
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -9489,14 +9332,23 @@
     "last_failure": 1791935762,
     "last_status": 402
   },
+  "gemini:gemini-3.1-flash-lite": {
+    "last_quality_failure": 1797644114,
+    "last_status": 422
+  },
+  "gemini:gemini-3.5-flash-lite": {
+    "disabled_until": 1797644369.0,
+    "last_failure": 1797644069,
+    "last_status": 503
+  },
   "gemini:gemini-3.6-flash": {
-    "disabled_until": 1797641067,
-    "last_failure": 1797640467,
+    "disabled_until": 1797644664,
+    "last_failure": 1797644064,
     "last_status": 429
   },
   "gemini:gemini-3.8-flash": {
-    "disabled_until": 1797641063,
-    "last_failure": 1797640463,
+    "disabled_until": 1797644660,
+    "last_failure": 1797644060,
     "last_status": 429
   },
   "github:openai/gpt-4.1-mini": {
@@ -9510,6 +9362,10 @@
     "last_error": "bad body JSONDecodeError: OK\r\n",
     "last_failure": 1791936876,
     "last_status": 599
+  },
+  "groq:openai/gpt-oss-20b": {
+    "last_quality_failure": 1797644060,
+    "last_status": 422
   },
   "groq:qwen/qwen3-32b": {
     "disabled_until": 1792151656.0,
@@ -9615,11 +9471,6 @@
     "disabled_until": 1797624417,
     "last_failure": 1797624357,
     "last_status": 422
-  },
-  "openrouter:open-mistral-nemo": {
-    "disabled_until": 1797624877,
-    "last_failure": 1797624277,
-    "last_status": 429
   },
   "openrouter:openrouter/free": {
     "disabled_until": 1797624401,
