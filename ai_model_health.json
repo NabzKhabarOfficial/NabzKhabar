@@ -1,26 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "AI PACE: groq:openai/gpt-oss-120b held 9x, groq:openai/gpt-oss-20b held 8x",
-      "t": 1797717921
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1797719639
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1797719640
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1797719640
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1797719640
-    },
-    {
       "e": "EDITOR GATE gemini/gemini-3.8-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
       "t": 1797719640
     },
@@ -159,6 +139,26 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 1x",
       "t": 1797725079
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1797725406
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
+      "t": 1797725407
+    },
+    {
+      "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1797725408
+    },
+    {
+      "e": "EDITOR BATCH: 2/2 via groq/openai/gpt-oss-20b",
+      "t": 1797725409
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 2x",
+      "t": 1797725409
     }
   ],
   "_ai_pace": {
@@ -168,7 +168,7 @@
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-19",
-      "n": 191
+      "n": 192
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-19",
@@ -184,7 +184,7 @@
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-12-20",
-      "n": 3
+      "n": 5
     },
     "openrouter:*": {
       "day": "2026-12-19",
@@ -493,8 +493,8 @@
       },
       "gemini:gemini-3.5-flash-lite": {
         "429": 0,
-        "calls": 1,
-        "ok": 1,
+        "calls": 2,
+        "ok": 2,
         "other": 0
       },
       "gemini:gemini-3.6-flash": {
@@ -520,10 +520,10 @@
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 3,
+        "calls": 5,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 1,
-        "other": 2
+        "ok": 2,
+        "other": 3
       },
       "mistral:open-mistral-nemo": {
         "429": 1,
@@ -1318,6 +1318,12 @@
       "topic": "جامعه",
       "until": 1797757480.7219596
     },
+    "v5|iran claims the us is arming dissidents. is it true?": {
+      "ok": false,
+      "reason": "ai gemini/gemini-3.5-flash-lite score=3 happened=True scope=iran_national: ادعای امنیتی بدون سند قطعی و جزئیات مهم",
+      "topic": "نظامی",
+      "until": 1797811808.0053053
+    },
     "v5|iran war live: tehran accuses us of arming dissidents, seizes weapons": {
       "happened": true,
       "ok": true,
@@ -1380,6 +1386,12 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=world: Disaster with 11 dead in Ecuador, major world news.",
       "topic": "حادثه",
       "until": 1797762955.9307623
+    },
+    "v5|seven killed as hasina’s supporters clash with bangladeshi security forces": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=2 happened=True scope=local: Protest clash, 7 killed, 60 injured in Bangladesh",
+      "topic": "سیاست",
+      "until": 1797811809.2501433
     },
     "v5|thousands demonstrate against eisenkot’s government in israel": {
       "ok": false,
@@ -3928,6 +3940,12 @@
       "topic": "نظامی",
       "until": 1797792229.6608145
     },
+    "v5|نیویورک تایمز:سازمان های اطلاعاتی آمریکا،روسیه رادر انفجار کارخانه ای درصربستان متهم کردند": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=1 happened=False scope=world: US intel claims Russian involvement in Serbian factory blasts",
+      "topic": "سیاست",
+      "until": 1797811809.2655933
+    },
     "v5|نیکزاد: برنامه های وزیر پیشنهادی نفت برای افزایش تولید و صادرات امیدوارکننده است": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=True scope=iran_national: Routine political opinion on a ministerial candidate's proposed plans.",
@@ -4586,47 +4604,9 @@
       "reason": "content_duplicate",
       "until": 1797735959.5382361
     },
-    "is israel funding five palestinian armed groups accused of gaza war crimes?": {
-      "at": 1797689162.3310645,
-      "reason": "final_guard:media-source",
-      "until": 1797710762.3310645
-    },
-    "israel launches large-scale ‘military operation’ in occupied west bank": {
-      "reason": "content_duplicate",
-      "until": 1797694538.1789536
-    },
-    "israeli air attack on central gaza kills mother and her teenage daughter": {
-      "reason": "content_duplicate",
-      "until": 1797699974.009588
-    },
-    "two killed by israeli strike on southern lebanon as un peacekeepers to exit": {
-      "reason": "content_duplicate",
-      "until": 1797718007.6839883
-    },
-    "us soldier who won $400,000 on polymarket from maduro bet convicted of wire fraud": {
-      "at": 1797676679.716253,
-      "reason": "final_guard:ai-contradiction",
-      "until": 1797698279.716253
-    },
-    "آتش سوزی در بیمارستان نظامی روسیه در ولگوگراد ۷ کشته بر جا گذاشت": {
-      "reason": "content_duplicate",
-      "until": 1797707159.1480355
-    },
     "آمریکا: پر کردن ذخایر اسرائیل پس از سال ها جنگ، ضروری است!": {
       "reason": "content_duplicate",
       "until": 1797739502.903493
-    },
-    "ابعاد زلزله ۷٫۴ ریشتری «هوکایدوی» ژاپن؛ تأسیسات هسته ای آسیب دید؟": {
-      "reason": "content_duplicate",
-      "until": 1797710762.3017664
-    },
-    "انفجار دو نفتکش متخلف در شرق تنگه هرمز؛ شمار شناورها به ۴ رسید": {
-      "reason": "content_duplicate",
-      "until": 1797719696.3256285
-    },
-    "انفجار دو نفتکش متخلف در شرق تنگه هرمز؛ شمار نفتکش های حادثه دیده به چهار فروند رسید": {
-      "reason": "content_duplicate",
-      "until": 1797723351.6948452
     },
     "انفجار مهیب در جایگاه سوخت نیجریه": {
       "reason": "content_duplicate",
@@ -4640,87 +4620,22 @@
       "reason": "content_duplicate",
       "until": 1797734176.570084
     },
-    "بن بست جنگ ایران، لایحه دفاعی هزار و ۱۵۰ میلیارد دلاری آمریکا را در خطر قرار داد / تهدید نخستین توقف پس از ۶۵ سال": {
-      "reason": "content_duplicate",
-      "until": 1797711963.2654092
-    },
     "بن زاید انتخاب آیزنکوت به نخست وزیری اسرائیل را به او تبریک گفت": {
       "reason": "content_duplicate",
       "until": 1797738229.3912804
-    },
-    "تداوم حملات رژیم صهیونیستی به غزه؛ شماری شهید و زخمی شدند": {
-      "reason": "content_duplicate",
-      "until": 1797721490.88612
-    },
-    "ترامپ در انتظار نظر آیزنکوت درباره حمله به ایران": {
-      "reason": "content_duplicate",
-      "until": 1797709031.9925776
-    },
-    "تصاویری از انفجار مهیب یک پمپ بنزین در نیجریه": {
-      "reason": "content_duplicate",
-      "until": 1797725110.5513656
-    },
-    "جزئیات حمله اسرائیل به زیرساخت گازی ایران": {
-      "reason": "content_duplicate",
-      "until": 1797710725.1660304
-    },
-    "جنگ در کنگره بر سر ایران": {
-      "reason": "content_duplicate",
-      "until": 1797689285.2964072
     },
     "حق بیمه عبور کشتی ها از تنگه هرمز تا ۴۰ برابر سطح پیش از جنگ افزایش یافته است": {
       "reason": "content_duplicate",
       "until": 1797726946.217558
     },
-    "حق بیمه عبور کشتی ها از تنگه هرمز تا ۴۰ برابر سطح پیش از جنگ افزایش یافته و برای هر سفر به ۶ تا ۱۰ میلیون دلار رسیده / دست کم ۳۷ حمله در ماه اکتبر، ۳۳ حمله در ماه نوامبر و تاکنون ۲": {
-      "reason": "content_duplicate",
-      "until": 1797719706.1583004
-    },
-    "خط ونشان رهبر دموکرات های سنا برای کاخ سفید: اولویت کنگره مهار جنگ فاجعه بار ترامپ علیه ایران است": {
-      "reason": "content_duplicate",
-      "until": 1797707170.8126523
-    },
-    "درخواست سوریه و نپال برای تحقیقات بین المللی مستقل درباره حمله به نیروهای آندوف": {
-      "reason": "content_duplicate",
-      "until": 1797705371.8023806
-    },
-    "درگیری پلیس و معترضان در بنگلادش ۶ کشته و بیش از ۵۰ زخمی بر جای گذاشت": {
-      "reason": "content_duplicate",
-      "until": 1797723343.526232
-    },
-    "دولت ترامپ برای فروش ۷ میلیارد دلار تسلیحات نظامی به اسرائیل اقدام کرده": {
-      "reason": "content_duplicate",
-      "until": 1797690241.4421396
-    },
     "روسیه به زیرساخت های انرژی و حمل ونقل ارتش اوکراین حمله کرد": {
       "reason": "content_duplicate",
       "until": 1797744814.0434668
     },
-    "سرلشکرعبداللهی: مردم آمریکا بدانند درصورت درگیری احتمالی جان فرزندانشان به مخاطره می افتد": {
-      "reason": "content_duplicate",
-      "until": 1797701803.0239534
-    },
-    "شورای امنیت حمله اسرائیل به نیروهای بین المللی در سوریه را محکوم کرد": {
-      "reason": "content_duplicate",
-      "until": 1797696380.662235
-    },
-    "طرح ۱۵ بندی دموکرات ها برای ۱۰۰ روز نخست در کنگره؛ از توقف جنگ ایران تا لغو تعرفه های ترامپ": {
-      "at": 1797678401.7766,
-      "reason": "final_guard:ai-contradiction",
-      "until": 1797700001.7766
-    },
-    "فایننشال تایمز: بن بست بر سر ایران، لایحه دفاعی آمریکا را برای نخستین بار در ۶۵ سال گذشته در آستانه تعلیق قرار داد / سناتورهای جمهوری خواه در تلاش هستند تا با دموکرات ها درباره جنگ": {
-      "reason": "content_duplicate",
-      "until": 1797719754.9294224
-    },
-    "قرارداد های میلیارددلاری سرمایه گذاری خارجی در حال تصویب و ورود به کشور است": {
-      "at": 1797672986.9271762,
-      "reason": "final_guard:dangling-lead",
-      "until": 1797694586.9271762
-    },
-    "موافقت آمریکا با فروش ۶ میلیارد دلار تسلیحات به رژیم صهیونیستی": {
-      "reason": "content_duplicate",
-      "until": 1797717967.595037
+    "زلزله ۵.۷ ریشتری شرق ترکیه را لرزاند": {
+      "at": 1797725409.7967942,
+      "reason": "policy_scope_blocked",
+      "until": 1797747009.7967942
     },
     "نیویورک تایمز: آمریکا، روسیه را مسئول انفجار در صربستان می داند": {
       "reason": "content_duplicate",
@@ -4729,10 +4644,6 @@
     "واشنگتن، روسیه را عامل انفجار صربستان می داند": {
       "reason": "content_duplicate",
       "until": 1797728751.379265
-    },
-    "کریس کونز، سناتور دموکرات: درباره چگونگی کشاندن ایالات متحده به جنگ با ایران توسط ترامپ تحقیق خواهیم کرد / چطور ممکن است متحدان ما در ناتو و شرکای ما در کشور های خلیج فارس به هیچ و": {
-      "reason": "content_duplicate",
-      "until": 1797709042.0722523
     },
     "یمن بنادر عربستان در دریای سرخ را تهدید به حمله کرد": {
       "reason": "content_duplicate",
@@ -5292,13 +5203,6 @@
   ],
   "_importance_rescue_log": [
     {
-      "ai": "ai groq/openai/gpt-oss-20b score=3 happened=True scope=iran_national: جدول لیگ برتر، تغییر در صدر",
-      "rescued": false,
-      "rule": "strict-source-below-importance(7<10)",
-      "t": 1797694494,
-      "title": "جدول رده بندی لیگ برتر در پایان هفته شانزدهم/ استقلال و پرسپولیس در صدر"
-    },
-    {
       "ai": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=local: خبر است استانی و مربوط به پیشرفت بیمارستان‌ها در کهگیلویه و بویراحمد",
       "rescued": false,
       "rule": "strict-source-below-importance(9<10)",
@@ -5850,6 +5754,13 @@
       "rule": "no-concrete-event",
       "t": 1797725062,
       "title": "Thousands Demonstrate Against Eisenkot’s Government in Israel"
+    },
+    {
+      "ai": "ai gemini/gemini-3.5-flash-lite score=3 happened=True scope=iran_national: ادعای امنیتی بدون سند قطعی و جزئیات مهم",
+      "rescued": false,
+      "rule": "no-concrete-event",
+      "t": 1797725408,
+      "title": "Iran claims the US is arming dissidents. Is it true?"
     }
   ],
   "_join_button_cleanup_done": true,
@@ -10257,7 +10168,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1797724894
+    "at": 1797725233
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
