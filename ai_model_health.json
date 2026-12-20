@@ -1,14 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1797721478
-    },
-    {
-      "e": "AI PACE: groq:openai/gpt-oss-120b held 2x, groq:openai/gpt-oss-20b held 2x",
-      "t": 1797721486
-    },
-    {
       "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
       "t": 1797723177
     },
@@ -159,6 +151,14 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 5x, groq:openai/gpt-oss-20b held 4x",
       "t": 1797726892
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
+      "t": 1797728654
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 1x",
+      "t": 1797728659
     }
   ],
   "_ai_pace": {
@@ -180,11 +180,11 @@
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-20",
-      "n": 6
+      "n": 8
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-12-20",
-      "n": 6
+      "n": 8
     },
     "openrouter:*": {
       "day": "2026-12-19",
@@ -513,23 +513,23 @@
       },
       "groq:openai/gpt-oss-120b": {
         "429": 0,
-        "calls": 6,
+        "calls": 8,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 4,
-        "other": 2
+        "ok": 5,
+        "other": 3
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 6,
+        "calls": 8,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 2,
+        "ok": 4,
         "other": 4
       },
       "mistral:open-mistral-nemo": {
         "429": 1,
-        "calls": 4,
+        "calls": 5,
         "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "ok": 3,
+        "ok": 4,
         "other": 0
       }
     }
@@ -1264,6 +1264,21 @@
       "topic": "جامعه",
       "until": 1797755739.6117156
     },
+    "v5|canadian supreme court says random traffic stops constitute racial discrimination": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=3 happened=True scope=local: قضایای عالی کانادا، تبعیض نژادی",
+      "topic": "قضایی",
+      "until": 1797815053.9179218
+    },
+    "v5|cuban president warns of ‘hell on earth’ if us invades": {
+      "happened": true,
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-20b score=8 happened=True scope=world: Cuban president threatens US invasion",
+      "scope": "world",
+      "score": 8,
+      "topic": "سیاست",
+      "until": 1797815055.456226
+    },
     "v5|death toll from mudslide in peruvian andes rises to 21": {
       "ok": true,
       "reason": "ai groq/openai/gpt-oss-120b batch score=7 happened=True scope=world: Peruvian mudslide kills 21, major natural disaster",
@@ -1323,15 +1338,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=3 happened=True scope=iran_national: ادعای امنیتی بدون سند قطعی و جزئیات مهم",
       "topic": "نظامی",
       "until": 1797811808.0053053
-    },
-    "v5|iran war live: tehran accuses us of arming dissidents, seizes weapons": {
-      "happened": true,
-      "ok": true,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=7 happened=True scope=iran_national: ادعای امنیتی ایران علیه آمریکا و توقیف تسلیحات",
-      "scope": "iran_national",
-      "score": 7,
-      "topic": "نظامی",
-      "until": 1797726885.300188
     },
     "v5|iran war live: tehran warns us of ‘greater’ risks if fighting resumes": {
       "ok": true,
@@ -2442,12 +2448,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=3 happened=True scope=iran_national: جلسه نمایندگان مجلس با وزیر پیشنهادی نفت و بررسی برنامه‌ها.",
       "topic": "اقتصاد",
       "until": 1797764710.9891107
-    },
-    "v5|جشن تولد نوه رهبر شهید در دویست و نود و سومین اجتماع شبانه زنجانی ها": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Local ceremony, no national significance",
-      "topic": "جامعه",
-      "until": 1797728636.441517
     },
     "v5|جفریز: اولویت کنگره جدید آمریکا پایان دادن به جنگ با ایران است": {
       "ok": true,
@@ -4596,6 +4596,10 @@
     }
   },
   "_editorial_blocks": {
+    "cuban president warns of ‘hell on earth’ if us invades": {
+      "reason": "content_duplicate",
+      "until": 1797750259.3510592
+    },
     "gaza family mourns mother and daughter killed in israeli strike": {
       "reason": "content_duplicate",
       "until": 1797746679.1110106
@@ -5207,13 +5211,6 @@
   ],
   "_importance_rescue_log": [
     {
-      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=iran_national: Advice on compliance, not a concrete event.",
-      "rescued": false,
-      "rule": "no-concrete-event",
-      "t": 1797696331,
-      "title": "صنایع برای فرار از جریمه ماده ۱۶، باید نیروگاه بسازند یا برق سبز بخرند"
-    },
-    {
       "ai": "ai groq/openai/gpt-oss-20b score=8 happened=True scope=world: US ends TPS for Somalis, policy change",
       "rescued": true,
       "rule": "foreign-local-preselection",
@@ -5765,6 +5762,13 @@
       "rule": "foreign-local-preselection",
       "t": 1797726876,
       "title": "India's Kumar extends Asia record as Aspinall shines"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=3 happened=True scope=local: قضایای عالی کانادا، تبعیض نژادی",
+      "rescued": false,
+      "rule": "foreign-local-preselection",
+      "t": 1797728653,
+      "title": "Canadian Supreme Court Says Random Traffic Stops Constitute Racial Discrimination"
     }
   ],
   "_join_button_cleanup_done": true,
@@ -10172,7 +10176,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1797726693
+    "at": 1797728495
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
