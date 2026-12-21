@@ -1,34 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR BATCH gemini/gemini-3.5-flash-lite: no usable verdict",
-      "t": 1797800696
-    },
-    {
-      "e": "EDITOR BATCH: 5/5 via gemini/gemini-3.1-flash-lite",
-      "t": 1797800700
-    },
-    {
-      "e": "AI PACE: groq:openai/gpt-oss-120b held 5x, groq:openai/gpt-oss-20b held 4x",
-      "t": 1797800704
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1797802459
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1797802459
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1797802460
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1797802460
-    },
-    {
       "e": "EDITOR GATE gemini/gemini-3.8-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
       "t": 1797802460
     },
@@ -159,32 +131,60 @@
     {
       "e": "EDITOR BATCH: 4/4 via groq/openai/gpt-oss-120b",
       "t": 1797811478
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1797813272
+    },
+    {
+      "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1797813272
+    },
+    {
+      "e": "EDITOR BATCH groq/openai/gpt-oss-20b: HTTP 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
+      "t": 1797813275
+    },
+    {
+      "e": "EDITOR BATCH gemini/gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=40)",
+      "t": 1797813315
+    },
+    {
+      "e": "EDITOR BATCH gemini/gemini-3.6-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
+      "t": 1797813315
+    },
+    {
+      "e": "EDITOR BATCH: 2/2 via gemini/gemini-3.5-flash-lite",
+      "t": 1797813320
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 3x",
+      "t": 1797813330
     }
   ],
   "_ai_pace": {
     "gemini:gemini-3.1-flash-lite": {
       "day": "2026-12-20",
-      "n": 114
+      "n": 115
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-20",
-      "n": 195
+      "n": 196
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-20",
-      "n": 84
+      "n": 85
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-12-20",
-      "n": 82
+      "n": 83
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-21",
-      "n": 5
+      "n": 6
     },
     "groq:openai/gpt-oss-20b": {
-      "day": "2026-12-20",
-      "n": 90
+      "day": "2026-12-21",
+      "n": 3
     },
     "openrouter:*": {
       "day": "2026-12-20",
@@ -485,35 +485,47 @@
       }
     },
     "2026-12-21": {
+      "gemini:gemini-3.1-flash-lite": {
+        "429": 0,
+        "calls": 1,
+        "ok": 1,
+        "other": 0
+      },
+      "gemini:gemini-3.5-flash-lite": {
+        "429": 0,
+        "calls": 1,
+        "ok": 1,
+        "other": 0
+      },
+      "gemini:gemini-3.6-flash": {
+        "429": 1,
+        "calls": 1,
+        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
+        "ok": 0,
+        "other": 0
+      },
       "groq:openai/gpt-oss-120b": {
         "429": 0,
-        "calls": 5,
-        "ok": 5,
+        "calls": 6,
+        "ok": 6,
         "other": 0
+      },
+      "groq:openai/gpt-oss-20b": {
+        "429": 0,
+        "calls": 3,
+        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
+        "ok": 1,
+        "other": 2
       },
       "mistral:open-mistral-nemo": {
         "429": 0,
-        "calls": 2,
-        "ok": 2,
+        "calls": 4,
+        "ok": 4,
         "other": 0
       }
     }
   },
   "_daily_items": [
-    {
-      "label": "ورزش",
-      "level": 4,
-      "t": 1797638611.798584,
-      "title": "دختر شطرنج باز ایران سهمیه قهرمانی جهان گرفت",
-      "urgent": false
-    },
-    {
-      "label": "قضایی",
-      "level": 4,
-      "t": 1797640495.41361,
-      "title": "ایران آمریکا را به مسلح کردن مخالفان متهم کرد",
-      "urgent": false
-    },
     {
       "label": "اقتصاد",
       "level": 3,
@@ -1248,6 +1260,13 @@
       "t": 1797809682.2302775,
       "title": "هشدار بریتانیا به ریاض پس از فرار دو دیپلمات سعودی متهم به تجاوز جنسی",
       "urgent": false
+    },
+    {
+      "label": "سیاست",
+      "level": 4,
+      "t": 1797813329.0131342,
+      "title": "عراقچی: ایرانیان در برابر تحریم های آمریکا تسلیم نخواهند شد",
+      "urgent": false
     }
   ],
   "_digest_last_date": "2026-12-20",
@@ -1257,6 +1276,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite score=2 happened=True scope=local: Minor human interest story with no national or strategic impact.",
       "topic": "ورزش",
       "until": 1797818685.7496963
+    },
+    "v5|8 popular '90s gadgets you can still experience today": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=local: nostalgic tech gadgets, no current event.",
+      "topic": "فناوری",
+      "until": 1797899672.7614744
     },
     "v5|a deadly virus nears a megacity": {
       "ok": false,
@@ -1357,29 +1382,17 @@
       "topic": "جامعه",
       "until": 1797833072.665955
     },
-    "v5|india's kumar extends asia record as aspinall shines": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.1-flash-lite score=2 happened=True scope=world: Minor international sports result not meeting first-tier news criteria.",
-      "topic": "ورزش",
-      "until": 1797813276.9236119
-    },
-    "v5|iran claims the us is arming dissidents. is it true?": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=3 happened=True scope=iran_national: ادعای امنیتی بدون سند قطعی و جزئیات مهم",
+    "v5|iran war live: araghchi says iranians will not kneel despite us sanctions": {
+      "ok": true,
+      "reason": "ai gemini/gemini-3.5-flash-lite batch score=8 happened=True scope=world: موضع‌گیری ارغچی و وقوع انفجار نفت‌کش‌ها در تنگه هرمز",
       "topic": "نظامی",
-      "until": 1797811808.0053053
+      "until": 1797899720.938485
     },
     "v5|iran war live: rubio says no closer to ending conflict, hormuz flows at 80%": {
       "ok": true,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: Official statements from high-level figures regarding regional conflict and security.",
       "topic": "سیاست",
       "until": 1797831347.3657165
-    },
-    "v5|iran war live: tehran warns us of ‘greater’ risks if fighting resumes": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=8 happened=True scope=world: Tehran's official warning to US on war risks and international escalation.",
-      "topic": "نظامی",
-      "until": 1797813281.2379339
     },
     "v5|israeli attacks kill 4 in gaza as eisenkot continues netanyahu’s policies": {
       "ok": true,
@@ -1458,12 +1471,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=world: انفجار بزرگ با ۱۶ کشته و درخواست تحقیقات بین‌المللی.",
       "topic": "حادثه",
       "until": 1797854785.1585202
-    },
-    "v5|seven killed as hasina’s supporters clash with bangladeshi security forces": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-20b batch score=2 happened=True scope=local: Protest clash, 7 killed, 60 injured in Bangladesh",
-      "topic": "سیاست",
-      "until": 1797811809.2501433
     },
     "v5|tens of thousands of hezbollah supporters stage mass protest in central beirut": {
       "ok": true,
@@ -1918,12 +1925,6 @@
       "topic": "اقتصاد",
       "until": 1797816789.9752595
     },
-    "v5|البخیتی: نیروهای مسلح یمن کنترل ۹۸ درصد استان تعز را در دست دارند": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=5 happened=True scope=world: اظهارات مقام انصارالله درباره کنترل استان تعز یمن",
-      "topic": "نظامی",
-      "until": 1797813272.7418158
-    },
     "v5|الجزیره: حمله اوکراین علیه پل کریمه/ حرکت قطارها متوقف شد/ روسیه: دشمن بیش از ۲۰۰ پهپاد و موشک شلیک کرد": {
       "ok": true,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: Major military escalation in the Russia-Ukraine war affecting critical infrastructure.",
@@ -2152,17 +2153,17 @@
       "topic": "فناوری",
       "until": 1797876234.8864274
     },
-    "v5|بازگشت ۷.۵ میلیارد کیلووات انرژی به چرخه صنعت برق": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=3 happened=True scope=iran_national: Routine utility PR and energy sector administrative report.",
-      "topic": "اقتصاد",
-      "until": 1797813281.2537246
-    },
     "v5|باشگاه بسکتبال ترکیه با یک گربه قرارداد مادام العمر بست": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=world: خبر حاشیه‌ای و سبک ورزشی، بدون اهمیت ملی یا بین‌المللی",
       "topic": "ورزش",
       "until": 1797822266.6529148
+    },
+    "v5|بدترین و برترین شرکت های هواپیمایی جهان در ۲۰۲۶": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=0 happened=False scope=local: رتبه‌بندی هواپیمایی، رویداد خبری نیست",
+      "topic": "اقتصاد",
+      "until": 1797899672.2172868
     },
     "v5|بدن با ۶ بار آب تنی در آب سرد به شوک سرما عادت می کند؛ فواید حمام یخ هنوز قطعی نیست": {
       "ok": false,
@@ -2815,6 +2816,12 @@
       "topic": "نظامی",
       "until": 1797870919.0608191
     },
+    "v5|دستیار سابق ترامپ: جنگ با ایران اشتباهی بزرگ و تمام عیار بود": {
+      "ok": false,
+      "reason": "ai gemini/gemini-3.5-flash-lite batch score=2 happened=False scope=world: اظهارنظر و تحلیل مقام سابق درباره جنگ",
+      "topic": "سیاست",
+      "until": 1797899720.9528291
+    },
     "v5|دفاع پزشکیان از وزیر پیشنهادی نفت در صحن مجلس": {
       "ok": true,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=8 happened=True scope=iran_national: دفاع رئیس‌جمهور از وزیر پیشنهادی در صحن مجلس یک رویداد سطح بالا است.",
@@ -2850,12 +2857,6 @@
       "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=world: دوبله‌گفت‌وگو، بدون تصمیم مهم",
       "topic": "سیاست",
       "until": 1797860129.931016
-    },
-    "v5|رئیس امارات و نخست وزیر رژیم صهیونیستی گفت و گو کردند": {
-      "ok": true,
-      "reason": "ai groq/openai/gpt-oss-120b score=8 happened=True scope=world: تماس رسمی رهبری دو کشور، گسترش روابط دوجانبه",
-      "topic": "سیاست",
-      "until": 1797813263.0155854
     },
     "v5|رئیس دادگستری تهران: برای بررسی ابعاد حادثه انفجار خودرو در صفادشت، دستورات لازم به مقامات قضایی و ضابطان مربوطه صادر شده": {
       "ok": true,
@@ -3919,12 +3920,6 @@
       "topic": "فناوری",
       "until": 1797843921.905279
     },
-    "v5|نیویورک تایمز:سازمان های اطلاعاتی آمریکا،روسیه رادر انفجار کارخانه ای درصربستان متهم کردند": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-20b batch score=1 happened=False scope=world: US intel claims Russian involvement in Serbian factory blasts",
-      "topic": "سیاست",
-      "until": 1797811809.2655933
-    },
     "v5|نیکزاد: افزایش ۶۰ درصدی حقوق هم نمی تواند قدرت خرید مردم را در برابر تورم ۹۰ درصدی جبران کند": {
       "ok": true,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=iran_national: اظهارنظر رسمی مقام ارشد مجلس درباره بحران تورم و حقوق",
@@ -4661,16 +4656,6 @@
   },
   "_event_judge_log": [
     {
-      "confirm": "gemini/gemini-3.5-flash-lite:update",
-      "head": "انگیزه عامل تیراندازی نمازجمعه زیرکوه اعلام شد ⚡️ عامل تیراندازی در مراسم نمازجمعه زیرکوه در استان خراسان جنوب",
-      "id": "c38255a915",
-      "match": "سخنگوی وزارت کشور: تیراندازی در نماز جمعه زیرکوه مسلح و سازمان یافته نبود",
-      "model": "mistral/open-mistral-nemo",
-      "t": 1797735902,
-      "verdict": "unconfirmed-repeat",
-      "why": "same shooting event, different motive details"
-    },
-    {
       "head": "ترامپ درصدد انتشار اسناد محرمانه پرونده راشاگیت ⚡️ تیم حقوقی دونالد ترامپ در تعطیلات سال نو میلادی برای خارج ک",
       "id": "c645adfd32",
       "match": "",
@@ -5208,23 +5193,18 @@
       "t": 1797809680,
       "verdict": "new",
       "why": "فرار دیپلمات‌های سعودی از بریتانیا"
+    },
+    {
+      "head": "عراقچی: ایرانیان در برابر تحریم های آمریکا تسلیم نخواهند شد ⚡️ عباس عراقچی، مقام ارشد دیپلماسی ایران، تأکید کر",
+      "id": "faa31b1ad2",
+      "match": "",
+      "model": "mistral/open-mistral-nemo",
+      "t": 1797813327,
+      "verdict": "new",
+      "why": "تأکید بر مقاومت ایران در برابر تحریم‌ها، موضوع جدید"
     }
   ],
   "_importance_rescue_log": [
-    {
-      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Provincial speech, no concrete national impact",
-      "rescued": false,
-      "rule": "strict-source-local-routine",
-      "t": 1797781958,
-      "title": "استاندار گیلان: پژوهشگران باید با ارائه راهکارهای علمی به رفع چالش ها کمک کنند"
-    },
-    {
-      "ai": "ai gemini/gemini-3.1-flash-lite score=1 happened=True scope=local: Routine local official remarks regarding a stadium name.",
-      "rescued": false,
-      "rule": "routine-metaphorical-topic",
-      "t": 1797781969,
-      "title": "فرمانده انتظامی فارس: نام ورزشگاه شهدای لامرد در تاریخ ایران جاودانه شد"
-    },
     {
       "ai": "ai gemini/gemini-3.1-flash-lite score=1 happened=True scope=local: Routine administrative announcement regarding local power outage notifications in Alborz prov",
       "rescued": false,
@@ -5770,53 +5750,26 @@
       "rule": "below-event-threshold",
       "t": 1797811477,
       "title": "تظاهرات مخالفان کابینه آیزنکوت در مقابل منزل وزیر امنیت داخلی رژیم صهیونیستی"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=0 happened=False scope=local: رتبه‌بندی هواپیمایی، رویداد خبری نیست",
+      "rescued": false,
+      "rule": "strict-source-below-importance(9<10)",
+      "t": 1797813272,
+      "title": "بدترین و برترین شرکت های هواپیمایی جهان در ۲۰۲۶"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=local: nostalgic tech gadgets, no current event.",
+      "rescued": false,
+      "rule": "no-concrete-event",
+      "t": 1797813272,
+      "title": "8 popular '90s gadgets you can still experience today"
     }
   ],
   "_join_button_cleanup_done": true,
   "_mistral_nemo_purge_v1": 1792089848,
   "_mistral_nemo_purge_v2": 1792091005,
   "_published_heads": [
-    {
-      "h": [
-        "ازنک",
-        "اعترض",
-        "افسر",
-        "تسلم",
-        "جر",
-        "خشنت",
-        "رست",
-        "ضددلت",
-        "مجرح",
-        "نخست",
-        "نخهد",
-        "وکنش",
-        "پلس",
-        "گد",
-        "گر"
-      ],
-      "t": 1797766509.0793352,
-      "title": "واکنش آیزنکات به خشونت های تل آویو؛ دولت تسلیم نمی شود ⚡️ گادی آیزنکات، نخست وزیر اسرائیل، پس از مجروح شدن ده ها افسر پل"
-    },
-    {
-      "h": [
-        "ازنکت",
-        "امدن",
-        "برگزر",
-        "تشدد",
-        "تظهر",
-        "تنش",
-        "خبن",
-        "خشنت",
-        "درگر",
-        "شعر",
-        "ضددلت",
-        "همر",
-        "کر",
-        "گد"
-      ],
-      "t": 1797768399.9344392,
-      "title": "تشدید تنش های سیاسی و درگیری در اسرائیل پس از روی کار آمدن دولت جدید ⚡️ این تظاهرات در پی روی کار آمدن دولت گادی آیزنکوت"
-    },
     {
       "h": [
         "اردگ",
@@ -6383,6 +6336,22 @@
       ],
       "t": 1797809682.2170327,
       "title": "هشدار بریتانیا به ریاض پس از فرار دو دیپلمات سعودی متهم به تجاوز جنسی ⚡️ پس از گزارش فرار دو دیپلمات سعودی از بریتانیا د"
+    },
+    {
+      "h": [
+        "ارشد",
+        "بربر",
+        "تحت",
+        "تسلم",
+        "تکد",
+        "دپلمس",
+        "عبس",
+        "عرقچ",
+        "فشر",
+        "نخهند"
+      ],
+      "t": 1797813329.0000105,
+      "title": "عراقچی: ایرانیان در برابر تحریم های آمریکا تسلیم نخواهند شد ⚡️ عباس عراقچی، مقام ارشد دیپلماسی ایران، تأکید کرد که ایران"
     }
   ],
   "_published_incidents": [
@@ -6888,192 +6857,6 @@
   ],
   "_published_incidents_v2": true,
   "_published_stories": [
-    {
-      "k": [
-        "احتمل",
-        "افتد",
-        "افتدن",
-        "النب",
-        "امرک",
-        "بدنند",
-        "تکد",
-        "جن",
-        "ختم",
-        "خطر",
-        "خهد",
-        "درگر",
-        "رس",
-        "ستد",
-        "سربز",
-        "سرلشکر",
-        "صرت",
-        "عبدلله",
-        "عقب",
-        "فرزندنش",
-        "فرمند",
-        "قررگ",
-        "مخطر",
-        "مردم",
-        "مرکز",
-        "مسلح",
-        "نر",
-        "نسبت",
-        "هشدر",
-        "وقع"
-      ],
-      "t": 1797680207.8812466,
-      "title": "هشدار سرلشکر عبداللهی نسبت به به خطر افتادن جان سربازان آمریکایی در درگیری احتمالی ⚡️ سرلشکر عبداللهی، رئیس ستاد کل نیرو"
-    },
-    {
-      "k": [
-        "ابلغ",
-        "اجر",
-        "استن",
-        "افزش",
-        "بخشنم",
-        "بدج",
-        "برنم",
-        "بزنشستگ",
-        "تمن",
-        "حقق",
-        "دستگ",
-        "رس",
-        "رفه",
-        "سزم",
-        "معشت",
-        "مل",
-        "ملن",
-        "پردخت",
-        "پن",
-        "چهر",
-        "کرکن",
-        "کشر",
-        "کمک"
-      ],
-      "t": 1797680221.9704545,
-      "title": "ابلاغ بخشنامه افزایش ۳ میلیون تومانی حقوق کارکنان و بازنشستگان ⚡️ رئیس سازمان برنامه و بودجه کشور بخشنامه پرداخت کمک رفا"
-    },
-    {
-      "k": [
-        "ارتش",
-        "استفد",
-        "انهدم",
-        "اکرن",
-        "دفع",
-        "رس",
-        "عمل",
-        "فرمنده",
-        "لم",
-        "محر",
-        "مرکز",
-        "مسلح",
-        "مضع",
-        "منهدم",
-        "نر",
-        "وزرت",
-        "پهپد",
-        "کرسن"
-      ],
-      "t": 1797680281.1013045,
-      "title": "انهدام مراکز فرماندهی پهپادی اوکراین توسط روسیه ⚡️ نیروهای مسلح روسیه با استفاده از پهپاد، مراکز فرماندهی و مواضع پهپادی"
-    },
-    {
-      "k": [
-        "اختصص",
-        "اضف",
-        "اکرن",
-        "بدج",
-        "برنم",
-        "بنک",
-        "جمهر",
-        "جهن",
-        "حمت",
-        "دلت",
-        "دلر",
-        "رس",
-        "سزکر",
-        "مل",
-        "ملرد",
-        "پردخت",
-        "چرچب",
-        "ژپن",
-        "کمک"
-      ],
-      "t": 1797681924.2948008,
-      "title": "کمک مالی ۳.۵ میلیارد دلاری ژاپن به اوکراین ⚡️ رئیس جمهور اوکراین اعلام کرد ژاپن ۳.۵ میلیارد دلار کمک مالی اضافی برای حما"
-    },
-    {
-      "k": [
-        "اختر",
-        "ار",
-        "استفد",
-        "اعمل",
-        "اغز",
-        "الت",
-        "امرک",
-        "انتقد",
-        "اند",
-        "بدج",
-        "بدن",
-        "بررس",
-        "تحقق",
-        "ترمپ",
-        "تکد",
-        "جمهر",
-        "جنگ",
-        "خرج",
-        "خلج",
-        "دلت",
-        "دمکر",
-        "دنلد",
-        "ربط",
-        "رس",
-        "سن",
-        "سنتر",
-        "فرس",
-        "فشر",
-        "متحد",
-        "مشرت",
-        "ممکن",
-        "نت",
-        "نخهد",
-        "نکرد",
-        "هشدر",
-        "ورد",
-        "وشنگتن",
-        "پرسش",
-        "چگنگ",
-        "کرس",
-        "کمت",
-        "کنز",
-        "کنگر"
-      ],
-      "t": 1797681964.214282,
-      "title": "تحقیق سنای آمریکا درباره چگونگی ورود ترامپ به جنگ با ایران ⚡️ کریس کونز، رئیس آینده کمیته روابط خارجی سنای آمریکا اعلام "
-    },
-    {
-      "k": [
-        "ار",
-        "اسلم",
-        "افزش",
-        "جشنر",
-        "حقق",
-        "دبر",
-        "درصد",
-        "دلت",
-        "رج",
-        "رفت",
-        "شر",
-        "شهد",
-        "لح",
-        "مجلس",
-        "مل",
-        "کرکن",
-        "کشر"
-      ],
-      "t": 1797681993.9289558,
-      "title": "لایحه افزایش ۶۰ درصدی حقوق کارکنان دولت به مجلس رفت ⚡️ دبیر ملی جشنواره شهید رجایی کشور از ارائه لایحه افزایش حقوق ۶۰ در"
-    },
     {
       "k": [
         "ار",
@@ -9723,6 +9506,42 @@
       ],
       "t": 1797809682.2035038,
       "title": "هشدار بریتانیا به ریاض پس از فرار دو دیپلمات سعودی متهم به تجاوز جنسی ⚡️ پس از گزارش فرار دو دیپلمات سعودی از بریتانیا د"
+    },
+    {
+      "k": [
+        "اتش",
+        "ار",
+        "ارشد",
+        "ارن",
+        "امرک",
+        "بربر",
+        "برخرد",
+        "تحت",
+        "تحرم",
+        "تسلم",
+        "تنگ",
+        "تکد",
+        "دپلمس",
+        "زمن",
+        "سز",
+        "عبس",
+        "عرقچ",
+        "فشر",
+        "مبن",
+        "مضع",
+        "مطرح",
+        "مقم",
+        "من",
+        "نخهند",
+        "نر",
+        "نفت",
+        "هرمز",
+        "وقع",
+        "گر"
+      ],
+      "s": "عراقچی",
+      "t": 1797813328.9861968,
+      "title": "عراقچی: ایرانیان در برابر تحریم های آمریکا تسلیم نخواهند شد ⚡️ عباس عراقچی، مقام ارشد دیپلماسی ایران، تأکید کرد که ایران"
     }
   ],
   "_telegram_errors": [
@@ -10336,7 +10155,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1797811307
+    "at": 1797813087
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -10351,14 +10170,14 @@
     "last_status": 402
   },
   "gemini:gemini-3.6-flash": {
-    "disabled_until": 1797810259,
-    "last_failure": 1797809659,
+    "disabled_until": 1797813915,
+    "last_failure": 1797813315,
     "last_status": 429
   },
   "gemini:gemini-3.8-flash": {
-    "disabled_until": 1797810255,
-    "last_failure": 1797809655,
-    "last_status": 429
+    "disabled_until": 1797813615.0,
+    "last_failure": 1797813315,
+    "last_status": 599
   },
   "github:openai/gpt-4.1-mini": {
     "disabled_until": 1791937176.0,
@@ -10371,6 +10190,10 @@
     "last_error": "bad body JSONDecodeError: OK\r\n",
     "last_failure": 1791936876,
     "last_status": 599
+  },
+  "groq:openai/gpt-oss-20b": {
+    "last_quality_failure": 1797813324,
+    "last_status": 422
   },
   "groq:qwen/qwen3-32b": {
     "disabled_until": 1792151656.0,
