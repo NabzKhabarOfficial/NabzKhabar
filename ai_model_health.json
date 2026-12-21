@@ -1,18 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR GATE gemini/gemini-3.6-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
-      "t": 1797890683
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1797890687
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
-      "t": 1797890688
-    },
-    {
       "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
       "t": 1797890694
     },
@@ -159,24 +147,36 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 10x, groq:openai/gpt-oss-20b held 10x",
       "t": 1797896125
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1797897147
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1797897147
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 5x, groq:openai/gpt-oss-20b held 5x",
+      "t": 1797897182
     }
   ],
   "_ai_pace": {
     "gemini:gemini-3.1-flash-lite": {
       "day": "2026-12-21",
-      "n": 94
+      "n": 96
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-21",
-      "n": 161
+      "n": 163
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-21",
-      "n": 70
+      "n": 71
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-12-21",
-      "n": 70
+      "n": 72
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-21",
@@ -487,32 +487,32 @@
     "2026-12-21": {
       "gemini:gemini-3.1-flash-lite": {
         "429": 0,
-        "calls": 121,
+        "calls": 123,
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 101,
+        "ok": 103,
         "other": 20
       },
       "gemini:gemini-3.5-flash-lite": {
         "429": 0,
-        "calls": 216,
+        "calls": 218,
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 191,
+        "ok": 193,
         "other": 25
       },
       "gemini:gemini-3.6-flash": {
-        "429": 58,
-        "calls": 84,
+        "429": 59,
+        "calls": 85,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
         "ok": 0,
         "other": 26
       },
       "gemini:gemini-3.8-flash": {
-        "429": 59,
-        "calls": 88,
+        "429": 60,
+        "calls": 90,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 2,
+        "ok": 3,
         "other": 27
       },
       "groq:openai/gpt-oss-120b": {
@@ -538,9 +538,9 @@
       },
       "mistral:open-mistral-nemo": {
         "429": 113,
-        "calls": 270,
+        "calls": 272,
         "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "ok": 157,
+        "ok": 159,
         "other": 0
       },
       "openrouter:google/gemma-4-26b-a4b-it:free": {
@@ -1400,6 +1400,15 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=False scope=iran_national: Analytical report on military spending, not a breaking news event.",
       "topic": "اقتصاد",
       "until": 1797939297.4578896
+    },
+    "v5|iraq orders probe after ‘flagrant violation’ drone strike kills four": {
+      "happened": true,
+      "ok": true,
+      "reason": "ai gemini/gemini-3.8-flash score=7 happened=True scope=world: حمله مرگبار پهپادی در عراق و واکنش رسمی نخست‌وزیر",
+      "scope": "world",
+      "score": 7,
+      "topic": "نظامی",
+      "until": 1797983552.9194872
     },
     "v5|lebanon arrests ex-army chief, three senior officials over 2020 beirut port blast": {
       "ok": true,
@@ -2640,12 +2649,6 @@
       "topic": "جامعه",
       "until": 1797978847.7781196
     },
-    "v5|دیدار آیزنکوت با هرتزوگ در آستانه سفر به آمریکا": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=3 happened=True scope=world: دیدار مقام‌های اسرائیل پیش از سفر به آمریکا اهمیت درجه یک ندارد",
-      "topic": "سیاست",
-      "until": 1797896067.525183
-    },
     "v5|دیدار سفیر ایران در هند با وزیر امور خارجه": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=iran_national: دیدار تشریفاتی سفیر با مقام خارجی فاقد ارزش خبری درجه یک",
@@ -3363,12 +3366,6 @@
       "topic": "سیاست",
       "until": 1797923088.5371644
     },
-    "v5|مشاور ارشد پنتاگون از سمت خود استعفا می کند": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.1-flash-lite batch score=5 happened=True scope=world: Resignation of a senior policy advisor is a notable administrative event.",
-      "topic": "سیاست",
-      "until": 1797896072.6693225
-    },
     "v5|مشکل اسرائیل با تغییر نخست وزیر حل نمی شود / زیرساختهای ایدئولوژیک در سیاست داخلی و خارجی، این کشور را مختل کرده": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=2 happened=False scope=world: تحلیل و یادداشت درباره وضعیت داخلی اسرائیل، فاقد رویداد مشخص.",
@@ -3653,12 +3650,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=3 happened=False scope=world: Speculation and rumors about a new stealth fighter in China.",
       "topic": "نظامی",
       "until": 1797924962.7097812
-    },
-    "v5|پس از گزارش فرار دو دیپلمات سعودی در پی ادعاهای تجاوز جنسی، بریتانیا به ریاض هشدار داد که دیپلمات ها باید از قانون پیروی کنند": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.1-flash-lite batch score=7 happened=True scope=world: Official warning from UK government regarding diplomatic conduct and legal compliance.",
-      "topic": "سیاست",
-      "until": 1797896072.6557012
     },
     "v5|پژوهش های کشاورزی منطقه سیستان در مسیر حفظ ذخایر ژنتیکی و افزایش بهره وری": {
       "ok": false,
@@ -3981,6 +3972,10 @@
       "reason": "content_duplicate",
       "until": 1797914107.650083
     },
+    "iraq orders probe after ‘flagrant violation’ drone strike kills four": {
+      "reason": "content_duplicate",
+      "until": 1797918779.6827636
+    },
     "nvidia scandal propels congress to crack down on chip exports": {
       "reason": "content_duplicate",
       "until": 1797916251.001214
@@ -4039,6 +4034,10 @@
     "نتانیاهو: کابینه جدید دستور حمله گسترده به ایران را لغو کرد": {
       "reason": "content_duplicate",
       "until": 1797887130.961719
+    },
+    "کتائب حزب الله کشته شدن چهار نفر را تایید کرد؛ العربیه: «حاج مجید» و «سید مجتبی» از اعضای سپاه جزو کشته شدگان اند": {
+      "reason": "content_duplicate",
+      "until": 1797918767.7213902
     },
     "کتائب حزب الله، آمریکا و اسرائیل را مسئول حمله به خودرویی در جنوب عراق دانست": {
       "reason": "content_duplicate",
@@ -9272,7 +9271,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1797895876
+    "at": 1797896986
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -9287,13 +9286,13 @@
     "last_status": 402
   },
   "gemini:gemini-3.6-flash": {
-    "disabled_until": 1797896639,
-    "last_failure": 1797896039,
+    "disabled_until": 1797897755,
+    "last_failure": 1797897155,
     "last_status": 429
   },
   "gemini:gemini-3.8-flash": {
-    "disabled_until": 1797896635,
-    "last_failure": 1797896035,
+    "disabled_until": 1797897759,
+    "last_failure": 1797897159,
     "last_status": 429
   },
   "github:openai/gpt-4.1-mini": {
