@@ -1,14 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR GATE gemini/gemini-3.8-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
-      "t": 1797802460
-    },
-    {
-      "e": "EDITOR GATE gemini/gemini-3.6-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
-      "t": 1797802464
-    },
-    {
       "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
       "t": 1797802469
     },
@@ -159,6 +151,14 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 3x",
       "t": 1797813330
+    },
+    {
+      "e": "EDITOR BATCH: 3/3 via groq/openai/gpt-oss-120b",
+      "t": 1797815030
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 1x",
+      "t": 1797815049
     }
   ],
   "_ai_pace": {
@@ -168,23 +168,23 @@
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-20",
-      "n": 196
+      "n": 197
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-20",
-      "n": 85
+      "n": 86
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-12-20",
-      "n": 83
+      "n": 84
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-21",
-      "n": 6
+      "n": 8
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-12-21",
-      "n": 3
+      "n": 5
     },
     "openrouter:*": {
       "day": "2026-12-20",
@@ -493,11 +493,18 @@
       },
       "gemini:gemini-3.5-flash-lite": {
         "429": 0,
-        "calls": 1,
-        "ok": 1,
+        "calls": 2,
+        "ok": 2,
         "other": 0
       },
       "gemini:gemini-3.6-flash": {
+        "429": 2,
+        "calls": 2,
+        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
+        "ok": 0,
+        "other": 0
+      },
+      "gemini:gemini-3.8-flash": {
         "429": 1,
         "calls": 1,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
@@ -506,21 +513,21 @@
       },
       "groq:openai/gpt-oss-120b": {
         "429": 0,
-        "calls": 6,
-        "ok": 6,
+        "calls": 8,
+        "ok": 8,
         "other": 0
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 3,
+        "calls": 5,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 1,
-        "other": 2
+        "ok": 2,
+        "other": 3
       },
       "mistral:open-mistral-nemo": {
         "429": 0,
-        "calls": 4,
-        "ok": 4,
+        "calls": 6,
+        "ok": 6,
         "other": 0
       }
     }
@@ -1369,6 +1376,12 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=world: وزیر کشور فرانسه از خنثی‌سازی یک حمله تروریستی خبر داد.",
       "topic": "نظامی",
       "until": 1797867323.7208917
+    },
+    "v5|hezbollah chief naim qassem says 10,000 killed by israel": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=3 happened=True scope=world: Hezbollah leader's casualty claim, not verified event",
+      "topic": "نظامی",
+      "until": 1797901430.0021877
     },
     "v5|how pride and politics contributed to nepal’s flood catastrophe": {
       "ok": true,
@@ -3008,6 +3021,12 @@
       "topic": "قضایی",
       "until": 1797852838.2182357
     },
+    "v5|سازمان دریایی انگلیس از حمله به یک کشتی باری در نزدیکی تنگه هرمز خبر داد": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=8 happened=True scope=world: Projectile hit bulk carrier near Hormuz, fire reported",
+      "topic": "حادثه",
+      "until": 1797901430.010721
+    },
     "v5|سازوکار انتقال کشتی به کشتی نفت در خلیج فارس زیر ضرب": {
       "ok": true,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=8 happened=True scope=world: ",
@@ -4070,6 +4089,12 @@
       "topic": "جامعه",
       "until": 1797861898.01133
     },
+    "v5|وای نت: انفجار روز یکشنبه درغرب تهران می تواند ضربه ای بزرگ به برنامه موشکی باشد": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=2 happened=True scope=iran_national: Speculative impact of Tehran explosion on missile program",
+      "topic": "فناوری",
+      "until": 1797901430.018866
+    },
     "v5|وجود ۵۰۰ کیلومتر از جاده ابریشم در سمنان؛ پیوند تاریخی چین تا مدیترانه": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=1 happened=True scope=local: اظهارنظر استانی درباره جاذبه‌های تاریخی و جاده ابریشم",
@@ -4637,6 +4662,10 @@
       "reason": "content_duplicate",
       "until": 1797817364.2795975
     },
+    "سازمان دریایی انگلیس از حمله به یک کشتی باری در نزدیکی تنگه هرمز خبر داد": {
+      "reason": "content_duplicate",
+      "until": 1797836649.26706
+    },
     "سکان نفت به «بورد» رسید؛ تأکید پزشکیان و قالیباف بر تداوم صادرات نفت": {
       "reason": "content_duplicate",
       "until": 1797793622.6497207
@@ -4652,6 +4681,10 @@
     "نفتکش متخلف در تنگه هرمز گرفتار مین دریایی شد": {
       "reason": "content_duplicate",
       "until": 1797824103.1754625
+    },
+    "وای نت: انفجار روز یکشنبه درغرب تهران می تواند ضربه ای بزرگ به برنامه موشکی باشد": {
+      "reason": "content_duplicate",
+      "until": 1797836633.2876222
     }
   },
   "_event_judge_log": [
@@ -10155,7 +10188,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1797813087
+    "at": 1797814879
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -10170,14 +10203,14 @@
     "last_status": 402
   },
   "gemini:gemini-3.6-flash": {
-    "disabled_until": 1797813915,
-    "last_failure": 1797813315,
+    "disabled_until": 1797815642,
+    "last_failure": 1797815042,
     "last_status": 429
   },
   "gemini:gemini-3.8-flash": {
-    "disabled_until": 1797813615.0,
-    "last_failure": 1797813315,
-    "last_status": 599
+    "disabled_until": 1797815638,
+    "last_failure": 1797815038,
+    "last_status": 429
   },
   "github:openai/gpt-4.1-mini": {
     "disabled_until": 1791937176.0,
@@ -10192,7 +10225,7 @@
     "last_status": 599
   },
   "groq:openai/gpt-oss-20b": {
-    "last_quality_failure": 1797813324,
+    "last_quality_failure": 1797815038,
     "last_status": 422
   },
   "groq:qwen/qwen3-32b": {
