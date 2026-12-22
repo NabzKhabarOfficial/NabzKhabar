@@ -1,14 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1797890694
-    },
-    {
-      "e": "EDITOR BATCH groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1797890694
-    },
-    {
       "e": "EDITOR BATCH: 3/3 via gemini/gemini-3.1-flash-lite",
       "t": 1797890696
     },
@@ -159,32 +151,40 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 5x, groq:openai/gpt-oss-20b held 5x",
       "t": 1797897182
+    },
+    {
+      "e": "EDITOR BATCH: 2/2 via groq/openai/gpt-oss-120b",
+      "t": 1797897843
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 3x",
+      "t": 1797897889
     }
   ],
   "_ai_pace": {
     "gemini:gemini-3.1-flash-lite": {
       "day": "2026-12-21",
-      "n": 96
+      "n": 97
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-21",
-      "n": 163
+      "n": 164
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-21",
-      "n": 71
+      "n": 72
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-12-21",
-      "n": 72
+      "n": 73
     },
     "groq:openai/gpt-oss-120b": {
-      "day": "2026-12-21",
-      "n": 90
+      "day": "2026-12-22",
+      "n": 5
     },
     "groq:openai/gpt-oss-20b": {
-      "day": "2026-12-21",
-      "n": 90
+      "day": "2026-12-22",
+      "n": 3
     },
     "openrouter:*": {
       "day": "2026-12-21",
@@ -192,103 +192,6 @@
     }
   },
   "_ai_usage": {
-    "2026-12-18": {
-      "gemini:gemini-3.1-flash-lite": {
-        "429": 0,
-        "calls": 136,
-        "ok": 136,
-        "other": 0
-      },
-      "gemini:gemini-3.5-flash-lite": {
-        "429": 0,
-        "calls": 228,
-        "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 202,
-        "other": 26
-      },
-      "gemini:gemini-3.6-flash": {
-        "429": 51,
-        "calls": 60,
-        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
-        "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 0,
-        "other": 9
-      },
-      "gemini:gemini-3.8-flash": {
-        "429": 54,
-        "calls": 72,
-        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
-        "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 4,
-        "other": 14
-      },
-      "groq:openai/gpt-oss-120b": {
-        "429": 0,
-        "calls": 90,
-        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 69,
-        "other": 21
-      },
-      "groq:openai/gpt-oss-20b": {
-        "429": 0,
-        "calls": 90,
-        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 65,
-        "other": 25
-      },
-      "mistral:ministral-8b-latest": {
-        "429": 4,
-        "calls": 4,
-        "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "ok": 0,
-        "other": 0
-      },
-      "mistral:open-mistral-nemo": {
-        "429": 50,
-        "calls": 175,
-        "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "ok": 125,
-        "other": 0
-      },
-      "openrouter:google/gemma-4-26b-a4b-it:free": {
-        "429": 3,
-        "calls": 3,
-        "last_429": "{\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.a",
-        "ok": 0,
-        "other": 0
-      },
-      "openrouter:google/gemma-4-31b-it:free": {
-        "429": 3,
-        "calls": 3,
-        "last_429": "{\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/wo",
-        "ok": 0,
-        "other": 0
-      },
-      "openrouter:liquid/lfm-3-1.7b:free": {
-        "429": 0,
-        "calls": 3,
-        "ok": 3,
-        "other": 0
-      },
-      "openrouter:nvidia/nemotron-3.5-super-vl:free": {
-        "429": 0,
-        "calls": 3,
-        "ok": 3,
-        "other": 0
-      },
-      "openrouter:openrouter/free": {
-        "429": 0,
-        "calls": 5,
-        "ok": 5,
-        "other": 0
-      },
-      "openrouter:recursive/flint-v1.1:free": {
-        "429": 0,
-        "calls": 2,
-        "ok": 2,
-        "other": 0
-      }
-    },
     "2026-12-19": {
       "gemini:gemini-3.1-flash-lite": {
         "429": 0,
@@ -580,6 +483,55 @@
         "calls": 2,
         "last_429": "{\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"prime-intellect/intellect-4:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter",
         "ok": 0,
+        "other": 0
+      }
+    },
+    "2026-12-22": {
+      "gemini:gemini-3.1-flash-lite": {
+        "429": 0,
+        "calls": 1,
+        "ok": 1,
+        "other": 0
+      },
+      "gemini:gemini-3.5-flash-lite": {
+        "429": 0,
+        "calls": 1,
+        "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
+        "ok": 0,
+        "other": 1
+      },
+      "gemini:gemini-3.6-flash": {
+        "429": 1,
+        "calls": 1,
+        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
+        "ok": 0,
+        "other": 0
+      },
+      "gemini:gemini-3.8-flash": {
+        "429": 1,
+        "calls": 1,
+        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
+        "ok": 0,
+        "other": 0
+      },
+      "groq:openai/gpt-oss-120b": {
+        "429": 0,
+        "calls": 5,
+        "ok": 5,
+        "other": 0
+      },
+      "groq:openai/gpt-oss-20b": {
+        "429": 0,
+        "calls": 3,
+        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
+        "ok": 2,
+        "other": 1
+      },
+      "mistral:open-mistral-nemo": {
+        "429": 3,
+        "calls": 5,
+        "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
+        "ok": 2,
         "other": 0
       }
     }
@@ -1298,6 +1250,13 @@
       "t": 1797896113.9398777,
       "title": "واکنش چارچوب هماهنگی شیعه عراق به حمله مسلحانه ذی قار",
       "urgent": false
+    },
+    {
+      "label": "نظامی",
+      "level": 4,
+      "t": 1797897868.421235,
+      "title": "اسپیس ایکس استارشیپ را برای بازیابی کامل موشک به فضا پرتاب کرد",
+      "urgent": false
     }
   ],
   "_digest_last_date": "2026-12-21",
@@ -1427,6 +1386,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=True scope=world: Routine sports news, not a final or decisive championship result.",
       "topic": "ورزش",
       "until": 1797941597.5948715
+    },
+    "v5|meta launches muse network, letting users' personal ai agents work together": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=2 happened=True scope=local: Tech product launch, limited impact",
+      "topic": "فناوری",
+      "until": 1797984243.1767259
     },
     "v5|north korea’s growing nuclear and missile arsenal, visualised": {
       "ok": false,
@@ -1907,6 +1872,12 @@
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=iran_national: استراتژی اقتصادی آمریکا، هنوز اعلام رسمی نیست",
       "topic": "سیاست",
       "until": 1797914052.9064002
+    },
+    "v5|انتخاب یک مقام ارشد داخلی به عنوان سرپرست موقت سازمان ملل": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=8 happened=True scope=world: UN appoints interim head amid deadlock, global significance",
+      "topic": "سیاست",
+      "until": 1797984243.1850474
     },
     "v5|انتخابات ریاست جمهوری ونزوئلا سال ۲۰۲۷ برگزار می شود": {
       "ok": false,
@@ -3968,6 +3939,10 @@
     }
   },
   "_editorial_blocks": {
+    "five children among 19 dead after flash flood engulfs ecuadorean coastal town": {
+      "reason": "content_duplicate",
+      "until": 1797919489.9027429
+    },
     "four people killed in drone attack on iraq highway": {
       "reason": "content_duplicate",
       "until": 1797914107.650083
@@ -3979,6 +3954,10 @@
     "nvidia scandal propels congress to crack down on chip exports": {
       "reason": "content_duplicate",
       "until": 1797916251.001214
+    },
+    "انفجارهای بزرگ در کویت/پایگاه آمریکایی هدف قرار گرفت": {
+      "reason": "content_duplicate",
+      "until": 1797919449.6265461
     },
     "انهدام پهپاد جدید ۵۰۰ هزار دلاری اوکراین با موتور جت توسط روسیه": {
       "reason": "content_duplicate",
@@ -3999,6 +3978,10 @@
     "دستور نخست وزیر عراق برای آغاز تحقیقات درباره حمله پهپادی در جنوب کشور": {
       "reason": "content_duplicate",
       "until": 1797912318.3730657
+    },
+    "دولت عراق حادثه حمله به خودرو در ذی قار را نقض حاکمیت ملی خود دانست": {
+      "reason": "content_duplicate",
+      "until": 1797919456.1577582
     },
     "روایت الجزیره از جزییات انفجار خودرو در جاده بغداد-بصره": {
       "at": 1797881832.8150828,
@@ -4045,15 +4028,6 @@
     }
   },
   "_event_judge_log": [
-    {
-      "head": "شهادت و زخمی شدن هفت غیرنظامی در بمباران استان ضالع یمن ⚡️ بمباران یک منزل مسکونی در استان ضالع یمن، هفت غیرنظ",
-      "id": "6c050a0ffc",
-      "match": "",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "t": 1797824109,
-      "verdict": "new",
-      "why": "این بمباران یک رویداد جدید در استان ضالع یمن است."
-    },
     {
       "head": "تیراندازی در بیروت با دو کشته و ۲۳ مجروح ⚡️ در پی تیراندازی افراد ناشناس در بیروت، پایتخت لبنان، دو نفر کشته و",
       "id": "6e605e0a00",
@@ -4590,6 +4564,15 @@
       "t": 1797896113,
       "verdict": "reaction",
       "why": "It is the Coordination Framework's reaction to the Dhi Qar attack."
+    },
+    {
+      "head": "اسپیس ایکس استارشیپ را برای بازیابی کامل موشک به فضا پرتاب کرد ⚡️ شرکت اسپیس ایکس روز دوشنبه موشک استارشیپ را ",
+      "id": "e96cf4b45f",
+      "match": "",
+      "model": "groq/openai/gpt-oss-20b",
+      "t": 1797897867,
+      "verdict": "new",
+      "why": "No matching event"
     }
   ],
   "_importance_rescue_log": [
@@ -5160,44 +5143,6 @@
   "_published_heads": [
     {
       "h": [
-        "ازنکت",
-        "اغز",
-        "السس",
-        "عبدلفتح",
-        "مصر",
-        "نخست",
-        "وضعت",
-        "وگ",
-        "پرمن",
-        "کبن",
-        "کر",
-        "گد"
-      ],
-      "t": 1797852939.118252,
-      "title": "گفت وگوی رئیس جمهور مصر و نخست وزیر اسرائیل درباره غزه ⚡️ عبدالفتاح السیسی رئیس جمهور مصر و گادی آیزنکوت نخست وزیر اسرائ"
-    },
-    {
-      "h": [
-        "انبر",
-        "انتشر",
-        "بندر",
-        "تصر",
-        "جده",
-        "خسرت",
-        "دهند",
-        "شرکت",
-        "لجستکس",
-        "مسلح",
-        "مهر",
-        "نشن",
-        "ورد",
-        "یمن"
-      ],
-      "t": 1797852970.167284,
-      "title": "انتشار تصاویر ماهواره ای از خسارت حمله یمن به بندر جده عربستان ⚡️ تصاویر ماهواره ای، خسارت های وارد شده به انبار شرکت دی"
-    },
-    {
-      "h": [
         "اتم",
         "انرژ",
         "اژنس",
@@ -5681,28 +5626,26 @@
       ],
       "t": 1797896113.9327085,
       "title": "واکنش چارچوب هماهنگی شیعه عراق به حمله مسلحانه ذی قار ⚡️ ائتلاف چارچوب هماهنگی شیعه عراق با محکوم کردن حمله مسلحانه و تج"
+    },
+    {
+      "h": [
+        "استرشپ",
+        "اسپس",
+        "اکس",
+        "بزب",
+        "تگزس",
+        "دشنب",
+        "شرکت",
+        "فض",
+        "مشک",
+        "پرتب",
+        "کمل"
+      ],
+      "t": 1797897868.4060423,
+      "title": "اسپیس ایکس استارشیپ را برای بازیابی کامل موشک به فضا پرتاب کرد ⚡️ شرکت اسپیس ایکس روز دوشنبه موشک استارشیپ را از تگزاس ب"
     }
   ],
   "_published_incidents": [
-    {
-      "a": [
-        "امددگر",
-        "اکدر",
-        "جست",
-        "دهند",
-        "شدد",
-        "مفقد",
-        "همچن",
-        "پدد"
-      ],
-      "cities": [],
-      "kind": "flood",
-      "places": [],
-      "regions": [],
-      "t": 1797827719.7575073,
-      "title": "افزایش قربانیان سیل در اکوادور به ۱۹ نفر ⚡️ شمار قربانیان سیل های شدید ناشی از پدیده آب وهوایی ال نینو در اکوادور به ۱۹ ",
-      "toll": 0
-    },
     {
       "a": [
         "اتش",
@@ -5963,6 +5906,26 @@
       ],
       "t": 1797892480.777011,
       "title": "به صدا درآمدن آژیرهای خطر در کویت ⚡️ منابع عربی از حملات پهپادی و موشکی به کویت خبر دادند و آژیرهای خطر در این کشور به ص",
+      "toll": 0
+    },
+    {
+      "a": [
+        "استرشپ",
+        "اسپس",
+        "اکس",
+        "بزب",
+        "تگزس",
+        "دشنب",
+        "شرکت",
+        "پرتب",
+        "کمل"
+      ],
+      "cities": [],
+      "kind": "attack",
+      "places": [],
+      "regions": [],
+      "t": 1797897868.4136705,
+      "title": "اسپیس ایکس استارشیپ را برای بازیابی کامل موشک به فضا پرتاب کرد ⚡️ شرکت اسپیس ایکس روز دوشنبه موشک استارشیپ را از تگزاس ب",
       "toll": 0
     }
   ],
@@ -8658,6 +8621,28 @@
       ],
       "t": 1797896113.9251597,
       "title": "واکنش چارچوب هماهنگی شیعه عراق به حمله مسلحانه ذی قار ⚡️ ائتلاف چارچوب هماهنگی شیعه عراق با محکوم کردن حمله مسلحانه و تج"
+    },
+    {
+      "k": [
+        "استرشپ",
+        "اسپس",
+        "اکس",
+        "بخش",
+        "بزب",
+        "بزگردندن",
+        "تگزس",
+        "دشنب",
+        "شرکت",
+        "فض",
+        "فضپم",
+        "محل",
+        "مشک",
+        "هدف",
+        "پرتب",
+        "کمل"
+      ],
+      "t": 1797897868.3982801,
+      "title": "اسپیس ایکس استارشیپ را برای بازیابی کامل موشک به فضا پرتاب کرد ⚡️ شرکت اسپیس ایکس روز دوشنبه موشک استارشیپ را از تگزاس ب"
     }
   ],
   "_telegram_errors": [
@@ -9271,7 +9256,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1797896986
+    "at": 1797897686
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -9285,14 +9270,19 @@
     "last_failure": 1791935762,
     "last_status": 402
   },
+  "gemini:gemini-3.5-flash-lite": {
+    "disabled_until": 1797898181.0,
+    "last_failure": 1797897881,
+    "last_status": 503
+  },
   "gemini:gemini-3.6-flash": {
-    "disabled_until": 1797897755,
-    "last_failure": 1797897155,
+    "disabled_until": 1797898472,
+    "last_failure": 1797897872,
     "last_status": 429
   },
   "gemini:gemini-3.8-flash": {
-    "disabled_until": 1797897759,
-    "last_failure": 1797897159,
+    "disabled_until": 1797898476,
+    "last_failure": 1797897876,
     "last_status": 429
   },
   "github:openai/gpt-4.1-mini": {
@@ -9308,7 +9298,7 @@
     "last_status": 599
   },
   "groq:openai/gpt-oss-20b": {
-    "last_quality_failure": 1797887093,
+    "last_quality_failure": 1797897872,
     "last_status": 422
   },
   "groq:qwen/qwen3-32b": {
