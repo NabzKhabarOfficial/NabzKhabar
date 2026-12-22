@@ -1,30 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1797894620
-    },
-    {
-      "e": "EDITOR GATE gemini/gemini-3.5-flash-lite: HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"statu",
-      "t": 1797894624
-    },
-    {
-      "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1797894629
-    },
-    {
-      "e": "EDITOR BATCH groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1797894629
-    },
-    {
-      "e": "EDITOR BATCH: 4/4 via gemini/gemini-3.1-flash-lite",
-      "t": 1797894633
-    },
-    {
-      "e": "AI PACE: groq:openai/gpt-oss-120b held 9x, groq:openai/gpt-oss-20b held 8x",
-      "t": 1797894653
-    },
-    {
       "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
       "t": 1797896035
     },
@@ -159,32 +135,56 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 6x, groq:openai/gpt-oss-20b held 5x",
       "t": 1797901532
+    },
+    {
+      "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1797903270
+    },
+    {
+      "e": "EDITOR BATCH groq/openai/gpt-oss-20b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
+      "t": 1797903272
+    },
+    {
+      "e": "EDITOR BATCH gemini/gemini-3.8-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
+      "t": 1797903273
+    },
+    {
+      "e": "EDITOR BATCH gemini/gemini-3.6-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
+      "t": 1797903277
+    },
+    {
+      "e": "EDITOR BATCH: 5/5 via gemini/gemini-3.5-flash-lite",
+      "t": 1797903283
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 5x, groq:openai/gpt-oss-20b held 3x",
+      "t": 1797903310
     }
   ],
   "_ai_pace": {
     "gemini:gemini-3.1-flash-lite": {
       "day": "2026-12-21",
-      "n": 103
+      "n": 104
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-21",
-      "n": 175
+      "n": 178
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-21",
-      "n": 77
+      "n": 78
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-12-21",
-      "n": 77
+      "n": 78
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-22",
-      "n": 8
+      "n": 10
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-12-22",
-      "n": 8
+      "n": 10
     },
     "openrouter:*": {
       "day": "2026-12-21",
@@ -489,50 +489,50 @@
     "2026-12-22": {
       "gemini:gemini-3.1-flash-lite": {
         "429": 0,
-        "calls": 7,
-        "ok": 7,
+        "calls": 8,
+        "ok": 8,
         "other": 0
       },
       "gemini:gemini-3.5-flash-lite": {
         "429": 0,
-        "calls": 11,
+        "calls": 14,
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 9,
+        "ok": 12,
         "other": 2
       },
       "gemini:gemini-3.6-flash": {
+        "429": 7,
+        "calls": 7,
+        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
+        "ok": 0,
+        "other": 0
+      },
+      "gemini:gemini-3.8-flash": {
         "429": 6,
         "calls": 6,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "ok": 0,
         "other": 0
       },
-      "gemini:gemini-3.8-flash": {
-        "429": 5,
-        "calls": 5,
-        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
-        "ok": 0,
-        "other": 0
-      },
       "groq:openai/gpt-oss-120b": {
         "429": 0,
-        "calls": 8,
+        "calls": 10,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 7,
+        "ok": 9,
         "other": 1
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 8,
+        "calls": 10,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 6,
-        "other": 2
+        "ok": 7,
+        "other": 3
       },
       "mistral:open-mistral-nemo": {
         "429": 5,
-        "calls": 14,
+        "calls": 17,
         "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "ok": 9,
+        "ok": 12,
         "other": 0
       }
     }
@@ -1431,6 +1431,12 @@
       "topic": "فناوری",
       "until": 1797968127.60596
     },
+    "v5|poland detains four suspected of russia-linked arson plots": {
+      "ok": true,
+      "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=world: بازداشت چهار مظنون مرتبط با توطئه آتش‌سوزی در لهستان",
+      "topic": "نظامی",
+      "until": 1797989683.2823496
+    },
     "v5|polish authorities arrest four for alleged sabotage on behalf of russia": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=6 happened=True scope=world: Arrest of individuals for state-sponsored sabotage in a European country.",
@@ -1473,6 +1479,12 @@
       "topic": "نظامی",
       "until": 1797932162.488335
     },
+    "v5|sirens sound as kuwait comes under iranian attack": {
+      "ok": true,
+      "reason": "ai gemini/gemini-3.5-flash-lite batch score=8 happened=True scope=world: حمله موشکی و پهپادی و به صدا درآمدن آژیر خطر در کویت",
+      "topic": "نظامی",
+      "until": 1797989683.2323267
+    },
     "v5|the giant winter waves of nazare, portugal are back": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=world: Surfing waves, not major competition, low national relevance",
@@ -1503,15 +1515,6 @@
       "topic": "نظامی",
       "until": 1797932162.4751916
     },
-    "v5|ukraine launches fresh strikes on key crimean bridge": {
-      "happened": true,
-      "ok": true,
-      "reason": "ai groq/openai/gpt-oss-120b score=8 happened=True scope=world: Major Ukraine strike on strategic Russian bridge, global impact",
-      "scope": "world",
-      "score": 8,
-      "topic": "نظامی",
-      "until": 1797903184.4230886
-    },
     "v5|ukrainians in 'tormented city' see life upended by russian strikes": {
       "ok": true,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=world: ",
@@ -1529,12 +1532,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=8 happened=True scope=world: تصویب قانون مهم محدودیت صادرات تراشه‌های پیشرفته به چین در کنگره آمریکا.",
       "topic": "فناوری",
       "until": 1797986051.6154602
-    },
-    "v5|us senate confirms more than 100 trump nominees before gop loses majority": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=3 happened=True scope=world: US Senate confirms Trump nominees, limited impact on Iran",
-      "topic": "سیاست",
-      "until": 1797903183.7667513
     },
     "v5|what we know about iran’s military budget": {
       "ok": false,
@@ -1620,6 +1617,12 @@
       "topic": "سلامت",
       "until": 1797923091.5356684
     },
+    "v5|آمریکا با فروش تسلیحات به ارزش ۱۲ میلیارد دلار به عربستان موافقت کرد": {
+      "ok": true,
+      "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=world: موافقت آمریکا با فروش تسلیحات نظامی ۱۲ میلیارد دلاری به عربستان",
+      "topic": "سیاست",
+      "until": 1797989683.2699282
+    },
     "v5|آمریکا فروش احتمالی سامانه هشدار موشک و ارتباطات ماهواره ای به عربستان را تایید کرد": {
       "ok": true,
       "reason": "ai groq/openai/gpt-oss-20b batch score=8 happened=True scope=world: US confirms $12B missile system sale to Saudi Arabia.",
@@ -1691,6 +1694,12 @@
       "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Governor's media comment, no significant national impact",
       "topic": "سیاست",
       "until": 1797919471.2870314
+    },
+    "v5|اختلاف نظر در جامعه مدرسین درباره صدور بیانیه برای مرجعیت رهبر انقلاب به روایت استاد حوزه/ غرویان: همه اعضا جامعه مدرسین متحدالقول نیستند": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: Internal teachers' disagreement, no concrete decision, low national relevance",
+      "topic": "سیاست",
+      "until": 1797989670.5438263
     },
     "v5|ادای احترام به ایران استوار در آیین شب یلدا مسکو": {
       "ok": false,
@@ -2646,6 +2655,12 @@
       "topic": "قضایی",
       "until": 1797944776.192608
     },
+    "v5|دفتر رسانه امنیتی نیروهای مسلح عراق حمله پهپادی به شهروندان ایرانی در ذی قار را محکوم کرد": {
+      "ok": true,
+      "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=iran_national: محکومیت حمله پهپادی به شهروندان ایرانی در عراق توسط ارتش عراق",
+      "topic": "نظامی",
+      "until": 1797989683.2450345
+    },
     "v5|دفترچه راهنمای ثبت نام ارشد منتشر شد/پذیرفته شدگان ۱۴۰۵ اجازه ثبت نام ندارند": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=iran_national: Guide for graduate registration published, 1405 cannot register",
@@ -2930,6 +2945,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=4 happened=False scope=iran_national: General statements about future plans without concrete operational details.",
       "topic": "نظامی",
       "until": 1797923088.5462978
+    },
+    "v5|سرکنسول ایران در بصره از شهادت سه شهروند ایرانی در حمله پهپادی به خودرو در ذی قار خبر داد": {
+      "ok": true,
+      "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=iran_national: شهادت سه شهروند ایرانی در حمله پهپادی در عراق",
+      "topic": "حادثه",
+      "until": 1797989683.2574654
     },
     "v5|سرکنسول ایران در بصره شهادت ۳ ایرانی در جنوب عراق را تایید کرد": {
       "ok": true,
@@ -4005,6 +4026,12 @@
       "topic": "جامعه",
       "until": 1797908675.0186534
     },
+    "v5|۴۲ زندانی جرایم غیرعمد در خراسان شمالی آزاد شدند": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: آزادسازی ۴۲ زندانی جرایم غیرعمد در استان",
+      "topic": "قضایی",
+      "until": 1797989669.8544147
+    },
     "v5|۸۷۰۰ حمله عربستان به یمن از زمان تشدید تنش": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=True scope=world: Routine report on ongoing conflict statistics, not a new major event.",
@@ -4045,6 +4072,10 @@
       "reason": "content_duplicate",
       "until": 1797916251.001214
     },
+    "آمریکا فروش احتمالی سامانه هشدار موشک و ارتباطات ماهواره ای به عربستان را تایید کرد": {
+      "reason": "content_duplicate",
+      "until": 1797924898.8410928
+    },
     "ادعای وزیر خارجه فرانسه: قصد داریم برای افزایش فشار بر ایران با اسرائیل همکاری کنیم / اجازه نخواهیم داد ایران به یک قدرت هسته ای تبدیل شود": {
       "reason": "content_duplicate",
       "until": 1797921312.5262175
@@ -4077,6 +4108,10 @@
       "reason": "content_duplicate",
       "until": 1797912318.3730657
     },
+    "دفتر رسانه امنیتی نیروهای مسلح عراق حمله پهپادی به شهروندان ایرانی در ذی قار را محکوم کرد": {
+      "reason": "content_duplicate",
+      "until": 1797924891.999918
+    },
     "دولت عراق حادثه حمله به خودرو در ذی قار را نقض حاکمیت ملی خود دانست": {
       "reason": "content_duplicate",
       "until": 1797919456.1577582
@@ -4103,6 +4138,10 @@
     "سخنگوی سپاه: از هر پایگاهی علیه ایران اقدامی شود، آن پایگاه را می زنیم": {
       "reason": "content_duplicate",
       "until": 1797901630.0542262
+    },
+    "سرکنسول ایران در بصره از شهادت سه شهروند ایرانی در حمله پهپادی به خودرو در ذی قار خبر داد": {
+      "reason": "content_duplicate",
+      "until": 1797924903.4422138
     },
     "سپاه: در پاسخ به نقض حریم هوایی ایران و تجاوز ناکام به جاسک، موضع سامانه «پاتریوت» در پایگاه هوایی علی السالم کویت هدف قرار داده شد / کتائب حزب الله: در حمله آمریکا و اسرائیل، ۴ نف": {
       "reason": "content_duplicate",
@@ -4683,20 +4722,6 @@
   ],
   "_importance_rescue_log": [
     {
-      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: مبارزه لیگ برتر مردان",
-      "rescued": false,
-      "rule": "foreign-local-preselection",
-      "t": 1797865486,
-      "title": "تیم بسکتبال طبیعت اسلامشهر با بازگشتی مقتدرانه زاگرس جهرم را در خانه شکست داد"
-    },
-    {
-      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=iran_national: Statement on mining rights calculation",
-      "rescued": false,
-      "rule": "strict-source-below-importance(8<10)",
-      "t": 1797865486,
-      "title": "نوروزی: تعیین حقوق دولتی معادن بدون بررسی شرایط هر محدوده دقیق نیست"
-    },
-    {
       "ai": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=local: خبر زرد و سرگرمی درباره افراد مشهور",
       "rescued": false,
       "rule": "low-value",
@@ -5241,6 +5266,20 @@
       "rule": "no-concrete-event",
       "t": 1797901483,
       "title": "China on Alert After the Return of a Coronavirus Last Seen in 2015"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: آزادسازی ۴۲ زندانی جرایم غیرعمد در استان",
+      "rescued": false,
+      "rule": "strict-source-below-importance(7<10)",
+      "t": 1797903269,
+      "title": "۴۲ زندانی جرایم غیرعمد در خراسان شمالی آزاد شدند"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: Internal teachers' disagreement, no concrete decision, low national relevance",
+      "rescued": false,
+      "rule": "routine-metaphorical-topic",
+      "t": 1797903270,
+      "title": "اختلاف نظر در جامعه مدرسین درباره صدور بیانیه برای مرجعیت رهبر انقلاب به روایت استاد حوزه/ غرویان: همه اعضا جامعه مدرسین"
     }
   ],
   "_join_button_cleanup_done": true,
@@ -9394,7 +9433,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1797901296
+    "at": 1797903087
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -9409,13 +9448,13 @@
     "last_status": 402
   },
   "gemini:gemini-3.6-flash": {
-    "disabled_until": 1797902078,
-    "last_failure": 1797901478,
+    "disabled_until": 1797903877,
+    "last_failure": 1797903277,
     "last_status": 429
   },
   "gemini:gemini-3.8-flash": {
-    "disabled_until": 1797902098,
-    "last_failure": 1797901497,
+    "disabled_until": 1797903873,
+    "last_failure": 1797903273,
     "last_status": 429
   },
   "github:openai/gpt-4.1-mini": {
@@ -9429,10 +9468,6 @@
     "last_error": "bad body JSONDecodeError: OK\r\n",
     "last_failure": 1791936876,
     "last_status": 599
-  },
-  "groq:openai/gpt-oss-20b": {
-    "last_quality_failure": 1797897872,
-    "last_status": 422
   },
   "groq:qwen/qwen3-32b": {
     "disabled_until": 1792151656.0,
