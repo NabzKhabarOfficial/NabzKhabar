@@ -1,18 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1797978885
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1797978885
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1797978894
-    },
-    {
       "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
       "t": 1797978894
     },
@@ -159,32 +147,44 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 4x, groq:openai/gpt-oss-20b held 1x",
       "t": 1797987870
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
+      "t": 1797989634
+    },
+    {
+      "e": "EDITOR BATCH: 3/3 via groq/openai/gpt-oss-120b",
+      "t": 1797989636
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 6x, groq:openai/gpt-oss-20b held 5x",
+      "t": 1797989674
     }
   ],
   "_ai_pace": {
     "gemini:gemini-3.1-flash-lite": {
       "day": "2026-12-22",
-      "n": 122
+      "n": 124
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-22",
-      "n": 208
+      "n": 211
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-22",
-      "n": 93
+      "n": 94
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-12-22",
-      "n": 93
+      "n": 94
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-23",
-      "n": 8
+      "n": 10
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-12-23",
-      "n": 8
+      "n": 10
     },
     "openrouter:*": {
       "day": "2026-12-22",
@@ -491,61 +491,54 @@
     "2026-12-23": {
       "gemini:gemini-3.1-flash-lite": {
         "429": 0,
-        "calls": 2,
-        "ok": 2,
+        "calls": 4,
+        "ok": 4,
         "other": 0
       },
       "gemini:gemini-3.5-flash-lite": {
         "429": 0,
-        "calls": 3,
-        "ok": 3,
+        "calls": 6,
+        "ok": 6,
         "other": 0
       },
       "gemini:gemini-3.6-flash": {
+        "429": 3,
+        "calls": 3,
+        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
+        "ok": 0,
+        "other": 0
+      },
+      "gemini:gemini-3.8-flash": {
         "429": 2,
         "calls": 2,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "ok": 0,
         "other": 0
       },
-      "gemini:gemini-3.8-flash": {
-        "429": 1,
-        "calls": 1,
-        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
-        "ok": 0,
-        "other": 0
-      },
       "groq:openai/gpt-oss-120b": {
         "429": 0,
-        "calls": 8,
-        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 6,
-        "other": 2
+        "calls": 10,
+        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"ma",
+        "ok": 7,
+        "other": 3
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 8,
+        "calls": 10,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 4,
+        "ok": 6,
         "other": 4
+      },
+      "mistral:open-mistral-nemo": {
+        "429": 2,
+        "calls": 4,
+        "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
+        "ok": 2,
+        "other": 0
       }
     }
   },
   "_daily_items": [
-    {
-      "label": "سیاست",
-      "level": 4,
-      "t": 1797813329.0131342,
-      "title": "عراقچی: ایرانیان در برابر تحریم های آمریکا تسلیم نخواهند شد",
-      "urgent": false
-    },
-    {
-      "label": "اقتصاد",
-      "level": 3,
-      "t": 1797816802.5387208,
-      "title": "برنامه ۴۱۰ میلیارد دلاری ژاپن برای تقویت توان نظامی؛ استقبال غرب و اعتراض چین و روسیه",
-      "urgent": false
-    },
     {
       "label": "نظامی",
       "level": 4,
@@ -1210,6 +1203,13 @@
       "t": 1797982844.3524816,
       "title": "آمریکا به عربستان سیستم هشدار موشکی و ارتباطات ماهواره ای می فروشد",
       "urgent": false
+    },
+    {
+      "label": "نظامی",
+      "level": 4,
+      "t": 1797989643.7422848,
+      "title": "حملات موشکی روسیه به کی یف باعث خاموشی شد",
+      "urgent": false
     }
   ],
   "_digest_last_date": "2026-12-22",
@@ -1258,12 +1258,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=world: واکنش رسمی چین و اتحادیه اروپا به محدودیت صادرات تراشه آمریکا.",
       "topic": "اقتصاد",
       "until": 1798038291.4084513
-    },
-    "v5|china on alert after the return of a coronavirus last seen in 2015": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=3 happened=True scope=world: Few cases, limited impact, not major outbreak",
-      "topic": "سلامت",
-      "until": 1797987883.9534853
     },
     "v5|death toll rises to 19 as search for ecuador flood victims continues": {
       "ok": true,
@@ -1316,12 +1310,6 @@
       "topic": "سیاست",
       "until": 1798061640.8766289
     },
-    "v5|iraq condemns drone strike amid suspicion of assassination": {
-      "ok": true,
-      "reason": "ai groq/openai/gpt-oss-20b batch score=8 happened=True scope=world: Drone strike in Iraq, blamed on Zionist-American enemy.",
-      "topic": "نظامی",
-      "until": 1797987885.3912268
-    },
     "v5|israel's eisenkot to meet trump for first time, seeking reset in ties after netanyahu": {
       "ok": true,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: Official meeting between heads of state regarding international relations.",
@@ -1345,6 +1333,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=7 happened=True scope=world: Landmark judicial ruling regarding a major international disaster.",
       "topic": "قضایی",
       "until": 1798032938.317323
+    },
+    "v5|lebanon’s ex-pm among more than 50 accused of murder over beirut blast": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=7 happened=True scope=world: Major disaster legal follow‑up, worldwide relevance",
+      "topic": "قضایی",
+      "until": 1798076036.2611053
     },
     "v5|legia warsaw fans given suspended jail terms over villa clashes": {
       "ok": false,
@@ -1460,6 +1454,12 @@
       "topic": "سیاست",
       "until": 1798052738.2444863
     },
+    "v5|trump confirms deal to sell historic property near white house to his library foundation": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=2 happened=True scope=local: US property sale, limited relevance",
+      "topic": "سیاست",
+      "until": 1798076036.2691941
+    },
     "v5|us approves $12bn ballistic warning system for saudi arabia: what we know": {
       "ok": true,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=8 happened=True scope=world: موافقت دولت آمریکا با فروش تسلیحات نظامی بزرگ به عربستان",
@@ -1477,12 +1477,6 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=7 happened=True scope=world: Mass protests against a government in a regional conflict zone.",
       "topic": "سیاست",
       "until": 1798051749.4565656
-    },
-    "v5|«آیزنکوت» برای دیدار با «ترامپ» راهی آمریکا شد": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=8 happened=True scope=world: سفر گادی آیزنکوت به آمریکا برای دیدار با ترامپ",
-      "topic": "سیاست",
-      "until": 1797987883.1356163
     },
     "v5|«خلوت پرواز» در ۱۶۰ مسجد مازندران/ اعتکاف دانش آموزی، عملیات تربیتی برای قهرمان سازی": {
       "ok": false,
@@ -1615,12 +1609,6 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=6 happened=True scope=world: Official US government action against foreign officials with geopolitical implications.",
       "topic": "سیاست",
       "until": 1798005891.2557528
-    },
-    "v5|آمریکا فروش احتمالی سامانه هشدار موشک و ارتباطات ماهواره ای به عربستان را تایید کرد": {
-      "ok": true,
-      "reason": "ai groq/openai/gpt-oss-20b batch score=8 happened=True scope=world: US confirms $12B missile system sale to Saudi Arabia.",
-      "topic": "نظامی",
-      "until": 1797987885.4041276
     },
     "v5|آیا دموکرات ها می توانند جلوی فروش بمب های سنگین به اسرائیل را بگیرند؟": {
       "ok": false,
@@ -2323,6 +2311,12 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=6 happened=True scope=world: تایید خرید مقر صلیب سرخ برای توسعه کاخ سفید توسط ترامپ",
       "topic": "سیاست",
       "until": 1798061628.3850162
+    },
+    "v5|ترامپ مدیر جدید ارتباطات کاخ سفید را منصوب کرد": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=world: Trump appoints new White House communications director.",
+      "topic": "سیاست",
+      "until": 1798076034.590238
     },
     "v5|ترامپ واردات زغال سنگ آنتراسیت را با تعرفه ۱۰۰ درصدی هدف گرفت": {
       "ok": true,
@@ -3548,6 +3542,12 @@
       "topic": "جامعه",
       "until": 1798002308.4517214
     },
+    "v5|نبض اقتصاد ایران در گروی شبکه های ارتباطی": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=1 happened=False scope=local: Analytical piece, no concrete event",
+      "topic": "اقتصاد",
+      "until": 1798076036.2769825
+    },
     "v5|نتانیاهو: زمان برای حمله به ایران رو به پایان است": {
       "ok": true,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=8 happened=True scope=world: موضع‌گیری رسمی نخست‌وزیر اسرائیل درباره ایران با پیامدهای بین‌المللی.",
@@ -4191,19 +4191,23 @@
       "reason": "final_guard:old-event",
       "until": 1797993402.631166
     },
+    "lebanon’s ex-pm among more than 50 accused of murder over beirut blast": {
+      "at": 1797989674.7079484,
+      "reason": "final_guard:old-event",
+      "until": 1798011274.7079484
+    },
     "maradona’s medical team sentenced over football legend’s death": {
       "at": 1797977181.0428317,
       "reason": "final_guard:old-event",
       "until": 1797998781.0428317
     },
-    "six members of maradona's medical team guilty of contributing to his death": {
-      "at": 1797962818.765783,
-      "reason": "final_guard:old-event",
-      "until": 1797984418.765783
-    },
     "«نیمی از حقیقت»؛ توصیف دبیرکل گردان های سیدالشهدا عراق درباره گزارش انفجار خودرو در ذی قار": {
       "reason": "content_duplicate",
       "until": 1798000518.4144418
+    },
+    "آتش سوزی دو نفتکش پس از ورود به محدوده ممنوعه": {
+      "reason": "content_duplicate",
+      "until": 1798011274.6966684
     },
     "ادعای ترامپ: بسیار به پایان دادن به پرونده ایران نزدیک شده ام /نیویورک تایمز با این ادعا که من گفته ام ایران به آسانی ونزوئلا خواهد بود، سعی در تخریب دارند/ حمله به ایران یک عملیات": {
       "at": 1797969991.8064759,
@@ -4217,10 +4221,6 @@
     "اصابت پرتابه ناشناس به نفتکش قطری در خلیج فارس": {
       "reason": "content_duplicate",
       "until": 1797989753.5677595
-    },
-    "اولین آزمایش موفق موشک بالستیک اوکراین": {
-      "reason": "content_duplicate",
-      "until": 1797986973.610184
     },
     "دیدار ترامپ با آیزنکوت / پایان دادن به کمک نظامی آمریکا به تل آویو محور گفت و گو": {
       "reason": "content_duplicate",
@@ -4237,35 +4237,9 @@
     "غریب آبادی: ایران به حمله آمریکا در عراق با قدرت پاسخ خواهد داد": {
       "reason": "content_duplicate",
       "until": 1797991522.5908327
-    },
-    "منابع اسرائیلی: آیزنکوت به ترامپ خواهد گفت که سرنگونی جمهوری اسلامی تنها با حملات هوایی ممکن نیست": {
-      "reason": "content_duplicate",
-      "until": 1797986955.0094962
-    },
-    "هشدار مخبر در دیدار با سفیر عراق در تهران: اقدام تروریستی ۳۰ آذر بی پاسخ نخواهد ماند": {
-      "at": 1797961011.873256,
-      "reason": "policy_scope_blocked",
-      "until": 1797982611.873256
-    },
-    "واکنش مخبر به حمله پهپادی در عراق؛ «بی پاسخ نخواهد ماند»": {
-      "reason": "content_duplicate",
-      "until": 1797979042.0807455
-    },
-    "یحیی سریع: حمله عربستان به اردوگاه آوارگان در صنعا بدون پاسخ نمی ماند": {
-      "reason": "content_duplicate",
-      "until": 1797986226.6701558
     }
   },
   "_event_judge_log": [
-    {
-      "head": "کتائب حزب الله: آمریکا و اسرائیل مسئول حمله به خودرویی در جنوب عراق هستند ⚡️ گروه کتائب حزب الله عراق، آمریکا ",
-      "id": "87bf71d723",
-      "match": "محکومیت حمله پهپادی به خودروی غیرنظامی در ذی قار توسط دولت عراق",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "t": 1797896076,
-      "verdict": "reaction",
-      "why": "Kataib Hezbollah's reaction/statement on the previously reported car attack in Dhi Qar."
-    },
     {
       "head": "واکنش چارچوب هماهنگی شیعه عراق به حمله مسلحانه ذی قار ⚡️ ائتلاف چارچوب هماهنگی شیعه عراق با محکوم کردن حمله مس",
       "id": "3e8901b742",
@@ -4802,16 +4776,18 @@
       "t": 1797982843,
       "verdict": "new",
       "why": "فروش سیستم هشدار موشکی و ارتباطات ماهواره‌ای جدید"
+    },
+    {
+      "head": "حملات موشکی روسیه به کی یف باعث خاموشی شد ⚡️ حملات موشکی روسیه به پایتخت اوکراین در روز سه شنبه باعث صدای انفج",
+      "id": "e484dfde8f",
+      "match": "",
+      "model": "mistral/open-mistral-nemo",
+      "t": 1797989642,
+      "verdict": "new",
+      "why": "نوشته جدید در مورد حمله موشکی روسیه به کی‌یف است که قبلاً منتشر نشده"
     }
   ],
   "_importance_rescue_log": [
-    {
-      "ai": "ai groq/openai/gpt-oss-120b score=1 happened=True scope=local: کمیتهٔ فرهنگی، اثر محدود، خبری سطحی",
-      "rescued": false,
-      "rule": "no-concrete-event",
-      "t": 1797951867,
-      "title": "گزارشی از شبی به بهانه پژوهش برای تئاتر"
-    },
     {
       "ai": "ai groq/openai/gpt-oss-20b score=8 happened=True scope=world: Iraqi PM meets US Sec. State over car attack",
       "rescued": true,
@@ -5364,85 +5340,19 @@
       "rule": "low-value",
       "t": 1797987836,
       "title": "کعبی: آیت الله حسینی حائری از چهره های اثرگذار علمی و انقلابی حوزه بود"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=world: Trump appoints new White House communications director.",
+      "rescued": false,
+      "rule": "foreign-local-preselection",
+      "t": 1797989634,
+      "title": "ترامپ مدیر جدید ارتباطات کاخ سفید را منصوب کرد"
     }
   ],
   "_join_button_cleanup_done": true,
   "_mistral_nemo_purge_v1": 1792089848,
   "_mistral_nemo_purge_v2": 1792091005,
   "_published_heads": [
-    {
-      "h": [
-        "ازف",
-        "افزش",
-        "بلغرست",
-        "تبدل",
-        "تجر",
-        "ترن",
-        "تلف",
-        "در",
-        "درنرد",
-        "رمن",
-        "سحل",
-        "مسر",
-        "نزدک",
-        "نمن",
-        "پهپد",
-        "کشترن",
-        "یک"
-      ],
-      "t": 1797941233.8120549,
-      "title": "افزایش ناامنی و تلفات دریانوردان در دریای سیاه و آزوف ⚡️ افزایش حملات پهپادی به کشتی های تجاری در نزدیکی سواحل رومانی و "
-    },
-    {
-      "h": [
-        "انهدم",
-        "تنگ",
-        "سمن",
-        "شرق",
-        "نبد",
-        "هرمز",
-        "همکر",
-        "پدفند",
-        "پهپد"
-      ],
-      "t": 1797942966.0022984,
-      "title": "ارتش: انهدام پهپاد آمریکایی در شرق تنگه هرمز ⚡️ ارتش با همکاری سامانه پدافند هوایی کشور، یک پهپاد آمریکایی را در شرق تنگ"
-    },
-    {
-      "h": [
-        "تجهز",
-        "ترش",
-        "تشدد",
-        "تصب",
-        "صدر",
-        "لح",
-        "محددت",
-        "مصنع",
-        "نم",
-        "هش",
-        "پشرفت",
-        "کنترل",
-        "کنگر"
-      ],
-      "t": 1797942979.947293,
-      "title": "کنگره آمریکا سه لایحه برای محدودیت بیشتر صادرات تراشه های هوش مصنوعی تصویب کرد ⚡️ کنگره آمریکا سه لایحه جدید برای تشدید "
-    },
-    {
-      "h": [
-        "بررس",
-        "تضمن",
-        "تفق",
-        "تنه",
-        "شرط",
-        "فرستد",
-        "وشنگتن",
-        "وژ",
-        "چرچب",
-        "کشنر"
-      ],
-      "t": 1797944711.8819656,
-      "title": "شرط کوشنر برای تضمین امنیتی اوکراین: توافق اروپا و روسیه ⚡️ فرستاده ویژه ترامپ اعلام کرد واشنگتن تنها پس از توافق اروپا "
-    },
     {
       "h": [
         "احتمل",
@@ -5960,6 +5870,19 @@
       ],
       "t": 1797982844.326112,
       "title": "آمریکا به عربستان سیستم هشدار موشکی و ارتباطات ماهواره ای می فروشد ⚡️ دولت آمریکا با اعلامیه ای از فروش یک سیستم پیشرفته"
+    },
+    {
+      "h": [
+        "بعث",
+        "خمش",
+        "سرسر",
+        "شنب",
+        "صد",
+        "مشک",
+        "پتخت"
+      ],
+      "t": 1797989643.7268786,
+      "title": "حملات موشکی روسیه به کی یف باعث خاموشی شد ⚡️ حملات موشکی روسیه به پایتخت اوکراین در روز سه شنبه باعث صدای انفجار در سراس"
     }
   ],
   "_published_incidents": [
@@ -6310,194 +6233,32 @@
       "t": 1797982844.3396053,
       "title": "آمریکا به عربستان سیستم هشدار موشکی و ارتباطات ماهواره ای می فروشد ⚡️ دولت آمریکا با اعلامیه ای از فروش یک سیستم پیشرفته",
       "toll": 0
+    },
+    {
+      "a": [
+        "بعث",
+        "خمش",
+        "سرسر",
+        "شنب",
+        "پتخت"
+      ],
+      "cities": [
+        "کی یف"
+      ],
+      "kind": "attack",
+      "places": [
+        "کی یف"
+      ],
+      "regions": [
+        "ukraine"
+      ],
+      "t": 1797989643.7346358,
+      "title": "حملات موشکی روسیه به کی یف باعث خاموشی شد ⚡️ حملات موشکی روسیه به پایتخت اوکراین در روز سه شنبه باعث صدای انفجار در سراس",
+      "toll": 0
     }
   ],
   "_published_incidents_v2": true,
   "_published_stories": [
-    {
-      "k": [
-        "اتم",
-        "ادع",
-        "افزش",
-        "الملل",
-        "انرژ",
-        "اژنس",
-        "اکرن",
-        "بن",
-        "تجه",
-        "تررسم",
-        "حمل",
-        "ددر",
-        "دنبل",
-        "رس",
-        "طر",
-        "قبل",
-        "متهم",
-        "مدرعمل",
-        "مدرکل",
-        "مسر",
-        "نرگ",
-        "هست",
-        "گرفتن",
-        "یفت"
-      ],
-      "s": "مدیرعامل روس اتم",
-      "t": 1797855211.3696177,
-      "title": "مدیرعامل روس اتم: اوکراین به دنبال تروریسم هسته ای است ⚡️ مدیرعامل روس اتم در دیدار با مدیرکل آژانس بین المللی انرژی اتم"
-    },
-    {
-      "k": [
-        "ار",
-        "ارتق",
-        "اسلم",
-        "امرک",
-        "انقلب",
-        "بدن",
-        "برد",
-        "تصرح",
-        "تعرض",
-        "تلد",
-        "تکد",
-        "جمهر",
-        "حسن",
-        "خهد",
-        "خک",
-        "در",
-        "ذخر",
-        "زد",
-        "سخنگ",
-        "سردر",
-        "سپ",
-        "شلک",
-        "شکست",
-        "شکنم",
-        "عبر",
-        "قدرت",
-        "مج",
-        "محب",
-        "محصر",
-        "مشک",
-        "نگرن",
-        "هرگن",
-        "پدفند",
-        "پسخ",
-        "پسدر",
-        "کبند",
-        "کردم",
-        "کهش",
-        "گذشت"
-      ],
-      "s": "سخنگوی سپاه",
-      "t": 1797855244.385222,
-      "title": "سخنگوی سپاه: ۵۰۰ موشک در هفته گذشته شلیک کردیم/ محاصره دریایی را می شکنیم ⚡️ سردار حسین محبی سخنگوی سپاه پاسداران انقلاب"
-    },
-    {
-      "k": [
-        "اتبس",
-        "ال",
-        "امر",
-        "امرت",
-        "انحرف",
-        "برج",
-        "برخرد",
-        "بررس",
-        "بزرگره",
-        "تصدف",
-        "حدقل",
-        "دستگ",
-        "سنح",
-        "شرج",
-        "عرب",
-        "متحد",
-        "مجب",
-        "مسر",
-        "مصدم",
-        "منجر",
-        "نشن",
-        "نفر",
-        "وخم",
-        "وژگن",
-        "پلس",
-        "کشت",
-        "کمن",
-        "گذشت"
-      ],
-      "t": 1797855263.3450608,
-      "title": "تصادف کامیون و اتوبوس در شارجه ۱۲ کشته برجا گذاشت ⚡️ تصادف یک دستگاه اتوبوس و یک دستگاه کامیون در بزرگراهی در امارت شارج"
-    },
-    {
-      "k": [
-        "ارپ",
-        "اطلع",
-        "امد",
-        "امدگ",
-        "انتقد",
-        "بن",
-        "تمم",
-        "جنگ",
-        "خرج",
-        "رر",
-        "رس",
-        "سرس",
-        "سست",
-        "عر",
-        "قبل",
-        "مسک",
-        "مضع",
-        "نظم",
-        "هستند",
-        "کشر"
-      ],
-      "t": 1797858386.1253283,
-      "title": "آمادگی اروپا برای جنگ با روسیه تا سال ۲۰۳۰ ⚡️ رئیس سرویس اطلاعات خارجی روسیه اعلام کرد که کشورهای اروپایی در حال آماده ش"
-    },
-    {
-      "k": [
-        "ابلغ",
-        "اجر",
-        "اضف",
-        "افزد",
-        "افزش",
-        "التفت",
-        "تصب",
-        "تفت",
-        "تم",
-        "تمن",
-        "حضر",
-        "حقق",
-        "خد",
-        "خربر",
-        "دستمزد",
-        "دلت",
-        "دم",
-        "رسم",
-        "زمن",
-        "سختر",
-        "شر",
-        "صرت",
-        "عض",
-        "عل",
-        "قطع",
-        "مب",
-        "مبلغ",
-        "مظف",
-        "معشت",
-        "ملن",
-        "منتظر",
-        "مهر",
-        "نمندگ",
-        "هستند",
-        "وزرت",
-        "پردخت",
-        "کر",
-        "کرفرم",
-        "کرگر",
-        "کمک",
-        "گذر"
-      ],
-      "t": 1797858443.3198743,
-      "title": "افزایش دائمی ۳ میلیون تومانی بن خواربار کارگران از ماه مهر ⚡️ شورای عالی کار با حضور نمایندگان دولت، کارفرمایان و نمایند"
-    },
     {
       "k": [
         "احتمل",
@@ -8821,6 +8582,23 @@
       ],
       "t": 1797982844.3115928,
       "title": "آمریکا به عربستان سیستم هشدار موشکی و ارتباطات ماهواره ای می فروشد ⚡️ دولت آمریکا با اعلامیه ای از فروش یک سیستم پیشرفته"
+    },
+    {
+      "k": [
+        "انفجر",
+        "اکرن",
+        "بعث",
+        "حمل",
+        "خمش",
+        "رس",
+        "سرسر",
+        "شنب",
+        "صد",
+        "مشک",
+        "پتخت"
+      ],
+      "t": 1797989643.7190115,
+      "title": "حملات موشکی روسیه به کی یف باعث خاموشی شد ⚡️ حملات موشکی روسیه به پایتخت اوکراین در روز سه شنبه باعث صدای انفجار در سراس"
     }
   ],
   "_telegram_errors": [
@@ -9434,7 +9212,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1797987684
+    "at": 1797989475
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -9449,13 +9227,13 @@
     "last_status": 402
   },
   "gemini:gemini-3.6-flash": {
-    "disabled_until": 1797988465,
-    "last_failure": 1797987865,
+    "disabled_until": 1797990264,
+    "last_failure": 1797989664,
     "last_status": 429
   },
   "gemini:gemini-3.8-flash": {
-    "disabled_until": 1797984870,
-    "last_failure": 1797984270,
+    "disabled_until": 1797990259,
+    "last_failure": 1797989659,
     "last_status": 429
   },
   "github:openai/gpt-4.1-mini": {
@@ -9469,10 +9247,6 @@
     "last_error": "bad body JSONDecodeError: OK\r\n",
     "last_failure": 1791936876,
     "last_status": 599
-  },
-  "groq:openai/gpt-oss-20b": {
-    "last_quality_failure": 1797987846,
-    "last_status": 422
   },
   "groq:qwen/qwen3-32b": {
     "disabled_until": 1792151656.0,
