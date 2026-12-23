@@ -1,22 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
-      "t": 1797978848
-    },
-    {
-      "e": "EDITOR GATE gemini/gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=15)",
-      "t": 1797978863
-    },
-    {
-      "e": "EDITOR GATE gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=15)",
-      "t": 1797978878
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1797978885
-    },
-    {
       "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
       "t": 1797978885
     },
@@ -159,32 +143,48 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 3x",
       "t": 1797986094
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
+      "t": 1797987834
+    },
+    {
+      "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1797987836
+    },
+    {
+      "e": "EDITOR BATCH: 3/3 via groq/openai/gpt-oss-20b",
+      "t": 1797987837
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 4x, groq:openai/gpt-oss-20b held 1x",
+      "t": 1797987870
     }
   ],
   "_ai_pace": {
     "gemini:gemini-3.1-flash-lite": {
       "day": "2026-12-22",
-      "n": 121
+      "n": 122
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-22",
-      "n": 206
+      "n": 208
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-22",
-      "n": 92
+      "n": 93
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-12-22",
-      "n": 92
+      "n": 93
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-23",
-      "n": 6
+      "n": 8
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-12-23",
-      "n": 4
+      "n": 8
     },
     "openrouter:*": {
       "day": "2026-12-22",
@@ -491,19 +491,19 @@
     "2026-12-23": {
       "gemini:gemini-3.1-flash-lite": {
         "429": 0,
-        "calls": 1,
-        "ok": 1,
+        "calls": 2,
+        "ok": 2,
         "other": 0
       },
       "gemini:gemini-3.5-flash-lite": {
         "429": 0,
-        "calls": 1,
-        "ok": 1,
+        "calls": 3,
+        "ok": 3,
         "other": 0
       },
       "gemini:gemini-3.6-flash": {
-        "429": 1,
-        "calls": 1,
+        "429": 2,
+        "calls": 2,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "ok": 0,
         "other": 0
@@ -517,17 +517,17 @@
       },
       "groq:openai/gpt-oss-120b": {
         "429": 0,
-        "calls": 6,
+        "calls": 8,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 5,
-        "other": 1
+        "ok": 6,
+        "other": 2
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 4,
+        "calls": 8,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 2,
-        "other": 2
+        "ok": 4,
+        "other": 4
       }
     }
   },
@@ -1502,6 +1502,12 @@
       "topic": "نظامی",
       "until": 1798065311.6112704
     },
+    "v5|آب چغندر قرمز عوارض بارداری های پرخطر را تا ۷۰ درصد کاهش می دهد": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=2 happened=False scope=local: New study, no national impact.",
+      "topic": "سلامت",
+      "until": 1798074237.9577804
+    },
     "v5|آتش سوزی تریلی جاده شهرکرد به اصفهان و تونل رخ را مسدود کرد": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-120b batch score=2 happened=True scope=local: آتش‌سوزی تریلی، مسدودیت تونل، خسارت محدود",
@@ -1855,6 +1861,12 @@
       "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: University calendar change, local administrative news",
       "topic": "جامعه",
       "until": 1798025702.866494
+    },
+    "v5|اعتراف دستیار سابق ترامپ به اشتباه بودن سیاست های جنگ طلبانه با ایران": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=2 happened=False scope=local: Statement by former aide, no official action.",
+      "topic": "سیاست",
+      "until": 1798074237.9420226
     },
     "v5|اعتکاف در تراز امت مبعوث؛ تشریح جزئیات برنامه های امسال این سنت معنوی": {
       "ok": false,
@@ -2318,6 +2330,12 @@
       "topic": "اقتصاد",
       "until": 1798016685.5968533
     },
+    "v5|ترامپ: برنامه ای برای اقدام نظامی فوری علیه ایران نداریم": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-20b score=7 happened=True scope=world: ترامپ اعلام کرد هیچ برنامه فوری برای اقدام نظامی علیه ایران نداریم",
+      "topic": "سیاست|نظامی",
+      "until": 1798074235.5606055
+    },
     "v5|ترامپ: مشکل ما با نتانیاهو این بود که دقیقاً نمی دانستیم چه می خواهد بکند": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite score=3 happened=True scope=world: اظهارات انتقادی ترامپ درباره نتانیاهو تحلیل سیاسی و فاقد اهمیت راهبردی است.",
@@ -2560,6 +2578,12 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=3 happened=True scope=world: بیانیه سیاسی حماس علیه مقامات اسرائیل ارزش خبری درجه اول ندارد",
       "topic": "سیاست",
       "until": 1798000043.4001794
+    },
+    "v5|حملات روسیه، کی یف را در خاموشی فروبرد": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=8 happened=True scope=world: Missile attacks on Kyiv, war escalation.",
+      "topic": "نظامی",
+      "until": 1798074237.9499955
     },
     "v5|حمله به زیرساخت های نفتی و بندری عربستان": {
       "ok": true,
@@ -3965,6 +3989,12 @@
       "topic": "اقتصاد",
       "until": 1798038276.1666124
     },
+    "v5|کعبی: آیت الله حسینی حائری از چهره های اثرگذار علمی و انقلابی حوزه بود": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: تقدیر علمی-انقلابی، خبری بدون اثر فوری",
+      "topic": "سیاست",
+      "until": 1798074236.4261236
+    },
     "v5|کنایه نماینده عراقی خطاب به دولت درباره عملیات تروریستی اخیر": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=3 happened=False scope=world: واکنش و کنایه یک نماینده پارلمان عراق به حمله تروریستی.",
@@ -4776,20 +4806,6 @@
   ],
   "_importance_rescue_log": [
     {
-      "ai": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=iran_national: درگذشت چهره‌های فرهنگی و ادبی در سطح اول خبری نیست.",
-      "rescued": false,
-      "rule": "no-concrete-event",
-      "t": 1797950155,
-      "title": "درگذشت عبدالعلی دستغیب و پایان یک سنت"
-    },
-    {
-      "ai": "ai gemini/gemini-3.5-flash-lite score=7 happened=True scope=world: درخواست مقام ارشد عراقی برای بازنگری در روابط با آمریکا",
-      "rescued": true,
-      "rule": "final-scope-preselection",
-      "t": 1797951866,
-      "title": "هادی العامری: روابط عراق با آمریکا باید مورد بازنگری قرار گیرد"
-    },
-    {
       "ai": "ai groq/openai/gpt-oss-120b score=1 happened=True scope=local: کمیتهٔ فرهنگی، اثر محدود، خبری سطحی",
       "rescued": false,
       "rule": "no-concrete-event",
@@ -5334,6 +5350,20 @@
       "rule": "strict-source-below-importance(7<10)",
       "t": 1797986084,
       "title": "اجتماع ۲۹۷ دریادلان گناوه ای در شب میلاد امام علی (ع)"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-20b score=7 happened=True scope=world: ترامپ اعلام کرد هیچ برنامه فوری برای اقدام نظامی علیه ایران نداریم",
+      "rescued": true,
+      "rule": "no-concrete-event",
+      "t": 1797987835,
+      "title": "ترامپ: برنامه ای برای اقدام نظامی فوری علیه ایران نداریم"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: تقدیر علمی-انقلابی، خبری بدون اثر فوری",
+      "rescued": false,
+      "rule": "low-value",
+      "t": 1797987836,
+      "title": "کعبی: آیت الله حسینی حائری از چهره های اثرگذار علمی و انقلابی حوزه بود"
     }
   ],
   "_join_button_cleanup_done": true,
@@ -9404,7 +9434,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1797985898
+    "at": 1797987684
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -9418,13 +9448,9 @@
     "last_failure": 1791935762,
     "last_status": 402
   },
-  "gemini:gemini-3.5-flash-lite": {
-    "last_quality_failure": 1797982826,
-    "last_status": 422
-  },
   "gemini:gemini-3.6-flash": {
-    "disabled_until": 1797984874,
-    "last_failure": 1797984274,
+    "disabled_until": 1797988465,
+    "last_failure": 1797987865,
     "last_status": 429
   },
   "gemini:gemini-3.8-flash": {
@@ -9443,6 +9469,10 @@
     "last_error": "bad body JSONDecodeError: OK\r\n",
     "last_failure": 1791936876,
     "last_status": 599
+  },
+  "groq:openai/gpt-oss-20b": {
+    "last_quality_failure": 1797987846,
+    "last_status": 422
   },
   "groq:qwen/qwen3-32b": {
     "disabled_until": 1792151656.0,
