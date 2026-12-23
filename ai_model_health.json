@@ -1,22 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1797978894
-    },
-    {
-      "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1797978905
-    },
-    {
-      "e": "EDITOR BATCH groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1797978905
-    },
-    {
-      "e": "EDITOR BATCH: 5/5 via gemini/gemini-3.5-flash-lite",
-      "t": 1797978911
-    },
-    {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 12x, groq:openai/gpt-oss-20b held 11x",
       "t": 1797979002
     },
@@ -159,32 +143,48 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 6x, groq:openai/gpt-oss-20b held 5x",
       "t": 1797989674
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1797991503
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
+      "t": 1797991503
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1797991504
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 6x, groq:openai/gpt-oss-20b held 4x",
+      "t": 1797991552
     }
   ],
   "_ai_pace": {
     "gemini:gemini-3.1-flash-lite": {
       "day": "2026-12-22",
-      "n": 124
+      "n": 126
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-22",
-      "n": 211
+      "n": 215
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-22",
-      "n": 94
+      "n": 96
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-12-22",
-      "n": 94
+      "n": 95
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-23",
-      "n": 10
+      "n": 12
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-12-23",
-      "n": 10
+      "n": 12
     },
     "openrouter:*": {
       "day": "2026-12-22",
@@ -491,49 +491,49 @@
     "2026-12-23": {
       "gemini:gemini-3.1-flash-lite": {
         "429": 0,
-        "calls": 4,
-        "ok": 4,
-        "other": 0
-      },
-      "gemini:gemini-3.5-flash-lite": {
-        "429": 0,
         "calls": 6,
         "ok": 6,
         "other": 0
       },
+      "gemini:gemini-3.5-flash-lite": {
+        "429": 0,
+        "calls": 10,
+        "ok": 10,
+        "other": 0
+      },
       "gemini:gemini-3.6-flash": {
+        "429": 4,
+        "calls": 4,
+        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
+        "ok": 0,
+        "other": 0
+      },
+      "gemini:gemini-3.8-flash": {
         "429": 3,
         "calls": 3,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "ok": 0,
         "other": 0
       },
-      "gemini:gemini-3.8-flash": {
-        "429": 2,
-        "calls": 2,
-        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
-        "ok": 0,
-        "other": 0
-      },
       "groq:openai/gpt-oss-120b": {
         "429": 0,
-        "calls": 10,
+        "calls": 12,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"ma",
-        "ok": 7,
+        "ok": 9,
         "other": 3
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 10,
-        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 6,
-        "other": 4
+        "calls": 12,
+        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"ma",
+        "ok": 7,
+        "other": 5
       },
       "mistral:open-mistral-nemo": {
-        "429": 2,
-        "calls": 4,
+        "429": 3,
+        "calls": 7,
         "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "ok": 2,
+        "ok": 4,
         "other": 0
       }
     }
@@ -1210,6 +1210,13 @@
       "t": 1797989643.7422848,
       "title": "حملات موشکی روسیه به کی یف باعث خاموشی شد",
       "urgent": false
+    },
+    {
+      "label": "سیاست",
+      "level": 4,
+      "t": 1797991528.850124,
+      "title": "رایزنی وزیر خارجه چین و مسئول سیاست خارجی اتحادیه اروپا درباره اوکراین",
+      "urgent": false
     }
   ],
   "_digest_last_date": "2026-12-22",
@@ -1322,12 +1329,6 @@
       "topic": "نظامی",
       "until": 1798002308.4248118
     },
-    "v5|jailed azerbaijani journalist dies in custody; prosecutors launch probe": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=6 happened=True scope=world: مرگ یک روزنامه‌نگار زندانی و آغاز تحقیقات قضایی",
-      "topic": "قضایی",
-      "until": 1797991469.0226598
-    },
     "v5|judge issues arrest warrants over 2020 beirut port explosion": {
       "ok": true,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=7 happened=True scope=world: Landmark judicial ruling regarding a major international disaster.",
@@ -1345,6 +1346,15 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=True scope=world: حکم قضایی برای هواداران فوتبال که اهمیت جهانی یا ملی ندارد.",
       "topic": "قضایی",
       "until": 1798027617.4932625
+    },
+    "v5|live: russian ballistic missiles strike kyiv and zaporizhzhia ahead of holiday ceasefires": {
+      "happened": true,
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-20b score=9 happened=True scope=world: Russian ballistic missile attack kills nine, damages infrastructure.",
+      "scope": "world",
+      "score": 9,
+      "topic": "نظامی",
+      "until": 1798077904.904973
     },
     "v5|maradona’s medical team sentenced over football legend’s death": {
       "ok": true,
@@ -1397,12 +1407,6 @@
       "topic": "سیاست",
       "until": 1798005881.1832693
     },
-    "v5|poland detains four suspected of russia-linked arson plots": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=world: بازداشت چهار مظنون مرتبط با توطئه آتش‌سوزی در لهستان",
-      "topic": "نظامی",
-      "until": 1797989683.2823496
-    },
     "v5|prosecutors say a vampire novel inspired a murder. they arrested its author.": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=True scope=world: Minor international crime news not meeting the threshold for top-tier importance.",
@@ -1418,11 +1422,11 @@
       "topic": "نظامی",
       "until": 1798042062.232406
     },
-    "v5|sirens sound as kuwait comes under iranian attack": {
+    "v5|senegal secures $2 billion imf loan as debt restructuring looms": {
       "ok": true,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=8 happened=True scope=world: حمله موشکی و پهپادی و به صدا درآمدن آژیر خطر در کویت",
-      "topic": "نظامی",
-      "until": 1797989683.2323267
+      "reason": "ai gemini/gemini-3.5-flash-lite score=7 happened=True scope=world: تصویب وام کلان دو میلیارد دلاری صندوق بین‌المللی پول برای سنگال",
+      "topic": "اقتصاد",
+      "until": 1798077904.2364
     },
     "v5|six members of maradona's medical team guilty of contributing to his death": {
       "ok": true,
@@ -1568,12 +1572,6 @@
       "topic": "سیاست",
       "until": 1798000526.2479749
     },
-    "v5|آمریکا با فروش تسلیحات به ارزش ۱۲ میلیارد دلار به عربستان موافقت کرد": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=world: موافقت آمریکا با فروش تسلیحات نظامی ۱۲ میلیارد دلاری به عربستان",
-      "topic": "سیاست",
-      "until": 1797989683.2699282
-    },
     "v5|آمریکا با فروش سامانه هشدار موشکی به عربستان موافقت کرد": {
       "ok": true,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: Official US approval of a major $12B arms deal with Saudi Arabia.",
@@ -1693,12 +1691,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=world: اختلاف رسمی اتحادیه اروپا و آمریکا بر سر تحریم‌های فناوری و تجاری.",
       "topic": "اقتصاد",
       "until": 1798034766.3480287
-    },
-    "v5|اختلاف نظر در جامعه مدرسین درباره صدور بیانیه برای مرجعیت رهبر انقلاب به روایت استاد حوزه/ غرویان: همه اعضا جامعه مدرسین متحدالقول نیستند": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: Internal teachers' disagreement, no concrete decision, low national relevance",
-      "topic": "سیاست",
-      "until": 1797989670.5438263
     },
     "v5|اختلال پروازی در ریاض هم زمان با تهدید پهپادی و موشکی": {
       "ok": true,
@@ -2336,6 +2328,12 @@
       "topic": "سیاست",
       "until": 1798050918.4631805
     },
+    "v5|ترامپ: وضعیت فوری برای اقدام نظامی علیه کوبا وجود ندارد": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=world: Former US president's interview, no imminent military action on Cuba",
+      "topic": "سیاست",
+      "until": 1798077902.5602312
+    },
     "v5|تراکنش های دیجیتال در کشورهای کم درآمد ۳ برابر شد": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=True scope=world: General economic report/data, lacks immediate major impact.",
@@ -2729,12 +2727,6 @@
       "topic": "نظامی",
       "until": 1798018469.3795636
     },
-    "v5|دفتر رسانه امنیتی نیروهای مسلح عراق حمله پهپادی به شهروندان ایرانی در ذی قار را محکوم کرد": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=iran_national: محکومیت حمله پهپادی به شهروندان ایرانی در عراق توسط ارتش عراق",
-      "topic": "نظامی",
-      "until": 1797989683.2450345
-    },
     "v5|دو زن در تصادف جاده قدیم قزوین–تاکستان جان باختند": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=1 happened=True scope=local: تصادف جاده‌ای محلی با تلفات کم که فاقد اهمیت ملی است.",
@@ -2926,12 +2918,6 @@
       "reason": "ai gemini/gemini-3.1-flash-lite score=1 happened=True scope=local: Routine provincial official remarks on local gatherings; lacks national strategic significance.",
       "topic": "جامعه",
       "until": 1798029320.5542717
-    },
-    "v5|سرکنسول ایران در بصره از شهادت سه شهروند ایرانی در حمله پهپادی به خودرو در ذی قار خبر داد": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=iran_national: شهادت سه شهروند ایرانی در حمله پهپادی در عراق",
-      "topic": "حادثه",
-      "until": 1797989683.2574654
     },
     "v5|سقوط میزان پس انداز انگلیسی ها به پایین ترین حد ۳ ساله": {
       "ok": false,
@@ -3731,6 +3717,12 @@
       "topic": "اقتصاد",
       "until": 1798018504.8476906
     },
+    "v5|وانگ یی در گفت وگو با کالاس درباره بحران اوکراین رایزنی کرد": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-120b score=8 happened=True scope=world: High‑level diplomatic call on Ukraine crisis",
+      "topic": "سیاست",
+      "until": 1798077902.9708076
+    },
     "v5|واکسیناسیون ۱۴۰۰ رأس دام در مناطق عشایری و روستایی سفیدآبه سیستان و بلوچستان": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: ویکسیناسیون دام در مناطق عشایری و روستایی",
@@ -3820,12 +3812,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=3 happened=False scope=world: شایعه نقل و انتقالات فوتبال باشگاهی اهمیت درجه اول ندارد",
       "topic": "ورزش",
       "until": 1798014959.6217735
-    },
-    "v5|پشت پرده تلاش تندروها برای استیضاح وزرای دولت/ پای تسویه حساب های سیاسی در میان است": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.1-flash-lite score=7 happened=True scope=iran_national: رأی اعتماد مجدد مجلس به وزیر کار یک تصمیم رسمی و مهم است.",
-      "topic": "سیاست",
-      "until": 1797991473.3574533
     },
     "v5|پلیس راه: جاده چالوس و آزادراه تهران–شمال از ساعت ۱۷ یک طرفه می شود": {
       "ok": false,
@@ -4154,12 +4140,6 @@
       "topic": "حادثه",
       "until": 1798018504.8402665
     },
-    "v5|۴۲ زندانی جرایم غیرعمد در خراسان شمالی آزاد شدند": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: آزادسازی ۴۲ زندانی جرایم غیرعمد در استان",
-      "topic": "قضایی",
-      "until": 1797989669.8544147
-    },
     "v5|۵۰ زندانی جرائم غیرعمد در بوشهر به آغوش خانواده بازگشتند": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: Release of 50 non‑violent prisoners in Bushehr",
@@ -4186,6 +4166,10 @@
     }
   },
   "_editorial_blocks": {
+    "hegseth summoned to answer for iran war when democrats take senate control": {
+      "reason": "content_duplicate",
+      "until": 1798013138.7852345
+    },
     "judge issues arrest warrants over 2020 beirut port explosion": {
       "at": 1797971802.631166,
       "reason": "final_guard:old-event",
@@ -4240,15 +4224,6 @@
     }
   },
   "_event_judge_log": [
-    {
-      "head": "واکنش چارچوب هماهنگی شیعه عراق به حمله مسلحانه ذی قار ⚡️ ائتلاف چارچوب هماهنگی شیعه عراق با محکوم کردن حمله مس",
-      "id": "3e8901b742",
-      "match": "محکومیت حمله پهپادی به خودروی غیرنظامی در ذی قار توسط دولت عراق",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "t": 1797896113,
-      "verdict": "reaction",
-      "why": "It is the Coordination Framework's reaction to the Dhi Qar attack."
-    },
     {
       "head": "اسپیس ایکس استارشیپ را برای بازیابی کامل موشک به فضا پرتاب کرد ⚡️ شرکت اسپیس ایکس روز دوشنبه موشک استارشیپ را ",
       "id": "e96cf4b45f",
@@ -4785,30 +4760,18 @@
       "t": 1797989642,
       "verdict": "new",
       "why": "نوشته جدید در مورد حمله موشکی روسیه به کی‌یف است که قبلاً منتشر نشده"
+    },
+    {
+      "head": "رایزنی وزیر خارجه چین و مسئول سیاست خارجی اتحادیه اروپا درباره اوکراین ⚡️ وانگ یی، وزیر خارجه چین، در گفت وگوی",
+      "id": "512b83dfcd",
+      "match": "",
+      "model": "mistral/open-mistral-nemo",
+      "t": 1797991527,
+      "verdict": "new",
+      "why": "گفتگو دیپلماتیک جدید چین و اتحادیه اروپا"
     }
   ],
   "_importance_rescue_log": [
-    {
-      "ai": "ai groq/openai/gpt-oss-20b score=8 happened=True scope=world: Iraqi PM meets US Sec. State over car attack",
-      "rescued": true,
-      "rule": "final-scope-preselection",
-      "t": 1797951867,
-      "title": "گفتگوی نخست وزیر عراق با کاردار آمریکا درباره حمله به یک خودرو در استان ذی قار / الزیدی: دولت اجازه نخواهد داد خاک عراق "
-    },
-    {
-      "ai": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=local: اخبار لیگ های پایین تر فوتبال ایران اهمیت ملی ندارد",
-      "rescued": false,
-      "rule": "routine-metaphorical-topic",
-      "t": 1797951873,
-      "title": "یکه تازی پارس جنوبی در صدر؛ پیروزی پُر گل سایپا در خانه"
-    },
-    {
-      "ai": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=local: کشف سوخت قاچاق در استان مرکزی خبری محلی و روتین است",
-      "rescued": false,
-      "rule": "no-concrete-event",
-      "t": 1797951876,
-      "title": "کشف ۴۴ هزار لیتر سوخت قاچاق در استان مرکزی"
-    },
     {
       "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: Routine health policy issuance, limited national impact",
       "rescued": false,
@@ -5347,60 +5310,33 @@
       "rule": "foreign-local-preselection",
       "t": 1797989634,
       "title": "ترامپ مدیر جدید ارتباطات کاخ سفید را منصوب کرد"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=world: Former US president's interview, no imminent military action on Cuba",
+      "rescued": false,
+      "rule": "foreign-local-preselection",
+      "t": 1797991502,
+      "title": "ترامپ: وضعیت فوری برای اقدام نظامی علیه کوبا وجود ندارد"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=8 happened=True scope=world: High‑level diplomatic call on Ukraine crisis",
+      "rescued": true,
+      "rule": "routine-statement",
+      "t": 1797991502,
+      "title": "وانگ یی در گفت وگو با کالاس درباره بحران اوکراین رایزنی کرد"
+    },
+    {
+      "ai": "ai gemini/gemini-3.5-flash-lite score=7 happened=True scope=world: تصویب وام کلان دو میلیارد دلاری صندوق بین‌المللی پول برای سنگال",
+      "rescued": true,
+      "rule": "no-concrete-event",
+      "t": 1797991504,
+      "title": "Senegal secures $2 billion IMF loan as debt restructuring looms"
     }
   ],
   "_join_button_cleanup_done": true,
   "_mistral_nemo_purge_v1": 1792089848,
   "_mistral_nemo_purge_v2": 1792091005,
   "_published_heads": [
-    {
-      "h": [
-        "احتمل",
-        "افرد",
-        "برخرد",
-        "بم",
-        "دمکرتک",
-        "ردخن",
-        "شرق",
-        "قق",
-        "متر",
-        "مرکز",
-        "مفقد",
-        "وجد",
-        "کنگ",
-        "یکدگر"
-      ],
-      "t": 1797946567.2124975,
-      "title": "برخورد قایق ها در رودخانه کنگو؛ احتمال مفقودی افراد ⚡️ دو قایق موتوری در رودخانه کنگو در منطقه مرکزی-شرقی جمهوری دموکرات"
-    },
-    {
-      "h": [
-        "ات",
-        "اش",
-        "اقلم",
-        "الل",
-        "برزن",
-        "تسلت",
-        "حر",
-        "حز",
-        "حسن",
-        "خدند",
-        "خست",
-        "خند",
-        "درگذشت",
-        "رحمت",
-        "رسم",
-        "سدکظم",
-        "علم",
-        "مغفرت",
-        "نچر",
-        "پر",
-        "پم",
-        "کردست"
-      ],
-      "t": 1797946588.6018064,
-      "title": "رئیس اقلیم کردستان عراق تسلیت درگذشت آیت الله حائری را گفت ⚡️ نیچیروان بارزانی، رئیس اقلیم کردستان عراق، در پیامی رسمی د"
-    },
     {
       "h": [
         "اعتن",
@@ -5883,6 +5819,26 @@
       ],
       "t": 1797989643.7268786,
       "title": "حملات موشکی روسیه به کی یف باعث خاموشی شد ⚡️ حملات موشکی روسیه به پایتخت اوکراین در روز سه شنبه باعث صدای انفجار در سراس"
+    },
+    {
+      "h": [
+        "اتحد",
+        "بحر",
+        "تلفن",
+        "خرج",
+        "در",
+        "رزن",
+        "سست",
+        "مسل",
+        "وضعت",
+        "ونگ",
+        "وگ",
+        "پرمن",
+        "کلس",
+        "گفتگ"
+      ],
+      "t": 1797991528.837137,
+      "title": "رایزنی وزیر خارجه چین و مسئول سیاست خارجی اتحادیه اروپا درباره اوکراین ⚡️ وانگ یی، وزیر خارجه چین، در گفت وگویی تلفنی با"
     }
   ],
   "_published_incidents": [
@@ -6259,54 +6215,6 @@
   ],
   "_published_incidents_v2": true,
   "_published_stories": [
-    {
-      "k": [
-        "احتمل",
-        "افزش",
-        "اقتصد",
-        "امرک",
-        "انتقل",
-        "انن",
-        "برنم",
-        "تبدل",
-        "تلف",
-        "تکد",
-        "جمهر",
-        "جنگ",
-        "جهنم",
-        "حل",
-        "حمل",
-        "خطرنک",
-        "دد",
-        "درگر",
-        "رز",
-        "رس",
-        "زمن",
-        "شمر",
-        "فشر",
-        "مخلف",
-        "مخلفت",
-        "مردم",
-        "مهجم",
-        "نر",
-        "نسبت",
-        "نظم",
-        "نمندگ",
-        "هرگن",
-        "هستند",
-        "هشدر",
-        "هن",
-        "وشنگتن",
-        "پمد",
-        "پنتگن",
-        "پگ",
-        "کب",
-        "کنگر",
-        "گنتنم"
-      ],
-      "t": 1797860123.649032,
-      "title": "مخالفت نمایندگان کنگره آمریکا با احتمال درگیری نظامی با کوبا ⚡️ هم زمان با افزایش فشارهای اقتصادی واشنگتن علیه هاوانا، ش"
-    },
     {
       "k": [
         "اقدم",
@@ -8599,6 +8507,30 @@
       ],
       "t": 1797989643.7190115,
       "title": "حملات موشکی روسیه به کی یف باعث خاموشی شد ⚡️ حملات موشکی روسیه به پایتخت اوکراین در روز سه شنبه باعث صدای انفجار در سراس"
+    },
+    {
+      "k": [
+        "اتحد",
+        "ارپ",
+        "اکرن",
+        "بحر",
+        "تلفن",
+        "خرج",
+        "در",
+        "رزن",
+        "سست",
+        "مسل",
+        "وزر",
+        "وضعت",
+        "ونگ",
+        "وگ",
+        "پرمن",
+        "چن",
+        "کلس",
+        "گفتگ"
+      ],
+      "t": 1797991528.823585,
+      "title": "رایزنی وزیر خارجه چین و مسئول سیاست خارجی اتحادیه اروپا درباره اوکراین ⚡️ وانگ یی، وزیر خارجه چین، در گفت وگویی تلفنی با"
     }
   ],
   "_telegram_errors": [
@@ -9212,7 +9144,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1797989475
+    "at": 1797991330
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -9226,14 +9158,18 @@
     "last_failure": 1791935762,
     "last_status": 402
   },
+  "gemini:gemini-3.5-flash-lite": {
+    "last_quality_failure": 1797991547,
+    "last_status": 422
+  },
   "gemini:gemini-3.6-flash": {
-    "disabled_until": 1797990264,
-    "last_failure": 1797989664,
+    "disabled_until": 1797992142,
+    "last_failure": 1797991542,
     "last_status": 429
   },
   "gemini:gemini-3.8-flash": {
-    "disabled_until": 1797990259,
-    "last_failure": 1797989659,
+    "disabled_until": 1797992108,
+    "last_failure": 1797991508,
     "last_status": 429
   },
   "github:openai/gpt-4.1-mini": {
