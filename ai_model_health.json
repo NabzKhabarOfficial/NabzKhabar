@@ -1,22 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR BATCH gemini/gemini-3.6-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
-      "t": 1797977092
-    },
-    {
-      "e": "EDITOR BATCH gemini/gemini-3.5-flash-lite: no usable verdict",
-      "t": 1797977099
-    },
-    {
-      "e": "EDITOR BATCH gemini/gemini-3.8-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
-      "t": 1797977101
-    },
-    {
-      "e": "EDITOR BATCH: 3/3 via gemini/gemini-3.1-flash-lite",
-      "t": 1797977106
-    },
-    {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 11x, groq:openai/gpt-oss-20b held 10x",
       "t": 1797977181
     },
@@ -159,6 +143,22 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 6x, groq:openai/gpt-oss-20b held 6x",
       "t": 1797982849
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
+      "t": 1797984269
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
+      "t": 1797984270
+    },
+    {
+      "e": "EDITOR GATE gemini/gemini-3.8-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
+      "t": 1797984270
+    },
+    {
+      "e": "EDITOR GATE gemini/gemini-3.6-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
+      "t": 1797984274
     }
   ],
   "_ai_pace": {
@@ -168,23 +168,23 @@
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-22",
-      "n": 205
+      "n": 206
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-22",
-      "n": 91
+      "n": 92
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-12-22",
-      "n": 91
+      "n": 92
     },
     "groq:openai/gpt-oss-120b": {
-      "day": "2026-12-22",
-      "n": 90
+      "day": "2026-12-23",
+      "n": 4
     },
     "groq:openai/gpt-oss-20b": {
-      "day": "2026-12-22",
-      "n": 90
+      "day": "2026-12-23",
+      "n": 1
     },
     "openrouter:*": {
       "day": "2026-12-22",
@@ -192,103 +192,6 @@
     }
   },
   "_ai_usage": {
-    "2026-12-19": {
-      "gemini:gemini-3.1-flash-lite": {
-        "429": 0,
-        "calls": 147,
-        "ok": 147,
-        "other": 0
-      },
-      "gemini:gemini-3.5-flash-lite": {
-        "429": 0,
-        "calls": 257,
-        "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 245,
-        "other": 12
-      },
-      "gemini:gemini-3.6-flash": {
-        "429": 74,
-        "calls": 87,
-        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
-        "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 1,
-        "other": 12
-      },
-      "gemini:gemini-3.8-flash": {
-        "429": 76,
-        "calls": 80,
-        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
-        "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 0,
-        "other": 4
-      },
-      "groq:openai/gpt-oss-120b": {
-        "429": 0,
-        "calls": 90,
-        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 73,
-        "other": 17
-      },
-      "groq:openai/gpt-oss-20b": {
-        "429": 0,
-        "calls": 90,
-        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 59,
-        "other": 31
-      },
-      "mistral:ministral-8b-latest": {
-        "429": 1,
-        "calls": 3,
-        "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "ok": 2,
-        "other": 0
-      },
-      "mistral:open-mistral-nemo": {
-        "429": 64,
-        "calls": 193,
-        "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "ok": 129,
-        "other": 0
-      },
-      "openrouter:google/gemma-4-26b-a4b-it:free": {
-        "429": 1,
-        "calls": 1,
-        "last_429": "{\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.a",
-        "ok": 0,
-        "other": 0
-      },
-      "openrouter:google/gemma-4-31b-it:free": {
-        "429": 1,
-        "calls": 1,
-        "last_429": "{\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/wo",
-        "ok": 0,
-        "other": 0
-      },
-      "openrouter:liquid/lfm-3-1.7b:free": {
-        "429": 0,
-        "calls": 1,
-        "ok": 1,
-        "other": 0
-      },
-      "openrouter:nvidia/nemotron-3.5-super-vl:free": {
-        "429": 0,
-        "calls": 1,
-        "ok": 1,
-        "other": 0
-      },
-      "openrouter:openrouter/free": {
-        "429": 0,
-        "calls": 1,
-        "ok": 1,
-        "other": 0
-      },
-      "openrouter:prime-intellect/intellect-4:free": {
-        "429": 0,
-        "calls": 1,
-        "ok": 1,
-        "other": 0
-      }
-    },
     "2026-12-20": {
       "gemini:gemini-3.1-flash-lite": {
         "429": 0,
@@ -583,6 +486,42 @@
         "last_429": "{\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"prime-intellect/intellect-4:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter",
         "ok": 0,
         "other": 0
+      }
+    },
+    "2026-12-23": {
+      "gemini:gemini-3.5-flash-lite": {
+        "429": 0,
+        "calls": 1,
+        "ok": 1,
+        "other": 0
+      },
+      "gemini:gemini-3.6-flash": {
+        "429": 1,
+        "calls": 1,
+        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
+        "ok": 0,
+        "other": 0
+      },
+      "gemini:gemini-3.8-flash": {
+        "429": 1,
+        "calls": 1,
+        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
+        "ok": 0,
+        "other": 0
+      },
+      "groq:openai/gpt-oss-120b": {
+        "429": 0,
+        "calls": 4,
+        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
+        "ok": 3,
+        "other": 1
+      },
+      "groq:openai/gpt-oss-20b": {
+        "429": 0,
+        "calls": 1,
+        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
+        "ok": 0,
+        "other": 1
       }
     }
   },
@@ -1389,15 +1328,6 @@
       "topic": "نظامی",
       "until": 1797987885.3912268
     },
-    "v5|iraq orders probe after ‘flagrant violation’ drone strike kills four": {
-      "happened": true,
-      "ok": true,
-      "reason": "ai gemini/gemini-3.8-flash score=7 happened=True scope=world: حمله مرگبار پهپادی در عراق و واکنش رسمی نخست‌وزیر",
-      "scope": "world",
-      "score": 7,
-      "topic": "نظامی",
-      "until": 1797983552.9194872
-    },
     "v5|israel's eisenkot to meet trump for first time, seeking reset in ties after netanyahu": {
       "ok": true,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: Official meeting between heads of state regarding international relations.",
@@ -1434,12 +1364,6 @@
       "topic": "قضایی",
       "until": 1798063506.650872
     },
-    "v5|meta launches muse network, letting users' personal ai agents work together": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b batch score=2 happened=True scope=local: Tech product launch, limited impact",
-      "topic": "فناوری",
-      "until": 1797984243.1767259
-    },
     "v5|mexico’s president condemns death of another mexican in us ice custody": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=4 happened=True scope=world: بیانیه رئیس‌جمهور مکزیک درباره یک مرگ؛ در سطح اخبار درجه یک جهانی نیست.",
@@ -1457,6 +1381,15 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: Report of a lethal drone attack involving regional actors.",
       "topic": "نظامی",
       "until": 1798049148.173446
+    },
+    "v5|nba approves new franchise in las vegas": {
+      "happened": true,
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=world: NBA expansion not top-tier for Iran, low national relevance",
+      "scope": "world",
+      "score": 2,
+      "topic": "ورزش",
+      "until": 1798070683.2567153
     },
     "v5|new york mass shooter convicted of hate crimes, may face death penalty": {
       "ok": true,
@@ -2030,12 +1963,6 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=True scope=local: Controlled explosion for routine disposal, not a security incident.",
       "topic": "حادثه",
       "until": 1798007751.2688153
-    },
-    "v5|انتخاب یک مقام ارشد داخلی به عنوان سرپرست موقت سازمان ملل": {
-      "ok": true,
-      "reason": "ai groq/openai/gpt-oss-120b batch score=8 happened=True scope=world: UN appoints interim head amid deadlock, global significance",
-      "topic": "سیاست",
-      "until": 1797984243.1850474
     },
     "v5|انتقاد چهره نزدیک به دولت رئیسی از غیبت پزشکیان در اجلاس اوراسیا": {
       "ok": false,
@@ -2729,6 +2656,12 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=6 happened=True scope=world: حمله سایبری به کمیسیون خبرنگاران فرانسه و افشای اطلاعات گسترده.",
       "topic": "فناوری",
       "until": 1798022304.7481806
+    },
+    "v5|حمله سایبری اطلاعات شخصی ده ها هزار روزنامه نگار در فرانسه را افشا کرد": {
+      "ok": false,
+      "reason": "ai gemini/gemini-3.5-flash-lite score=6 happened=True scope=world: هک و افشای گسترده اطلاعات شخصی روزنامه نگاران در فرانسه.",
+      "topic": "فناوری",
+      "until": 1798070682.1383715
     },
     "v5|حمله سایبری به اداره پست آمریکا/ ۵۷۰۰ گذرواژه دزدیده شد": {
       "ok": false,
@@ -4945,13 +4878,6 @@
   ],
   "_importance_rescue_log": [
     {
-      "ai": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=local: خبر اهدای عضو استانی بوده و واجد اهمیت ملی نیست",
-      "rescued": false,
-      "rule": "no-concrete-event",
-      "t": 1797948343,
-      "title": "اهدای اعضای بدن نوجوان ۱۴ ساله بنابی به چهار بیمار نیازمند پیوند"
-    },
-    {
       "ai": "ai gemini/gemini-3.5-flash-lite score=1 happened=False scope=local: سخنرانی دانشگاهی درباره ولایت‌پذیری محلی و غیر‌راهبردی است.",
       "rescued": false,
       "rule": "below-event-threshold",
@@ -5503,6 +5429,13 @@
       "rule": "foreign-local-preselection",
       "t": 1797982808,
       "title": "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government"
+    },
+    {
+      "ai": "ai gemini/gemini-3.5-flash-lite score=6 happened=True scope=world: هک و افشای گسترده اطلاعات شخصی روزنامه نگاران در فرانسه.",
+      "rescued": false,
+      "rule": "foreign-local-preselection",
+      "t": 1797984282,
+      "title": "حمله سایبری اطلاعات شخصی ده ها هزار روزنامه نگار در فرانسه را افشا کرد"
     }
   ],
   "_join_button_cleanup_done": true,
@@ -9573,7 +9506,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1797982619
+    "at": 1797984106
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -9592,14 +9525,14 @@
     "last_status": 422
   },
   "gemini:gemini-3.6-flash": {
-    "disabled_until": 1797983104.0,
-    "last_failure": 1797982804,
-    "last_status": 503
+    "disabled_until": 1797984874,
+    "last_failure": 1797984274,
+    "last_status": 429
   },
   "gemini:gemini-3.8-flash": {
-    "disabled_until": 1797983103.0,
-    "last_failure": 1797982803,
-    "last_status": 599
+    "disabled_until": 1797984870,
+    "last_failure": 1797984270,
+    "last_status": 429
   },
   "github:openai/gpt-4.1-mini": {
     "disabled_until": 1791937176.0,
