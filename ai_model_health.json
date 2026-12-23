@@ -1,26 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1797980680
-    },
-    {
-      "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1797980683
-    },
-    {
-      "e": "EDITOR BATCH groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1797980683
-    },
-    {
-      "e": "EDITOR BATCH: 2/2 via gemini/gemini-3.5-flash-lite",
-      "t": 1797980688
-    },
-    {
-      "e": "AI PACE: groq:openai/gpt-oss-120b held 10x, groq:openai/gpt-oss-20b held 10x",
-      "t": 1797980763
-    },
-    {
       "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
       "t": 1797982788
     },
@@ -159,6 +139,26 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 7x, groq:openai/gpt-oss-20b held 6x",
       "t": 1797993325
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
+      "t": 1797995083
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
+      "t": 1797995083
+    },
+    {
+      "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1797995088
+    },
+    {
+      "e": "EDITOR BATCH: 3/3 via groq/openai/gpt-oss-20b",
+      "t": 1797995089
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 2x, groq:openai/gpt-oss-20b held 1x",
+      "t": 1797995105
     }
   ],
   "_ai_pace": {
@@ -168,23 +168,23 @@
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-22",
-      "n": 220
+      "n": 222
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-22",
-      "n": 98
+      "n": 99
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-12-22",
-      "n": 98
+      "n": 99
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-23",
-      "n": 14
+      "n": 16
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-12-23",
-      "n": 14
+      "n": 16
     },
     "openrouter:*": {
       "day": "2026-12-22",
@@ -497,43 +497,43 @@
       },
       "gemini:gemini-3.5-flash-lite": {
         "429": 0,
-        "calls": 15,
-        "ok": 15,
+        "calls": 17,
+        "ok": 17,
         "other": 0
       },
       "gemini:gemini-3.6-flash": {
-        "429": 6,
-        "calls": 6,
+        "429": 7,
+        "calls": 7,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "ok": 0,
         "other": 0
       },
       "gemini:gemini-3.8-flash": {
-        "429": 6,
-        "calls": 6,
+        "429": 7,
+        "calls": 7,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "ok": 0,
         "other": 0
       },
       "groq:openai/gpt-oss-120b": {
         "429": 0,
-        "calls": 14,
+        "calls": 16,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 10,
-        "other": 4
+        "ok": 11,
+        "other": 5
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 14,
+        "calls": 16,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 8,
-        "other": 6
+        "ok": 9,
+        "other": 7
       },
       "mistral:open-mistral-nemo": {
         "429": 3,
-        "calls": 8,
+        "calls": 9,
         "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "ok": 5,
+        "ok": 6,
         "other": 0
       }
     }
@@ -1317,6 +1317,12 @@
       "topic": "جامعه",
       "until": 1798079684.4024014
     },
+    "v5|iran war live: irgc says four iranians killed in iraq attack, vows response": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=8 happened=True scope=world: Four Iranians killed in Iraq attack, IRGC vows response.",
+      "topic": "نظامی",
+      "until": 1798081489.724228
+    },
     "v5|israeli strikes in gaza kill seven, health officials say, after eisenkot meets board of peace": {
       "ok": true,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: Military strikes in a regional war zone causing civilian casualties.",
@@ -1428,12 +1434,6 @@
       "topic": "قضایی",
       "until": 1798043715.7512667
     },
-    "v5|spacex catches starship booster, part one of double catch": {
-      "ok": true,
-      "reason": "ai groq/openai/gpt-oss-120b score=8 happened=True scope=world: Major SpaceX milestone, global tech significance",
-      "topic": "فناوری",
-      "until": 1797995024.3537474
-    },
     "v5|trump confirms deal to sell historic building near white house to his library foundation": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=6 happened=True scope=world: تصمیم و معامله جنجالی مربوط به رئیس‌جمهور آمریکا و بنیادش.",
@@ -1487,12 +1487,6 @@
       "reason": "ai groq/openai/gpt-oss-20b batch score=2 happened=False scope=local: New study, no national impact.",
       "topic": "سلامت",
       "until": 1798074237.9577804
-    },
-    "v5|آتش سوزی تریلی جاده شهرکرد به اصفهان و تونل رخ را مسدود کرد": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b batch score=2 happened=True scope=local: آتش‌سوزی تریلی، مسدودیت تونل، خسارت محدود",
-      "topic": "حادثه",
-      "until": 1797995026.673096
     },
     "v5|آتش سوزی دو نفتکش پس از ورود به محدوده ممنوعه": {
       "ok": true,
@@ -1577,12 +1571,6 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=9 happened=True scope=world: Military attack on a commercial vessel in the Sea of Oman.",
       "topic": "نظامی",
       "until": 1798061637.8032665
-    },
-    "v5|آمریکا در حال آماده سازی مجموعه ای از اقدامات تروریستی در غرب آسیاست": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b batch score=2 happened=False scope=world: ادعای نامشخص، بدون شواهد، برنامه‌ریزی‌نامشخص",
-      "topic": "نظامی",
-      "until": 1797995026.6629472
     },
     "v5|آمریکا روادید ۹ شخصیت آمریکای لاتین را باطل کرد": {
       "ok": false,
@@ -1824,6 +1812,12 @@
       "topic": "سیاست",
       "until": 1798074237.9420226
     },
+    "v5|اعتراف پمپئو: ایران قصد تسلیم شدن ندارد": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=2 happened=False scope=iran_national: Pompeo says Iran will not surrender.",
+      "topic": "سیاست",
+      "until": 1798081489.7502387
+    },
     "v5|اعتکاف در تراز امت مبعوث؛ تشریح جزئیات برنامه های امسال این سنت معنوی": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-120b score=2 happened=False scope=local: Religious program, low impact, not a major national event",
@@ -1841,12 +1835,6 @@
       "reason": "ai groq/openai/gpt-oss-20b score=3 happened=True scope=world: US debt climbs $290M/hour, routine Treasury data",
       "topic": "اقتصاد",
       "until": 1798014930.9373546
-    },
-    "v5|افزایش تعداد قانونگذاران آمریکایی مخالف فروش سلاح به رژیم اسرائیل و امارات": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b batch score=3 happened=True scope=world: روند افزایشی، بدون تصمیم نهایی، تأثیر محدود",
-      "topic": "سیاست",
-      "until": 1797995026.6822755
     },
     "v5|افزایش حوادث دریایی و تلفات دریانوردان": {
       "ok": true,
@@ -2328,6 +2316,12 @@
       "topic": "اقتصاد",
       "until": 1798018469.840052
     },
+    "v5|تشکیل کمیته ویژه در عراق برای پیگیری حملات به شناورهای عراقی": {
+      "ok": false,
+      "reason": "ai gemini/gemini-3.5-flash-lite score=5 happened=True scope=world: تشکیۤ کمیته در عراق برای پیگیری حمۤات به شناورها",
+      "topic": "سیاست",
+      "until": 1798081487.2347224
+    },
     "v5|تصادف زنجیره ای در پل برومی اهواز ۳ کشته برجای گذاشت": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=3 happened=True scope=local: تصادف و حریق شهری در اهواز با سه کشته",
@@ -2744,12 +2738,6 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=4 happened=True scope=world: Routine diplomatic denial of allegations, lacks significant new escalation.",
       "topic": "سیاست",
       "until": 1798007751.2523053
-    },
-    "v5|ذخایر سدهای تهران چقدر است؟": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b batch score=1 happened=True scope=local: آمار پرشدگی سدها، بدون رویداد مهم",
-      "topic": "آب و هوا",
-      "until": 1797995026.700341
     },
     "v5|رئیس جمهور لبنان: دولت از تصمیماتش عقب نشینی نمی کند": {
       "ok": true,
@@ -3699,6 +3687,12 @@
       "topic": "اقتصاد",
       "until": 1798018504.8476906
     },
+    "v5|وانت بارهای سدمعبر در بزرگراه ها در تصادفات مقصر شناخته می شوند/ برخورد پلیس با متخلفان": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: محلی، ترافیک، اثر محدود، نه حادثه بزرگ",
+      "topic": "جامعه",
+      "until": 1798081487.918082
+    },
     "v5|وانگ یی در گفت وگو با کالاس درباره بحران اوکراین رایزنی کرد": {
       "ok": true,
       "reason": "ai groq/openai/gpt-oss-120b score=8 happened=True scope=world: High‑level diplomatic call on Ukraine crisis",
@@ -3897,6 +3891,12 @@
       "topic": "اقتصاد",
       "until": 1798005891.2349713
     },
+    "v5|کاظمی قمی: اقتصاد عراق گروگان آمریکاست/خیر بغداد تعامل همه جانبه با ایران است": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=2 happened=False scope=iran_national: Former ambassador claims US holds Iraq's economy hostage.",
+      "topic": "سیاست",
+      "until": 1798081489.7374344
+    },
     "v5|کاهش ۶۷ درصدی سطح آتش سوزی در مناطق تحت مدیریت کردستان": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=2 happened=True scope=local: گزارش استانی عملکرد محیط زیست و کاهش آتش‌سوزی در کردستان.",
@@ -3908,12 +3908,6 @@
       "reason": "ai mistral/open-mistral-nemo batch score=9 happened=True scope=world: US/Israel attack in Iraq, regional war zone escalation",
       "topic": "نظامی",
       "until": 1798009537.906789
-    },
-    "v5|کتائب سیدالشهدا(ع): جنایت ذی قار با هدف ضربه زدن به ثبات عراق انجام شد": {
-      "ok": true,
-      "reason": "ai groq/openai/gpt-oss-120b batch score=7 happened=True scope=iran_national: حمله پهپادی، کشته‌ها، امنیت ملی",
-      "topic": "حادثه",
-      "until": 1797995026.69131
     },
     "v5|کرمان رکورددار صرفه جویی گاز در کشور/قدردانی از همراهی مردم در مدیریت مصرف": {
       "ok": false,
@@ -4151,6 +4145,10 @@
     "hegseth summoned to answer for iran war when democrats take senate control": {
       "reason": "content_duplicate",
       "until": 1798013138.7852345
+    },
+    "iran war live: irgc says four iranians killed in iraq attack, vows response": {
+      "reason": "content_duplicate",
+      "until": 1798016705.1269958
     },
     "judge issues arrest warrants over 2020 beirut port explosion": {
       "at": 1797971802.631166,
@@ -4747,20 +4745,6 @@
   ],
   "_importance_rescue_log": [
     {
-      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Ticket sales for club match, low national impact",
-      "rescued": false,
-      "rule": "no-concrete-event",
-      "t": 1797955575,
-      "title": "آغاز بلیت فروشی الکترونیک دیدار ملوان بندرانزلی و استقلال تهران"
-    },
-    {
-      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: کارگران دکل ۳۵، شرایط سخت کاری و زندگی",
-      "rescued": false,
-      "rule": "strict-source-below-importance(9<10)",
-      "t": 1797955575,
-      "title": "از گرمای ۶۰ درجه تا برف خانگیران؛ روایت مردان دکل ۳۵ فتح"
-    },
-    {
       "ai": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=local: هشدار درباره کلاهبرداری سایبری در روز پدر",
       "rescued": false,
       "rule": "below-event-threshold",
@@ -5305,6 +5289,20 @@
       "rule": "no-concrete-event",
       "t": 1797993284,
       "title": "Hollywood star and Oscar-winning director Clint Eastwood dies at 96"
+    },
+    {
+      "ai": "ai gemini/gemini-3.5-flash-lite score=5 happened=True scope=world: تشکیۤ کمیته در عراق برای پیگیری حمۤات به شناورها",
+      "rescued": false,
+      "rule": "no-concrete-event",
+      "t": 1797995087,
+      "title": "تشکیل کمیته ویژه در عراق برای پیگیری حملات به شناورهای عراقی"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: محلی، ترافیک، اثر محدود، نه حادثه بزرگ",
+      "rescued": false,
+      "rule": "below-event-threshold",
+      "t": 1797995087,
+      "title": "وانت بارهای سدمعبر در بزرگراه ها در تصادفات مقصر شناخته می شوند/ برخورد پلیس با متخلفان"
     }
   ],
   "_join_button_cleanup_done": true,
@@ -9118,7 +9116,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1797993092
+    "at": 1797994904
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -9136,18 +9134,14 @@
     "last_quality_failure": 1797993300,
     "last_status": 422
   },
-  "gemini:gemini-3.5-flash-lite": {
-    "last_quality_failure": 1797993305,
-    "last_status": 422
-  },
   "gemini:gemini-3.6-flash": {
-    "disabled_until": 1797993891,
-    "last_failure": 1797993291,
+    "disabled_until": 1797995696,
+    "last_failure": 1797995096,
     "last_status": 429
   },
   "gemini:gemini-3.8-flash": {
-    "disabled_until": 1797993874,
-    "last_failure": 1797993274,
+    "disabled_until": 1797995692,
+    "last_failure": 1797995092,
     "last_status": 429
   },
   "github:openai/gpt-4.1-mini": {

@@ -1,23 +1,13 @@
 {
   "ai_pool": {},
-  "all_selected_blocked": false,
+  "all_selected_blocked": true,
   "ambiguous_publications": 0,
-  "checked_at": "2026-12-23T02:35:25.978087+00:00",
+  "checked_at": "2026-12-23T03:05:05.268756+00:00",
   "diagnostics": [
-    "Selected stories did not reach confirmed publication.",
-    "Publication attempts failed or raised exceptions.",
+    "All selected stories were blocked or reconciled without a confirmed publication.",
     "Editorial gate blocked one or more candidates."
   ],
   "editorial_blocked": [
-    {
-      "error": "",
-      "reason": "final_guard:ai-contradiction",
-      "result": "editorial_blocked",
-      "source": "france24.com",
-      "started_at": "2026-12-23T02:34:58.927216+00:00",
-      "title": "Live: Russian ballistic missiles strike Kyiv and Zaporizhzhia ahead of holiday ceasefires",
-      "url": "https://france24.com/en/europe/20261223-live-russian-ballistic-missiles-strike-kyiv-and-zaporizhzhia-ahead-of-holiday-ceasefires"
-    },
     {
       "error": "",
       "reason": "editor_gate: cached:ai gemini/gemini-3.5-flash-lite batch score=3 happened=False scope=iran_national: تحلیل و گمانه‌زنی کارشناس درباره احتمال جنگ یا توافق.",
@@ -65,36 +55,44 @@
       "source": "",
       "title": "هشدار مقام لبنانی درباره سیاسی شدن پرونده انفجار بندر بیروت",
       "url": ""
-    }
-  ],
-  "failed_publication_attempts": [
+    },
     {
       "error": "",
-      "result": "failed",
-      "source": "france24.com",
-      "started_at": "2026-12-23T02:34:48.267108+00:00",
-      "title": "Hollywood star and Oscar-winning director Clint Eastwood dies at 96",
-      "url": "https://france24.com/en/culture/20261223-hollywood-star-and-oscar-winning-director-clint-eastwood-dies-at-96"
+      "reason": "editor_gate: cached:ai groq/openai/gpt-oss-20b batch score=2 happened=False scope=iran_national: Former ambassador claims US holds Iraq's economy hostage.",
+      "result": "editorial_blocked",
+      "source": "",
+      "title": "کاظمی قمی: اقتصاد عراق گروگان آمریکاست/خیر بغداد تعامل همه جانبه با ایران است",
+      "url": ""
+    },
+    {
+      "error": "",
+      "reason": "editor_gate: cached:ai groq/openai/gpt-oss-20b batch score=2 happened=False scope=iran_national: Pompeo says Iran will not surrender.",
+      "result": "editorial_blocked",
+      "source": "",
+      "title": "اعتراف پمپئو: ایران قصد تسلیم شدن ندارد",
+      "url": ""
     }
   ],
-  "failed_publications": 1,
+  "failed_publication_attempts": [],
+  "failed_publications": 0,
   "feed_summary": {},
   "important_missed": [],
-  "missed_selected_stories": [
-    {
-      "intelligence_score": 14,
-      "monitor_reason": "selected-but-not-published",
-      "publication_tier": 4,
-      "source": "france24.com",
-      "title": "Hollywood star and Oscar-winning director Clint Eastwood dies at 96",
-      "url": "https://france24.com/en/culture/20261223-hollywood-star-and-oscar-winning-director-clint-eastwood-dies-at-96"
-    }
-  ],
+  "missed_selected_stories": [],
   "no_publication_candidate": false,
   "publication_gap": true,
   "published": 0,
   "run_status": "success",
-  "selected_for_publication": 8,
-  "skipped_duplicate": [],
-  "status": "publication_failure"
+  "selected_for_publication": 9,
+  "skipped_duplicate": [
+    {
+      "error": "",
+      "reason": "recent-semantic-history",
+      "result": "skipped_duplicate",
+      "source": "aljazeera.com",
+      "started_at": "2026-12-23T03:04:50.321747+00:00",
+      "title": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response",
+      "url": "https://aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss"
+    }
+  ],
+  "status": "editorial_blocked"
 }
