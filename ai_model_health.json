@@ -1,22 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1797982788
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1797982788
-    },
-    {
-      "e": "EDITOR GATE gemini/gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=15)",
-      "t": 1797982803
-    },
-    {
-      "e": "EDITOR GATE gemini/gemini-3.6-flash: HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"statu",
-      "t": 1797982804
-    },
-    {
       "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
       "t": 1797982808
     },
@@ -159,32 +143,48 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 2x, groq:openai/gpt-oss-20b held 1x",
       "t": 1797995105
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
+      "t": 1797996860
+    },
+    {
+      "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1797996860
+    },
+    {
+      "e": "EDITOR BATCH: 3/3 via groq/openai/gpt-oss-20b",
+      "t": 1797996862
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 7x, groq:openai/gpt-oss-20b held 6x",
+      "t": 1797996921
     }
   ],
   "_ai_pace": {
     "gemini:gemini-3.1-flash-lite": {
       "day": "2026-12-22",
-      "n": 129
+      "n": 132
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-22",
-      "n": 222
+      "n": 225
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-22",
-      "n": 99
+      "n": 100
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-12-22",
-      "n": 99
+      "n": 100
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-23",
-      "n": 16
+      "n": 18
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-12-23",
-      "n": 16
+      "n": 18
     },
     "openrouter:*": {
       "day": "2026-12-22",
@@ -491,75 +491,54 @@
     "2026-12-23": {
       "gemini:gemini-3.1-flash-lite": {
         "429": 0,
-        "calls": 9,
-        "ok": 9,
+        "calls": 12,
+        "ok": 12,
         "other": 0
       },
       "gemini:gemini-3.5-flash-lite": {
         "429": 0,
-        "calls": 17,
-        "ok": 17,
+        "calls": 20,
+        "ok": 20,
         "other": 0
       },
       "gemini:gemini-3.6-flash": {
-        "429": 7,
-        "calls": 7,
+        "429": 8,
+        "calls": 8,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "ok": 0,
         "other": 0
       },
       "gemini:gemini-3.8-flash": {
-        "429": 7,
-        "calls": 7,
+        "429": 8,
+        "calls": 8,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "ok": 0,
         "other": 0
       },
       "groq:openai/gpt-oss-120b": {
         "429": 0,
-        "calls": 16,
-        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 11,
-        "other": 5
+        "calls": 18,
+        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"ma",
+        "ok": 12,
+        "other": 6
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 16,
+        "calls": 18,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 9,
+        "ok": 11,
         "other": 7
       },
       "mistral:open-mistral-nemo": {
-        "429": 3,
-        "calls": 9,
+        "429": 5,
+        "calls": 15,
         "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "ok": 6,
+        "ok": 10,
         "other": 0
       }
     }
   },
   "_daily_items": [
-    {
-      "label": "نظامی",
-      "level": 4,
-      "t": 1797824052.5198536,
-      "title": "سرنگونی جنگنده امارات توسط پدافند ایران",
-      "urgent": false
-    },
-    {
-      "label": "حادثه",
-      "level": 5,
-      "t": 1797824079.613918,
-      "title": "تیراندازی در غرب کلمبیا هشت کشته بر جای گذاشت",
-      "urgent": false
-    },
-    {
-      "label": "نظامی",
-      "level": 5,
-      "t": 1797824109.9815407,
-      "title": "شهادت و زخمی شدن هفت غیرنظامی در بمباران استان ضالع یمن",
-      "urgent": false
-    },
     {
       "label": "نظامی",
       "level": 3,
@@ -1217,6 +1196,27 @@
       "t": 1797991528.850124,
       "title": "رایزنی وزیر خارجه چین و مسئول سیاست خارجی اتحادیه اروپا درباره اوکراین",
       "urgent": false
+    },
+    {
+      "label": "اقتصاد",
+      "level": 4,
+      "t": 1797996870.715309,
+      "title": "تدوین بودجه ۲۰۲۷ گازپروم با پیش بینی کاهش قیمت انرژی",
+      "urgent": false
+    },
+    {
+      "label": "سیاست",
+      "level": 4,
+      "t": 1797996891.566209,
+      "title": "توافق آمریکا و برزیل بر سر لغو محدودیت های دیپلماتیک",
+      "urgent": false
+    },
+    {
+      "label": "خبر",
+      "level": 4,
+      "t": 1797996911.8789124,
+      "title": "انتصاب مدیر جدید ارتباطات کاخ سفید از سوی ترامپ",
+      "urgent": false
     }
   ],
   "_digest_last_date": "2026-12-22",
@@ -1238,15 +1238,6 @@
       "reason": "ai mistral/open-mistral-nemo batch score=6 happened=True scope=world: landmark court ruling on death of global figure",
       "topic": "قضایی",
       "until": 1798009537.8777487
-    },
-    "v5|australia warns of growing cyberattack threat and increasingly sophisticated tactics": {
-      "happened": true,
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=3 happened=True scope=world: هشدار مقام‌های استرالیایی درباره افزایش حملات سایبری بدون رویداد مشخص",
-      "scope": "world",
-      "score": 3,
-      "topic": "فناوری",
-      "until": 1797996848.4181993
     },
     "v5|australia’s spy agency blames ‘opportunistic’ criminals for cyberattacks": {
       "ok": false,
@@ -1464,6 +1455,12 @@
       "topic": "سیاست",
       "until": 1798051749.4565656
     },
+    "v5|what we know about ukraine's new ballistic missile": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=8 happened=True scope=world: Zelensky claims missile hit target",
+      "topic": "نظامی",
+      "until": 1798083262.0157857
+    },
     "v5|«خلوت پرواز» در ۱۶۰ مسجد مازندران/ اعتکاف دانش آموزی، عملیات تربیتی برای قهرمان سازی": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=1 happened=False scope=local: خبر استانی مربوط به مراسم اعتکاف دانش‌آموزی و برنامه‌های بسیج.",
@@ -1667,15 +1664,6 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=9 happened=True scope=world: Active drone/missile threat in a regional capital.",
       "topic": "نظامی",
       "until": 1798061637.7753813
-    },
-    "v5|ادامه سکوت مقامات تهران درباره انفجار صفادشت؛ اکسیوس: رضا شهرابی فراهانی با برنامه «تسلیحات شیمیایی» مرتبط بود": {
-      "happened": true,
-      "ok": true,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=8 happened=True scope=iran_national: ترور و انفجار مشکوک مرتبط با تسلیحات شیمیایی در تهران",
-      "scope": "iran_national",
-      "score": 8,
-      "topic": "نظامی",
-      "until": 1797996852.6206417
     },
     "v5|ادعای المیادین به نقل از منبع امنیتی منطقه ای: آمریکا در حال طراحی عملیات های تروریستی در ایران، عراق و لبنان است/ دولت جدید اسرائیل تمایل خود را برای مشارکت در این طرح ابراز کرده/": {
       "ok": false,
@@ -1890,6 +1878,12 @@
       "topic": "حادثه",
       "until": 1798007751.2688153
     },
+    "v5|انتصاب مدیر جدید ارتباطات کاخ سفید توسط ترامپ": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-20b score=8 happened=True scope=world: Trump appoints new White House communications director",
+      "topic": "سیاست",
+      "until": 1798083260.549951
+    },
     "v5|انتقاد چهره نزدیک به دولت رئیسی از غیبت پزشکیان در اجلاس اوراسیا": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=True scope=iran_national: Political criticism by a non-official figure regarding diplomatic attendance.",
@@ -2052,12 +2046,6 @@
       "topic": "اقتصاد",
       "until": 1798004123.871854
     },
-    "v5|برترین اخبار علمی دانشکده پزشکی هاروارد در سال ۲۰۲۶": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=world: Harvard research lacks broad impact, not top-tier news",
-      "topic": "سلامت",
-      "until": 1797996843.835806
-    },
     "v5|برخورد دو قایق در رودخانه کنگو و احتمال مفقودیِ ده ها نفر": {
       "ok": true,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=7 happened=True scope=world: Mass casualty incident involving dozens of missing people.",
@@ -2154,12 +2142,6 @@
       "topic": "حادثه",
       "until": 1798029331.3462906
     },
-    "v5|بهترین اقتصادهای سال ۲۰۲۶ از نگاه اکونومیست": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=world: رتبه‌بندی اقتصادی، اثر محدود بر مخاطبان",
-      "topic": "اقتصاد",
-      "until": 1797996844.4387295
-    },
     "v5|بیانیه وزارت امور خارجه درباره حمله تروریستی علیه اتباع ایرانی در عراق": {
       "ok": true,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=iran_national: حمله تروریستی منجر به شهادت اتباع ایرانی در خارج از کشور.",
@@ -2255,6 +2237,12 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=False scope=local: هشدار هواشناسی استانی، محلی و فاقد اهمیت ملی است.",
       "topic": "آب و هوا",
       "until": 1798014958.879324
+    },
+    "v5|تدوین بودجه ۲۰۲۷ گازپروم روسیه با فرض قیمت های پایین تر نفت و گاز": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=7 happened=True scope=world: Gazprom sets 2027 budget",
+      "topic": "اقتصاد",
+      "until": 1798083262.0809495
     },
     "v5|ترافیک نیمه سنگین در آزادراه قزوین–کرج–تهران/ بارش برف در محورهای دو استان": {
       "ok": false,
@@ -2364,11 +2352,23 @@
       "topic": "اقتصاد",
       "until": 1798063506.6649237
     },
+    "v5|تمرینات نظامی آمریکا در نزدیکی کوبا آغاز شد": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=world: US military drills near Cuba, no conflict",
+      "topic": "نظامی",
+      "until": 1798083259.0537975
+    },
     "v5|تهدید سایبری بانک ها با گسترش هوش مصنوعی": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=False scope=world: هشدار کلی و تحلیل ریسک است و نه یک رویداد مشخص.",
       "topic": "اقتصاد",
       "until": 1798016749.6640346
+    },
+    "v5|توافق آمریکا و برزیل برای لغو محدودیت های دیپلماتیک": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=7 happened=True scope=world: US-Brazil lift diplomatic restrictions",
+      "topic": "سیاست",
+      "until": 1798083262.0691528
     },
     "v5|توافق شهرداری منطقه ۱۸ با انبوه سازان برای احداث مدرسه": {
       "ok": false,
@@ -2459,15 +2459,6 @@
       "reason": "ai groq/openai/gpt-oss-20b score=7 happened=True scope=world: New White House Communications Director appointed.",
       "topic": "سیاست",
       "until": 1798063482.8351836
-    },
-    "v5|جزئیات حملات موشکی بامداد امروز سپاه به کویت": {
-      "happened": true,
-      "ok": true,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=9 happened=True scope=world: حمله موشکی سپاه به پایگاه آمریکا در کویت، جنگ منطقه ای",
-      "scope": "world",
-      "score": 9,
-      "topic": "نظامی",
-      "until": 1797996856.9483094
     },
     "v5|جزئیات سهمیه های آزمون کارشناسی ارشد ۱۴۰۶ اعلام شد": {
       "ok": false,
@@ -3210,12 +3201,6 @@
       "topic": "سیاست",
       "until": 1798061637.7846525
     },
-    "v5|قهرمانی در خون؛ وقتی فرزندان راه پدران را ادامه می دهند": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=local: Family sports tradition, no major event",
-      "topic": "ورزش",
-      "until": 1797996845.2147725
-    },
     "v5|قیس الخزعلی: حمله پهپادی آمریکا به عراق غیرقابل توجیه است": {
       "ok": true,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=world: موضع‌گیری رسمی مقام ارشد عراقی درباره حمله پهپادی آمریکا.",
@@ -3644,12 +3629,6 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=False scope=world: اظهارنظر یک مقام سابق درباره روند قضایی داخلی یک کشور دیگر.",
       "topic": "سیاست",
       "until": 1798079687.4568276
-    },
-    "v5|هشدار مقام مستعفی دولت ترامپ درمورد خطر تشدید تنش با ایران در پی حمله پهپادی در عراق": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-20b batch score=3 happened=True scope=iran_national: Former US official warns of escalation after Iraqi drone attack.",
-      "topic": "سیاست",
-      "until": 1797996847.710025
     },
     "v5|هشدار پمپئو درباره واکنش ایران به فشارهای آمریکا": {
       "ok": false,
@@ -4170,6 +4149,10 @@
       "reason": "final_guard:old-event",
       "until": 1797998781.0428317
     },
+    "what we know about ukraine's new ballistic missile": {
+      "reason": "content_duplicate",
+      "until": 1798018521.8031287
+    },
     "«نیمی از حقیقت»؛ توصیف دبیرکل گردان های سیدالشهدا عراق درباره گزارش انفجار خودرو در ذی قار": {
       "reason": "content_duplicate",
       "until": 1798000518.4144418
@@ -4196,33 +4179,6 @@
     }
   },
   "_event_judge_log": [
-    {
-      "head": "اسپیس ایکس استارشیپ را برای بازیابی کامل موشک به فضا پرتاب کرد ⚡️ شرکت اسپیس ایکس روز دوشنبه موشک استارشیپ را ",
-      "id": "e96cf4b45f",
-      "match": "",
-      "model": "groq/openai/gpt-oss-20b",
-      "t": 1797897867,
-      "verdict": "new",
-      "why": "No matching event"
-    },
-    {
-      "head": "ایهود باراک: توافق با ایران بهتر از آغاز جنگ تازه است ⚡️ ایهود باراک نخست وزیر پیشین اسرائیل با اذعان به محدود",
-      "id": "479941d108",
-      "match": "",
-      "model": "mistral/open-mistral-nemo",
-      "t": 1797899660,
-      "verdict": "new",
-      "why": "موضوع جدید: تحلیل سیاسی باراک، نه گزارش رویداد"
-    },
-    {
-      "head": "رد ادعای نتانیاهو توسط مقام آمریکایی درباره برنامه حمله به ایران ⚡️ یک مقام ارشد کاخ سفید ادعای بنیامین نتانیا",
-      "id": "c184c267a2",
-      "match": "",
-      "model": "mistral/open-mistral-nemo",
-      "t": 1797899705,
-      "verdict": "new",
-      "why": "رد ادعای حمله به ایران توسط مقام آمریکایی"
-    },
     {
       "head": "اسپیس اکس بوستر سوپر هِیوی را در پرواز آزمایشی شانزدهم استارشیپ گرفت ⚡️ اسپیس اکس با موفقیت بوستر سوپر هِیوی خ",
       "id": "2a610f4405",
@@ -4741,23 +4697,36 @@
       "t": 1797991527,
       "verdict": "new",
       "why": "گفتگو دیپلماتیک جدید چین و اتحادیه اروپا"
+    },
+    {
+      "head": "تدوین بودجه ۲۰۲۷ گازپروم با پیش بینی کاهش قیمت انرژی ⚡️ شرکت گازپروم روسیه بودجه سال ۲۰۲۷ خود را با فرض کاهش چ",
+      "id": "9eb3f63b36",
+      "match": "",
+      "model": "mistral/open-mistral-nemo",
+      "t": 1797996869,
+      "verdict": "new",
+      "why": "بودجه گازپروم ۲۰۲۷، موضوع جدید"
+    },
+    {
+      "head": "توافق آمریکا و برزیل بر سر لغو محدودیت های دیپلماتیک ⚡️ وزیران خارجه آمریکا و برزیل توافق کردند ترتیبات صدور ر",
+      "id": "036eacf60a",
+      "match": "",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "t": 1797996890,
+      "verdict": "new",
+      "why": "This is a unique diplomatic agreement between Brazil and the US."
+    },
+    {
+      "head": "انتصاب مدیر جدید ارتباطات کاخ سفید از سوی ترامپ ⚡️ دونالد ترامپ، رئیس جمهور آمریکا، جرود آجن، رئیس شورای ملی ا",
+      "id": "94107bf4fb",
+      "match": "",
+      "model": "mistral/open-mistral-nemo",
+      "t": 1797996910,
+      "verdict": "new",
+      "why": "انتصاب جدید در کاخ سفید، موضوع جدید"
     }
   ],
   "_importance_rescue_log": [
-    {
-      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=local: هشدار درباره کلاهبرداری سایبری در روز پدر",
-      "rescued": false,
-      "rule": "below-event-threshold",
-      "t": 1797955576,
-      "title": "روز پدر؛ بهانه تازه کلاهبرداران سایبری در فارس"
-    },
-    {
-      "ai": "ai gemini/gemini-3.5-flash-lite score=3 happened=True scope=iran_national: Routine warning by a parliament member, not an official state decision.",
-      "rescued": false,
-      "rule": "strict-source-below-importance(8<10)",
-      "t": 1797955608,
-      "title": "صدیقی: تعرض به سرمایه های علمی و امنیتی ایران بی هزینه نخواهد بود"
-    },
     {
       "ai": "ai gemini/gemini-3.1-flash-lite score=7 happened=True scope=world: هشدار رسمی نخست‌وزیر عراق به آمریکا درباره نقض حاکمیت این کشور",
       "rescued": true,
@@ -5303,81 +5272,26 @@
       "rule": "below-event-threshold",
       "t": 1797995087,
       "title": "وانت بارهای سدمعبر در بزرگراه ها در تصادفات مقصر شناخته می شوند/ برخورد پلیس با متخلفان"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=world: US military drills near Cuba, no conflict",
+      "rescued": false,
+      "rule": "foreign-local-preselection",
+      "t": 1797996859,
+      "title": "تمرینات نظامی آمریکا در نزدیکی کوبا آغاز شد"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-20b score=8 happened=True scope=world: Trump appoints new White House communications director",
+      "rescued": true,
+      "rule": "below-event-threshold",
+      "t": 1797996860,
+      "title": "انتصاب مدیر جدید ارتباطات کاخ سفید توسط ترامپ"
     }
   ],
   "_join_button_cleanup_done": true,
   "_mistral_nemo_purge_v1": 1792089848,
   "_mistral_nemo_purge_v2": 1792091005,
   "_published_heads": [
-    {
-      "h": [
-        "اعتن",
-        "الحق",
-        "الخزعل",
-        "امض",
-        "اهل",
-        "تج",
-        "تفق",
-        "دبر",
-        "دنست",
-        "دهند",
-        "شدت",
-        "طرف",
-        "عصب",
-        "غرقبل",
-        "قس",
-        "محکم",
-        "نشن",
-        "پهپد"
-      ],
-      "t": 1797948397.7576427,
-      "title": "قیس الخزعلی: حمله پهپادی آمریکا به عراق غیرقابل توجیه است ⚡️ قیس الخزعلی، دبیر کل عصائب اهل الحق عراق، حمله پهپادی آمریک"
-    },
-    {
-      "h": [
-        "اندخت",
-        "انرژ",
-        "انفلنز",
-        "بحر",
-        "بر",
-        "تعطل",
-        "تعق",
-        "دلل",
-        "زمست",
-        "سمن",
-        "شع",
-        "شنب",
-        "طبع",
-        "فشر",
-        "مصرف",
-        "مل",
-        "کمبد",
-        "کهش",
-        "گز",
-        "یبد"
-      ],
-      "t": 1797950311.5576413,
-      "title": "ایران برای سومین بار در ماه به دلیل بحران انرژی و شیوع آنفولانزا تعطیلات ملی اعلام کرد ⚡️ به دلیل کمبود گاز طبیعی در زمس"
-    },
-    {
-      "h": [
-        "اتش",
-        "بلر",
-        "سز",
-        "شمل",
-        "مسکن",
-        "مشهد",
-        "منزل",
-        "همر",
-        "وقع",
-        "پپ",
-        "چندن",
-        "کثر",
-        "گسترد"
-      ],
-      "t": 1797951925.5307596,
-      "title": "آتش سوزی گسترده در یک منزل مسکونی در مشهد همراه با انفجارهای پیاپی ⚡️ آتش سوزی گسترده ای در یک منزل مسکونی واقع در بلوار"
-    },
     {
       "h": [
         "اردگ",
@@ -5811,6 +5725,60 @@
       ],
       "t": 1797991528.837137,
       "title": "رایزنی وزیر خارجه چین و مسئول سیاست خارجی اتحادیه اروپا درباره اوکراین ⚡️ وانگ یی، وزیر خارجه چین، در گفت وگویی تلفنی با"
+    },
+    {
+      "h": [
+        "انرژ",
+        "بدج",
+        "تدن",
+        "تنظم",
+        "جر",
+        "جهن",
+        "سطح",
+        "شرکت",
+        "فرض",
+        "نسبت",
+        "چشمگر",
+        "کهش",
+        "گز",
+        "گزپرم"
+      ],
+      "t": 1797996870.7043674,
+      "title": "تدوین بودجه ۲۰۲۷ گازپروم با پیش بینی کاهش قیمت انرژی ⚡️ شرکت گازپروم روسیه بودجه سال ۲۰۲۷ خود را با فرض کاهش چشمگیر قیمت"
+    },
+    {
+      "h": [
+        "اح",
+        "برزل",
+        "ترتب",
+        "تفق",
+        "خرج",
+        "دپلمتک",
+        "ردد",
+        "سفر",
+        "صدر",
+        "لغ",
+        "محددت"
+      ],
+      "t": 1797996891.5216277,
+      "title": "توافق آمریکا و برزیل بر سر لغو محدودیت های دیپلماتیک ⚡️ وزیران خارجه آمریکا و برزیل توافق کردند ترتیبات صدور روادید دیپل"
+    },
+    {
+      "h": [
+        "اجن",
+        "ارتبط",
+        "انتصب",
+        "انرژ",
+        "جرد",
+        "سفد",
+        "شر",
+        "مدر",
+        "مل",
+        "منصب",
+        "کخ"
+      ],
+      "t": 1797996911.822196,
+      "title": "انتصاب مدیر جدید ارتباطات کاخ سفید از سوی ترامپ ⚡️ دونالد ترامپ، رئیس جمهور آمریکا، جرود آجن، رئیس شورای ملی انرژی را به"
     }
   ],
   "_published_incidents": [
@@ -6187,68 +6155,6 @@
   ],
   "_published_incidents_v2": true,
   "_published_stories": [
-    {
-      "k": [
-        "اقدم",
-        "امرک",
-        "بربر",
-        "ترش",
-        "تهدد",
-        "دسترس",
-        "قطع",
-        "محددت",
-        "چن"
-      ],
-      "t": 1797862095.8132517,
-      "title": "چین به آمریکا تهدید کرد: اقدام قاطع در برابر محدودیت های جدید دسترسی به تراشه ها ⚡️ چین آمریکا را به اقدام قاطع در برابر"
-    },
-    {
-      "k": [
-        "اتحد",
-        "ارپ",
-        "اسکر",
-        "افرد",
-        "انفجر",
-        "بررس",
-        "بزرس",
-        "بعث",
-        "بلگرد",
-        "دد",
-        "درخست",
-        "زخم",
-        "شدند",
-        "صربست",
-        "مد",
-        "منفجر",
-        "ورد",
-        "پر",
-        "کرخن",
-        "کشت"
-      ],
-      "t": 1797865557.0023878,
-      "title": "بازرسان اتحادیه اروپا به صربستان برای بررسی انفجارهای کارخانه مواد منفجره وارد شدند ⚡️ بازرسان اتحادیه اروپا به درخواست "
-    },
-    {
-      "k": [
-        "ار",
-        "اشر",
-        "ترمپ",
-        "تکد",
-        "دست",
-        "دمکر",
-        "سست",
-        "سلح",
-        "مخلفت",
-        "نخهد",
-        "نظم",
-        "هرگز",
-        "هست",
-        "یفت"
-      ],
-      "s": "ترامپ",
-      "t": 1797865572.5284994,
-      "title": "ترامپ: ایران هرگز به سلاح هسته ای دست نخواهد یافت ⚡️ ترامپ با اشاره به مخالفت های دموکرات ها با سیاست های نظامی، تأکید ک"
-    },
     {
       "k": [
         "ار",
@@ -8503,6 +8409,95 @@
       ],
       "t": 1797991528.823585,
       "title": "رایزنی وزیر خارجه چین و مسئول سیاست خارجی اتحادیه اروپا درباره اوکراین ⚡️ وانگ یی، وزیر خارجه چین، در گفت وگویی تلفنی با"
+    },
+    {
+      "k": [
+        "انرژ",
+        "بدج",
+        "بن",
+        "تدن",
+        "تنظم",
+        "جر",
+        "جهن",
+        "رس",
+        "سطح",
+        "شرکت",
+        "فرض",
+        "قمت",
+        "نسبت",
+        "نفت",
+        "چشمگر",
+        "کهش",
+        "گز",
+        "گزپرم"
+      ],
+      "t": 1797996870.6919582,
+      "title": "تدوین بودجه ۲۰۲۷ گازپروم با پیش بینی کاهش قیمت انرژی ⚡️ شرکت گازپروم روسیه بودجه سال ۲۰۲۷ خود را با فرض کاهش چشمگیر قیمت"
+    },
+    {
+      "k": [
+        "اح",
+        "امرک",
+        "انجم",
+        "برزل",
+        "ترتب",
+        "تفق",
+        "تقت",
+        "خرج",
+        "دجنب",
+        "دپلمتک",
+        "رب",
+        "ردد",
+        "سفر",
+        "شنب",
+        "صدر",
+        "لغ",
+        "محددت",
+        "مر",
+        "مرک",
+        "هدف",
+        "همکر",
+        "ور",
+        "وزر",
+        "کشر"
+      ],
+      "t": 1797996891.5099301,
+      "title": "توافق آمریکا و برزیل بر سر لغو محدودیت های دیپلماتیک ⚡️ وزیران خارجه آمریکا و برزیل توافق کردند ترتیبات صدور روادید دیپل"
+    },
+    {
+      "k": [
+        "اجن",
+        "ارتبط",
+        "استعف",
+        "استن",
+        "ال",
+        "امد",
+        "امرک",
+        "انتصب",
+        "انجم",
+        "انرژ",
+        "اکثرت",
+        "ترمپ",
+        "جرد",
+        "جمهر",
+        "جگزن",
+        "حل",
+        "دسمبر",
+        "دمکر",
+        "دنلد",
+        "رس",
+        "سفد",
+        "شر",
+        "مجه",
+        "مدر",
+        "مل",
+        "منصب",
+        "چنگ",
+        "کخ",
+        "کنگر"
+      ],
+      "t": 1797996911.8105192,
+      "title": "انتصاب مدیر جدید ارتباطات کاخ سفید از سوی ترامپ ⚡️ دونالد ترامپ، رئیس جمهور آمریکا، جرود آجن، رئیس شورای ملی انرژی را به"
     }
   ],
   "_telegram_errors": [
@@ -9116,7 +9111,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1797994904
+    "at": 1797996699
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -9129,10 +9124,6 @@
     "last_error": "HTTP 402 payment required (no free quota on this account)",
     "last_failure": 1791935762,
     "last_status": 402
-  },
-  "gemini:gemini-3.1-flash-lite": {
-    "last_quality_failure": 1797993300,
-    "last_status": 422
   },
   "gemini:gemini-3.6-flash": {
     "disabled_until": 1797995696,
