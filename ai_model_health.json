@@ -1,14 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
-      "t": 1798065259
-    },
-    {
-      "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1798065260
-    },
-    {
       "e": "EDITOR BATCH groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
       "t": 1798065260
     },
@@ -159,32 +151,40 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 1x",
       "t": 1798076043
+    },
+    {
+      "e": "EDITOR BATCH: 5/5 via groq/openai/gpt-oss-120b",
+      "t": 1798077840
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 3x",
+      "t": 1798077866
     }
   ],
   "_ai_pace": {
     "gemini:gemini-3.1-flash-lite": {
       "day": "2026-12-23",
-      "n": 114
+      "n": 115
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-23",
-      "n": 196
+      "n": 197
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-23",
-      "n": 87
+      "n": 88
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-12-23",
-      "n": 86
+      "n": 88
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-24",
-      "n": 10
+      "n": 12
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-12-24",
-      "n": 9
+      "n": 12
     },
     "openrouter:*": {
       "day": "2026-12-23",
@@ -494,27 +494,27 @@
     "2026-12-24": {
       "gemini:gemini-3.1-flash-lite": {
         "429": 0,
-        "calls": 4,
-        "ok": 4,
+        "calls": 5,
+        "ok": 5,
         "other": 0
       },
       "gemini:gemini-3.5-flash-lite": {
         "429": 0,
-        "calls": 13,
+        "calls": 14,
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 12,
+        "ok": 13,
         "other": 1
       },
       "gemini:gemini-3.6-flash": {
-        "429": 8,
-        "calls": 9,
+        "429": 9,
+        "calls": 10,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "ok": 1,
         "other": 0
       },
       "gemini:gemini-3.8-flash": {
-        "429": 8,
-        "calls": 9,
+        "429": 10,
+        "calls": 11,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
         "ok": 0,
@@ -522,23 +522,23 @@
       },
       "groq:openai/gpt-oss-120b": {
         "429": 0,
-        "calls": 10,
+        "calls": 12,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 7,
+        "ok": 9,
         "other": 3
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 9,
+        "calls": 12,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 4,
-        "other": 5
+        "ok": 5,
+        "other": 7
       },
       "mistral:open-mistral-nemo": {
-        "429": 5,
-        "calls": 11,
+        "429": 6,
+        "calls": 14,
         "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "ok": 6,
+        "ok": 8,
         "other": 0
       }
     }
@@ -1369,12 +1369,6 @@
       "topic": "سلامت",
       "until": 1798121168.6628401
     },
-    "v5|lebanon’s ex-pm among more than 50 accused of murder over beirut blast": {
-      "ok": true,
-      "reason": "ai groq/openai/gpt-oss-120b batch score=7 happened=True scope=world: Major disaster legal follow‑up, worldwide relevance",
-      "topic": "قضایی",
-      "until": 1798076036.2611053
-    },
     "v5|live: russian ballistic missiles strike kyiv and zaporizhzhia ahead of holiday ceasefires": {
       "happened": true,
       "ok": true,
@@ -1476,12 +1470,6 @@
       "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=world: ویزاهای چند سیاستمدار گواتمالایی لغو شد",
       "topic": "سیاست",
       "until": 1798162430.9279718
-    },
-    "v5|trump confirms deal to sell historic property near white house to his library foundation": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b batch score=2 happened=True scope=local: US property sale, limited relevance",
-      "topic": "سیاست",
-      "until": 1798076036.2691941
     },
     "v5|u.s. chips powered iranian drones that attacked american forces": {
       "ok": true,
@@ -1639,6 +1627,12 @@
       "topic": "ورزش",
       "until": 1798133666.2177415
     },
+    "v5|آلبانزه: بی بی سی از فلسطینیان انسانیت زدایی می کند": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=world: UN official's criticism, no concrete decision or security impact",
+      "topic": "سیاست",
+      "until": 1798164238.9737449
+    },
     "v5|آمریکا ارتش کانادا را از دو رزمایش نظامی کنار گذاشت": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=5 happened=True scope=world: تصمیم رسمی در روابط نظامی دو کشور متحد.",
@@ -1746,6 +1740,12 @@
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: فعالیت‌های انتظامی محلی، تأثیر محدود",
       "topic": "قضایی",
       "until": 1798086897.7633266
+    },
+    "v5|اخباری از حملات موشکی و پهپادی به مواضع آمریکا در بحرین و اهدافی در عربستان": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=8 happened=True scope=world: Reported missile/drone attacks, sirens in Bahrain",
+      "topic": "نظامی",
+      "until": 1798164240.8787327
     },
     "v5|اختلاف تاکر کارلسون و وزیر جنگ آمریکا بر سر تشدید جنگ با ایران": {
       "ok": false,
@@ -2151,12 +2151,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=8 happened=True scope=world: تصمیم رئیس‌جمهور آمریکا درباره تمدید شش ماهه توافق تجاری.",
       "topic": "اقتصاد",
       "until": 1798150778.1158366
-    },
-    "v5|ترامپ مدیر جدید ارتباطات کاخ سفید را منصوب کرد": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=world: Trump appoints new White House communications director.",
-      "topic": "سیاست",
-      "until": 1798076034.590238
     },
     "v5|ترامپ و آیزنکوت درباره ایران به چه توافقی رسیدند؟": {
       "ok": true,
@@ -2689,6 +2683,12 @@
       "topic": "نظامی",
       "until": 1798128343.670833
     },
+    "v5|ریابکوف: آمریکا به جای تهدید کوبا، محاصره آن را لغو کند": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=2 happened=True scope=world: Diplomatic request, no concrete decision",
+      "topic": "سیاست",
+      "until": 1798164240.8636358
+    },
     "v5|زبان فارسی در بنگلادش زنده است": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=local: گزارش فرهنگی و رویداد دانشگاهی؛ فاقد اهمیت ملی یا بین‌المللی.",
@@ -2784,6 +2784,12 @@
       "reason": "ai openrouter/openrouter/free batch score=8 happened=True scope=world: حمله به نفتکش‌های عراقی، کمیته تحقیق، هیأت به تهران",
       "topic": "نظامی",
       "until": 1798110378.360411
+    },
+    "v5|سفیر روسیه: سوئد به بهانه تهدید مسکو در حال نظامی گری است": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=2 happened=True scope=world: Ambassador claim, no concrete policy change",
+      "topic": "سیاست",
+      "until": 1798164240.893006
     },
     "v5|سقاب اصفهانی: ایران منزوی شدنی نیست": {
       "ok": false,
@@ -3277,12 +3283,6 @@
       "topic": "سیاست",
       "until": 1798144514.2431638
     },
-    "v5|نبض اقتصاد ایران در گروی شبکه های ارتباطی": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b batch score=1 happened=False scope=local: Analytical piece, no concrete event",
-      "topic": "اقتصاد",
-      "until": 1798076036.2769825
-    },
     "v5|نخستین پرواز و نخستین سقوط جنگنده افسانه ای اف-۱۴ تامکت": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=1 happened=True scope=local: Historical retrospective on a 1970 event, not current first-tier news.",
@@ -3465,6 +3465,12 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=7 happened=True scope=iran_national: آغاز مرحله سوم اتصال بانکی ایران و روسیه و ارتباط ریال و روبل دیجیتال",
       "topic": "اقتصاد",
       "until": 1798117535.0851603
+    },
+    "v5|هوش مصنوعی بازار سیستم های سرمایشی مراکز داده را داغ کرد": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=1 happened=False scope=world: Market forecast, no actual event",
+      "topic": "اقتصاد",
+      "until": 1798164240.885907
     },
     "v5|هیلاری کلینتون خواستار مهار اقدامات تهاجمی آمریکا علیه ایران شد": {
       "ok": false,
@@ -3778,6 +3784,12 @@
       "topic": "سیاست",
       "until": 1798135505.9072342
     },
+    "v5|کمیته حقیقت یاب سازمان ملل: یک سال پس از اعتراضات خونین دی ماه سرکوب همچنان ادامه دارد": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=2 happened=True scope=iran_national: UN criticism, no new action",
+      "topic": "جامعه",
+      "until": 1798164240.8712883
+    },
     "v5|کولاک، بارندگی شدید و هشدار گردباد؛ توفان گسترده سفرهای کریسمس در آمریکا را مختل کرد": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite score=6 happened=True scope=world: توفان و بارندگی شدید سفرهای کریسمس را در آمریکا مختل کرد",
@@ -3964,6 +3976,10 @@
       "reason": "final_guard:ai-contradiction",
       "until": 1798074368.2830448
     },
+    "اخباری از حملات موشکی و پهپادی به مواضع آمریکا در بحرین و اهدافی در عربستان": {
+      "reason": "content_duplicate",
+      "until": 1798099466.1159334
+    },
     "ارتش سعودی طی ۲۴ ساعت گذشته ۱۵۶ بار مناطق مختلف یمن را بمباران کرده است": {
       "reason": "content_duplicate",
       "until": 1798079721.319273
@@ -4056,24 +4072,6 @@
     }
   },
   "_event_judge_log": [
-    {
-      "head": "حمله هوایی پاکستان به جنوب شرق افغانستان با تلفات غیرنظامیان ⚡️ حمله هوایی پاکستان به ولایت پکتیکا در جنوب شرق",
-      "id": "64ae75765a",
-      "match": "",
-      "model": "mistral/open-mistral-nemo",
-      "t": 1798000532,
-      "verdict": "new",
-      "why": "هجوم هوایی جدید پاکستان به پکتیکا، غیرمستقل از موارد قبلی"
-    },
-    {
-      "head": "ترامپ: آمریکا برنامه فوری درباره ایران ندارد ⚡️ دونالد ترامپ پس از گفتگو با آیزنکوت اعلام کرد که ایالات متحده ",
-      "id": "78e083151f",
-      "match": "",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "t": 1798000560,
-      "verdict": "new",
-      "why": "This is a new statement by Trump about Iran."
-    },
     {
       "head": "حمله هوایی به بازار پوشاک در صنعا ⚡️ حمله هوایی عربستان به بازار تجاری نور العاصمه در منطقه بنی الحارث صنعا، م",
       "id": "6d7e2aec9e",
@@ -4605,16 +4603,28 @@
       "t": 1798074314,
       "verdict": "unconfirmed-repeat",
       "why": "same drone attack Bahrain-Eastern Arabia region"
+    },
+    {
+      "confirm": "gemini/gemini-3.1-flash-lite:repeat",
+      "head": "حملات موشکی و پهپادی به مواضع آمریکا در بحرین و اهداف در عربستان ⚡️ حملات موشکی و پهپادی در بحرین باعث انفجار ",
+      "id": "e78212c351",
+      "match": "حمله پهپادی ارتش یمن به ریاض ⚡️ ائتلاف سعودی از انجام حمله پهپادی ارتش یمن به ریاض، پایتخت عربستان، خبر داد.",
+      "model": "mistral/open-mistral-nemo",
+      "t": 1798077846,
+      "verdict": "repeat",
+      "why": "same Yemeni drone strike on Saudi Arabia"
+    },
+    {
+      "head": "حملات موشکی و پهپادی به مواضع آمریکا در بحرین و اهداف در عربستان ⚡️ حملات موشکی و پهپادی در بحرین باعث انفجار ",
+      "id": "e78212c351",
+      "match": "فعال شدن آژیرهای هشدار در بحرین و منطقه شرقیه عربستان",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "t": 1798077866,
+      "verdict": "repeat",
+      "why": "حملات موشکی و پهپادی به بحرین و آژیرهای هشدار قبلاً منتشر شده است."
     }
   ],
   "_importance_rescue_log": [
-    {
-      "ai": "ai gemini/gemini-3.5-flash-lite score=7 happened=True scope=iran_national: آغاز مرحله سوم اتصال شبکه بانکی ایران و روسیه",
-      "rescued": true,
-      "rule": "strict-source-below-importance(8<10)",
-      "t": 1798041875,
-      "title": "همتی: اتصال شتاب ایران و میر روسیه وارد مرحله سوم می شود"
-    },
     {
       "ai": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=local: گزارش فرهنگی و رویداد دانشگاهی؛ فاقد اهمیت ملی یا بین‌المللی.",
       "rescued": false,
@@ -5167,6 +5177,13 @@
       "rule": "no-concrete-event",
       "t": 1798076030,
       "title": "Trump Administration Pulls the Visas of Several Guatemalan Politicians"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=world: UN official's criticism, no concrete decision or security impact",
+      "rescued": false,
+      "rule": "below-event-threshold",
+      "t": 1798077838,
+      "title": "آلبانزه: بی بی سی از فلسطینیان انسانیت زدایی می کند"
     }
   ],
   "_join_button_cleanup_done": true,
@@ -9403,7 +9420,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1798075880
+    "at": 1798077683
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -9438,10 +9455,6 @@
     "last_error": "bad body JSONDecodeError: OK\r\n",
     "last_failure": 1791936876,
     "last_status": 599
-  },
-  "groq:openai/gpt-oss-20b": {
-    "last_quality_failure": 1798076033,
-    "last_status": 422
   },
   "groq:qwen/qwen3-32b": {
     "disabled_until": 1792151656.0,
