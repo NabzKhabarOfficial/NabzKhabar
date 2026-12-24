@@ -1,10 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "AI PACE: groq:openai/gpt-oss-120b held 8x, groq:openai/gpt-oss-20b held 8x",
-      "t": 1798064467
-    },
-    {
       "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
       "t": 1798065259
     },
@@ -159,6 +155,10 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 6x, groq:openai/gpt-oss-20b held 5x",
       "t": 1798074333
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 1x",
+      "t": 1798076043
     }
   ],
   "_ai_pace": {
@@ -168,23 +168,23 @@
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-23",
-      "n": 195
+      "n": 196
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-23",
-      "n": 86
+      "n": 87
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-12-23",
-      "n": 85
+      "n": 86
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-24",
-      "n": 8
+      "n": 10
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-12-24",
-      "n": 8
+      "n": 9
     },
     "openrouter:*": {
       "day": "2026-12-23",
@@ -500,21 +500,21 @@
       },
       "gemini:gemini-3.5-flash-lite": {
         "429": 0,
-        "calls": 12,
+        "calls": 13,
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 11,
+        "ok": 12,
         "other": 1
       },
       "gemini:gemini-3.6-flash": {
-        "429": 7,
-        "calls": 8,
+        "429": 8,
+        "calls": 9,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "ok": 1,
         "other": 0
       },
       "gemini:gemini-3.8-flash": {
-        "429": 7,
-        "calls": 8,
+        "429": 8,
+        "calls": 9,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
         "ok": 0,
@@ -522,17 +522,17 @@
       },
       "groq:openai/gpt-oss-120b": {
         "429": 0,
-        "calls": 8,
+        "calls": 10,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 5,
+        "ok": 7,
         "other": 3
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 8,
+        "calls": 9,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
         "ok": 4,
-        "other": 4
+        "other": 5
       },
       "mistral:open-mistral-nemo": {
         "429": 5,
@@ -1471,6 +1471,12 @@
       "topic": "فناوری",
       "until": 1798109915.9984543
     },
+    "v5|trump administration pulls the visas of several guatemalan politicians": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=world: ویزاهای چند سیاستمدار گواتمالایی لغو شد",
+      "topic": "سیاست",
+      "until": 1798162430.9279718
+    },
     "v5|trump confirms deal to sell historic property near white house to his library foundation": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-120b batch score=2 happened=True scope=local: US property sale, limited relevance",
@@ -2247,6 +2253,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=6 happened=True scope=world: توسعه و استفاده عملیاتی از تسلیحات جدید در جنگ اوکراین.",
       "topic": "نظامی",
       "until": 1798135505.9228702
+    },
+    "v5|تعرفه ها بالاتر، انتظار مردم بیشتر": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=3 happened=True scope=iran_national: Tariff increase low‑impact economic news",
+      "topic": "اقتصاد",
+      "until": 1798162430.17528
     },
     "v5|تمدید مهلت ارسال آثار به پانزدهمین همایش بین المللی علوم ورزشی": {
       "ok": false,
@@ -4597,20 +4609,6 @@
   ],
   "_importance_rescue_log": [
     {
-      "ai": "ai groq/openai/gpt-oss-120b score=7 happened=True scope=world: Trump's ambiguous stance on Cuba hints at possible US military action",
-      "rescued": true,
-      "rule": "foreign-local-preselection",
-      "t": 1798041861,
-      "title": "ترامپ احتمال عملیات نظامی قریب الوقوع علیه کوبا را کم رنگ نشان داد"
-    },
-    {
-      "ai": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=local: اظهارات مقام محلی درباره نمایشگاه هنری ارزش خبری درجه یک ندارد.",
-      "rescued": false,
-      "rule": "below-event-threshold",
-      "t": 1798041870,
-      "title": "نمایشگاه پرواز پروانه ها فرصتی برای بازتاب جهانی جنایت میناب است"
-    },
-    {
       "ai": "ai gemini/gemini-3.5-flash-lite score=7 happened=True scope=iran_national: آغاز مرحله سوم اتصال شبکه بانکی ایران و روسیه",
       "rescued": true,
       "rule": "strict-source-below-importance(8<10)",
@@ -5155,6 +5153,20 @@
       "rule": "no-concrete-event",
       "t": 1798074275,
       "title": "US and China extend trade truce by six months, freezing tariffs until July"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=3 happened=True scope=iran_national: Tariff increase low‑impact economic news",
+      "rescued": false,
+      "rule": "strict-source-below-importance(9<10)",
+      "t": 1798076030,
+      "title": "تعرفه ها بالاتر، انتظار مردم بیشتر"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=world: ویزاهای چند سیاستمدار گواتمالایی لغو شد",
+      "rescued": false,
+      "rule": "no-concrete-event",
+      "t": 1798076030,
+      "title": "Trump Administration Pulls the Visas of Several Guatemalan Politicians"
     }
   ],
   "_join_button_cleanup_done": true,
@@ -9391,7 +9403,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1798074103
+    "at": 1798075880
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -9406,13 +9418,13 @@
     "last_status": 402
   },
   "gemini:gemini-3.6-flash": {
-    "disabled_until": 1798074906,
-    "last_failure": 1798074306,
+    "disabled_until": 1798076638,
+    "last_failure": 1798076038,
     "last_status": 429
   },
   "gemini:gemini-3.8-flash": {
-    "disabled_until": 1798074875,
-    "last_failure": 1798074275,
+    "disabled_until": 1798076634,
+    "last_failure": 1798076034,
     "last_status": 429
   },
   "github:openai/gpt-4.1-mini": {
@@ -9428,7 +9440,7 @@
     "last_status": 599
   },
   "groq:openai/gpt-oss-20b": {
-    "last_quality_failure": 1798072480,
+    "last_quality_failure": 1798076033,
     "last_status": 422
   },
   "groq:qwen/qwen3-32b": {
