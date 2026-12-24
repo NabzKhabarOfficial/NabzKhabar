@@ -1,22 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR BATCH groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1798065260
-    },
-    {
-      "e": "EDITOR BATCH gemini/gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=40)",
-      "t": 1798065300
-    },
-    {
-      "e": "EDITOR BATCH gemini/gemini-3.6-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
-      "t": 1798065300
-    },
-    {
-      "e": "EDITOR BATCH: 2/2 via gemini/gemini-3.5-flash-lite",
-      "t": 1798065306
-    },
-    {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 7x, groq:openai/gpt-oss-20b held 7x",
       "t": 1798065386
     },
@@ -159,32 +143,48 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 3x",
       "t": 1798077866
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1798079666
+    },
+    {
+      "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1798079666
+    },
+    {
+      "e": "EDITOR BATCH: 5/5 via groq/openai/gpt-oss-20b",
+      "t": 1798079668
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 6x, groq:openai/gpt-oss-20b held 4x",
+      "t": 1798079705
     }
   ],
   "_ai_pace": {
     "gemini:gemini-3.1-flash-lite": {
       "day": "2026-12-23",
-      "n": 115
+      "n": 119
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-23",
-      "n": 197
+      "n": 198
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-23",
-      "n": 88
+      "n": 89
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-12-23",
-      "n": 88
+      "n": 89
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-24",
-      "n": 12
+      "n": 14
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-12-24",
-      "n": 12
+      "n": 14
     },
     "openrouter:*": {
       "day": "2026-12-23",
@@ -494,27 +494,27 @@
     "2026-12-24": {
       "gemini:gemini-3.1-flash-lite": {
         "429": 0,
-        "calls": 5,
-        "ok": 5,
+        "calls": 9,
+        "ok": 9,
         "other": 0
       },
       "gemini:gemini-3.5-flash-lite": {
         "429": 0,
-        "calls": 14,
+        "calls": 15,
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
         "ok": 13,
-        "other": 1
+        "other": 2
       },
       "gemini:gemini-3.6-flash": {
-        "429": 9,
-        "calls": 10,
+        "429": 10,
+        "calls": 11,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "ok": 1,
         "other": 0
       },
       "gemini:gemini-3.8-flash": {
-        "429": 10,
-        "calls": 11,
+        "429": 11,
+        "calls": 12,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
         "ok": 0,
@@ -522,23 +522,23 @@
       },
       "groq:openai/gpt-oss-120b": {
         "429": 0,
-        "calls": 12,
+        "calls": 14,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 9,
+        "ok": 11,
         "other": 3
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 12,
+        "calls": 14,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 5,
+        "ok": 7,
         "other": 7
       },
       "mistral:open-mistral-nemo": {
         "429": 6,
-        "calls": 14,
+        "calls": 17,
         "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "ok": 8,
+        "ok": 11,
         "other": 0
       }
     }
@@ -1215,6 +1215,13 @@
       "t": 1798074321.3318455,
       "title": "فعال شدن آژیرهای هشدار در بحرین و منطقه شرقیه عربستان",
       "urgent": false
+    },
+    {
+      "label": "حادثه",
+      "level": 5,
+      "t": 1798079683.1019256,
+      "title": "سقوط اتوبوس در مکزیک ۱۳ کشته بر جای گذاشت",
+      "urgent": false
     }
   ],
   "_digest_last_date": "2026-12-23",
@@ -1369,15 +1376,6 @@
       "topic": "سلامت",
       "until": 1798121168.6628401
     },
-    "v5|live: russian ballistic missiles strike kyiv and zaporizhzhia ahead of holiday ceasefires": {
-      "happened": true,
-      "ok": true,
-      "reason": "ai groq/openai/gpt-oss-20b score=9 happened=True scope=world: Russian ballistic missile attack kills nine, damages infrastructure.",
-      "scope": "world",
-      "score": 9,
-      "topic": "نظامی",
-      "until": 1798077904.904973
-    },
     "v5|live: zelensky blasts russia's 'asinine evil', 'desire to destroy lives' after pre-ceasefire barrage": {
       "ok": true,
       "reason": "ai gemini/gemini-3.6-flash batch score=8 happened=True scope=world: حمله گسترده موشکی روسیه به اوکراین و واکنش زلنسکی",
@@ -1441,12 +1439,6 @@
       "topic": "فناوری",
       "until": 1798151706.1720886
     },
-    "v5|senegal secures $2 billion imf loan as debt restructuring looms": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=7 happened=True scope=world: تصویب وام کلان دو میلیارد دلاری صندوق بین‌المللی پول برای سنگال",
-      "topic": "اقتصاد",
-      "until": 1798077904.2364
-    },
     "v5|severe weather sweeps across us on busiest travel day before christmas": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-20b score=3 happened=True scope=world: Severe blizzard and tornado threat across US",
@@ -1470,6 +1462,12 @@
       "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=world: ویزاهای چند سیاستمدار گواتمالایی لغو شد",
       "topic": "سیاست",
       "until": 1798162430.9279718
+    },
+    "v5|two-day ukraine-russia ceasefire begins - as both sides warn they will 'respond' to violations": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=8 happened=True scope=world: Ceasefire began, both sides warn retaliation.",
+      "topic": "نظامی",
+      "until": 1798166068.7376215
     },
     "v5|u.s. chips powered iranian drones that attacked american forces": {
       "ok": true,
@@ -1794,6 +1792,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=7 happened=True scope=world: تشدید درگیری‌های نظامی در منطقه جنگی یمن و عربستان خبر مهم است.",
       "topic": "نظامی",
       "until": 1798144514.190917
+    },
+    "v5|ارتش یمن از سه عملیات علیه تأسیسات برق و پالایشگاه های نفتی عربستان خبر داد": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=8 happened=True scope=world: Yemen attacks Saudi power plants and refineries.",
+      "topic": "نظامی",
+      "until": 1798166068.7745135
     },
     "v5|اردوی آماده سازی تیم ملی ترامپولین بانوان - کیش": {
       "ok": false,
@@ -2188,12 +2192,6 @@
       "topic": "سیاست",
       "until": 1798150778.135013
     },
-    "v5|ترامپ: وضعیت فوری برای اقدام نظامی علیه کوبا وجود ندارد": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=world: Former US president's interview, no imminent military action on Cuba",
-      "topic": "سیاست",
-      "until": 1798077902.5602312
-    },
     "v5|تراکتور با کنترل کامل بازی سه امتیاز ارزشمند در اراک را کسب کرد": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite score=2 happened=True scope=local: نتیجه بازی لیگ برتر فوتبال ایران در سطح ملی اهمیت ندارد.",
@@ -2223,6 +2221,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite score=3 happened=True scope=world: Minor tactical movement in Yemen conflict, lacks major strategic impact.",
       "topic": "نظامی",
       "until": 1798140908.6260102
+    },
+    "v5|تشخیص زعفران رنگ شده و تقلبی با دقت ۹۷ درصد به کمک هوش مصنوعی": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=3 happened=True scope=iran_national: AI detects fake saffron with 97% accuracy.",
+      "topic": "فناوری",
+      "until": 1798166068.7866347
     },
     "v5|تشکیل کمیته ویژه در عراق برای پیگیری حملات به شناورهای عراقی": {
       "ok": false,
@@ -2314,6 +2318,12 @@
       "topic": "جامعه",
       "until": 1798133659.8824186
     },
+    "v5|تولد نوزاد مبتلا به hiv از مادران مثبت در ۶ ماه نخست امسال نداشتیم": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: Routine health report, no significant national impact",
+      "topic": "سلامت",
+      "until": 1798166065.5352302
+    },
     "v5|تولید فصل پنجم «محفل» ویژه رمضان": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=local: محفل رمضان در حال تولید، برنامه تلویزیونی، خبری محلی",
@@ -2379,6 +2389,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=False scope=world: Speculative analysis regarding future energy market trends.",
       "topic": "اقتصاد",
       "until": 1798131908.7604191
+    },
+    "v5|جنگ برای اوپک گران تمام شد": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=8 happened=True scope=world: OPEC war ends, affecting global oil market.",
+      "topic": "اقتصاد",
+      "until": 1798166068.7622342
     },
     "v5|جهانی: تراکم زنبورستان ها در اسفراین عامل اصلی شیوع بیماری زنبورها است": {
       "ok": false,
@@ -2797,11 +2813,23 @@
       "topic": "سیاست",
       "until": 1798140883.370188
     },
+    "v5|سقوط اتوبوس مسافربری به دره در مکزیک ۱۳ کشته بر جای گذاشت": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=7 happened=True scope=world: Bus crash in Mexico kills 13.",
+      "topic": "حادثه",
+      "until": 1798166068.7502415
+    },
     "v5|سلامت کودکان محصول صدای واحد است": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Annual pediatric conference, low national impact",
       "topic": "سلامت",
       "until": 1798097717.9380283
+    },
+    "v5|سلطه رئال و بارسا بر لالیگا؛ فقط سه قهرمان متفاوت در ۲۰ فصل": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=world: تاریخچه لالیگا، سه تیم قهرمان",
+      "topic": "ورزش",
+      "until": 1798166066.632682
     },
     "v5|سلماسی ها در شب ۲۹۸ مقاومت ملی پای نظام اسلامی ایستاده اند": {
       "ok": false,
@@ -2820,6 +2848,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=False scope=iran_national: Industry association representative expressing concerns and opinions on market policy.",
       "topic": "اقتصاد",
       "until": 1798086924.8820555
+    },
+    "v5|سهم ۷۰ درصدی نوجوانان از معتکفین امسال، ۱۰ هزار مبلغ در خدمت اعتکاف": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Religious participation, no major national impact",
+      "topic": "جامعه",
+      "until": 1798166066.0435586
     },
     "v5|سی ودومین اهدای عضو سال جاری در یزد ثبت شد": {
       "ok": false,
@@ -3484,12 +3518,6 @@
       "topic": "جامعه",
       "until": 1798081487.918082
     },
-    "v5|وانگ یی در گفت وگو با کالاس درباره بحران اوکراین رایزنی کرد": {
-      "ok": true,
-      "reason": "ai groq/openai/gpt-oss-120b score=8 happened=True scope=world: High‑level diplomatic call on Ukraine crisis",
-      "topic": "سیاست",
-      "until": 1798077902.9708076
-    },
     "v5|واژگونی مرگبار تانکر حامل مواد خطرناک در شمال فارس؛ ۲ نفر جان باختند": {
       "ok": false,
       "reason": "ai gemini/gemini-3.6-flash batch score=2 happened=True scope=local: تصادف جاده‌ای محلی با دو کشته.",
@@ -3984,6 +4012,10 @@
       "reason": "content_duplicate",
       "until": 1798079721.319273
     },
+    "ارتش یمن از سه عملیات علیه تأسیسات برق و پالایشگاه های نفتی عربستان خبر داد": {
+      "reason": "content_duplicate",
+      "until": 1798101302.198361
+    },
     "ترامپ: [درباره حمله به ایران] هیچ چیز فوری و اضطراری در کار نیست؛ در حال بررسی این موضوع هستم / هیچ اتفاقی قرار نیست به سرعت رخ دهد / آیزنکوت در موضوع ایران دقیقاً مانند بی بی است": {
       "reason": "content_duplicate",
       "until": 1798074278.8783402
@@ -4072,15 +4104,6 @@
     }
   },
   "_event_judge_log": [
-    {
-      "head": "حمله هوایی به بازار پوشاک در صنعا ⚡️ حمله هوایی عربستان به بازار تجاری نور العاصمه در منطقه بنی الحارث صنعا، م",
-      "id": "6d7e2aec9e",
-      "match": "",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "t": 1798002302,
-      "verdict": "new",
-      "why": "حمله جدید به بازار صنعا در لیست منتشر نشده است"
-    },
     {
       "confirm": "gemini/gemini-3.5-flash-lite:new",
       "head": "رادارهای عراق هنگام حمله هوایی از کار افتاده بودند ⚡️ در لحظه حمله هوایی به خاک عراق، تمامی رادارها و سامانه ه",
@@ -4622,30 +4645,18 @@
       "t": 1798077866,
       "verdict": "repeat",
       "why": "حملات موشکی و پهپادی به بحرین و آژیرهای هشدار قبلاً منتشر شده است."
+    },
+    {
+      "head": "سقوط اتوبوس در مکزیک ۱۳ کشته بر جای گذاشت ⚡️ سقوط یک اتوبوس مسافربری به دره ای در ایالت چیاپاس مکزیک، به مرگ ۱",
+      "id": "1411b6108b",
+      "match": "",
+      "model": "mistral/open-mistral-nemo",
+      "t": 1798079681,
+      "verdict": "new",
+      "why": "اتوبوس سقوطی مکزیک، متفاوت از تصادف دهلی"
     }
   ],
   "_importance_rescue_log": [
-    {
-      "ai": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=local: گزارش فرهنگی و رویداد دانشگاهی؛ فاقد اهمیت ملی یا بین‌المللی.",
-      "rescued": false,
-      "rule": "foreign-local-preselection",
-      "t": 1798041876,
-      "title": "زبان فارسی در بنگلادش زنده است"
-    },
-    {
-      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Ceremony for martyr, not strategic event",
-      "rescued": false,
-      "rule": "below-event-threshold",
-      "t": 1798043671,
-      "title": "آئین استقبال از پیکر مطهر زائرالحسین شهید مصطفی سراج"
-    },
-    {
-      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: محیط ورزشی داخلی",
-      "rescued": false,
-      "rule": "below-event-threshold",
-      "t": 1798043671,
-      "title": "شکست پیکان و شهداب در هفته نهم لیگ برتر والیبال؛ پیروزی ارزشمند صنعتگران امید و مس سونگون"
-    },
     {
       "ai": "ai groq/openai/gpt-oss-120b score=7 happened=True scope=world: Mass carbon‑monoxide poisoning deaths across Iran, over 140 fatalities",
       "rescued": true,
@@ -5184,75 +5195,33 @@
       "rule": "below-event-threshold",
       "t": 1798077838,
       "title": "آلبانزه: بی بی سی از فلسطینیان انسانیت زدایی می کند"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: Routine health report, no significant national impact",
+      "rescued": false,
+      "rule": "low-value",
+      "t": 1798079665,
+      "title": "تولد نوزاد مبتلا به HIV از مادران مثبت در ۶ ماه نخست امسال نداشتیم"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Religious participation, no major national impact",
+      "rescued": false,
+      "rule": "no-concrete-event",
+      "t": 1798079666,
+      "title": "سهم ۷۰ درصدی نوجوانان از معتکفین امسال، ۱۰ هزار مبلغ در خدمت اعتکاف"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=world: تاریخچه لالیگا، سه تیم قهرمان",
+      "rescued": false,
+      "rule": "strict-source-below-importance(9<10)",
+      "t": 1798079666,
+      "title": "سلطه رئال و بارسا بر لالیگا؛ فقط سه قهرمان متفاوت در ۲۰ فصل"
     }
   ],
   "_join_button_cleanup_done": true,
   "_mistral_nemo_purge_v1": 1792089848,
   "_mistral_nemo_purge_v2": 1792091005,
   "_published_heads": [
-    {
-      "h": [
-        "اخر",
-        "استصل",
-        "ترر",
-        "تصف",
-        "تکد",
-        "خهد",
-        "دفع",
-        "سخنگ",
-        "شکست",
-        "صرت",
-        "عمل",
-        "قطع",
-        "مجز",
-        "نشن",
-        "نکم",
-        "وزرت",
-        "پگر"
-      ],
-      "t": 1798031284.838563,
-      "title": "سخنگوی دفاع: ترورهای اخیر نشانه شکست آمریکا و اسرائیلی ها است ⚡️ سخنگوی وزارت دفاع ترورهای اخیر را نشانه ناکامی و استیصا"
-    },
-    {
-      "h": [
-        "اتهم",
-        "ببت",
-        "برتن",
-        "بزدشت",
-        "خدسرن",
-        "زج",
-        "زن",
-        "فرمن",
-        "لندس",
-        "لندن",
-        "کرگ"
-      ],
-      "t": 1798031317.7168975,
-      "title": "اتهام زنی لندن به ایران از بابت بازداشت یک زوج بریتانیایی ⚡️ بریتانیا ادعا کرد که بازداشت کریگ و لیندسی فورمن در ایران خ"
-    },
-    {
-      "h": [
-        "اجر",
-        "اطلع",
-        "اطلعت",
-        "برنم",
-        "ترر",
-        "تشدد",
-        "تغر",
-        "خربکر",
-        "رز",
-        "رهبرد",
-        "سزم",
-        "صنعت",
-        "طرح",
-        "غرب",
-        "نسبت",
-        "هشدر",
-        "پچد"
-      ],
-      "t": 1798034787.5154822,
-      "title": "هشدار اطلاعاتی غرب نسبت به تشدید خرابکاری های روسیه در اروپا ⚡️ سازمان اطلاعات نظامی روسیه در پی تغییر راهبرد خود، در حا"
-    },
     {
       "h": [
         "بزدشت",
@@ -5792,6 +5761,24 @@
       ],
       "t": 1798074321.3194895,
       "title": "فعال شدن آژیرهای هشدار در بحرین و منطقه شرقیه عربستان ⚡️ آژیرهای هشدار در بحرین فعال شده و وزارت کشور بحرین نسبت به وقوع"
+    },
+    {
+      "h": [
+        "اتبس",
+        "الت",
+        "دره",
+        "سرنشن",
+        "مجرح",
+        "مرگ",
+        "مسفربر",
+        "منجر",
+        "مکزک",
+        "نفر",
+        "چپس",
+        "گذشت"
+      ],
+      "t": 1798079683.0898025,
+      "title": "سقوط اتوبوس در مکزیک ۱۳ کشته بر جای گذاشت ⚡️ سقوط یک اتوبوس مسافربری به دره ای در ایالت چیاپاس مکزیک، به مرگ ۱۳ نفر و مج"
     }
   ],
   "_published_incidents": [
@@ -6099,103 +6086,6 @@
   ],
   "_published_incidents_v2": true,
   "_published_stories": [
-    {
-      "k": [
-        "احتمل",
-        "افرد",
-        "برخرد",
-        "بم",
-        "جمهر",
-        "دمکرتک",
-        "ردخن",
-        "شرق",
-        "قق",
-        "متر",
-        "مرکز",
-        "مفقد",
-        "منطق",
-        "وجد",
-        "کنگ",
-        "یکدگر"
-      ],
-      "t": 1797946567.19977,
-      "title": "برخورد قایق ها در رودخانه کنگو؛ احتمال مفقودی افراد ⚡️ دو قایق موتوری در رودخانه کنگو در منطقه مرکزی-شرقی جمهوری دموکرات"
-    },
-    {
-      "k": [
-        "ات",
-        "اش",
-        "اقلم",
-        "الل",
-        "برزن",
-        "تسلت",
-        "حر",
-        "حز",
-        "حسن",
-        "خدند",
-        "خست",
-        "خند",
-        "درگذشت",
-        "رحمت",
-        "رس",
-        "رسم",
-        "سدکظم",
-        "عرق",
-        "علم",
-        "مغفرت",
-        "نچر",
-        "پر",
-        "پم",
-        "کردست"
-      ],
-      "t": 1797946588.5856512,
-      "title": "رئیس اقلیم کردستان عراق تسلیت درگذشت آیت الله حائری را گفت ⚡️ نیچیروان بارزانی، رئیس اقلیم کردستان عراق، در پیامی رسمی د"
-    },
-    {
-      "k": [
-        "اتخذ",
-        "احتمل",
-        "اعتن",
-        "اقدم",
-        "الحق",
-        "الخزعل",
-        "امرک",
-        "امض",
-        "انک",
-        "اهل",
-        "تبع",
-        "تج",
-        "تجه",
-        "تفق",
-        "تکد",
-        "حمل",
-        "خست",
-        "خطرنک",
-        "دبر",
-        "دلت",
-        "دنست",
-        "دهند",
-        "شدت",
-        "طرف",
-        "عرق",
-        "عصب",
-        "غرقبل",
-        "قبل",
-        "قس",
-        "متنسب",
-        "محکم",
-        "نخست",
-        "نشن",
-        "نقض",
-        "هچ",
-        "وزر",
-        "پهپد",
-        "گم"
-      ],
-      "s": "قیس الخزعلی",
-      "t": 1797948397.746649,
-      "title": "قیس الخزعلی: حمله پهپادی آمریکا به عراق غیرقابل توجیه است ⚡️ قیس الخزعلی، دبیر کل عصائب اهل الحق عراق، حمله پهپادی آمریک"
-    },
     {
       "k": [
         "ادر",
@@ -8807,6 +8697,26 @@
       ],
       "t": 1798074321.3072073,
       "title": "فعال شدن آژیرهای هشدار در بحرین و منطقه شرقیه عربستان ⚡️ آژیرهای هشدار در بحرین فعال شده و وزارت کشور بحرین نسبت به وقوع"
+    },
+    {
+      "k": [
+        "اتبس",
+        "الت",
+        "دره",
+        "سرنشن",
+        "سقط",
+        "مجرح",
+        "مرگ",
+        "مسفربر",
+        "منجر",
+        "مکزک",
+        "نفر",
+        "چپس",
+        "کشت",
+        "گذشت"
+      ],
+      "t": 1798079683.0770237,
+      "title": "سقوط اتوبوس در مکزیک ۱۳ کشته بر جای گذاشت ⚡️ سقوط یک اتوبوس مسافربری به دره ای در ایالت چیاپاس مکزیک، به مرگ ۱۳ نفر و مج"
     }
   ],
   "_telegram_errors": [
@@ -9420,7 +9330,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1798077683
+    "at": 1798079495
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -9434,14 +9344,19 @@
     "last_failure": 1791935762,
     "last_status": 402
   },
+  "gemini:gemini-3.5-flash-lite": {
+    "disabled_until": 1798079973.0,
+    "last_failure": 1798079673,
+    "last_status": 503
+  },
   "gemini:gemini-3.6-flash": {
-    "disabled_until": 1798076638,
-    "last_failure": 1798076038,
+    "disabled_until": 1798080292,
+    "last_failure": 1798079692,
     "last_status": 429
   },
   "gemini:gemini-3.8-flash": {
-    "disabled_until": 1798076634,
-    "last_failure": 1798076034,
+    "disabled_until": 1798080287,
+    "last_failure": 1798079687,
     "last_status": 429
   },
   "github:openai/gpt-4.1-mini": {
