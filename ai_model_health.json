@@ -1,14 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
-      "t": 1798064355
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
-      "t": 1798064356
-    },
-    {
       "e": "EDITOR GATE gemini/gemini-3.8-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
       "t": 1798064356
     },
@@ -159,6 +151,14 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 8x, groq:openai/gpt-oss-20b held 5x",
       "t": 1798070765
+    },
+    {
+      "e": "EDITOR BATCH: 3/3 via groq/openai/gpt-oss-120b",
+      "t": 1798072476
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 3x, groq:openai/gpt-oss-20b held 2x",
+      "t": 1798072537
     }
   ],
   "_ai_pace": {
@@ -168,23 +168,23 @@
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-23",
-      "n": 190
+      "n": 193
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-23",
-      "n": 81
+      "n": 84
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-12-23",
-      "n": 80
+      "n": 83
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-24",
-      "n": 5
+      "n": 6
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-12-24",
-      "n": 5
+      "n": 6
     },
     "openrouter:*": {
       "day": "2026-12-23",
@@ -500,63 +500,50 @@
       },
       "gemini:gemini-3.5-flash-lite": {
         "429": 0,
-        "calls": 7,
+        "calls": 10,
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 6,
+        "ok": 9,
         "other": 1
       },
       "gemini:gemini-3.6-flash": {
-        "429": 4,
-        "calls": 4,
+        "429": 6,
+        "calls": 6,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "ok": 0,
         "other": 0
       },
       "gemini:gemini-3.8-flash": {
-        "429": 4,
-        "calls": 4,
+        "429": 5,
+        "calls": 6,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
+        "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
         "ok": 0,
-        "other": 0
+        "other": 1
       },
       "groq:openai/gpt-oss-120b": {
         "429": 0,
-        "calls": 5,
+        "calls": 6,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"ma",
-        "ok": 3,
+        "ok": 4,
         "other": 2
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 5,
+        "calls": 6,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
         "ok": 2,
-        "other": 3
+        "other": 4
       },
       "mistral:open-mistral-nemo": {
-        "429": 4,
-        "calls": 6,
+        "429": 5,
+        "calls": 9,
         "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "ok": 2,
+        "ok": 4,
         "other": 0
       }
     }
   },
   "_daily_items": [
-    {
-      "label": "سیاست",
-      "level": 4,
-      "t": 1797899661.1964629,
-      "title": "ایهود باراک: توافق با ایران بهتر از آغاز جنگ تازه است",
-      "urgent": false
-    },
-    {
-      "label": "نظامی",
-      "level": 5,
-      "t": 1797899705.7011912,
-      "title": "رد ادعای نتانیاهو توسط مقام آمریکایی درباره برنامه حمله به ایران",
-      "urgent": false
-    },
     {
       "label": "موضع‌گیری",
       "level": 4,
@@ -1214,6 +1201,13 @@
       "t": 1798070714.9106357,
       "title": "کاترین پولارد به سرپرست موقت سازمان ملل متحد سوگند خورد",
       "urgent": false
+    },
+    {
+      "label": "نظامی",
+      "level": 3,
+      "t": 1798072536.0439,
+      "title": "اسپیس اکس سرعت استارلینک را در اوکراین به دلیل استفاده از پهپاد محدود کرد",
+      "urgent": false
     }
   ],
   "_digest_last_date": "2026-12-23",
@@ -1334,6 +1328,12 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=9 happened=True scope=world: مرگ کلینت ایستوود، چهره سرشناس جهانی سینما",
       "topic": "جامعه",
       "until": 1798079684.4024014
+    },
+    "v5|iran war live: houthi drones target riyadh; 4 tankers ablaze in hormuz": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=8 happened=True scope=world: حملات هوثی، خطر بر کشتی‌ها و شهر",
+      "topic": "نظامی",
+      "until": 1798158876.0198994
     },
     "v5|iran war live: irgc says four iranians killed in iraq attack, vows response": {
       "ok": true,
@@ -2706,6 +2706,12 @@
       "topic": "آب و هوا",
       "until": 1798149889.9160972
     },
+    "v5|زلزله ۳.۵ ریشتری شهر جناح هرمزگان را لرزاند": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=1 happened=True scope=local: زلزله کم‌شدت، خسارت محدود",
+      "topic": "آب و هوا",
+      "until": 1798158876.0073903
+    },
     "v5|زلزله ۴ ریشتری رستم کلای بهشهر را لرزاند؛ تاکنون خسارتی گزارش نشده": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=True scope=local: زلزله با مقیاس پایین و بدون خسارت جانی یا مالی گسترده.",
@@ -3065,6 +3071,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: Visual confirmation of an attack on energy infrastructure.",
       "topic": "حادثه",
       "until": 1798139061.4803119
+    },
+    "v5|لیبرمن درصدد آغاز روند محاکمه نتانیاهو به دلیل صدور دستور حمله به ایران": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=2 happened=True scope=world: اعلام قصد، نه تصمیم قطعی",
+      "topic": "سیاست",
+      "until": 1798158875.994734
     },
     "v5|ماجرای ادعای روزنامه نگار آمریکایی درباره زمزه های دوباره جنگ در کاخ سفید": {
       "ok": false,
@@ -3913,6 +3925,10 @@
       "reason": "content_duplicate",
       "until": 1798092365.258878
     },
+    "iran war live: houthi drones target riyadh; 4 tankers ablaze in hormuz": {
+      "reason": "content_duplicate",
+      "until": 1798094106.224289
+    },
     "maradona fans relive argentina icon’s death as doctors sentenced to prison": {
       "at": 1798036697.2065578,
       "reason": "policy_scope_blocked",
@@ -4039,16 +4055,6 @@
     }
   },
   "_event_judge_log": [
-    {
-      "confirm": "gemini/gemini-3.1-flash-lite:repeat",
-      "head": "پاسخ قاطع ایران به جنایت مسلح آمریکا در عراق ⚡️ کاظم غریب آبادی معاون حقوقی و بین المللی وزیر امور خارجه ایران",
-      "id": "3a460d3102",
-      "match": "رئیس اقلیم کردستان عراق تسلیت درگذشت آیت الله حائری را گفت",
-      "model": "mistral/open-mistral-nemo",
-      "t": 1797997301,
-      "verdict": "repeat",
-      "why": "same attack by US drones in Iraq"
-    },
     {
       "head": "پاسخ قاطع ایران به جنایت مسلح آمریکا در عراق ⚡️ کاظم غریب آبادی معاون حقوقی و بین المللی وزیر امور خارجه ایران",
       "id": "3a460d3102",
@@ -4588,6 +4594,15 @@
       "t": 1798070713,
       "verdict": "new",
       "why": "No matching event"
+    },
+    {
+      "head": "اسپیس اکس سرعت استارلینک را در اوکراین به دلیل استفاده از پهپاد محدود کرد ⚡️ شرکت اسپیس اکس اعلام کرد که در ما",
+      "id": "5d199f078a",
+      "match": "",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "t": 1798072535,
+      "verdict": "new",
+      "why": "این خبر درباره محدودیت سرعت استارلینک در اوکراین است و رویداد جدیدی محسوب می شود."
     }
   ],
   "_importance_rescue_log": [
@@ -5156,33 +5171,6 @@
   "_mistral_nemo_purge_v1": 1792089848,
   "_mistral_nemo_purge_v2": 1792091005,
   "_published_heads": [
-    {
-      "h": [
-        "بحر",
-        "بررس",
-        "تمل",
-        "جهت",
-        "درگر",
-        "دعت",
-        "دفتر",
-        "دمتر",
-        "رست",
-        "رغم",
-        "سخنگ",
-        "سفر",
-        "عل",
-        "مسک",
-        "نح",
-        "ندرد",
-        "ندرند",
-        "وجد",
-        "وفصل",
-        "پسکف",
-        "کرملن"
-      ],
-      "t": 1798029300.5632079,
-      "title": "کرملین: تمایلی برای سفر مقامات اروپایی به مسکو جهت حل بحران اوکراین وجود ندارد ⚡️ دیمیتری پسکوف، سخنگوی دفتر ریاست جمهور"
-    },
     {
       "h": [
         "افزش",
@@ -5773,75 +5761,34 @@
       ],
       "t": 1798070714.89807,
       "title": "کاترین پولارد به سرپرست موقت سازمان ملل متحد سوگند خورد ⚡️ مجمع عمومی سازمان ملل متحد کاترین پولارد را به سرپرست موقت ای"
+    },
+    {
+      "h": [
+        "استرلنک",
+        "استفد",
+        "اسپس",
+        "ال",
+        "انترنت",
+        "انچ",
+        "اکتبر",
+        "اکس",
+        "خند",
+        "دلل",
+        "سرعت",
+        "شرکت",
+        "قرردد",
+        "متحد",
+        "محدد",
+        "مفد",
+        "مهر",
+        "نقض",
+        "پهپد"
+      ],
+      "t": 1798072536.0188458,
+      "title": "اسپیس اکس سرعت استارلینک را در اوکراین به دلیل استفاده از پهپاد محدود کرد ⚡️ شرکت اسپیس اکس اعلام کرد که در ماه اکتبر به"
     }
   ],
   "_published_incidents": [
-    {
-      "a": [
-        "افغنست",
-        "بعث",
-        "ولت",
-        "پکتک",
-        "پکست"
-      ],
-      "cities": [],
-      "kind": "attack",
-      "places": [],
-      "regions": [],
-      "t": 1798000533.8698442,
-      "title": "حمله هوایی پاکستان به جنوب شرق افغانستان با تلفات غیرنظامیان ⚡️ حمله هوایی پاکستان به ولایت پکتیکا در جنوب شرق افغانستان",
-      "toll": 0
-    },
-    {
-      "a": [
-        "اتش",
-        "الحرث",
-        "العصم",
-        "بزر",
-        "تجر",
-        "خسرت",
-        "صنع",
-        "مغز",
-        "منجر",
-        "پشک"
-      ],
-      "cities": [
-        "صنعا"
-      ],
-      "kind": "fire",
-      "places": [
-        "صنعا"
-      ],
-      "regions": [
-        "yemen"
-      ],
-      "t": 1798002303.2854228,
-      "title": "حمله هوایی به بازار پوشاک در صنعا ⚡️ حمله هوایی عربستان به بازار تجاری نور العاصمه در منطقه بنی الحارث صنعا، منجر به آتش",
-      "toll": 0
-    },
-    {
-      "a": [
-        "اطلعت",
-        "افتد",
-        "بدند",
-        "تمم",
-        "ردر",
-        "طرف",
-        "غرفعل",
-        "لحظ",
-        "مسر",
-        "مهجم",
-        "ندشت",
-        "هنگم"
-      ],
-      "cities": [],
-      "kind": "attack",
-      "places": [],
-      "regions": [],
-      "t": 1798007709.2681549,
-      "title": "رادارهای عراق هنگام حمله هوایی از کار افتاده بودند ⚡️ در لحظه حمله هوایی به خاک عراق، تمامی رادارها و سامانه های پدافند ",
-      "toll": 0
-    },
     {
       "a": [
         "اشر",
@@ -6114,63 +6061,38 @@
       "t": 1798063567.3685544,
       "title": "کشته شدن دست کم ۲۰ نفر در حملات روسیه به کی یف پیش از آغاز آتش بس کریسمس ⚡️ حملات هوایی روسیه به کی یف، پایتخت اوکراین، ",
       "toll": 20
+    },
+    {
+      "a": [
+        "استرلنک",
+        "استفد",
+        "اسپس",
+        "انترنت",
+        "انچ",
+        "اکتبر",
+        "اکس",
+        "خند",
+        "دلل",
+        "سرعت",
+        "شرکت",
+        "قرردد",
+        "متحد",
+        "محدد",
+        "مفد",
+        "مهر",
+        "نقض"
+      ],
+      "cities": [],
+      "kind": "attack",
+      "places": [],
+      "regions": [],
+      "t": 1798072536.031565,
+      "title": "اسپیس اکس سرعت استارلینک را در اوکراین به دلیل استفاده از پهپاد محدود کرد ⚡️ شرکت اسپیس اکس اعلام کرد که در ماه اکتبر به",
+      "toll": 0
     }
   ],
   "_published_incidents_v2": true,
   "_published_stories": [
-    {
-      "k": [
-        "اتهم",
-        "اختلل",
-        "ازف",
-        "افزش",
-        "انرژ",
-        "اکرن",
-        "بختن",
-        "بعث",
-        "بلغرست",
-        "بم",
-        "تبدل",
-        "تجر",
-        "ترن",
-        "تشدد",
-        "تلف",
-        "تند",
-        "تنش",
-        "جن",
-        "حمل",
-        "در",
-        "درنرد",
-        "دست",
-        "دند",
-        "رس",
-        "رمن",
-        "سحل",
-        "صدر",
-        "غلت",
-        "متهم",
-        "مسر",
-        "مسل",
-        "مسک",
-        "مفقد",
-        "منجر",
-        "نزدک",
-        "نفر",
-        "نمن",
-        "هزن",
-        "ونقل",
-        "پهپد",
-        "کشت",
-        "کشترن",
-        "کمتر",
-        "یک"
-      ],
-      "n": [
-        "170"
-      ],
-      "t": 1797941233.7988179,
-      "title": "افزایش ناامنی و تلفات دریانوردان در دریای سیاه و آزوف ⚡️ افزایش حملات پهپادی به کشتی های تجاری در نزدیکی سواحل رومانی و "
-    },
     {
       "k": [
         "ارتش",
@@ -8889,6 +8811,51 @@
       ],
       "t": 1798070714.884272,
       "title": "کاترین پولارد به سرپرست موقت سازمان ملل متحد سوگند خورد ⚡️ مجمع عمومی سازمان ملل متحد کاترین پولارد را به سرپرست موقت ای"
+    },
+    {
+      "k": [
+        "ادع",
+        "ارتش",
+        "استرلنک",
+        "استفد",
+        "اسپس",
+        "اشغل",
+        "اعمل",
+        "ال",
+        "انترنت",
+        "انچ",
+        "اکتبر",
+        "اکرن",
+        "اکس",
+        "بررس",
+        "تهجم",
+        "جلگر",
+        "خند",
+        "دلت",
+        "دلل",
+        "رس",
+        "سرعت",
+        "سز",
+        "شبک",
+        "شرکت",
+        "شفف",
+        "ضمن",
+        "عمل",
+        "قرردد",
+        "متحد",
+        "محدد",
+        "محددت",
+        "مضع",
+        "مفد",
+        "منطق",
+        "مهر",
+        "نقض",
+        "همچن",
+        "پهپد",
+        "گفتگ"
+      ],
+      "t": 1798072536.0064247,
+      "title": "اسپیس اکس سرعت استارلینک را در اوکراین به دلیل استفاده از پهپاد محدود کرد ⚡️ شرکت اسپیس اکس اعلام کرد که در ماه اکتبر به"
     }
   ],
   "_telegram_errors": [
@@ -9502,7 +9469,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1798070509
+    "at": 1798072292
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -9517,14 +9484,14 @@
     "last_status": 402
   },
   "gemini:gemini-3.6-flash": {
-    "disabled_until": 1798071283,
-    "last_failure": 1798070683,
+    "disabled_until": 1798073116,
+    "last_failure": 1798072516,
     "last_status": 429
   },
   "gemini:gemini-3.8-flash": {
-    "disabled_until": 1798071279,
-    "last_failure": 1798070679,
-    "last_status": 429
+    "disabled_until": 1798072816.0,
+    "last_failure": 1798072516,
+    "last_status": 503
   },
   "github:openai/gpt-4.1-mini": {
     "disabled_until": 1791937176.0,
@@ -9539,7 +9506,7 @@
     "last_status": 599
   },
   "groq:openai/gpt-oss-20b": {
-    "last_quality_failure": 1798070706,
+    "last_quality_failure": 1798072480,
     "last_status": 422
   },
   "groq:qwen/qwen3-32b": {
