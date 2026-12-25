@@ -1,10 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR BATCH: 1/1 via gemini/gemini-3.5-flash-lite",
-      "t": 1798151635
-    },
-    {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 8x, groq:openai/gpt-oss-20b held 6x",
       "t": 1798151658
     },
@@ -159,12 +155,16 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 3x, groq:openai/gpt-oss-20b held 1x",
       "t": 1798163556
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-20b held 1x",
+      "t": 1798164210
     }
   ],
   "_ai_pace": {
     "gemini:gemini-3.1-flash-lite": {
       "day": "2026-12-24",
-      "n": 124
+      "n": 125
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-24",
@@ -172,19 +172,19 @@
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-24",
-      "n": 92
+      "n": 93
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-12-24",
-      "n": 92
+      "n": 93
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-25",
-      "n": 11
+      "n": 12
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-12-25",
-      "n": 11
+      "n": 12
     },
     "openrouter:*": {
       "day": "2026-12-24",
@@ -496,8 +496,8 @@
     "2026-12-25": {
       "gemini:gemini-3.1-flash-lite": {
         "429": 0,
-        "calls": 2,
-        "ok": 2,
+        "calls": 3,
+        "ok": 3,
         "other": 0
       },
       "gemini:gemini-3.5-flash-lite": {
@@ -507,31 +507,32 @@
         "other": 0
       },
       "gemini:gemini-3.6-flash": {
-        "429": 2,
-        "calls": 2,
-        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
-        "ok": 0,
-        "other": 0
-      },
-      "gemini:gemini-3.8-flash": {
         "429": 3,
         "calls": 3,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "ok": 0,
         "other": 0
       },
+      "gemini:gemini-3.8-flash": {
+        "429": 4,
+        "calls": 4,
+        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
+        "ok": 0,
+        "other": 0
+      },
       "groq:openai/gpt-oss-120b": {
-        "429": 0,
-        "calls": 11,
+        "429": 1,
+        "calls": 12,
+        "last_429": "{\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m2z997apea7tvg54y2e1wwnw` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need ",
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"ma",
         "ok": 9,
         "other": 2
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 11,
+        "calls": 12,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 8,
+        "ok": 9,
         "other": 3
       },
       "mistral:open-mistral-nemo": {
@@ -9694,7 +9695,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1798163331
+    "at": 1798164107
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -9708,18 +9709,14 @@
     "last_failure": 1791935762,
     "last_status": 402
   },
-  "gemini:gemini-3.1-flash-lite": {
-    "last_quality_failure": 1798155206,
-    "last_status": 422
-  },
   "gemini:gemini-3.6-flash": {
-    "disabled_until": 1798163828.0,
-    "last_failure": 1798163528,
-    "last_status": 599
+    "disabled_until": 1798164802,
+    "last_failure": 1798164202,
+    "last_status": 429
   },
   "gemini:gemini-3.8-flash": {
-    "disabled_until": 1798164109,
-    "last_failure": 1798163509,
+    "disabled_until": 1798164798,
+    "last_failure": 1798164198,
     "last_status": 429
   },
   "github:openai/gpt-4.1-mini": {
@@ -9733,6 +9730,12 @@
     "last_error": "bad body JSONDecodeError: OK\r\n",
     "last_failure": 1791936876,
     "last_status": 599
+  },
+  "groq:openai/gpt-oss-120b": {
+    "daily_quota_rest": true,
+    "disabled_until": 1798167791.1904364,
+    "last_failure": 1798164191,
+    "last_status": 429
   },
   "groq:qwen/qwen3-32b": {
     "disabled_until": 1792151656.0,
