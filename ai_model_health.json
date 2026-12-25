@@ -1,30 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1798149881
-    },
-    {
-      "e": "AI PACE: groq:openai/gpt-oss-120b held 5x, groq:openai/gpt-oss-20b held 5x",
-      "t": 1798149885
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1798151603
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1798151604
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
-      "t": 1798151604
-    },
-    {
-      "e": "EDITOR GATE gemini/gemini-3.8-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
-      "t": 1798151605
-    },
-    {
       "e": "EDITOR GATE gemini/gemini-3.6-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
       "t": 1798151609
     },
@@ -159,12 +135,36 @@
     {
       "e": "EDITOR BATCH: 2/2 via groq/openai/gpt-oss-120b",
       "t": 1798158850
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
+      "t": 1798160663
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
+      "t": 1798160663
+    },
+    {
+      "e": "EDITOR GATE gemini/gemini-3.8-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
+      "t": 1798160663
+    },
+    {
+      "e": "EDITOR GATE gemini/gemini-3.6-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
+      "t": 1798160668
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1798160673
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 1x",
+      "t": 1798160674
     }
   ],
   "_ai_pace": {
     "gemini:gemini-3.1-flash-lite": {
       "day": "2026-12-24",
-      "n": 123
+      "n": 124
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-24",
@@ -172,19 +172,19 @@
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-24",
-      "n": 90
+      "n": 91
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-12-24",
-      "n": 90
+      "n": 91
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-25",
-      "n": 6
+      "n": 8
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-12-25",
-      "n": 5
+      "n": 7
     },
     "openrouter:*": {
       "day": "2026-12-24",
@@ -496,8 +496,8 @@
     "2026-12-25": {
       "gemini:gemini-3.1-flash-lite": {
         "429": 0,
-        "calls": 1,
-        "ok": 1,
+        "calls": 2,
+        "ok": 2,
         "other": 0
       },
       "gemini:gemini-3.5-flash-lite": {
@@ -507,31 +507,32 @@
         "other": 0
       },
       "gemini:gemini-3.6-flash": {
-        "429": 1,
-        "calls": 1,
+        "429": 2,
+        "calls": 2,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "ok": 0,
         "other": 0
       },
       "gemini:gemini-3.8-flash": {
-        "429": 1,
-        "calls": 1,
+        "429": 2,
+        "calls": 2,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "ok": 0,
         "other": 0
       },
       "groq:openai/gpt-oss-120b": {
         "429": 0,
-        "calls": 6,
-        "ok": 6,
-        "other": 0
+        "calls": 8,
+        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
+        "ok": 7,
+        "other": 1
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 5,
+        "calls": 7,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 4,
-        "other": 1
+        "ok": 5,
+        "other": 2
       },
       "mistral:open-mistral-nemo": {
         "429": 0,
@@ -1273,6 +1274,12 @@
       "topic": "حادثه",
       "until": 1798218327.9175272
     },
+    "v5|a christmas message from the international space station": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=world: Christmas message from ISS, low news significance",
+      "topic": "فناوری",
+      "until": 1798247073.5197968
+    },
     "v5|at least 27 killed in suicide bombing in northwest pakistan": {
       "ok": true,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: Mass casualty terrorist attack with over 10 deaths.",
@@ -1341,12 +1348,6 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=True scope=local: Routine cultural and religious ceremony with no major national or international impact.",
       "topic": "جامعه",
       "until": 1798207558.040616
-    },
-    "v5|iran war live: houthi drones target riyadh; 4 tankers ablaze in hormuz": {
-      "ok": true,
-      "reason": "ai groq/openai/gpt-oss-120b batch score=8 happened=True scope=world: حملات هوثی، خطر بر کشتی‌ها و شهر",
-      "topic": "نظامی",
-      "until": 1798158876.0198994
     },
     "v5|iran war live: us says iran ‘lying’ about tankers hitting mines in hormuz": {
       "ok": true,
@@ -2203,6 +2204,12 @@
       "topic": "نظامی",
       "until": 1798209324.6123261
     },
+    "v5|تبریک متفاوت کریسمس توسط پدافندهوایی سپاه/ تصویر نمادین رصد موقعیت بابانوئل سوار بر سورتمه در سال نو میلادی": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=iran_national: پیام تبلیغی سپاه در کریسمس",
+      "topic": "نظامی",
+      "until": 1798247074.2235358
+    },
     "v5|تجاوز مجدد آمریکا به عراق با حمله هوایی به دو خودرو در جرف النصر": {
       "ok": true,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: حمله نظامی در منطقه و درگیری مستقیم در خاورمیانه.",
@@ -2896,12 +2903,6 @@
       "topic": "آب و هوا",
       "until": 1798218327.9018059
     },
-    "v5|زلزله ۳.۵ ریشتری شهر جناح هرمزگان را لرزاند": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b batch score=1 happened=True scope=local: زلزله کم‌شدت، خسارت محدود",
-      "topic": "آب و هوا",
-      "until": 1798158876.0073903
-    },
     "v5|زلنسکی خواهان آتش بس بلند مدت با روسیه شد": {
       "ok": true,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=8 happened=True scope=world: آغاز آتش‌بس در جنگ اوکراین و موضع‌گیری رهبران یک رویداد درجه یک است.",
@@ -3348,12 +3349,6 @@
       "reason": "ai mistral/open-mistral-nemo batch score=8 happened=True scope=world: حمله به نفتکش خارجی در عراق؛ خطر در منطقه انرژی",
       "topic": "نظامی",
       "until": 1798187783.9844098
-    },
-    "v5|لیبرمن درصدد آغاز روند محاکمه نتانیاهو به دلیل صدور دستور حمله به ایران": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b batch score=2 happened=True scope=world: اعلام قصد، نه تصمیم قطعی",
-      "topic": "سیاست",
-      "until": 1798158875.994734
     },
     "v5|لیگ برتر فوتبال/ نماینده یزد در جست وجوی شگفتی مقابل پرسپولیس": {
       "ok": false,
@@ -4015,12 +4010,6 @@
       "topic": "جامعه",
       "until": 1798234449.3353999
     },
-    "v5|پیام ویژه سردار موسوی به پدران ایرانی و مردان استوار میدان": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=iran_national: پیام تشویقی از سردار موسوی",
-      "topic": "سیاست",
-      "until": 1798160674.135054
-    },
     "v5|پیوند ادبیات و موسیقی ایران در دانشگاه دولتی مسکو؛ از مثنوی مولانا تا نواهای اقوام": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: رویداد فرهنگی کوچک، تأثیر محدود",
@@ -4122,6 +4111,12 @@
       "reason": "ai groq/openai/gpt-oss-120b score=2 happened=False scope=world: General analysis, no concrete event reported",
       "topic": "فناوری",
       "until": 1798194902.991374
+    },
+    "v5|کمبود بیش از ۷۰ درصدی امکانات و ملزومات پزشکی در غزه": {
+      "ok": false,
+      "reason": "ai gemini/gemini-3.1-flash-lite score=5 happened=True scope=world: بحران انسانی و کمبود شدید تجهیزات پزشکی در منطقه جنگی غزه",
+      "topic": "سلامت",
+      "until": 1798247072.6991885
     },
     "v5|کمیته بین المللی صلیب سرخ خواستار عدم حمله به بیمارستانها در یمن شد": {
       "ok": false,
@@ -4965,27 +4960,6 @@
   ],
   "_importance_rescue_log": [
     {
-      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Cultural religious gathering, limited national significance",
-      "rescued": false,
-      "rule": "no-concrete-event",
-      "t": 1798131900,
-      "title": "حضور جوانان در اعتکاف جلوه فرهنگ معنوی است"
-    },
-    {
-      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=local: فعالیت ادارات با حضور کامل کارکنان",
-      "rescued": false,
-      "rule": "strict-source-below-importance(7<10)",
-      "t": 1798131901,
-      "title": "فعالیت ادارات خراسان شمالی از پنجم دی با حضور کامل کارکنان آغاز می شود"
-    },
-    {
-      "ai": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=local: حادثه در پیست محلی با مصدومان محدود و اخبار استانی",
-      "rescued": false,
-      "rule": "strict-source-below-importance(7<10)",
-      "t": 1798131913,
-      "title": "حادثه در پیست بارده ۶ پنج مصدوم برجای گذاشت"
-    },
-    {
       "ai": "ai gemini/gemini-3.1-flash-lite score=1 happened=True scope=local: اخبار داخلی و مدیریتی باشگاه خیبر خرم‌آباد اهمیت ملی ندارد.",
       "rescued": false,
       "rule": "routine-metaphorical-topic",
@@ -5523,6 +5497,27 @@
       "rule": "routine-statement",
       "t": 1798158849,
       "title": "ارتباط بی واسطه با مردم از اصول مورد تأکید رهبر شهید بود"
+    },
+    {
+      "ai": "ai gemini/gemini-3.1-flash-lite score=5 happened=True scope=world: بحران انسانی و کمبود شدید تجهیزات پزشکی در منطقه جنگی غزه",
+      "rescued": false,
+      "rule": "below-event-threshold",
+      "t": 1798160672,
+      "title": "کمبود بیش از ۷۰ درصدی امکانات و ملزومات پزشکی در غزه"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=world: Christmas message from ISS, low news significance",
+      "rescued": false,
+      "rule": "no-concrete-event",
+      "t": 1798160673,
+      "title": "A Christmas message from the International Space Station"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=iran_national: پیام تبلیغی سپاه در کریسمس",
+      "rescued": false,
+      "rule": "routine-statement",
+      "t": 1798160674,
+      "title": "تبریک متفاوت کریسمس توسط پدافندهوایی سپاه/ تصویر نمادین رصد موقعیت بابانوئل سوار بر سورتمه در سال نو میلادی"
     }
   ],
   "_join_button_cleanup_done": true,
@@ -9895,7 +9890,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1798158675
+    "at": 1798160508
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -9914,13 +9909,13 @@
     "last_status": 422
   },
   "gemini:gemini-3.6-flash": {
-    "disabled_until": 1798157664,
-    "last_failure": 1798157064,
+    "disabled_until": 1798161268,
+    "last_failure": 1798160668,
     "last_status": 429
   },
   "gemini:gemini-3.8-flash": {
-    "disabled_until": 1798157660,
-    "last_failure": 1798157060,
+    "disabled_until": 1798161263,
+    "last_failure": 1798160663,
     "last_status": 429
   },
   "github:openai/gpt-4.1-mini": {
