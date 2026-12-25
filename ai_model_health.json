@@ -1,22 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "AI PACE: groq:openai/gpt-oss-120b held 8x, groq:openai/gpt-oss-20b held 6x",
-      "t": 1798151658
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m2z997apea7tvg54y2e1wwnw` service tier `on_demand` on requests pe",
-      "t": 1798153475
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1798153476
-    },
-    {
-      "e": "EDITOR GATE gemini/gemini-3.8-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
-      "t": 1798153476
-    },
-    {
       "e": "EDITOR GATE gemini/gemini-3.6-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
       "t": 1798153480
     },
@@ -159,32 +143,48 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-20b held 1x",
       "t": 1798164210
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1798166037
+    },
+    {
+      "e": "EDITOR GATE gemini/gemini-3.8-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
+      "t": 1798166037
+    },
+    {
+      "e": "EDITOR GATE gemini/gemini-3.6-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
+      "t": 1798166041
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-20b held 4x",
+      "t": 1798166080
     }
   ],
   "_ai_pace": {
     "gemini:gemini-3.1-flash-lite": {
       "day": "2026-12-24",
-      "n": 125
+      "n": 126
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-24",
-      "n": 213
+      "n": 216
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-24",
-      "n": 93
+      "n": 94
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-12-24",
-      "n": 93
+      "n": 94
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-25",
-      "n": 12
+      "n": 13
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-12-25",
-      "n": 12
+      "n": 14
     },
     "openrouter:*": {
       "day": "2026-12-24",
@@ -496,61 +496,55 @@
     "2026-12-25": {
       "gemini:gemini-3.1-flash-lite": {
         "429": 0,
-        "calls": 3,
-        "ok": 3,
+        "calls": 4,
+        "ok": 4,
         "other": 0
       },
       "gemini:gemini-3.5-flash-lite": {
         "429": 0,
-        "calls": 3,
-        "ok": 3,
+        "calls": 6,
+        "ok": 6,
         "other": 0
       },
       "gemini:gemini-3.6-flash": {
-        "429": 3,
-        "calls": 3,
-        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
-        "ok": 0,
-        "other": 0
-      },
-      "gemini:gemini-3.8-flash": {
         "429": 4,
         "calls": 4,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "ok": 0,
         "other": 0
       },
+      "gemini:gemini-3.8-flash": {
+        "429": 5,
+        "calls": 5,
+        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
+        "ok": 0,
+        "other": 0
+      },
       "groq:openai/gpt-oss-120b": {
         "429": 1,
-        "calls": 12,
+        "calls": 13,
         "last_429": "{\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m2z997apea7tvg54y2e1wwnw` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need ",
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"ma",
-        "ok": 9,
+        "ok": 10,
         "other": 2
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 12,
+        "calls": 14,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 9,
+        "ok": 11,
         "other": 3
       },
       "mistral:open-mistral-nemo": {
-        "429": 0,
-        "calls": 5,
-        "ok": 5,
+        "429": 1,
+        "calls": 8,
+        "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
+        "ok": 7,
         "other": 0
       }
     }
   },
   "_daily_items": [
-    {
-      "label": "سیاست",
-      "level": 4,
-      "t": 1797991528.850124,
-      "title": "رایزنی وزیر خارجه چین و مسئول سیاست خارجی اتحادیه اروپا درباره اوکراین",
-      "urgent": false
-    },
     {
       "label": "اقتصاد",
       "level": 4,
@@ -1250,6 +1244,13 @@
       "t": 1798163548.417928,
       "title": "سرنگونی ۱۲ پهپاد سعودی توسط پدافند هوایی یمن",
       "urgent": false
+    },
+    {
+      "label": "هسته‌ای",
+      "level": 3,
+      "t": 1798166057.1929214,
+      "title": "روسیه خواستار پیوستن لندن و پاریس به مذاکرات کنترل تسلیحات هسته ای شد",
+      "urgent": false
     }
   ],
   "_digest_last_date": "2026-12-24",
@@ -1593,12 +1594,6 @@
       "topic": "جامعه",
       "until": 1798230905.8171198
     },
-    "v5|آلبانزه: بی بی سی از فلسطینیان انسانیت زدایی می کند": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=world: UN official's criticism, no concrete decision or security impact",
-      "topic": "سیاست",
-      "until": 1798164238.9737449
-    },
     "v5|آمریکا به پرداخت بیش از ۲۰۰ میلیون دلار غرامت به ایران محکوم شد": {
       "ok": true,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=8 happened=True scope=world: حکم دیوان داوری بین‌المللی مبنی بر محکومیت مالی آمریکا به نفع ایران.",
@@ -1694,12 +1689,6 @@
       "reason": "ai groq/openai/gpt-oss-120b score=1 happened=False scope=local: General local news summary, no specific event",
       "topic": "جامعه",
       "until": 1798221831.608417
-    },
-    "v5|اخباری از حملات موشکی و پهپادی به مواضع آمریکا در بحرین و اهدافی در عربستان": {
-      "ok": true,
-      "reason": "ai groq/openai/gpt-oss-120b batch score=8 happened=True scope=world: Reported missile/drone attacks, sirens in Bahrain",
-      "topic": "نظامی",
-      "until": 1798164240.8787327
     },
     "v5|اختصاص ۲۰۰۰ میلیارد تومان اعتبار مالیاتی برای توسعه فناوری در بوشهر": {
       "ok": false,
@@ -2820,6 +2809,15 @@
       "topic": "قضایی",
       "until": 1798196701.4100366
     },
+    "v5|روسیه: لندن و پاریس باید به مذاکرات کنترل تسلیحات هسته ای بپیوندند": {
+      "happened": true,
+      "ok": true,
+      "reason": "ai gemini/gemini-3.5-flash-lite score=7 happened=True scope=world: درخواست رسمی روسیه از انگلیس و فرانسه برای مذاکرات هسته‌ای",
+      "scope": "world",
+      "score": 7,
+      "topic": "سیاست",
+      "until": 1798252447.160997
+    },
     "v5|رونمایی لاپید از برنامه توسعه روابط رژیم صهیونیستی با مراکش": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite score=3 happened=True scope=world: برنامه دیپلماتیک بلندمدت و غیرفوری بین دو کشور خارجی",
@@ -2837,12 +2835,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=world: ثبت رکورد علمی برای ژنوم گیاه دارواش اخبار درجه یک محسوب نمی‌شود.",
       "topic": "فناوری",
       "until": 1798236268.084326
-    },
-    "v5|ریابکوف: آمریکا به جای تهدید کوبا، محاصره آن را لغو کند": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b batch score=2 happened=True scope=world: Diplomatic request, no concrete decision",
-      "topic": "سیاست",
-      "until": 1798164240.8636358
     },
     "v5|ریزش سنگین نقره جهانی و صندوق های نقره در بورس / افت ۲۳ درصدی سرمایه گذاری در ۹ ماه": {
       "ok": false,
@@ -2957,12 +2949,6 @@
       "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: سفر عادی وزیر، بدون تصمیمات کلان",
       "topic": "سیاست",
       "until": 1798169658.022804
-    },
-    "v5|سفیر روسیه: سوئد به بهانه تهدید مسکو در حال نظامی گری است": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b batch score=2 happened=True scope=world: Ambassador claim, no concrete policy change",
-      "topic": "سیاست",
-      "until": 1798164240.893006
     },
     "v5|سقاب اصفهانی: ریشه ناترازی انرژی در نظام قیمت گذاری است": {
       "ok": false,
@@ -3693,6 +3679,12 @@
       "topic": "جامعه",
       "until": 1798184090.356148
     },
+    "v5|نکته غم انگیز برای منچستریونایتد؛ قعرنشینی در کریسمس مساوی با سقوط!": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: مبارزه لیگ انگلیس، نه رویداد برتر",
+      "topic": "ورزش",
+      "until": 1798252437.0713084
+    },
     "v5|نگهداری ۲۰ هزار معتاد متجاهر در مراکز تهران؛رویکرد مدیریت استان چیست؟": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=local: خبر روتین و استانی درباره معتادان متجاهر",
@@ -3728,12 +3720,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=world: حادثه امنیتی برای نفتکش در منطقه حساس خلیج فارس",
       "topic": "نظامی",
       "until": 1798234467.7913203
-    },
-    "v5|هوش مصنوعی بازار سیستم های سرمایشی مراکز داده را داغ کرد": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b batch score=1 happened=False scope=world: Market forecast, no actual event",
-      "topic": "اقتصاد",
-      "until": 1798164240.885907
     },
     "v5|هوش مصنوعی مشاغل را از بین می برد اما نه به روشی که انتظار داشتیم": {
       "ok": false,
@@ -4035,6 +4021,12 @@
       "topic": "سیاست",
       "until": 1798173217.7935066
     },
+    "v5|چهار نفر در تصادف دو پژو در محور آزادشهر مصدوم شدند": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: حادثه رانندگی در ایران، چهار نفر مصدوم",
+      "topic": "حادثه",
+      "until": 1798252436.455287
+    },
     "v5|چهارمین مصرف کننده بزرگ برنج واردکننده می شود": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-20b score=3 happened=False scope=iran_national: Forecast, not yet occurred",
@@ -4124,12 +4116,6 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=True scope=world: Routine humanitarian appeal without a specific new event or decision.",
       "topic": "سیاست",
       "until": 1798196701.3878453
-    },
-    "v5|کمیته حقیقت یاب سازمان ملل: یک سال پس از اعتراضات خونین دی ماه سرکوب همچنان ادامه دارد": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b batch score=2 happened=True scope=iran_national: UN criticism, no new action",
-      "topic": "جامعه",
-      "until": 1798164240.8712883
     },
     "v5|کمیته های مقاومت: شورای صلح به دنبال توجیه ازسرگیری جنگ است": {
       "ok": false,
@@ -4378,7 +4364,7 @@
     },
     "انفجار یک نفتکش دیگر در شرق تنگه هرمز؛ شمار شناورها به ۱۲ رسید": {
       "reason": "content_duplicate",
-      "until": 1798164407.7211316
+      "until": 1798187673.2924001
     },
     "اکسیوس به نقل از مقام آمریکایی: واشنگتن در حادثه انفجار دو خودرو در منطقه جرف النصر عراق نقشی نداشته": {
       "at": 1798151658.9140265,
@@ -4407,15 +4393,6 @@
     }
   },
   "_event_judge_log": [
-    {
-      "head": "تلاش سناتورهای آمریکایی برای توقف فروش بمب به اسرائیل ⚡️ برنی سندرز، سناتور مستقل آمریکایی، اعلام کرد با همراه",
-      "id": "ee5d5051b2",
-      "match": "",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "t": 1798088743,
-      "verdict": "new",
-      "why": "طرح سناتور سندرز برای توقف فروش بمب به اسرائیل جدید است."
-    },
     {
       "head": "یورش نظامیان اسرائیلی به کرانه باختری و موج تازه بازداشت فلسطینیان ⚡️ نظامیان اسرائیل به مناطق مختلف کرانه باخ",
       "id": "1ce09e1806",
@@ -4963,23 +4940,18 @@
       "t": 1798163547,
       "verdict": "new",
       "why": "یمن سرنگون کردن پهپادهای سعودی جدید"
+    },
+    {
+      "head": "روسیه خواستار پیوستن لندن و پاریس به مذاکرات کنترل تسلیحات هسته ای شد ⚡️ نماینده دائم روسیه در مقر سازمان ملل ",
+      "id": "7b60121e5d",
+      "match": "",
+      "model": "mistral/open-mistral-nemo",
+      "t": 1798166056,
+      "verdict": "new",
+      "why": "مذاکرات کنترل تسلیحات هسته‌ای جدید"
     }
   ],
   "_importance_rescue_log": [
-    {
-      "ai": "ai groq/openai/gpt-oss-20b score=7 happened=True scope=world: Mass poisoning of 666 people across 39 counties, 20 hospitalized",
-      "rescued": true,
-      "rule": "local-routine-low-value",
-      "t": 1798133691,
-      "title": "مسمومیت ۶۶۶ نفر با مونوکسیدکربن در مراسم اعتکاف در ۳۹ شهرستان"
-    },
-    {
-      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: محور سلفچگان‑راهجرد، تصادف خودرو، ۳ مصدوم",
-      "rescued": false,
-      "rule": "below-event-threshold",
-      "t": 1798133691,
-      "title": "واژگونی پراید در محور سلفچگان ـ راهجرد سه مصدوم بر جای گذاشت"
-    },
     {
       "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: ملاقات با خانواده شهیدان",
       "rescued": false,
@@ -5525,88 +5497,26 @@
       "rule": "no-concrete-event",
       "t": 1798163529,
       "title": "غاری که زادگاه عیسی مسیح دانسته می شود، پس از حدود ۶۰۰ سال مرمت می شود"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: حادثه رانندگی در ایران، چهار نفر مصدوم",
+      "rescued": false,
+      "rule": "below-event-threshold",
+      "t": 1798166036,
+      "title": "چهار نفر در تصادف دو پژو در محور آزادشهر مصدوم شدند"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: مبارزه لیگ انگلیس، نه رویداد برتر",
+      "rescued": false,
+      "rule": "foreign-local-preselection",
+      "t": 1798166037,
+      "title": "نکته غم انگیز برای منچستریونایتد؛ قعرنشینی در کریسمس مساوی با سقوط!"
     }
   ],
   "_join_button_cleanup_done": true,
   "_mistral_nemo_purge_v1": 1792089848,
   "_mistral_nemo_purge_v2": 1792091005,
   "_published_heads": [
-    {
-      "h": [
-        "تسلم",
-        "تند",
-        "عبس",
-        "عرقچ",
-        "فشر",
-        "مز",
-        "هچ",
-        "ودر"
-      ],
-      "t": 1798121172.6544044,
-      "title": "عراقچی: هیچ تحریمی نمی تواند ایران را وادار به تسلیم کند ⚡️ عباس عراقچی اعلام کرد که هیچ میزان از تحریم و فشار اقتصادی ن"
-    },
-    {
-      "h": [
-        "بحبح",
-        "تحل",
-        "تسع",
-        "خلد",
-        "دفع",
-        "سعد",
-        "سفر",
-        "سلم",
-        "همکر",
-        "ورد",
-        "پکن",
-        "یمن"
-      ],
-      "t": 1798121199.177425,
-      "title": "سفر وزیر دفاع عربستان به پکن در بحبوحه تحولات یمن ⚡️ خالد بن سلمان، وزیر دفاع عربستان سعودی برای توسعه همکاری های نظامی "
-    },
-    {
-      "h": [
-        "ارشد",
-        "اطلعت",
-        "اغز",
-        "افزش",
-        "اقدم",
-        "ثبت",
-        "دشمن",
-        "شرط",
-        "شمل",
-        "فشر",
-        "مذکر",
-        "مطلب",
-        "نبد",
-        "هشدر",
-        "گن",
-        "یبد"
-      ],
-      "t": 1798121222.475454,
-      "title": "هشدار مقام اطلاعاتی: شروط ۱۱گانه ایران برای مذاکره ثابت نیست ⚡️ یک مقام ارشد اطلاعاتی اعلام کرد مطالبات ایران برای آغاز "
-    },
-    {
-      "h": [
-        "ارتبط",
-        "تحت",
-        "تغرنم",
-        "دربن",
-        "دگر",
-        "شرکت",
-        "عرض",
-        "عنن",
-        "فدرل",
-        "فرش",
-        "ممنع",
-        "ممنعت",
-        "ورد",
-        "پهپد",
-        "کمسن",
-        "یفت"
-      ],
-      "t": 1798121235.2770927,
-      "title": "ممنوعیت واردات و فروش پهپادها و دوربین های تغییرنام یافته شرکت دی جی آی در آمریکا ⚡️ کمیسیون ارتباطات فدرال آمریکا واردا"
-    },
     {
       "h": [
         "بهترن",
@@ -5959,6 +5869,27 @@
       ],
       "t": 1798163548.3926876,
       "title": "سرنگونی ۱۲ پهپاد سعودی توسط پدافند هوایی یمن ⚡️ پدافند هوایی یمن در طول ۲۴ ساعت گذشته ۱۲ پهپاد سعودی را سرنگون کرد که قص"
+    },
+    {
+      "h": [
+        "انگلس",
+        "تسلح",
+        "خستر",
+        "دم",
+        "سزم",
+        "فرنس",
+        "لندن",
+        "مذکر",
+        "مقر",
+        "ملل",
+        "نمند",
+        "پرس",
+        "پستن",
+        "ژن",
+        "کنترل"
+      ],
+      "t": 1798166057.1846473,
+      "title": "روسیه خواستار پیوستن لندن و پاریس به مذاکرات کنترل تسلیحات هسته ای شد ⚡️ نماینده دائم روسیه در مقر سازمان ملل در ژنو خوا"
     }
   ],
   "_published_incidents": [
@@ -6320,57 +6251,6 @@
   ],
   "_published_incidents_v2": true,
   "_published_stories": [
-    {
-      "k": [
-        "اجر",
-        "ارپ",
-        "استن",
-        "اطلع",
-        "اطلعت",
-        "افزش",
-        "امنت",
-        "برتن",
-        "برنم",
-        "ترر",
-        "تشدد",
-        "تغر",
-        "تقت",
-        "تهدد",
-        "جنگ",
-        "حل",
-        "حمل",
-        "خربکر",
-        "دخلت",
-        "دد",
-        "دنمرک",
-        "رز",
-        "رس",
-        "رهبرد",
-        "سر",
-        "سرس",
-        "سزم",
-        "صنعت",
-        "طرح",
-        "ظرفت",
-        "عمل",
-        "غرب",
-        "فرتر",
-        "فعلت",
-        "مستقم",
-        "مسک",
-        "مقبل",
-        "نت",
-        "نسبت",
-        "نظم",
-        "هستند",
-        "هشدر",
-        "وبست",
-        "پچد",
-        "کشر"
-      ],
-      "t": 1798034787.5030994,
-      "title": "هشدار اطلاعاتی غرب نسبت به تشدید خرابکاری های روسیه در اروپا ⚡️ سازمان اطلاعات نظامی روسیه در پی تغییر راهبرد خود، در حا"
-    },
     {
       "k": [
         "بزدشت",
@@ -9082,6 +8962,29 @@
       ],
       "t": 1798163548.3797,
       "title": "سرنگونی ۱۲ پهپاد سعودی توسط پدافند هوایی یمن ⚡️ پدافند هوایی یمن در طول ۲۴ ساعت گذشته ۱۲ پهپاد سعودی را سرنگون کرد که قص"
+    },
+    {
+      "k": [
+        "انگلس",
+        "تسلح",
+        "خستر",
+        "دم",
+        "رس",
+        "سزم",
+        "فرنس",
+        "لندن",
+        "مذکر",
+        "مقر",
+        "ملل",
+        "نمند",
+        "هست",
+        "پرس",
+        "پستن",
+        "ژن",
+        "کنترل"
+      ],
+      "t": 1798166057.1758516,
+      "title": "روسیه خواستار پیوستن لندن و پاریس به مذاکرات کنترل تسلیحات هسته ای شد ⚡️ نماینده دائم روسیه در مقر سازمان ملل در ژنو خوا"
     }
   ],
   "_telegram_errors": [
@@ -9695,7 +9598,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1798164107
+    "at": 1798165881
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -9710,13 +9613,13 @@
     "last_status": 402
   },
   "gemini:gemini-3.6-flash": {
-    "disabled_until": 1798164802,
-    "last_failure": 1798164202,
+    "disabled_until": 1798166641,
+    "last_failure": 1798166041,
     "last_status": 429
   },
   "gemini:gemini-3.8-flash": {
-    "disabled_until": 1798164798,
-    "last_failure": 1798164198,
+    "disabled_until": 1798166637,
+    "last_failure": 1798166037,
     "last_status": 429
   },
   "github:openai/gpt-4.1-mini": {
