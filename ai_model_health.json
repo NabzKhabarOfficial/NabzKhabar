@@ -1,34 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1798151615
-    },
-    {
-      "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1798151618
-    },
-    {
-      "e": "EDITOR BATCH groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1798151618
-    },
-    {
-      "e": "EDITOR BATCH gemini/gemini-3.5-flash-lite: no usable verdict",
-      "t": 1798151625
-    },
-    {
-      "e": "EDITOR BATCH: 8/8 via gemini/gemini-3.1-flash-lite",
-      "t": 1798151627
-    },
-    {
-      "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1798151627
-    },
-    {
-      "e": "EDITOR BATCH groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1798151627
-    },
-    {
       "e": "EDITOR BATCH: 1/1 via gemini/gemini-3.5-flash-lite",
       "t": 1798151635
     },
@@ -159,6 +131,34 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 1x",
       "t": 1798162462
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
+      "t": 1798163508
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
+      "t": 1798163509
+    },
+    {
+      "e": "EDITOR GATE gemini/gemini-3.8-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
+      "t": 1798163509
+    },
+    {
+      "e": "EDITOR GATE gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=15)",
+      "t": 1798163528
+    },
+    {
+      "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1798163529
+    },
+    {
+      "e": "EDITOR BATCH: 2/2 via groq/openai/gpt-oss-20b",
+      "t": 1798163531
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 3x, groq:openai/gpt-oss-20b held 1x",
+      "t": 1798163556
     }
   ],
   "_ai_pace": {
@@ -168,23 +168,23 @@
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-24",
-      "n": 211
+      "n": 213
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-24",
-      "n": 91
+      "n": 92
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-12-24",
-      "n": 91
+      "n": 92
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-25",
-      "n": 10
+      "n": 11
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-12-25",
-      "n": 8
+      "n": 11
     },
     "openrouter:*": {
       "day": "2026-12-24",
@@ -502,8 +502,8 @@
       },
       "gemini:gemini-3.5-flash-lite": {
         "429": 0,
-        "calls": 1,
-        "ok": 1,
+        "calls": 3,
+        "ok": 3,
         "other": 0
       },
       "gemini:gemini-3.6-flash": {
@@ -514,42 +514,35 @@
         "other": 0
       },
       "gemini:gemini-3.8-flash": {
-        "429": 2,
-        "calls": 2,
+        "429": 3,
+        "calls": 3,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "ok": 0,
         "other": 0
       },
       "groq:openai/gpt-oss-120b": {
         "429": 0,
-        "calls": 10,
-        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
+        "calls": 11,
+        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"ma",
         "ok": 9,
-        "other": 1
+        "other": 2
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 8,
+        "calls": 11,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 6,
-        "other": 2
+        "ok": 8,
+        "other": 3
       },
       "mistral:open-mistral-nemo": {
         "429": 0,
-        "calls": 3,
-        "ok": 3,
+        "calls": 5,
+        "ok": 5,
         "other": 0
       }
     }
   },
   "_daily_items": [
-    {
-      "label": "نظامی",
-      "level": 4,
-      "t": 1797989643.7422848,
-      "title": "حملات موشکی روسیه به کی یف باعث خاموشی شد",
-      "urgent": false
-    },
     {
       "label": "سیاست",
       "level": 4,
@@ -1248,6 +1241,13 @@
       "level": 4,
       "t": 1798158856.3759875,
       "title": "ایران می گوید ۱۴ تانکر به مین های تنگه هرمز برخورد کردند",
+      "urgent": false
+    },
+    {
+      "label": "نظامی",
+      "level": 3,
+      "t": 1798163548.417928,
+      "title": "سرنگونی ۱۲ پهپاد سعودی توسط پدافند هوایی یمن",
       "urgent": false
     }
   ],
@@ -2086,6 +2086,12 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=world: انفجار و حمله هوایی در منطقه ای در عراق",
       "topic": "نظامی",
       "until": 1798225448.7945108
+    },
+    "v5|بحران درمان در غزه شدت گرفت؛ کمبود بیش از ۷۰ درصدی ملزومات پزشکی": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=3 happened=True scope=world: Shortage of medical supplies in Gaza war zone.",
+      "topic": "سلامت",
+      "until": 1798249931.1041746
     },
     "v5|بخش خانگی ۸۰ درصد از گاز تولیدی کشور را مصرف کرد": {
       "ok": false,
@@ -2933,6 +2939,12 @@
       "topic": "جامعه",
       "until": 1798198554.5336597
     },
+    "v5|سرنگونی ۱۲ پهپاد سعودی توسط پدافند هوایی یمن": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=8 happened=True scope=world: 12 Saudi drones destroyed by Yemen air defense.",
+      "topic": "نظامی",
+      "until": 1798249931.119851
+    },
     "v5|سفارت ایران در بغداد: در کنار مردم عراق خواهیم ماند": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=2 happened=True scope=iran_national: بیانیه دیپلماتیک و روتین سفارت‌خانه است.",
@@ -3229,6 +3241,12 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=local: خبر ورزشی لیگ آزادگان درجه یک محسوب نمی‌شود.",
       "topic": "ورزش",
       "until": 1798216432.5265467
+    },
+    "v5|غاری که زادگاه عیسی مسیح دانسته می شود، پس از حدود ۶۰۰ سال مرمت می شود": {
+      "ok": false,
+      "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=world: مرمت یک مکان مذهبی تاریخی فاقد اهمیت درجه یک جهانی است",
+      "topic": "جامعه",
+      "until": 1798249929.4915266
     },
     "v5|فؤاد حسین: مجمع همکاری عربی ـ روسی فرصتی برای تقویت روابط و بررسی مسائل منطقه است": {
       "ok": false,
@@ -4389,15 +4407,6 @@
   },
   "_event_judge_log": [
     {
-      "head": "عمامری: هیچ تماسی با ایران دربارهٔ حمله به نفتکش های عراقی نداشته ⚡️ هدی العامری، دبیرکل سازمان بدر عراق، هرگو",
-      "id": "c3537859d0",
-      "match": "",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "t": 1798086900,
-      "verdict": "new",
-      "why": "The post discusses Hadi al-Amiri denying contact with Iran regarding Iraqi oil tanker attacks, which"
-    },
-    {
       "head": "تلاش سناتورهای آمریکایی برای توقف فروش بمب به اسرائیل ⚡️ برنی سندرز، سناتور مستقل آمریکایی، اعلام کرد با همراه",
       "id": "ee5d5051b2",
       "match": "",
@@ -4944,16 +4953,18 @@
       "t": 1798158855,
       "verdict": "new",
       "why": "موضوع جدید: برخورد تانکرها با مین در تنگه هرمز"
+    },
+    {
+      "head": "سرنگونی ۱۲ پهپاد سعودی توسط پدافند هوایی یمن ⚡️ پدافند هوایی یمن در طول ۲۴ ساعت گذشته ۱۲ پهپاد سعودی را سرنگون",
+      "id": "702512bf62",
+      "match": "",
+      "model": "mistral/open-mistral-nemo",
+      "t": 1798163547,
+      "verdict": "new",
+      "why": "یمن سرنگون کردن پهپادهای سعودی جدید"
     }
   ],
   "_importance_rescue_log": [
-    {
-      "ai": "ai gemini/gemini-3.1-flash-lite score=2 happened=False scope=iran_national: درخواست صنفی برای تغییر مقررات که هنوز اجرایی نشده است.",
-      "rescued": false,
-      "rule": "no-concrete-event",
-      "t": 1798131923,
-      "title": "وزارت صمت جدول قواعد مصرف سوخت خودروهای سنگین را بروزرسانی کند"
-    },
     {
       "ai": "ai groq/openai/gpt-oss-20b score=7 happened=True scope=world: Mass poisoning of 666 people across 39 counties, 20 hospitalized",
       "rescued": true,
@@ -5506,69 +5517,19 @@
       "rule": "local-routine-low-value",
       "t": 1798162454,
       "title": "۲۹۹ شب از حضور چنارانی ها در تجمعات خیابانی"
+    },
+    {
+      "ai": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=world: مرمت یک مکان مذهبی تاریخی فاقد اهمیت درجه یک جهانی است",
+      "rescued": false,
+      "rule": "no-concrete-event",
+      "t": 1798163529,
+      "title": "غاری که زادگاه عیسی مسیح دانسته می شود، پس از حدود ۶۰۰ سال مرمت می شود"
     }
   ],
   "_join_button_cleanup_done": true,
   "_mistral_nemo_purge_v1": 1792089848,
   "_mistral_nemo_purge_v2": 1792091005,
   "_published_heads": [
-    {
-      "h": [
-        "است",
-        "انتحر",
-        "ترحم",
-        "خبرپختنخ",
-        "دست",
-        "شمل",
-        "غرب",
-        "مجرح",
-        "مرسم",
-        "منجر",
-        "نفر",
-        "پکست",
-        "گذشت"
-      ],
-      "t": 1798115912.9603105,
-      "title": "حمله انتحاری به مراسم ترحیم در شمال غرب پاکستان دست کم ۲۷ کشته بر جا گذاشت ⚡️ انفجار انتحاری در مراسم ترحیمی در استان خی"
-    },
-    {
-      "h": [
-        "امستردم",
-        "حرم",
-        "خصص",
-        "ددگ",
-        "دلل",
-        "عنک",
-        "فرش",
-        "مت",
-        "ممنع",
-        "نح",
-        "نگرن",
-        "هشمند",
-        "هلند"
-      ],
-      "t": 1798117701.0163546,
-      "title": "دادگاه هلند فروش عینک های هوشمند متا را به دلیل حریم خصوصی ممنوع کرد ⚡️ دادگاه ناحیه آمستردام هلند فروش عینک های هوشمند "
-    },
-    {
-      "h": [
-        "اصل",
-        "اغز",
-        "انتقل",
-        "برد",
-        "ترک",
-        "جنگند",
-        "خرد",
-        "دفع",
-        "رسند",
-        "سستم",
-        "مشک",
-        "ملکت",
-        "منع"
-      ],
-      "t": 1798119384.34378,
-      "title": "ترکیه آغاز انتقال سیستم های موشکی دفاع هوایی س-۴۰۰ روسیه را به پایان رساند ⚡️ ترکیه با انتقال مالکیت سیستم های موشکی دفا"
-    },
     {
       "h": [
         "تسلم",
@@ -5975,60 +5936,31 @@
       ],
       "t": 1798158856.3686004,
       "title": "ایران می گوید ۱۴ تانکر به مین های تنگه هرمز برخورد کردند ⚡️ ایران اعلام کرد که ۱۴ تانکر در دو روز گذشته در نزدیکی تنگه ه"
+    },
+    {
+      "h": [
+        "است",
+        "ددن",
+        "دشتند",
+        "سرنگن",
+        "سعت",
+        "سعد",
+        "صنع",
+        "طل",
+        "غرنظم",
+        "قصد",
+        "هدف",
+        "پدفند",
+        "پهپد",
+        "چند",
+        "گذشت",
+        "یمن"
+      ],
+      "t": 1798163548.3926876,
+      "title": "سرنگونی ۱۲ پهپاد سعودی توسط پدافند هوایی یمن ⚡️ پدافند هوایی یمن در طول ۲۴ ساعت گذشته ۱۲ پهپاد سعودی را سرنگون کرد که قص"
     }
   ],
   "_published_incidents": [
-    {
-      "a": [
-        "ابعد",
-        "برنم",
-        "تسلح",
-        "تلد",
-        "شرکت",
-        "شهرب",
-        "فرهن",
-        "متخصص",
-        "مدرعمل",
-        "مرمز",
-        "مرگ",
-        "پژهشگر"
-      ],
-      "cities": [
-        "تهران"
-      ],
-      "kind": "attack",
-      "places": [
-        "تهران"
-      ],
-      "regions": [
-        "iran_tehran"
-      ],
-      "t": 1798095936.510754,
-      "title": "مرگ مرموز متخصص ایرانی و ابعاد برنامه تسلیحات شیمیایی تهران ⚡️ رضا شهرابی فراهانی، پژوهشگر شیمی و مدیرعامل یک شرکت تولید",
-      "toll": 0
-    },
-    {
-      "a": [
-        "احتمل",
-        "اطلع",
-        "بندرعبس",
-        "محدد",
-        "وجد"
-      ],
-      "cities": [
-        "بندرعباس"
-      ],
-      "kind": "attack",
-      "places": [
-        "بندرعباس"
-      ],
-      "regions": [
-        "iran_south"
-      ],
-      "t": 1798097710.8836157,
-      "title": "احتمال شنیده شدن صدای انفجار در غرب بندرعباس ⚡️ بر اساس این اطلاعیه، احتمال شنیده شدن صدای انفجار در این محدوده وجود دار",
-      "toll": 0
-    },
     {
       "a": [
         "بصر",
@@ -6358,177 +6290,35 @@
       "t": 1798155225.9547093,
       "title": "پدافند هوایی ارتش یک پهپاد در جنوب جزیره قشم منهدم کرد ⚡️ نیروی پدافند هوایی ارتش با سامانه های بومی و تحت کنترل شبکه یک",
       "toll": 0
+    },
+    {
+      "a": [
+        "ددن",
+        "دشتند",
+        "سرنگن",
+        "سعد",
+        "صنع",
+        "قصد",
+        "چند",
+        "یمن"
+      ],
+      "cities": [
+        "صنعا"
+      ],
+      "kind": "attack",
+      "places": [
+        "صنعا"
+      ],
+      "regions": [
+        "yemen"
+      ],
+      "t": 1798163548.4054272,
+      "title": "سرنگونی ۱۲ پهپاد سعودی توسط پدافند هوایی یمن ⚡️ پدافند هوایی یمن در طول ۲۴ ساعت گذشته ۱۲ پهپاد سعودی را سرنگون کرد که قص",
+      "toll": 0
     }
   ],
   "_published_incidents_v2": true,
   "_published_stories": [
-    {
-      "k": [
-        "ابرز",
-        "اتحد",
-        "اتش",
-        "اجر",
-        "ارپ",
-        "اف",
-        "امدر",
-        "اکرن",
-        "بحر",
-        "بررس",
-        "برسند",
-        "تفق",
-        "تمل",
-        "تنند",
-        "تکد",
-        "جمهر",
-        "جهت",
-        "درگر",
-        "دعت",
-        "دفتر",
-        "دلل",
-        "دمتر",
-        "رس",
-        "رست",
-        "رغم",
-        "سخنگ",
-        "سفر",
-        "صرت",
-        "طرف",
-        "عل",
-        "متقبل",
-        "مسک",
-        "مشرکت",
-        "مقم",
-        "منج",
-        "منقش",
-        "نح",
-        "ندرد",
-        "ندرند",
-        "نسبت",
-        "نقش",
-        "وجد",
-        "وفصل",
-        "پبند",
-        "پسکف",
-        "کرسمس",
-        "کرملن",
-        "کشر"
-      ],
-      "s": "کرملین",
-      "t": 1798029300.5538821,
-      "title": "کرملین: تمایلی برای سفر مقامات اروپایی به مسکو جهت حل بحران اوکراین وجود ندارد ⚡️ دیمیتری پسکوف، سخنگوی دفتر ریاست جمهور"
-    },
-    {
-      "k": [
-        "افزش",
-        "اقتصد",
-        "انتقل",
-        "انجم",
-        "بربر",
-        "بق",
-        "بلتر",
-        "تبدل",
-        "ترخ",
-        "ترم",
-        "تند",
-        "جنگ",
-        "جهن",
-        "حت",
-        "حمل",
-        "خلج",
-        "خم",
-        "خمش",
-        "خهد",
-        "در",
-        "ربر",
-        "ردب",
-        "رسد",
-        "رش",
-        "زمن",
-        "سطح",
-        "سمن",
-        "سهم",
-        "غرمعمل",
-        "غل",
-        "فرس",
-        "فشر",
-        "محمل",
-        "مسر",
-        "مند",
-        "منند",
-        "منگن",
-        "نرخ",
-        "نفت",
-        "نفتکش",
-        "نقل",
-        "نمن",
-        "نه",
-        "هزن",
-        "وضعت",
-        "پکر",
-        "چن",
-        "چهرم",
-        "کشترن",
-        "گذشت"
-      ],
-      "t": 1798029363.556965,
-      "title": "حمل نفت از خلیج فارس به چین با هزینه های تاریخی روبرو است ⚡️ نرخ حمل نفت با نفتکش های غول پیکر از خلیج فارس به چین به ۱۰"
-    },
-    {
-      "k": [
-        "اخر",
-        "استصل",
-        "اسرل",
-        "امر",
-        "امرک",
-        "ترر",
-        "تصف",
-        "تکد",
-        "خهد",
-        "دفع",
-        "سخنگ",
-        "شکست",
-        "صرت",
-        "عمل",
-        "قطع",
-        "مجز",
-        "نشن",
-        "نکم",
-        "وزرت",
-        "پگر"
-      ],
-      "s": "سخنگوی دفاع",
-      "t": 1798031284.8260443,
-      "title": "سخنگوی دفاع: ترورهای اخیر نشانه شکست آمریکا و اسرائیلی ها است ⚡️ سخنگوی وزارت دفاع ترورهای اخیر را نشانه ناکامی و استیصا"
-    },
-    {
-      "k": [
-        "اتهم",
-        "ادع",
-        "ار",
-        "ببت",
-        "برتن",
-        "بزدشت",
-        "جسس",
-        "حبس",
-        "خدسرن",
-        "زج",
-        "زن",
-        "شدند",
-        "شرط",
-        "فرمن",
-        "قنن",
-        "لندس",
-        "لندن",
-        "مبن",
-        "محکم",
-        "مضع",
-        "مطرح",
-        "نگرن",
-        "کرگ"
-      ],
-      "t": 1798031317.7040544,
-      "title": "اتهام زنی لندن به ایران از بابت بازداشت یک زوج بریتانیایی ⚡️ بریتانیا ادعا کرد که بازداشت کریگ و لیندسی فورمن در ایران خ"
-    },
     {
       "k": [
         "اجر",
@@ -9265,6 +9055,32 @@
       ],
       "t": 1798158856.3606799,
       "title": "ایران می گوید ۱۴ تانکر به مین های تنگه هرمز برخورد کردند ⚡️ ایران اعلام کرد که ۱۴ تانکر در دو روز گذشته در نزدیکی تنگه ه"
+    },
+    {
+      "k": [
+        "است",
+        "اهدفش",
+        "تحقق",
+        "ددن",
+        "دشتند",
+        "رهگر",
+        "سرنگن",
+        "سعت",
+        "سعد",
+        "صنع",
+        "طل",
+        "غرنظم",
+        "قصد",
+        "منطق",
+        "هدف",
+        "پدفند",
+        "پهپد",
+        "چند",
+        "گذشت",
+        "یمن"
+      ],
+      "t": 1798163548.3797,
+      "title": "سرنگونی ۱۲ پهپاد سعودی توسط پدافند هوایی یمن ⚡️ پدافند هوایی یمن در طول ۲۴ ساعت گذشته ۱۲ پهپاد سعودی را سرنگون کرد که قص"
     }
   ],
   "_telegram_errors": [
@@ -9878,7 +9694,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1798162289
+    "at": 1798163331
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -9897,13 +9713,13 @@
     "last_status": 422
   },
   "gemini:gemini-3.6-flash": {
-    "disabled_until": 1798161268,
-    "last_failure": 1798160668,
-    "last_status": 429
+    "disabled_until": 1798163828.0,
+    "last_failure": 1798163528,
+    "last_status": 599
   },
   "gemini:gemini-3.8-flash": {
-    "disabled_until": 1798161263,
-    "last_failure": 1798160663,
+    "disabled_until": 1798164109,
+    "last_failure": 1798163509,
     "last_status": 429
   },
   "github:openai/gpt-4.1-mini": {
