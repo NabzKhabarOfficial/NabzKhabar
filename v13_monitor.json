@@ -1,10 +1,11 @@
 {
   "ai_pool": {},
-  "all_selected_blocked": true,
+  "all_selected_blocked": false,
   "ambiguous_publications": 0,
-  "checked_at": "2026-12-25T01:04:34.477071+00:00",
+  "checked_at": "2026-12-25T01:34:22.641514+00:00",
   "diagnostics": [
-    "All selected stories were blocked or reconciled without a confirmed publication.",
+    "Selected stories did not reach confirmed publication.",
+    "Publication attempts failed or raised exceptions.",
     "Editorial gate blocked one or more candidates."
   ],
   "editorial_blocked": [
@@ -18,6 +19,14 @@
     },
     {
       "error": "",
+      "reason": "editor_gate: cached:ai groq/openai/gpt-oss-120b batch score=3 happened=True scope=world: Severe US storm, flood warnings, no casualties reported",
+      "result": "editorial_blocked",
+      "source": "",
+      "title": "طوفان شب کریسمس، هرج و مرج پرواز و هشدار سیل را در آمریکا به همراه داشت",
+      "url": ""
+    },
+    {
+      "error": "",
       "reason": "editor_gate: cached:ai gemini/gemini-3.5-flash-lite batch score=3 happened=True scope=world: رویداد جوی خارجی بدون تلفات گسترده، فاقد اهمیت درجه یک ملی برای ایران.",
       "result": "editorial_blocked",
       "source": "",
@@ -26,18 +35,18 @@
     },
     {
       "error": "",
-      "reason": "editor_gate: cached:ai gemini/gemini-3.1-flash-lite batch score=3 happened=True scope=iran_national: Routine reaction by a spokesperson without strategic policy shift.",
+      "reason": "editor_gate: cached:ai groq/openai/gpt-oss-120b batch score=1 happened=True scope=local: Opinion piece on tech diplomacy, no concrete event",
       "result": "editorial_blocked",
       "source": "",
-      "title": "توئیت سخنگوی سپاه در واکنش به ماجرای از دست رفتن شصت ویکمین پهپاد MQ-۹ آمریکایی",
+      "title": "سلاح جدید کشورها برای جنگ و صلح",
       "url": ""
     },
     {
       "error": "",
-      "reason": "editor_gate: cached:ai gemini/gemini-3.5-flash-lite batch score=2 happened=False scope=world: پیش‌بینی و تحلیل کارشناسان درباره آینده حملات سایبری.",
+      "reason": "editor_gate: cached:ai gemini/gemini-3.1-flash-lite batch score=3 happened=True scope=iran_national: Routine reaction by a spokesperson without strategic policy shift.",
       "result": "editorial_blocked",
       "source": "",
-      "title": "کارشناسان امنیت سایبری: حملات با کمک هوش مصنوعی در سال ۲۰۲۷ شدیدتر می شوند",
+      "title": "توئیت سخنگوی سپاه در واکنش به ماجرای از دست رفتن شصت ویکمین پهپاد MQ-۹ آمریکایی",
       "url": ""
     },
     {
@@ -73,16 +82,34 @@
       "url": ""
     }
   ],
-  "failed_publication_attempts": [],
-  "failed_publications": 0,
+  "failed_publication_attempts": [
+    {
+      "error": "",
+      "result": "failed",
+      "source": "khabaronline.ir",
+      "started_at": "2026-12-25T01:34:16.420063+00:00",
+      "title": "نیکزاد: دزد سرگردنه از دور کمین کرده تا مانع صادرات و واردات شود/ اجازه ندادیم دشمن حتی یکی از کانتینرهای ما را بمباران کند",
+      "url": "https://khabaronline.ir/news/2318645/%D9%86%DB%8C%DA%A9%D8%B2%D8%A7%D8%AF-%D8%AF%D8%B2%D8%AF-%D8%B3%D8%B1%DA%AF%D8%B1%D8%AF%D9%86%D9%87-%D8%A7%D8%B2-%D8%AF%D9%88%D8%B1-%DA%A9%D9%85%DB%8C%D9%86-%DA%A9%D8%B1%D8%AF%D9%87-%D8%AA%D8%A7-%D9%85%D8%A7%D9%86%D8%B9-%D8%B5%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA-%D9%88-%D9%88%D8%A7%D8%B1%D8%AF%D8%A7%D8%AA"
+    }
+  ],
+  "failed_publications": 1,
   "feed_summary": {},
   "important_missed": [],
-  "missed_selected_stories": [],
+  "missed_selected_stories": [
+    {
+      "intelligence_score": 14,
+      "monitor_reason": "selected-but-not-published",
+      "publication_tier": 4,
+      "source": "khabaronline.ir",
+      "title": "نیکزاد: دزد سرگردنه از دور کمین کرده تا مانع صادرات و واردات شود/ اجازه ندادیم دشمن حتی یکی از کانتینرهای ما را بمباران کند",
+      "url": "https://khabaronline.ir/news/2318645/%D9%86%DB%8C%DA%A9%D8%B2%D8%A7%D8%AF-%D8%AF%D8%B2%D8%AF-%D8%B3%D8%B1%DA%AF%D8%B1%D8%AF%D9%86%D9%87-%D8%A7%D8%B2-%D8%AF%D9%88%D8%B1-%DA%A9%D9%85%DB%8C%D9%86-%DA%A9%D8%B1%D8%AF%D9%87-%D8%AA%D8%A7-%D9%85%D8%A7%D9%86%D8%B9-%D8%B5%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA-%D9%88-%D9%88%D8%A7%D8%B1%D8%AF%D8%A7%D8%AA"
+    }
+  ],
   "no_publication_candidate": false,
   "publication_gap": true,
   "published": 0,
   "run_status": "success",
-  "selected_for_publication": 8,
+  "selected_for_publication": 10,
   "skipped_duplicate": [],
-  "status": "editorial_blocked"
+  "status": "publication_failure"
 }

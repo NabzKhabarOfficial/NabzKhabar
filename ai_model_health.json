@@ -1,14 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR GATE gemini/gemini-3.6-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
-      "t": 1798151609
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1798151615
-    },
-    {
       "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
       "t": 1798151615
     },
@@ -159,6 +151,14 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 1x",
       "t": 1798160674
+    },
+    {
+      "e": "EDITOR BATCH: 3/3 via groq/openai/gpt-oss-120b",
+      "t": 1798162455
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 1x",
+      "t": 1798162462
     }
   ],
   "_ai_pace": {
@@ -180,11 +180,11 @@
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-25",
-      "n": 8
+      "n": 10
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-12-25",
-      "n": 7
+      "n": 8
     },
     "openrouter:*": {
       "day": "2026-12-24",
@@ -522,16 +522,16 @@
       },
       "groq:openai/gpt-oss-120b": {
         "429": 0,
-        "calls": 8,
+        "calls": 10,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 7,
+        "ok": 9,
         "other": 1
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 7,
+        "calls": 8,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 5,
+        "ok": 6,
         "other": 2
       },
       "mistral:open-mistral-nemo": {
@@ -1427,12 +1427,6 @@
       "topic": "حادثه",
       "until": 1798217381.0649188
     },
-    "v5|trump administration pulls the visas of several guatemalan politicians": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=world: ویزاهای چند سیاستمدار گواتمالایی لغو شد",
-      "topic": "سیاست",
-      "until": 1798162430.9279718
-    },
     "v5|turkiye begins transfer of russian s-400 missile systems": {
       "ok": true,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: Major military procurement and geopolitical sanction-related event.",
@@ -1504,12 +1498,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=world: هشدار رسمی سازمان ملل درباره بحران انسانی وسیع در هائیتی.",
       "topic": "جامعه",
       "until": 1798193166.8050187
-    },
-    "v5|us and china extend trade truce by six months, freezing tariffs until july": {
-      "ok": true,
-      "reason": "ai groq/openai/gpt-oss-20b score=8 happened=True scope=world: US-China trade truce extended, tariffs frozen until July",
-      "topic": "اقتصاد",
-      "until": 1798160675.6575472
     },
     "v5|violence in nigeria’s plateau state: 'the refugees are traumatised'": {
       "ok": true,
@@ -1627,12 +1615,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=1 happened=False scope=world: مقاله تحلیلی و تاریخی، رویداد جدیدی محسوب نمی‌شود.",
       "topic": "اقتصاد",
       "until": 1798203961.904182
-    },
-    "v5|آژیر خطر در بحرین به صدا درآمد": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.6-flash batch score=8 happened=True scope=world: به صدا درآمدن آژیر خطر و هشدار خطر احتمالی در بحرین",
-      "topic": "نظامی",
-      "until": 1798160693.708769
     },
     "v5|آیا آمریکا و اسرائیل راهبرد خود علیه ایران را تغییر می دهند؟": {
       "ok": true,
@@ -2288,12 +2270,6 @@
       "topic": "نظامی",
       "until": 1798198530.8824246
     },
-    "v5|تعرفه ها بالاتر، انتظار مردم بیشتر": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=3 happened=True scope=iran_national: Tariff increase low‑impact economic news",
-      "topic": "اقتصاد",
-      "until": 1798162430.17528
-    },
     "v5|تعرفه های گروه کودکان همچنان با سایر گروه های پزشکی فاصله دارد/ بخشی از تعرفه ها جبران شود": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=False scope=iran_national: اظهار نظر مدیریتی و انتقاد از تعرفه‌های پزشکی کودکان بدون رویداد مشخص",
@@ -2777,12 +2753,6 @@
       "topic": "اقتصاد",
       "until": 1798198536.9221036
     },
-    "v5|راهکاری برای فریب دادن سلول های سرطانی": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: Scientific research, limited immediate impact",
-      "topic": "سلامت",
-      "until": 1798160674.9386039
-    },
     "v5|رایزنی دیپلمات ایرانی با مقام وزارت دارایی پاکستان": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite score=3 happened=True scope=iran_national: دیدار دیپلماتیک معمولی و بدون تصمیم راهبردی",
@@ -3005,6 +2975,12 @@
       "topic": "حادثه",
       "until": 1798203961.9174716
     },
+    "v5|سلاح جدید کشورها برای جنگ و صلح": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=1 happened=True scope=local: Opinion piece on tech diplomacy, no concrete event",
+      "topic": "فناوری",
+      "until": 1798248855.7544348
+    },
     "v5|سلطه رئال و بارسا بر لالیگا؛ فقط سه قهرمان متفاوت در ۲۰ فصل": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=world: تاریخچه لالیگا، سه تیم قهرمان",
@@ -3164,6 +3140,12 @@
       "topic": "اقتصاد",
       "until": 1798178638.9679797
     },
+    "v5|طوفان شب کریسمس، هرج و مرج پرواز و هشدار سیل را در آمریکا به همراه داشت": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=3 happened=True scope=world: Severe US storm, flood warnings, no casualties reported",
+      "topic": "آب و هوا",
+      "until": 1798248855.7283628
+    },
     "v5|ظهوریان: کمرنگ شدن نظارت بر صنعت خودروسازی عامل افزایش قیمت خودرو است": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=True scope=iran_national: Opinion of a parliament member regarding automotive industry issues.",
@@ -3295,12 +3277,6 @@
       "reason": "ai gemini/gemini-3.1-flash-lite score=1 happened=True scope=local: توقف فروش بلیت کنسرت یک رویداد محلی و غیرسیاسی است.",
       "topic": "جامعه",
       "until": 1798205678.6497157
-    },
-    "v5|فعال شدن آژیر هشدار در بحرین و شرق عربستان": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.6-flash batch score=8 happened=True scope=world: فعال شدن آژیر هشدار در بحرین و شرق عربستان در شرایط منطقه‌ای",
-      "topic": "نظامی",
-      "until": 1798160693.6965306
     },
     "v5|فعالیت ادارات خراسان شمالی از پنجم دی با حضور کامل کارکنان آغاز می شود": {
       "ok": false,
@@ -3709,6 +3685,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=False scope=world: Routine remarks and personal behavior, not a concrete strategic policy decision.",
       "topic": "سیاست",
       "until": 1798184102.9653397
+    },
+    "v5|نیکزاد: دزد سرگردنه از دور کمین کرده تا مانع صادرات و واردات شود/ اجازه ندادیم دشمن حتی یکی از کانتینرهای ما را بمباران کند": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=2 happened=True scope=iran_national: Political claim, no verified incident or decision",
+      "topic": "سیاست",
+      "until": 1798248855.7417734
     },
     "v5|هادی العامری، دبیرکل سازمان بدر عراق: هدف آمریکا از [حمله به یک خودرو در عراق و ترور سه ایرانی]، شعله ور کردن فتنه و جنگ داخلی بود/ رابطه با تهران و بغداد، سرنوشت ساز است و تا روز": {
       "ok": true,
@@ -4231,6 +4213,12 @@
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: مردم مشهد در شب‌های سرد حضور داشتند",
       "topic": "جامعه",
       "until": 1798243459.7239234
+    },
+    "v5|۲۹۹ شب از حضور چنارانی ها در تجمعات خیابانی": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Local night gathering, no national significance",
+      "topic": "جامعه",
+      "until": 1798248854.2737439
     },
     "v5|۲۹۹ شب ایستادگی و مقاومت مردم رشت": {
       "ok": false,
@@ -4960,13 +4948,6 @@
   ],
   "_importance_rescue_log": [
     {
-      "ai": "ai gemini/gemini-3.1-flash-lite score=1 happened=True scope=local: اخبار داخلی و مدیریتی باشگاه خیبر خرم‌آباد اهمیت ملی ندارد.",
-      "rescued": false,
-      "rule": "routine-metaphorical-topic",
-      "t": 1798131919,
-      "title": "مدیرعامل باشگاه خیبر: بازیکنان خیبر با تشخیص کادر فنی از تیم جدا می شوند"
-    },
-    {
       "ai": "ai gemini/gemini-3.1-flash-lite score=2 happened=False scope=iran_national: درخواست صنفی برای تغییر مقررات که هنوز اجرایی نشده است.",
       "rescued": false,
       "rule": "no-concrete-event",
@@ -5518,6 +5499,13 @@
       "rule": "routine-statement",
       "t": 1798160674,
       "title": "تبریک متفاوت کریسمس توسط پدافندهوایی سپاه/ تصویر نمادین رصد موقعیت بابانوئل سوار بر سورتمه در سال نو میلادی"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Local night gathering, no national significance",
+      "rescued": false,
+      "rule": "local-routine-low-value",
+      "t": 1798162454,
+      "title": "۲۹۹ شب از حضور چنارانی ها در تجمعات خیابانی"
     }
   ],
   "_join_button_cleanup_done": true,
@@ -9890,7 +9878,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1798160508
+    "at": 1798162289
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
