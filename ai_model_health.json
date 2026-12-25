@@ -1,22 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
-      "t": 1798160663
-    },
-    {
-      "e": "EDITOR GATE gemini/gemini-3.8-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
-      "t": 1798160663
-    },
-    {
-      "e": "EDITOR GATE gemini/gemini-3.6-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
-      "t": 1798160668
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1798160673
-    },
-    {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 1x",
       "t": 1798160674
     },
@@ -159,32 +143,48 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 8x, groq:openai/gpt-oss-20b held 7x",
       "t": 1798169725
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1798171446
+    },
+    {
+      "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1798171446
+    },
+    {
+      "e": "EDITOR BATCH: 2/2 via groq/openai/gpt-oss-20b",
+      "t": 1798171448
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 6x, groq:openai/gpt-oss-20b held 4x",
+      "t": 1798171497
     }
   ],
   "_ai_pace": {
     "gemini:gemini-3.1-flash-lite": {
       "day": "2026-12-24",
-      "n": 132
+      "n": 134
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-24",
-      "n": 227
+      "n": 229
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-24",
-      "n": 100
+      "n": 102
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-12-24",
-      "n": 100
+      "n": 102
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-25",
-      "n": 18
+      "n": 20
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-12-25",
-      "n": 18
+      "n": 20
     },
     "openrouter:*": {
       "day": "2026-12-24",
@@ -496,70 +496,56 @@
     "2026-12-25": {
       "gemini:gemini-3.1-flash-lite": {
         "429": 0,
-        "calls": 9,
-        "ok": 9,
+        "calls": 11,
+        "ok": 11,
         "other": 0
       },
       "gemini:gemini-3.5-flash-lite": {
         "429": 0,
-        "calls": 17,
+        "calls": 19,
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 16,
+        "ok": 18,
         "other": 1
       },
       "gemini:gemini-3.6-flash": {
-        "429": 10,
-        "calls": 10,
+        "429": 12,
+        "calls": 12,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "ok": 0,
         "other": 0
       },
       "gemini:gemini-3.8-flash": {
-        "429": 11,
-        "calls": 11,
+        "429": 13,
+        "calls": 13,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "ok": 0,
         "other": 0
       },
       "groq:openai/gpt-oss-120b": {
         "429": 1,
-        "calls": 18,
+        "calls": 20,
         "last_429": "{\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m2z997apea7tvg54y2e1wwnw` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need ",
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 13,
+        "ok": 15,
         "other": 4
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 18,
+        "calls": 20,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 13,
+        "ok": 15,
         "other": 5
       },
       "mistral:open-mistral-nemo": {
-        "429": 2,
-        "calls": 14,
+        "429": 3,
+        "calls": 17,
         "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "ok": 12,
+        "ok": 14,
         "other": 0
       }
     }
   },
   "_daily_items": [
-    {
-      "label": "سیاست",
-      "level": 4,
-      "t": 1797996891.566209,
-      "title": "توافق آمریکا و برزیل بر سر لغو محدودیت های دیپلماتیک",
-      "urgent": false
-    },
-    {
-      "label": "خبر",
-      "level": 4,
-      "t": 1797996911.8789124,
-      "title": "انتصاب مدیر جدید ارتباطات کاخ سفید از سوی ترامپ",
-      "urgent": false
-    },
     {
       "label": "نظامی",
       "level": 5,
@@ -1251,6 +1237,13 @@
       "level": 4,
       "t": 1798169685.2767458,
       "title": "هشدار حمله هوایی در پایگاه انگلیس در قبرس",
+      "urgent": false
+    },
+    {
+      "label": "نظامی",
+      "level": 3,
+      "t": 1798171487.6048524,
+      "title": "شهادت ۳ فلسطینی در حملات اسرائیل به غزه طی یک روز",
       "urgent": false
     }
   ],
@@ -3002,6 +2995,12 @@
       "topic": "حادثه",
       "until": 1798216434.558326
     },
+    "v5|سوانسون: جنگ علیه ایران به دهه ها فشار بی هزینه آمریکا پایان داد / واشنگتن بدون توافق باید به محاصره بنادر ایران پایان دهد": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=2 happened=False scope=iran_national: Opinion on war costs, no event",
+      "topic": "سیاست",
+      "until": 1798257847.96758
+    },
     "v5|سوتی عجیب پلیس برزیل در عملیات گروگان گیری": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=2 happened=True scope=world: خبر حاشیه‌ای و سبک بین‌المللی، فاقد ارزش خبری درجه یک.",
@@ -3067,6 +3066,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: Explosions in a regional conflict zone are considered world-level security news.",
       "topic": "حادثه",
       "until": 1798230918.709454
+    },
+    "v5|شهادت ۳ فلسطینی در حملات اسرائیل به غزه طی یک روز": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=8 happened=True scope=world: Three Palestinians killed in Gaza attacks",
+      "topic": "نظامی",
+      "until": 1798257847.97705
     },
     "v5|شهر اصفهان برای زنده ماندن باید مشتری فناوری باشد": {
       "ok": false,
@@ -3265,6 +3270,12 @@
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=local: فعالیت ادارات با حضور کامل کارکنان",
       "topic": "سیاست",
       "until": 1798218301.3780482
+    },
+    "v5|فوتبال اروپا در کریسمس؛ از خیز بلند لاتزیو برای قهرمانی تا بحران دردناک منچستریونایتد": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=local: Manchester United poor performance during Christmas",
+      "topic": "ورزش",
+      "until": 1798257846.6991184
     },
     "v5|قالیباف درگذشت مادر شهیدان جهانگیر و ناصر مؤذنی را تسلیت گفت": {
       "ok": false,
@@ -3854,6 +3865,12 @@
       "topic": "حادثه",
       "until": 1798227284.0502627
     },
+    "v5|پدری در طراز قرآن؛ اقتدار پدر با محبت معنا پیدا می کند، نه با تحکم": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Religious parenting talk, no national significance",
+      "topic": "جامعه",
+      "until": 1798257845.5077322
+    },
     "v5|پزشکیان و معمای صداهای بلند و ناکوک؛ سرمایه اجتماعی زیر چتر وفاق": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=iran_national: Political commentary, no concrete event",
@@ -4009,6 +4026,12 @@
       "reason": "ai groq/openai/gpt-oss-20b score=3 happened=False scope=iran_national: Forecast, not yet occurred",
       "topic": "اقتصاد",
       "until": 1798236259.1188385
+    },
+    "v5|چگونگی تحصیل رایگان دانش آموز بی بضاعت در مدارس غیردولتی اعلام شد": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: Policy for free schooling of poor students, low national impact",
+      "topic": "جامعه",
+      "until": 1798257846.0877712
     },
     "v5|ژئوپلیتیک دانش؛ خیزش علمی چین و بازآرایی نظام قدرت جهانی": {
       "ok": false,
@@ -4327,7 +4350,7 @@
     },
     "مقام آمریکایی ارتباط نیروهای این کشور با انفجار در جرف الصخر را رد کرد": {
       "reason": "content_duplicate",
-      "until": 1798170150.0292163
+      "until": 1798193062.4296703
     },
     "هشدار نهاد دریایی انگلیس درباره حمله به یک نفتکش در نزدیکی خصب عمان": {
       "reason": "content_duplicate",
@@ -4335,15 +4358,6 @@
     }
   },
   "_event_judge_log": [
-    {
-      "head": "ترامپ: ایران به پایان راه رسیده است ⚡️ دونالد ترامپ با بیان اینکه ایران به پایان راه رسیده است، ابراز امیدواری",
-      "id": "b405b88600",
-      "match": "",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "t": 1798097759,
-      "verdict": "new",
-      "why": "ترامپ اظهارنظر جدیدی درباره ایران کرده و مشابهی ندارد."
-    },
     {
       "head": "لیبرمن: نتانیاهو دستور محرمانه حمله به ایران را بدون هماهنگی صادر کرد ⚡️ آویگدور لیبرمن، وزیر دفاع پیشین اسرائ",
       "id": "480325d838",
@@ -4893,30 +4907,18 @@
       "t": 1798169714,
       "verdict": "repeat",
       "why": "تکرار آتش‌بس کریسمس اوکراین-روسیه با تفاوت جزئی در متن"
+    },
+    {
+      "head": "شهادت ۳ فلسطینی در حملات اسرائیل به غزه طی یک روز ⚡️ در پی حملات و تیراندازی نظامیان اسرائیلی به مناطق مختلف ن",
+      "id": "9bc1645fc2",
+      "match": "",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "t": 1798171486,
+      "verdict": "new",
+      "why": "This is a new report on casualties in Gaza."
     }
   ],
   "_importance_rescue_log": [
-    {
-      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=world: Precautionary measure, no confirmed cyber attack",
-      "rescued": false,
-      "rule": "foreign-local-preselection",
-      "t": 1798137268,
-      "title": "وزارت کشور فرانسه هدف حمله سایبری احتمالی قرار گرفت"
-    },
-    {
-      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Provincial tax credit, limited national impact",
-      "rescued": false,
-      "rule": "strict-source-below-importance(9<10)",
-      "t": 1798137268,
-      "title": "اختصاص ۲۰۰۰ میلیارد تومان اعتبار مالیاتی برای توسعه فناوری در بوشهر"
-    },
-    {
-      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=iran_national: تصمیم احتمالی بازیکن، هنوز رخ نداده",
-      "rescued": false,
-      "rule": "no-concrete-event",
-      "t": 1798137269,
-      "title": "حاج صفی: چرا باید از تیم ملی خداحافظی کنم؟"
-    },
     {
       "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=iran_national: Routine school schedule announcement across Iran",
       "rescued": false,
@@ -5455,33 +5457,33 @@
       "rule": "strict-source-below-importance(8<10)",
       "t": 1798169671,
       "title": "کشف ۳۶۲ تن پیاز در یک دامداری مشهد"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Religious parenting talk, no national significance",
+      "rescued": false,
+      "rule": "below-event-threshold",
+      "t": 1798171445,
+      "title": "پدری در طراز قرآن؛ اقتدار پدر با محبت معنا پیدا می کند، نه با تحکم"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: Policy for free schooling of poor students, low national impact",
+      "rescued": false,
+      "rule": "routine-metaphorical-topic",
+      "t": 1798171446,
+      "title": "چگونگی تحصیل رایگان دانش آموز بی بضاعت در مدارس غیردولتی اعلام شد"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=local: Manchester United poor performance during Christmas",
+      "rescued": false,
+      "rule": "foreign-local-preselection",
+      "t": 1798171446,
+      "title": "فوتبال اروپا در کریسمس؛ از خیز بلند لاتزیو برای قهرمانی تا بحران دردناک منچستریونایتد"
     }
   ],
   "_join_button_cleanup_done": true,
   "_mistral_nemo_purge_v1": 1792089848,
   "_mistral_nemo_purge_v2": 1792091005,
   "_published_heads": [
-    {
-      "h": [
-        "اقدم",
-        "امنل",
-        "تقف",
-        "تلفن",
-        "خستر",
-        "خصمن",
-        "ددن",
-        "درخست",
-        "فرنس",
-        "مسعد",
-        "مکرن",
-        "همت",
-        "پرس",
-        "پزشک",
-        "گفتگ"
-      ],
-      "t": 1798126543.629608,
-      "title": "درخواست مکرون از رئیس جمهور ایران برای توقف اقدامات خصمانه علیه فرانسه ⚡️ امانوئل مکرون، رئیس جمهور فرانسه در گفتگوی تلف"
-    },
     {
       "h": [
         "العمر",
@@ -5817,26 +5819,22 @@
       ],
       "t": 1798169685.2502725,
       "title": "هشدار حمله هوایی در پایگاه انگلیس در قبرس ⚡️ پایگاه هوایی آکروتیری انگلیس در قبرس به دنبال مشاهده یک شیء مشکوک پروازکنند"
+    },
+    {
+      "h": [
+        "ترندز",
+        "شدند",
+        "شمر",
+        "شهدت",
+        "شهر",
+        "فلسطن",
+        "مختلف"
+      ],
+      "t": 1798171487.5862243,
+      "title": "شهادت ۳ فلسطینی در حملات اسرائیل به غزه طی یک روز ⚡️ در پی حملات و تیراندازی نظامیان اسرائیلی به مناطق مختلف نوار غزه، س"
     }
   ],
   "_published_incidents": [
-    {
-      "a": [
-        "فجع",
-        "مرددم",
-        "مرگ",
-        "مفقد",
-        "نپل",
-        "ورنگر"
-      ],
-      "cities": [],
-      "kind": "flood",
-      "places": [],
-      "regions": [],
-      "t": 1798105326.1585538,
-      "title": "شمار جان باختگان سیل نپال به ۴۵۶۸ نفر رسید ⚡️ مقامات نپال با تأیید مرگ صدها تن از مفقودان سیل ویرانگر مردادماه در مرز چی",
-      "toll": 4568
-    },
     {
       "a": [
         "اختلف",
@@ -6157,43 +6155,30 @@
       "t": 1798169685.2636182,
       "title": "هشدار حمله هوایی در پایگاه انگلیس در قبرس ⚡️ پایگاه هوایی آکروتیری انگلیس در قبرس به دنبال مشاهده یک شیء مشکوک پروازکنند",
       "toll": 0
+    },
+    {
+      "a": [
+        "فلسطن",
+        "مختلف"
+      ],
+      "cities": [
+        "غزه"
+      ],
+      "kind": "attack",
+      "places": [
+        "غزه",
+        "نوار غزه"
+      ],
+      "regions": [
+        "gaza"
+      ],
+      "t": 1798171487.5957646,
+      "title": "شهادت ۳ فلسطینی در حملات اسرائیل به غزه طی یک روز ⚡️ در پی حملات و تیراندازی نظامیان اسرائیلی به مناطق مختلف نوار غزه، س",
+      "toll": 3
     }
   ],
   "_published_incidents_v2": true,
   "_published_stories": [
-    {
-      "k": [
-        "ابلغ",
-        "امد",
-        "بسج",
-        "بن",
-        "تجک",
-        "ترحم",
-        "ترر",
-        "تسلت",
-        "حش",
-        "خن",
-        "خهد",
-        "رس",
-        "سخن",
-        "سخنگ",
-        "سد",
-        "سزم",
-        "شهد",
-        "علرض",
-        "قطع",
-        "مرسم",
-        "مرند",
-        "مستضعفن",
-        "مند",
-        "هشدر",
-        "هچ",
-        "پسخ",
-        "پم"
-      ],
-      "t": 1798040185.8447995,
-      "title": "هشدار سخنگوی سازمان بسیج درباره پاسخ قاطع به ترورها ⚡️ امید تاجیک سخنگوی سازمان بسیج مستضعفین اعلام کرد پاسخ به ترورها ق"
-    },
     {
       "k": [
         "ار",
@@ -8889,6 +8874,54 @@
       ],
       "t": 1798169685.2361608,
       "title": "هشدار حمله هوایی در پایگاه انگلیس در قبرس ⚡️ پایگاه هوایی آکروتیری انگلیس در قبرس به دنبال مشاهده یک شیء مشکوک پروازکنند"
+    },
+    {
+      "k": [
+        "اتش",
+        "اجر",
+        "ارتش",
+        "اسرل",
+        "القص",
+        "اکتبر",
+        "بمبر",
+        "بمرست",
+        "بهدشت",
+        "ترندز",
+        "تفق",
+        "حمل",
+        "خبر",
+        "خن",
+        "دد",
+        "درلبلح",
+        "رسد",
+        "زخم",
+        "زمن",
+        "شدند",
+        "شمر",
+        "شهد",
+        "شهدت",
+        "شهر",
+        "غزه",
+        "فلسطن",
+        "مجرح",
+        "مختلف",
+        "منبع",
+        "منطق",
+        "نر",
+        "نظم",
+        "نفر",
+        "هزر",
+        "وزرت",
+        "پهپد",
+        "کشت",
+        "ینس"
+      ],
+      "n": [
+        "601",
+        "829"
+      ],
+      "t": 1798171487.5764961,
+      "title": "شهادت ۳ فلسطینی در حملات اسرائیل به غزه طی یک روز ⚡️ در پی حملات و تیراندازی نظامیان اسرائیلی به مناطق مختلف نوار غزه، س"
     }
   ],
   "_telegram_errors": [
@@ -9502,7 +9535,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1798169496
+    "at": 1798171286
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -9517,13 +9550,13 @@
     "last_status": 402
   },
   "gemini:gemini-3.6-flash": {
-    "disabled_until": 1798170266,
-    "last_failure": 1798169666,
+    "disabled_until": 1798172055,
+    "last_failure": 1798171455,
     "last_status": 429
   },
   "gemini:gemini-3.8-flash": {
-    "disabled_until": 1798170262,
-    "last_failure": 1798169662,
+    "disabled_until": 1798172051,
+    "last_failure": 1798171451,
     "last_status": 429
   },
   "github:openai/gpt-4.1-mini": {
