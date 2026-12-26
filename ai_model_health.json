@@ -1,26 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR BATCH groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1798317317
-    },
-    {
-      "e": "EDITOR BATCH: 7/7 via gemini/gemini-3.1-flash-lite",
-      "t": 1798317322
-    },
-    {
-      "e": "AI PACE: groq:openai/gpt-oss-120b held 8x, groq:openai/gpt-oss-20b held 7x",
-      "t": 1798317342
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1798319084
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1798319084
-    },
-    {
       "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
       "t": 1798319085
     },
@@ -159,24 +139,44 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 6x, groq:openai/gpt-oss-20b held 5x",
       "t": 1798326374
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1798328046
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1798328046
+    },
+    {
+      "e": "EDITOR GATE gemini/gemini-3.8-flash: HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"statu",
+      "t": 1798328052
+    },
+    {
+      "e": "EDITOR GATE gemini/gemini-3.6-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
+      "t": 1798328052
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 4x, groq:openai/gpt-oss-20b held 4x",
+      "t": 1798328074
     }
   ],
   "_ai_pace": {
     "gemini:gemini-3.1-flash-lite": {
       "day": "2026-12-26",
-      "n": 98
+      "n": 100
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-26",
-      "n": 162
+      "n": 165
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-26",
-      "n": 68
+      "n": 69
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-12-26",
-      "n": 63
+      "n": 64
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-26",
@@ -490,21 +490,21 @@
     "2026-12-26": {
       "gemini:gemini-3.1-flash-lite": {
         "429": 0,
-        "calls": 112,
+        "calls": 114,
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 110,
+        "ok": 112,
         "other": 2
       },
       "gemini:gemini-3.5-flash-lite": {
         "429": 0,
-        "calls": 212,
+        "calls": 215,
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 191,
-        "other": 21
+        "ok": 193,
+        "other": 22
       },
       "gemini:gemini-3.6-flash": {
-        "429": 46,
-        "calls": 65,
+        "429": 47,
+        "calls": 66,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
         "ok": 11,
@@ -512,11 +512,11 @@
       },
       "gemini:gemini-3.8-flash": {
         "429": 44,
-        "calls": 58,
+        "calls": 59,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
         "ok": 0,
-        "other": 14
+        "other": 15
       },
       "groq:openai/gpt-oss-120b": {
         "429": 14,
@@ -2278,6 +2278,15 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=8 happened=True scope=world: تایید شهادت مقام ارشد حماس در جنگ غزه",
       "topic": "نظامی",
       "until": 1798409065.2681627
+    },
+    "v5|حماس و گروه های فلسطینی بر اجرای کامل و بدون گزینش توافق غزه تأکید کردند": {
+      "happened": false,
+      "ok": false,
+      "reason": "ai gemini/gemini-3.5-flash-lite score=3 happened=False scope=world: تکرار موضع و تأکید گروه‌های فلسطینی بر توافق غزه است.",
+      "scope": "world",
+      "score": 3,
+      "topic": "سیاست",
+      "until": 1798414457.0603895
     },
     "v5|حملات متقابل ارتش یمن به تأسیسات برق ریاض و رادار خمیس مشیط در جنوب عربستان": {
       "ok": true,
@@ -8503,7 +8512,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1798326115
+    "at": 1798327884
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -8518,19 +8527,19 @@
     "last_status": 402
   },
   "gemini:gemini-3.5-flash-lite": {
-    "disabled_until": 1798326634.0,
-    "last_failure": 1798326334,
+    "disabled_until": 1798328365.0,
+    "last_failure": 1798328065,
     "last_status": 503
   },
   "gemini:gemini-3.6-flash": {
-    "disabled_until": 1798326927,
-    "last_failure": 1798326327,
+    "disabled_until": 1798328652,
+    "last_failure": 1798328052,
     "last_status": 429
   },
   "gemini:gemini-3.8-flash": {
-    "disabled_until": 1798326923,
-    "last_failure": 1798326323,
-    "last_status": 429
+    "disabled_until": 1798328352.0,
+    "last_failure": 1798328052,
+    "last_status": 503
   },
   "github:openai/gpt-4.1-mini": {
     "disabled_until": 1791937176.0,
