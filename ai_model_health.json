@@ -1,10 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR GATE gemini/gemini-3.8-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
-      "t": 1798239848
-    },
-    {
       "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
       "t": 1798239853
     },
@@ -159,6 +155,10 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 2x",
       "t": 1798252407
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 3x, groq:openai/gpt-oss-20b held 1x",
+      "t": 1798254248
     }
   ],
   "_ai_pace": {
@@ -168,23 +168,23 @@
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-25",
-      "n": 160
+      "n": 161
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-25",
-      "n": 71
+      "n": 72
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-12-25",
-      "n": 70
+      "n": 71
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-26",
-      "n": 14
+      "n": 16
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-12-26",
-      "n": 14
+      "n": 16
     },
     "openrouter:*": {
       "day": "2026-12-25",
@@ -496,9 +496,9 @@
       },
       "gemini:gemini-3.5-flash-lite": {
         "429": 0,
-        "calls": 10,
+        "calls": 11,
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 9,
+        "ok": 10,
         "other": 1
       },
       "gemini:gemini-3.6-flash": {
@@ -509,8 +509,8 @@
         "other": 0
       },
       "gemini:gemini-3.8-flash": {
-        "429": 5,
-        "calls": 6,
+        "429": 6,
+        "calls": 7,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
         "ok": 0,
@@ -518,23 +518,24 @@
       },
       "groq:openai/gpt-oss-120b": {
         "429": 1,
-        "calls": 14,
+        "calls": 16,
         "last_429": "{\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m2z997apea7tvg54y2e1wwnw` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need ",
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 11,
+        "ok": 13,
         "other": 2
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 14,
+        "calls": 16,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 9,
+        "ok": 11,
         "other": 5
       },
       "mistral:open-mistral-nemo": {
-        "429": 0,
-        "calls": 7,
-        "ok": 7,
+        "429": 1,
+        "calls": 10,
+        "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
+        "ok": 9,
         "other": 0
       }
     }
@@ -1236,6 +1237,12 @@
       "topic": "آب و هوا",
       "until": 1798259696.9021256
     },
+    "v5|cockroaches, memes and cricket: what got india talking in 2026": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Cultural internet recap, not major news",
+      "topic": "جامعه",
+      "until": 1798340614.1122978
+    },
     "v5|did iran use smuggled nvidia chips on its drones to target us bases?": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=4 happened=False scope=world: Speculative report on smuggling, lacks official confirmation or event.",
@@ -1367,12 +1374,6 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=False scope=world: Analysis of historical deaths, not a single recent major event.",
       "topic": "جامعه",
       "until": 1798284874.070584
-    },
-    "v5|«اعتکاف» از خلوت بندگی تا رویش های انقلابی و اجتماعی در استان سمنان": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: Religious retreat with youth participation in Semnan",
-      "topic": "جامعه",
-      "until": 1798254208.072542
     },
     "v5|«خرداد» از ۱۲ دی به شبکه یک می آید / قصه بازگشت به ایران در روزهای جنگ ۱۲ روزه": {
       "ok": false,
@@ -1806,12 +1807,6 @@
       "topic": "سیاست",
       "until": 1798311868.2603178
     },
-    "v5|انتشار مجموعه ای از فنون پرتابی مسابقات سال ۲۰۲۶ اتحادیه جهانی کشتی": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.1-flash-lite score=1 happened=True scope=world: این یک گزارش ویدئویی از فنون کشتی است و خبر مهمی نیست.",
-      "topic": "ورزش",
-      "until": 1798254210.4253469
-    },
     "v5|انجام ۶۹۸ مورد پیوند عضو در ۹ ماه نخست سال در مشهد/ بیش از ۵۰۰ نفر در لیست پیوند کلیه": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=local: آمار پیوند عضو در مشهد محلی و استانی است",
@@ -1902,6 +1897,12 @@
       "topic": "حادثه",
       "until": 1798261523.3171146
     },
+    "v5|برخورد پراید و ساینا در علی آباد کتول چهار مصدوم برجا گذاشت": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: محلی، ترافیک، جرح‌های محدود",
+      "topic": "حادثه",
+      "until": 1798340613.306226
+    },
     "v5|برخورد کامیون و وانت نیسان در محور یاسوج-اصفهان دو کشته بر جای گذاشت": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=True scope=local: Minor road accident with low casualties is local news.",
@@ -1980,12 +1981,6 @@
       "topic": "سیاست",
       "until": 1798295643.0049493
     },
-    "v5|تاکید آیزنکوت بر تلاش برای جلب حمایت گسترده آمریکا از رژیم صهیونیستی": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=7 happened=True scope=world: تماس نخستپیر اسرائیل با مقامات آمریکایی و طرح غزه",
-      "topic": "سیاست",
-      "until": 1798254207.0234942
-    },
     "v5|تجارت خراسان شمالی با افغانستان زیر بار مشکلات لجستیکی و مالیاتی": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Provincial trade problems lack national impact",
@@ -2021,12 +2016,6 @@
       "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: ترافیک سنگین، رویداد محلی، اثر محدود",
       "topic": "جامعه",
       "until": 1798306440.2706308
-    },
-    "v5|ترامپ در واکنش به پرسش خبرنگار درباره خسارت پایگاه های آمریکا: اخبار ان بی سی جعلی است": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=world: Former president's comment, no concrete event",
-      "topic": "سیاست",
-      "until": 1798254195.853249
     },
     "v5|ترامپ لایحه تشدید محدودیت های صادرات تراشه به چین را امضا می کند": {
       "ok": true,
@@ -2442,12 +2431,6 @@
       "topic": "جامعه",
       "until": 1798315481.7458696
     },
-    "v5|دستگیری مرد متهم به قتل خواهرش در شهرستان رامیان": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: محلی، قتل فردی، اثر ملی کم",
-      "topic": "قضایی",
-      "until": 1798254207.6592548
-    },
     "v5|دستگیری: عاملان قطع درختان ممنوع القطع در سقز شناسایی شدند": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=2 happened=True scope=local: خبر محلی و مربوط به قطع درختان در سقز است.",
@@ -2567,15 +2550,6 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=5 happened=True scope=world: ادعای طرفین در جنگ اوکراین که به طور مداوم تکرار می‌شود.",
       "topic": "نظامی",
       "until": 1798281277.0694444
-    },
-    "v5|روسیه: لندن و پاریس باید به مذاکرات کنترل تسلیحات هسته ای بپیوندند": {
-      "happened": true,
-      "ok": true,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=7 happened=True scope=world: درخواست رسمی روسیه از انگلیس و فرانسه برای مذاکرات هسته‌ای",
-      "scope": "world",
-      "score": 7,
-      "topic": "سیاست",
-      "until": 1798252447.160997
     },
     "v5|رونق هوش مصنوعی در ۲۰۲۷ تهدید شد": {
       "ok": false,
@@ -3285,12 +3259,6 @@
       "topic": "جامعه",
       "until": 1798274144.2204552
     },
-    "v5|نکته غم انگیز برای منچستریونایتد؛ قعرنشینی در کریسمس مساوی با سقوط!": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: مبارزه لیگ انگلیس، نه رویداد برتر",
-      "topic": "ورزش",
-      "until": 1798252437.0713084
-    },
     "v5|هشدار حمله هوایی در پایگاه انگلیس در قبرس": {
       "ok": true,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=world: هشدار حمله هوایی در پایگاه نظامی خارجی مرتبط با درگیری منطقه ای",
@@ -3485,12 +3453,6 @@
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=iran_national: Report recommends independent anti-corruption body",
       "topic": "سیاست",
       "until": 1798331674.184435
-    },
-    "v5|چهار نفر در تصادف دو پژو در محور آزادشهر مصدوم شدند": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: حادثه رانندگی در ایران، چهار نفر مصدوم",
-      "topic": "حادثه",
-      "until": 1798252436.455287
     },
     "v5|چهار هدف حمله اخیر در عراق؛ از تضعیف روابط تهران و بغداد تا شعله ور کردن جنگ داخلی": {
       "ok": false,
@@ -3901,7 +3863,7 @@
     },
     "آتش سوزی دو نفتکش متخلف در شرق تنگه هرمز بر اثر برخورد با مین دریایی": {
       "reason": "content_duplicate",
-      "until": 1798254019.6025846
+      "until": 1798275828.3886793
     },
     "آیزنکوت: اهداف جنگ هنوز محقق نشده اند": {
       "reason": "content_duplicate",
@@ -3991,24 +3953,6 @@
     }
   },
   "_event_judge_log": [
-    {
-      "head": "پنتاگون خرید پرینترهای سه بعدی ساخت ایران، چین، روسیه و کره شمالی را ممنوع کرد ⚡️ پنتاگون در چارچوب قانون اختی",
-      "id": "ba1d2e58a0",
-      "match": "",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "t": 1798144607,
-      "verdict": "new",
-      "why": "This is a new policy announcement by the Pentagon regarding 3D printers."
-    },
-    {
-      "head": "پدافند هوایی ارتش یک پهپاد در جنوب جزیره قشم منهدم کرد ⚡️ نیروی پدافند هوایی ارتش با سامانه های بومی و تحت کنت",
-      "id": "b2198cc107",
-      "match": "",
-      "model": "mistral/open-mistral-nemo",
-      "t": 1798155224,
-      "verdict": "new",
-      "why": "پهپاد منهدم شده در جزیره قشم، موضوع جدید"
-    },
     {
       "confirm": "gemini/gemini-3.5-flash-lite:repeat",
       "head": "پوتین: آتش بس میان روسیه و اوکراین به طور کلی رعایت می شود ⚡️ آتش بس کریسمس میان روسیه و اوکراین همچنان پابرجا",
@@ -4544,23 +4488,27 @@
       "t": 1798250645,
       "verdict": "repeat",
       "why": "حمله پهپادی به کویت از عراق"
+    },
+    {
+      "head": "آتش سوزی دو نفتکش متخلف در شرق تنگه هرمز بر اثر برخورد با مین دریایی ⚡️ دو نفتکش متخلف در شرق تنگه هرمز با مین",
+      "id": "4934ea2e9c",
+      "match": "انفجار در دو نفتکش دیگر در تنگه هرمز؛ شمار شناورهای حادثه دیده به چهار فروند رسید",
+      "model": "mistral/open-mistral-nemo",
+      "t": 1798254223,
+      "verdict": "repeat",
+      "why": "نفتکش‌های متخلف در تنگه هرمز، انفجار و آتش‌سوزی"
+    },
+    {
+      "head": "آتش سوزی دو نفتکش متخلف در شرق تنگه هرمز بر اثر برخورد با مین دریایی ⚡️ دو نفتکش متخلف در شرق تنگه هرمز با مین",
+      "id": "4934ea2e9c",
+      "match": "انفجار در دو نفتکش دیگر در تنگه هرمز؛ شمار شناورهای حادثه دیده به چهار فروند رسید",
+      "model": "groq/openai/gpt-oss-20b",
+      "t": 1798254228,
+      "verdict": "repeat",
+      "why": "Same incident, different wording."
     }
   ],
   "_importance_rescue_log": [
-    {
-      "ai": "ai groq/openai/gpt-oss-120b score=3 happened=True scope=world: Lavrov's comment, no concrete decision or impact",
-      "rescued": false,
-      "rule": "below-event-threshold",
-      "t": 1798218279,
-      "title": "لاوروف: غرب تاب رقابت با قدرت های نوظهور را ندارد"
-    },
-    {
-      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: فوتبال لیگ برتر، نتیجه ۲-۲",
-      "rescued": false,
-      "rule": "foreign-local-preselection",
-      "t": 1798218280,
-      "title": "دیدار تیم های نساجی و صنعت نفت"
-    },
     {
       "ai": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=iran_national: دعوی بازیکنان به اردوی تدارکاتی تیم امید اهمیت ملی بالایی ندارد",
       "rescued": false,
@@ -5106,6 +5054,20 @@
       "rule": "strict-source-below-importance(7<10)",
       "t": 1798252387,
       "title": "آق قلا گرم ترین و گرگان سردترین شهر گلستان شد"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: محلی، ترافیک، جرح‌های محدود",
+      "rescued": false,
+      "rule": "below-event-threshold",
+      "t": 1798254213,
+      "title": "برخورد پراید و ساینا در علی آباد کتول چهار مصدوم برجا گذاشت"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Cultural internet recap, not major news",
+      "rescued": false,
+      "rule": "foreign-local-preselection",
+      "t": 1798254214,
+      "title": "Cockroaches, memes and cricket: What got India talking in 2026"
     }
   ],
   "_join_button_cleanup_done": true,
@@ -8680,7 +8642,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1798252310
+    "at": 1798254127
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -8700,8 +8662,8 @@
     "last_status": 422
   },
   "gemini:gemini-3.8-flash": {
-    "disabled_until": 1798252991,
-    "last_failure": 1798252391,
+    "disabled_until": 1798254829,
+    "last_failure": 1798254229,
     "last_status": 429
   },
   "github:openai/gpt-4.1-mini": {
@@ -8715,10 +8677,6 @@
     "last_error": "bad body JSONDecodeError: OK\r\n",
     "last_failure": 1791936876,
     "last_status": 599
-  },
-  "groq:openai/gpt-oss-20b": {
-    "last_quality_failure": 1798252391,
-    "last_status": 422
   },
   "groq:qwen/qwen3-32b": {
     "disabled_until": 1792151656.0,
