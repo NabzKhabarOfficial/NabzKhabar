@@ -1,26 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR GATE gemini/gemini-3.6-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
-      "t": 1798234457
-    },
-    {
-      "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1798234464
-    },
-    {
-      "e": "EDITOR BATCH groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1798234464
-    },
-    {
-      "e": "EDITOR BATCH: 2/2 via gemini/gemini-3.1-flash-lite",
-      "t": 1798234466
-    },
-    {
-      "e": "AI PACE: groq:openai/gpt-oss-120b held 5x, groq:openai/gpt-oss-20b held 3x",
-      "t": 1798234471
-    },
-    {
       "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
       "t": 1798236246
     },
@@ -159,24 +139,44 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-20b held 1x",
       "t": 1798243474
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1798245274
+    },
+    {
+      "e": "EDITOR GATE gemini/gemini-3.8-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
+      "t": 1798245274
+    },
+    {
+      "e": "EDITOR GATE gemini/gemini-3.6-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
+      "t": 1798245278
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1798245287
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-20b held 4x",
+      "t": 1798245320
     }
   ],
   "_ai_pace": {
     "gemini:gemini-3.1-flash-lite": {
       "day": "2026-12-25",
-      "n": 89
+      "n": 91
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-25",
-      "n": 151
+      "n": 154
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-25",
-      "n": 66
+      "n": 67
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-12-25",
-      "n": 65
+      "n": 66
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-26",
@@ -184,7 +184,7 @@
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-12-26",
-      "n": 5
+      "n": 6
     },
     "openrouter:*": {
       "day": "2026-12-25",
@@ -490,19 +490,27 @@
     "2026-12-26": {
       "gemini:gemini-3.1-flash-lite": {
         "429": 0,
-        "calls": 1,
-        "ok": 1,
+        "calls": 3,
+        "ok": 3,
         "other": 0
       },
       "gemini:gemini-3.5-flash-lite": {
         "429": 0,
+        "calls": 4,
+        "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
+        "ok": 3,
+        "other": 1
+      },
+      "gemini:gemini-3.6-flash": {
+        "429": 1,
         "calls": 1,
-        "ok": 1,
+        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
+        "ok": 0,
         "other": 0
       },
       "gemini:gemini-3.8-flash": {
-        "429": 1,
-        "calls": 1,
+        "429": 2,
+        "calls": 2,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "ok": 0,
         "other": 0
@@ -517,34 +525,20 @@
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 5,
+        "calls": 6,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 4,
+        "ok": 5,
         "other": 1
       },
       "mistral:open-mistral-nemo": {
         "429": 0,
-        "calls": 1,
-        "ok": 1,
+        "calls": 3,
+        "ok": 3,
         "other": 0
       }
     }
   },
   "_daily_items": [
-    {
-      "label": "سلامت",
-      "level": 3,
-      "t": 1798068909.799955,
-      "title": "بحران شدید در بیمارستان الرنتیسی غزه با توقف بخش اکسیژن نوزادان",
-      "urgent": false
-    },
-    {
-      "label": "سیاست",
-      "level": 4,
-      "t": 1798070714.9106357,
-      "title": "کاترین پولارد به سرپرست موقت سازمان ملل متحد سوگند خورد",
-      "urgent": false
-    },
     {
       "label": "نظامی",
       "level": 3,
@@ -1188,6 +1182,13 @@
       "t": 1798239879.3684213,
       "title": "دست کم ۱۹ کشته در ازدحام روز کریسمس در نیجریه",
       "urgent": false
+    },
+    {
+      "label": "سیاست",
+      "level": 3,
+      "t": 1798245312.5971844,
+      "title": "ارسال نامه اعتراضی قطر به سازمان ملل علیه ایران",
+      "urgent": false
     }
   ],
   "_digest_last_date": "2026-12-25",
@@ -1276,12 +1277,6 @@
       "topic": "آب و هوا",
       "until": 1798320857.4371202
     },
-    "v5|iran war live: us says iran ‘lying’ about tankers hitting mines in hormuz": {
-      "ok": true,
-      "reason": "ai groq/openai/gpt-oss-120b batch score=8 happened=True scope=world: US refutes Iran mine claims, strategic tension",
-      "topic": "نظامی",
-      "until": 1798245250.641471
-    },
     "v5|kyiv, moscow trade blame over ceasefire violations": {
       "ok": true,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: Status of a major international ceasefire and ongoing war.",
@@ -1293,12 +1288,6 @@
       "reason": "ai gemini/gemini-3.6-flash batch score=7 happened=True scope=world: Official NATO chief statement on Finnish airspace violation amid war.",
       "topic": "نظامی",
       "until": 1798292069.289897
-    },
-    "v5|paul knocked out before farcical ksi confrontation": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.1-flash-lite score=2 happened=True scope=world: رویداد نمایشی و غیرحرفه‌ای در حوزه سرگرمی و ورزش‌های نمایشی.",
-      "topic": "ورزش",
-      "until": 1798243469.4138718
     },
     "v5|pope leo, at christmas, tells humanity to ‘rediscover the meaning of life’": {
       "ok": false,
@@ -1621,12 +1610,6 @@
       "topic": "سلامت",
       "until": 1798275893.9489434
     },
-    "v5|ارتباط بی واسطه با مردم از اصول مورد تأکید رهبر شهید بود": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=False scope=local: Historical description, no concrete event",
-      "topic": "سیاست",
-      "until": 1798245249.4358
-    },
     "v5|اردوغان با دبیرکل سازمان ملل درباره بحران های جهانی گفت وگو کرد": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=world: Phone call about regional developments",
@@ -1929,15 +1912,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=local: سخنرانی امام جمعه درباره ولایت فقیه محلی و کم اهمیت است",
       "topic": "جامعه",
       "until": 1798288537.93295
-    },
-    "v5|بغداد و واشنگتن حمله هوایی به جرف النصر را تکذیب کردند": {
-      "happened": true,
-      "ok": true,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=7 happened=True scope=world: تکذیب حمله هوایی در عراق توسط بغداد و آمریکا",
-      "scope": "world",
-      "score": 7,
-      "topic": "نظامی",
-      "until": 1798243476.178822
     },
     "v5|بقائی حمله تروریستی در پاکستان را محکوم کرد؛ ضرورت همکاری منطقه ای برای مقابله با تروریسم": {
       "ok": false,
@@ -2245,12 +2219,6 @@
       "topic": "جامعه",
       "until": 1798270525.5261855
     },
-    "v5|جان باختن جوان سبزواری در آتش سوزی مرغداری": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b batch score=2 happened=True scope=local: local fire death, limited impact",
-      "topic": "حادثه",
-      "until": 1798245250.633475
-    },
     "v5|جان باختن مرد ۷۰ ساله دنایی بر اثر مسمومیت با گاز مونوکسیدکربن در چادر": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=1 happened=True scope=local: حادثه محلی و مرگ یک فرد در روستا",
@@ -2556,12 +2524,6 @@
       "reason": "ai gemini/gemini-3.1-flash-lite score=1 happened=True scope=local: گزارش محلی از مراسم مذهبی اعتکاف در شهرستان ری",
       "topic": "جامعه",
       "until": 1798310056.545485
-    },
-    "v5|روایت مهر از اجتماع شبانه ۲۹۹ مردم تالش در شب شهادت حضرت زینب(س)": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=1 happened=True scope=local: Local religious gathering, no broader significance",
-      "topic": "جامعه",
-      "until": 1798245248.7290049
     },
     "v5|روایت ۳۰۰ شب حضور حماسی مردم ولایی سلماس در سنگر خیابان": {
       "ok": false,
@@ -3208,6 +3170,15 @@
       "topic": "جامعه",
       "until": 1798272999.8769963
     },
+    "v5|نامه ادعایی قطر علیه ایران به سازمان ملل و شورای امنیت": {
+      "happened": true,
+      "ok": true,
+      "reason": "ai gemini/gemini-3.5-flash-lite score=8 happened=True scope=world: اقدام رسمی قطر علیه ایران در سازمان ملل",
+      "scope": "world",
+      "score": 8,
+      "topic": "نظامی",
+      "until": 1798331687.6109545
+    },
     "v5|نایب رئیس کمیسیون اقتصادی مجلس: آثار برنامه های انرژی بر تولید اصفهان باید بررسی شود": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite score=2 happened=True scope=local: Routine remarks by a local MP regarding regional industrial energy policies.",
@@ -3459,6 +3430,12 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=3 happened=True scope=local: تشییع جنازه جزو رویدادهای محلی و کم‌ا اهمیت برای سطح ملی است.",
       "topic": "جامعه",
       "until": 1798274134.185739
+    },
+    "v5|چرا مداخله در چرخه فساد هیچگاه از سطح اقدامات پراکنده و واکنشی فراتر نرفته است؟": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=iran_national: Report recommends independent anti-corruption body",
+      "topic": "سیاست",
+      "until": 1798331674.184435
     },
     "v5|چهار نفر در تصادف دو پژو در محور آزادشهر مصدوم شدند": {
       "ok": false,
@@ -3790,6 +3767,12 @@
       "topic": "سیاست",
       "until": 1798329839.2045271
     },
+    "v5|۳۰۰ شب عهد با ایران؛ مردم دیار سلطان میدان را خالی نکردند": {
+      "ok": false,
+      "reason": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=local: مراسم محلی و استانی درباره وفاداری مردمی، فاقد اهمیت ملی.",
+      "topic": "جامعه",
+      "until": 1798331686.7025223
+    },
     "v5|۳۰۰ شب پایداری و مقاومت در تنکابن": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: محلی، اعتراض به خونخواهی رهبر",
@@ -3801,12 +3784,6 @@
       "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Local nightly protest, no national significance",
       "topic": "جامعه",
       "until": 1798320846.9360282
-    },
-    "v5|۵ قابلیت جدید که این ماه به گوشی های اندرویدی آمدند": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: به‌روزرسانی اندروید، اثر محدود بر کاربران",
-      "topic": "فناوری",
-      "until": 1798245248.2102926
     },
     "v5|۶۰ ثانیه با خراسان شمالی؛ از صادرات به افغانستان تا ۴۹ طرح ورزشی نیمه تمام": {
       "ok": false,
@@ -3954,16 +3931,6 @@
     }
   },
   "_event_judge_log": [
-    {
-      "confirm": "gemini/gemini-3.1-flash-lite:repeat",
-      "head": "دوام نسبی آتش بس کریسمس میان اوکراین و روسیه ⚡️ آتش بس موقت ۴۸ ساعته میان اوکراین و روسیه با وجود گزارش هایی ا",
-      "id": "9a1f3d534a",
-      "match": "آغاز آتش بس دو روزه میان اوکراین و روسیه همراه با هشدار متقابل طرفین",
-      "model": "mistral/open-mistral-nemo",
-      "t": 1798142770,
-      "verdict": "repeat",
-      "why": "آتش‌بس موقت ۴۸ساعته اوکراین-روسیه تکرار"
-    },
     {
       "confirm": "mistral/open-mistral-nemo:repeat",
       "head": "روسیه و اوکراین با آتش بس ۴۸ساعته در روز کریسمس آغاز به مذاکره کردند ⚡️ پس از موج حمله موشکی و پهپادی روسیه که",
@@ -4510,23 +4477,18 @@
       "t": 1798239877,
       "verdict": "new",
       "why": "ازدحام جمعیت در کریسمس نیجریه"
+    },
+    {
+      "head": "ارسال نامه اعتراضی قطر به سازمان ملل علیه ایران ⚡️ وزارت امور خارجه قطر با ارسال نامه ای به سازمان ملل متحد و ",
+      "id": "63de097634",
+      "match": "",
+      "model": "mistral/open-mistral-nemo",
+      "t": 1798245311,
+      "verdict": "new",
+      "why": "نفتکش جدید و موضوع نامه اعتراضی قطر"
     }
   ],
   "_importance_rescue_log": [
-    {
-      "ai": "ai groq/openai/gpt-oss-120b score=1 happened=True scope=local: نتیجه لیگ بسکتبال بانوان، خبر ورزشی محلی",
-      "rescued": false,
-      "rule": "foreign-local-preselection",
-      "t": 1798214652,
-      "title": "برد استقلال و سپاهان در هفته هشتم لیگ بسکتبال بانوان"
-    },
-    {
-      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: مراسم یادبود، حضور چهره‌های سیاسی",
-      "rescued": false,
-      "rule": "local-routine-low-value",
-      "t": 1798214652,
-      "title": "مراسم یادبود آیت الله سید محسن خرازی"
-    },
     {
       "ai": "ai gemini/gemini-3.1-flash-lite score=3 happened=True scope=iran_national: صعود به مرحله حذفی مسابقات اسنوکر قهرمانی آسیا اهمیت ملی ندارد.",
       "rescued": false,
@@ -5072,119 +5034,26 @@
       "rule": "foreign-local-preselection",
       "t": 1798243464,
       "title": "سه سال پنهان کاری و دروغ؛ راز قتل یک زن در بریتانیا چگونه فاش شد؟"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=iran_national: Report recommends independent anti-corruption body",
+      "rescued": false,
+      "rule": "routine-statement",
+      "t": 1798245274,
+      "title": "چرا مداخله در چرخه فساد هیچگاه از سطح اقدامات پراکنده و واکنشی فراتر نرفته است؟"
+    },
+    {
+      "ai": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=local: مراسم محلی و استانی درباره وفاداری مردمی، فاقد اهمیت ملی.",
+      "rescued": false,
+      "rule": "local-routine-low-value",
+      "t": 1798245286,
+      "title": "۳۰۰ شب عهد با ایران؛ مردم دیار سلطان میدان را خالی نکردند"
     }
   ],
   "_join_button_cleanup_done": true,
   "_mistral_nemo_purge_v1": 1792089848,
   "_mistral_nemo_purge_v2": 1792091005,
   "_published_heads": [
-    {
-      "h": [
-        "اخر",
-        "بر",
-        "برج",
-        "دستکم",
-        "دمکرتک",
-        "سل",
-        "شدد",
-        "وقع",
-        "پتخت",
-        "چند",
-        "کنشس",
-        "کنگ",
-        "گذشت"
-      ],
-      "t": 1798196759.9003823,
-      "title": "دستکم ۱۱۵ کشته در پی وقوع سیل در کینشاسا ⚡️ باران های شدید و سیل چند روز اخیر در کینشاسا، پایتخت جمهوری دموکراتیک کنگو، "
-    },
-    {
-      "h": [
-        "ابد",
-        "اجر",
-        "اطلعت",
-        "امدگ",
-        "تسع",
-        "تشکند",
-        "تکد",
-        "حقق",
-        "خرج",
-        "ددر",
-        "سزم",
-        "شنگ",
-        "ضدتررسم",
-        "عض",
-        "غرب",
-        "معن",
-        "همکر",
-        "وزرت",
-        "کظم",
-        "کمت"
-      ],
-      "t": 1798198501.9981527,
-      "title": "آمادگی ایران برای توسعه همکاری های امنیتی و ضدتروریسم با سازمان شانگهای ⚡️ کاظم غریب آبادی، معاون امور حقوقی و بین الملل"
-    },
-    {
-      "h": [
-        "اسمعل",
-        "امزش",
-        "انجم",
-        "برن",
-        "ترر",
-        "تم",
-        "جذب",
-        "حمس",
-        "دخلت",
-        "دد",
-        "دفتر",
-        "سبق",
-        "عمل",
-        "عملت",
-        "محل",
-        "مسد",
-        "ندشتند",
-        "هن"
-      ],
-      "t": 1798198532.9532514,
-      "title": "رئیس سابق موساد: ترور هنیه در تهران توسط عوامل محلی آموزش دیده انجام شد ⚡️ دیوید بارنئا، رئیس سابق موساد، اعلام کرد که ت"
-    },
-    {
-      "h": [
-        "الت",
-        "خبرپختنخ",
-        "خرج",
-        "سخنگ",
-        "شدت",
-        "محکم",
-        "محکمت",
-        "مسلحن",
-        "وزرت",
-        "پکست"
-      ],
-      "t": 1798200356.6827638,
-      "title": "محکومیت حمله مسلحانه در پاکستان ⚡️ سخنگوی وزارت امور خارجه حمله مسلحانه در ایالت خیبرپختونخوای پاکستان را به شدت محکوم ک"
-    },
-    {
-      "h": [
-        "اتش",
-        "ادسن",
-        "اعزم",
-        "برق",
-        "تسس",
-        "سز",
-        "شرکت",
-        "متعلق",
-        "منجر",
-        "مهب",
-        "نرک",
-        "نرگ",
-        "نشن",
-        "وقع",
-        "کن",
-        "کنز"
-      ],
-      "t": 1798200430.7992876,
-      "title": "انفجار مهیب در نیروگاه برق نیویورک و وقوع آتش سوزی ⚡️ انفجار مهیبی در یک نیروگاه برق متعلق به شرکت کان ادیسون در منطقه ک"
-    },
     {
       "h": [
         "است",
@@ -5559,6 +5428,26 @@
       ],
       "t": 1798239879.3588116,
       "title": "دست کم ۱۹ کشته در ازدحام روز کریسمس در نیجریه ⚡️ پلیس نیجریه اعلام کرد در پی ازدحام جمعیت در شهر کالابار دست کم ۱۹ نفر ج"
+    },
+    {
+      "h": [
+        "ارسل",
+        "اعترض",
+        "الشمل",
+        "خرج",
+        "سزم",
+        "شر",
+        "قطر",
+        "متحد",
+        "متهم",
+        "ملل",
+        "نفتکش",
+        "نم",
+        "وزرت",
+        "گز"
+      ],
+      "t": 1798245312.5856586,
+      "title": "ارسال نامه اعتراضی قطر به سازمان ملل علیه ایران ⚡️ وزارت امور خارجه قطر با ارسال نامه ای به سازمان ملل متحد و شورای امنی"
     }
   ],
   "_published_incidents": [
@@ -5892,184 +5781,6 @@
   ],
   "_published_incidents_v2": true,
   "_published_stories": [
-    {
-      "k": [
-        "اتهم",
-        "انگلس",
-        "بزدشت",
-        "تج",
-        "تحت",
-        "تررسم",
-        "تعقب",
-        "حکم",
-        "دفع",
-        "رس",
-        "صدر",
-        "فعلت",
-        "متهم",
-        "مسلح",
-        "مسک",
-        "مشرکت",
-        "وزر",
-        "ولس",
-        "پشن"
-      ],
-      "t": 1798112254.0320086,
-      "title": "روسیه وزیر دفاع پیشین انگلیس را به تروریسم متهم کرد ⚡️ مسکو برای بن والاس، وزیر دفاع پیشین انگلیس حکم بازداشت صادر کرد. "
-    },
-    {
-      "k": [
-        "اصبت",
-        "امز",
-        "انجم",
-        "اهدف",
-        "اکرن",
-        "برد",
-        "بلستک",
-        "تد",
-        "تلد",
-        "تن",
-        "تکذب",
-        "جمهر",
-        "حمل",
-        "دخل",
-        "دد",
-        "دفع",
-        "رس",
-        "زلنسک",
-        "سخت",
-        "شرکت",
-        "فر",
-        "فصل",
-        "فنر",
-        "مسک",
-        "مشخص",
-        "مشک",
-        "معن",
-        "مفقت",
-        "نخستن",
-        "نم",
-        "نکرد",
-        "هنز",
-        "وزن",
-        "ولدمر",
-        "پنت",
-        "کت",
-        "کشر",
-        "کلهک"
-      ],
-      "t": 1798112294.6790197,
-      "title": "نخستین حمله موفقیت آمیز موشک بالستیک ساخت اوکراین ⚡️ ولودیمیر زلنسکی، رئیس جمهور اوکراین اعلام کرد که موشک بالستیک ساخت "
-    },
-    {
-      "k": [
-        "اتش",
-        "ارپ",
-        "اغز",
-        "اند",
-        "اکرن",
-        "بن",
-        "تمدد",
-        "جنگ",
-        "خستر",
-        "درخست",
-        "رس",
-        "رهبر",
-        "زمن",
-        "شدند",
-        "مذکر",
-        "مربط",
-        "مرحل",
-        "مشترک",
-        "مشرکت",
-        "مقت",
-        "نخستن",
-        "هجدهم"
-      ],
-      "t": 1798113967.884058,
-      "title": "درخواست رهبران اروپا برای تمدید آتش بس اوکراین ⚡️ رهبران اروپا هم زمان با آغاز نخستین مرحله آتش بس موقت میان روسیه و اوک"
-    },
-    {
-      "k": [
-        "اثر",
-        "انفجر",
-        "حل",
-        "دهلر",
-        "رست",
-        "سمد",
-        "شدند",
-        "شهرست",
-        "مصدم",
-        "من",
-        "نفر",
-        "گذشت"
-      ],
-      "t": 1798114000.7534645,
-      "title": "انفجار مین در دهلران دو مصدوم بر جای گذاشت ⚡️ دو نفر بر اثر انفجار مین در حوالی روستای سمیده شهرستان دهلران مصدوم شدند."
-    },
-    {
-      "k": [
-        "اسنت",
-        "اطلع",
-        "انفجر",
-        "تعدد",
-        "تنکر",
-        "حدث",
-        "خدم",
-        "سحل",
-        "شدد",
-        "طبق",
-        "طرف",
-        "عرب",
-        "عض",
-        "عمن",
-        "مجرح",
-        "مربط",
-        "منبع",
-        "وقع",
-        "کشت"
-      ],
-      "t": 1798114034.1013799,
-      "title": "انفجار شدید در سواحل عمان ⚡️ منابع اوسینت از وقوع یک انفجار شدید در سواحل عمان خبر دادند. ▫️ طبق اطلاعات منابع عربی، یک "
-    },
-    {
-      "k": [
-        "اتهم",
-        "اعدم",
-        "افزش",
-        "برنم",
-        "برکنرشد",
-        "بزگردد",
-        "بزگشت",
-        "بشرت",
-        "بنگلدش",
-        "تبعد",
-        "تنش",
-        "تکنن",
-        "جنت",
-        "حسن",
-        "حکم",
-        "دد",
-        "درگر",
-        "دست",
-        "سس",
-        "شخ",
-        "شنب",
-        "طرح",
-        "قصد",
-        "محکم",
-        "نخست",
-        "نفر",
-        "نمبر",
-        "هند",
-        "وجد",
-        "وزر",
-        "کشت",
-        "کشرش"
-      ],
-      "t": 1798114053.341557,
-      "title": "طرح بازگشت شیخ حسینه به بنگلادش با وجود حکم اعدام ⚡️ شیخ حسینه، نخست وزیر برکنارشده بنگلادش که بیش از دو سال در هند در ت"
-    },
     {
       "k": [
         "است",
@@ -8252,6 +7963,52 @@
       ],
       "t": 1798239879.3488925,
       "title": "دست کم ۱۹ کشته در ازدحام روز کریسمس در نیجریه ⚡️ پلیس نیجریه اعلام کرد در پی ازدحام جمعیت در شهر کالابار دست کم ۱۹ نفر ج"
+    },
+    {
+      "k": [
+        "ار",
+        "ارسل",
+        "اعترض",
+        "اقدم",
+        "الشمل",
+        "الملل",
+        "امر",
+        "امنت",
+        "امنتش",
+        "انجم",
+        "انچ",
+        "تقف",
+        "تکد",
+        "جهت",
+        "حفظت",
+        "حمل",
+        "خرج",
+        "خستر",
+        "خصمن",
+        "خند",
+        "دح",
+        "دند",
+        "سزم",
+        "شر",
+        "فر",
+        "قطر",
+        "قنن",
+        "لزم",
+        "متحد",
+        "متهم",
+        "محفظ",
+        "ملل",
+        "منفع",
+        "نفتکش",
+        "نقض",
+        "نم",
+        "نمد",
+        "همسگ",
+        "وزرت",
+        "گز"
+      ],
+      "t": 1798245312.5740013,
+      "title": "ارسال نامه اعتراضی قطر به سازمان ملل علیه ایران ⚡️ وزارت امور خارجه قطر با ارسال نامه ای به سازمان ملل متحد و شورای امنی"
     }
   ],
   "_telegram_errors": [
@@ -8865,7 +8622,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1798243288
+    "at": 1798245093
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -8879,14 +8636,19 @@
     "last_failure": 1791935762,
     "last_status": 402
   },
+  "gemini:gemini-3.5-flash-lite": {
+    "disabled_until": 1798245616.0,
+    "last_failure": 1798245316,
+    "last_status": 503
+  },
   "gemini:gemini-3.6-flash": {
-    "disabled_until": 1798243759.0,
-    "last_failure": 1798243459,
-    "last_status": 599
+    "disabled_until": 1798245878,
+    "last_failure": 1798245278,
+    "last_status": 429
   },
   "gemini:gemini-3.8-flash": {
-    "disabled_until": 1798244040,
-    "last_failure": 1798243440,
+    "disabled_until": 1798245874,
+    "last_failure": 1798245274,
     "last_status": 429
   },
   "github:openai/gpt-4.1-mini": {
