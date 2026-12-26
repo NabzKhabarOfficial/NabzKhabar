@@ -1,10 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR GATE gemini/gemini-3.1-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=15)",
-      "t": 1798288534
-    },
-    {
       "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
       "t": 1798288538
     },
@@ -125,46 +121,50 @@
       "t": 1798292192
     },
     {
-      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
-      "t": 1798293711
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
+      "t": 1798294086
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m2z997apea7tvg54y2e1wwnw` service tier `on_demand` on requests pe",
+      "t": 1798294087
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1798294087
     },
     {
       "e": "EDITOR GATE gemini/gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=15)",
-      "t": 1798293726
+      "t": 1798294102
     },
     {
       "e": "EDITOR GATE gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=15)",
-      "t": 1798293741
+      "t": 1798294117
     },
     {
       "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1798293742
+      "t": 1798294118
     },
     {
       "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1798293749
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1798293750
+      "t": 1798294123
     },
     {
       "e": "EDITOR BATCH groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1798293754
+      "t": 1798294131
     },
     {
-      "e": "EDITOR BATCH: 8/8 via gemini/gemini-3.5-flash-lite",
-      "t": 1798293762
+      "e": "EDITOR BATCH: 6/6 via gemini/gemini-3.1-flash-lite",
+      "t": 1798294133
     },
     {
-      "e": "AI PACE: groq:openai/gpt-oss-20b held 8x",
-      "t": 1798293813
+      "e": "AI PACE: groq:openai/gpt-oss-20b held 7x",
+      "t": 1798294175
     }
   ],
   "_ai_pace": {
     "gemini:gemini-3.1-flash-lite": {
       "day": "2026-12-26",
-      "n": 41
+      "n": 40
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-26",
@@ -172,11 +172,11 @@
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-26",
-      "n": 27
+      "n": 28
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-12-26",
-      "n": 24
+      "n": 25
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-26",
@@ -490,9 +490,9 @@
     "2026-12-26": {
       "gemini:gemini-3.1-flash-lite": {
         "429": 0,
-        "calls": 58,
+        "calls": 57,
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 56,
+        "ok": 55,
         "other": 2
       },
       "gemini:gemini-3.5-flash-lite": {
@@ -512,26 +512,26 @@
       },
       "gemini:gemini-3.8-flash": {
         "429": 16,
-        "calls": 26,
+        "calls": 27,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
         "ok": 0,
-        "other": 10
+        "other": 11
       },
       "groq:openai/gpt-oss-120b": {
-        "429": 7,
+        "429": 9,
         "calls": 56,
         "last_429": "{\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m2z997apea7tvg54y2e1wwnw` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need ",
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 39,
-        "other": 10
+        "ok": 36,
+        "other": 11
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
         "calls": 57,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 37,
-        "other": 20
+        "ok": 38,
+        "other": 19
       },
       "mistral:ministral-8b-latest": {
         "429": 3,
@@ -541,10 +541,10 @@
         "other": 0
       },
       "mistral:open-mistral-nemo": {
-        "429": 28,
-        "calls": 86,
+        "429": 27,
+        "calls": 84,
         "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "ok": 58,
+        "ok": 57,
         "other": 0
       },
       "openrouter:google/gemma-4-26b-a4b-it:free": {
@@ -582,34 +582,6 @@
     }
   },
   "_daily_items": [
-    {
-      "label": "سیاست",
-      "level": 4,
-      "t": 1798121172.6670544,
-      "title": "عراقچی: هیچ تحریمی نمی تواند ایران را وادار به تسلیم کند",
-      "urgent": false
-    },
-    {
-      "label": "سیاست",
-      "level": 4,
-      "t": 1798121199.1906774,
-      "title": "سفر وزیر دفاع عربستان به پکن در بحبوحه تحولات یمن",
-      "urgent": false
-    },
-    {
-      "label": "سیاست",
-      "level": 4,
-      "t": 1798121222.490433,
-      "title": "هشدار مقام اطلاعاتی: شروط ۱۱گانه ایران برای مذاکره ثابت نیست",
-      "urgent": false
-    },
-    {
-      "label": "نظامی",
-      "level": 3,
-      "t": 1798121235.3049536,
-      "title": "ممنوعیت واردات و فروش پهپادها و دوربین های تغییرنام یافته شرکت دی جی آی در آمریکا",
-      "urgent": false
-    },
     {
       "label": "سیاست",
       "level": 4,
@@ -1157,17 +1129,17 @@
       "urgent": false
     },
     {
-      "label": "خبر",
-      "level": 4,
-      "t": 1798293784.0584068,
-      "title": "سفر نیمه کاره هیئت بلندپایه عراقی به تهران پس از تنش ها و تهدید کتائب حزب الله",
+      "label": "حادثه",
+      "level": 5,
+      "t": 1798294141.7267675,
+      "title": "سقوط بالگرد نظامی در سودان جنوبی با ۱۵ کشته",
       "urgent": false
     },
     {
-      "label": "نظامی",
+      "label": "اقتصاد",
       "level": 4,
-      "t": 1798293812.3953066,
-      "title": "پرواز جنگنده در آسمان بغداد هم زمان با تشدید تدابیر امنیتی",
+      "t": 1798294174.2809656,
+      "title": "افزایش ۴۰ درصدی ضریب حقوق کارمندان دولت در لایحه بودجه",
       "urgent": false
     }
   ],
@@ -1181,9 +1153,9 @@
     },
     "v5|6 changes coming to android phones in 2027": {
       "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=1 happened=False scope=world: بررسی و پیش‌بینی تغییرات آینده سیستم‌عامل اندروید؛ مقالات بررسی محصول.",
+      "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=False scope=world: Speculative tech article about future features, not a concrete event.",
       "topic": "فناوری",
-      "until": 1798380162.1818328
+      "until": 1798380533.4958022
     },
     "v5|as trump again threatens iran, what are the war’s prospects in 2027?": {
       "ok": false,
@@ -1229,9 +1201,9 @@
     },
     "v5|england captain root returns after injury scare": {
       "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=2 happened=True scope=world: بازگشت کاپیتان کریکت انگلستان پس از ترس مصدومیت؛ رویداد غیرسرنوشت ساز ورزشی.",
+      "reason": "ai gemini/gemini-3.1-flash-lite batch score=1 happened=True scope=world: Minor sports update regarding an individual player's injury status.",
       "topic": "ورزش",
-      "until": 1798380162.154436
+      "until": 1798380533.484676
     },
     "v5|ex pm hasina to return to bangladesh on monday": {
       "ok": true,
@@ -1304,18 +1276,6 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: Major military escalation and casualties in an active war zone.",
       "topic": "نظامی",
       "until": 1798365962.4251158
-    },
-    "v5|russia says ceasefire holding as both sides report thousands of violations": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.1-flash-lite batch score=9 happened=True scope=world: Major military escalation and ceasefire violations in an active war zone.",
-      "topic": "نظامی",
-      "until": 1798293921.0075567
-    },
-    "v5|south african fitness influencer sbahle mpisane found stabbed to death": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=1 happened=True scope=world: قتل اینفلوئنسر ورزشی؛ اخبار افراد مشهور و سبک زندگی جزو خبرهای رده اول نیست.",
-      "topic": "جامعه",
-      "until": 1798380162.1287653
     },
     "v5|south african influencer sbahle mpisane, 33, found dead in johannesburg": {
       "ok": false,
@@ -1458,12 +1418,6 @@
       "topic": "سلامت",
       "until": 1798355185.927419
     },
-    "v5|آمادگی کامل یگان حفاظت هواپیمایی سپاه مرکزی برای صیانت از امنیت کشور": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=False scope=local: بیانیه مناسبتی و آمادگی نهاد نظامی، خبر درجه یک نیست",
-      "topic": "نظامی",
-      "until": 1798293912.1884263
-    },
     "v5|آهن موجود در خون انسان از انفجار ستاره های مرده ساخته شده است؛ بدن ما حامل بقایای میلیاردها سال تاریخ کیهان است": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=1 happened=False scope=world: Scientific educational content, not a news event.",
@@ -1482,11 +1436,17 @@
       "topic": "نظامی",
       "until": 1798295643.0432558
     },
+    "v5|ابتلای دانش آموزان به سرماخوردگی و آنفلوآنزا در سامانه ثبت می شود": {
+      "ok": false,
+      "reason": "ai gemini/gemini-3.5-flash-lite score=3 happened=True scope=iran_national: ثبت روزانه سرماخوردگی دانش‌آموزان در مدارس، خبر روزمره و روتین اداری است.",
+      "topic": "سلامت",
+      "until": 1798380530.7414453
+    },
     "v5|ابراهیم نوروزی دستگردی معاون نظارت بیمه مرکزی شد": {
       "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=iran_national: انتصاب مدیر میانی دولتی اهمیت ملی و درجه یک ندارد",
-      "topic": "اقتصاد",
-      "until": 1798380149.1854873
+      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=iran_national: نقش مهم در نظارت بیمه، اما تأثیر محدود.",
+      "topic": "سیاست",
+      "until": 1798380487.0863073
     },
     "v5|ابلاغ ضوابط جدید فعالیت آزمایشگاه های ارائه دهنده خدمات پژوهشی": {
       "ok": false,
@@ -1697,6 +1657,12 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=local: خبر محلی و آمار سفرهای دریایی کیش اهمیت ملی ندارد",
       "topic": "اقتصاد",
       "until": 1798376679.1427124
+    },
+    "v5|افزایش ۴۰ درصدی ضریب حقوق کارمندان دولت/ حداقل دریافتی کارکنان چقدر شد؟": {
+      "ok": true,
+      "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=iran_national: Official government decision on national budget and public sector salaries.",
+      "topic": "اقتصاد",
+      "until": 1798380533.4712076
     },
     "v5|افزایش ۵۰ هکتاری محدوده شهری جوادآباد در طرح جامع جدید": {
       "ok": false,
@@ -1925,9 +1891,9 @@
     },
     "v5|بم ۲۳ سال پس از زلزله": {
       "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=2 happened=True scope=local: سالگرد زلزله و مراسم یادبود محلی؛ اخبار مراسم و سالگرد کم اهمیت است.",
+      "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=True scope=local: Anniversary ceremony of a past event is not first-tier news.",
       "topic": "جامعه",
-      "until": 1798380162.1195138
+      "until": 1798380533.437501
     },
     "v5|بم؛ فاجعه ای که از گسل های پنهان و اهمیت زیرساخت های امدادی پرده برداشت": {
       "ok": false,
@@ -2037,12 +2003,6 @@
       "topic": "جامعه",
       "until": 1798306440.2706308
     },
-    "v5|تردد خودروهای مناطق آزاد در استان ها نیازمند مجوز قانونی است": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-20b score=3 happened=True scope=iran_national: Policy change on free zone vehicle movement",
-      "topic": "سیاست",
-      "until": 1798293878.998342
-    },
     "v5|ترینیداد و توباگو دیپلمات هایش را از کوبا خارج می کند": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-120b score=3 happened=True scope=world: دولت کوچک، تأثیر محدود بر روابط بین‌المللی",
@@ -2099,9 +2059,9 @@
     },
     "v5|تعیین تکلیف تعهدات ارزی منقضی شده صادراتی": {
       "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=3 happened=False scope=iran_national: اعلام بسته سیاستی در آینده و فرمایشی است",
+      "reason": "ai groq/openai/gpt-oss-20b score=3 happened=False scope=iran_national: Policy announcement on expired export FX commitments, pending implementation.",
       "topic": "اقتصاد",
-      "until": 1798380150.3206546
+      "until": 1798380487.7288966
     },
     "v5|تغییر یک درصدی آمار/مصرف گاز بخش خانگی معادل ۷۸ درصد تولید کشور شد": {
       "ok": false,
@@ -2121,12 +2081,6 @@
       "topic": "جامعه",
       "until": 1798365962.4595525
     },
-    "v5|تنش ایران و عراق؛ گزارش ها از سفر نیمه کاره هیئت بلندپایه عراقی به تهران": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.1-flash-lite score=8 happened=True scope=world: تنش دیپلماتیک و امنیتی میان ایران و عراق در سطح عالی",
-      "topic": "سیاست",
-      "until": 1798380141.8046186
-    },
     "v5|توافق ایران و دانشگاه سیچوان چین برای توسعه همکاری های علمی و دانشگاهی": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=True scope=iran_national: Routine diplomatic meeting and academic cooperation agreement.",
@@ -2145,12 +2099,6 @@
       "topic": "فناوری",
       "until": 1798373114.2277172
     },
-    "v5|توصیه حداد عادل به تجمعات شبانه: کاری کنید از همه اقشار در تجمعات بیایند": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.1-flash-lite score=2 happened=True scope=iran_national: اظهارات و توصیه‌های سیاسی یک مقام مسئول، فاقد ارزش خبری فوری است.",
-      "topic": "سیاست",
-      "until": 1798293909.3061533
-    },
     "v5|توقف موقت دریافت عوارض ۱۰ درصدی ناوگان خارجی": {
       "ok": false,
       "reason": "ai openrouter/openrouter/free batch score=2 happened=False scope=local: پیشنهاد استانی ارسال‌شده به تهران",
@@ -2168,12 +2116,6 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=True scope=iran_national: Denial of rumors regarding a high-ranking official is not a major event.",
       "topic": "سیاست",
       "until": 1798318766.7859228
-    },
-    "v5|تکلیف تردد خودروهای مناطق آزاد پس از پایان مجوزهای جنگی مشخص شد": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=3 happened=True scope=iran_national: اظهارات وزیر اقتصاد درباره پایان اعتبار مجوز تردد خودروهای مناطق آزاد",
-      "topic": "اقتصاد",
-      "until": 1798293898.9275868
     },
     "v5|تیراندازی در نزدیکی کاخ نخست وزیری لبنان": {
       "ok": true,
@@ -2474,12 +2416,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=world: تلاش برای ترور مقام ارشد رژیم صهیونیستی رویداد مهم امنیتی است.",
       "topic": "نظامی",
       "until": 1798311868.2449555
-    },
-    "v5|رشد ۳.۷ درصدی شاخص کل بورس در نخستین روز اجرای دامنه نوسان ۵ درصدی / ورود ۴.۳ همت پول حقیقی به بازار سهام": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=iran_national: رشد مهم شاخص کل بورس و ورود حجم بالای پول حقیقی به بازار.",
-      "topic": "اقتصاد",
-      "until": 1798380162.1726432
     },
     "v5|رصد ناو آمریکا در نزدیکی سواحل کوبا همزمان با افزایش گمانه زنی ها درباره حمله نظامی": {
       "ok": false,
@@ -3111,6 +3047,12 @@
       "topic": "جامعه",
       "until": 1798371343.859959
     },
+    "v5|مدیرکل صمت گیلان: ۱۸۲ مصوبه کارگری تسهیل یا رفع موانع اجرایی شده است": {
+      "ok": false,
+      "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=local: خبر استانی و جلسه محلی کارگروه تسهیل تولید گیلان اهمیت ملی ندارد",
+      "topic": "اقتصاد",
+      "until": 1798380523.1284516
+    },
     "v5|مدیرکل منابع طبیعی استان: گردشگری، موجب تخریب پارک های جنگلی گیلان نشود/ احداث پارک زندگی": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-120b score=1 happened=True scope=local: بی‌اهمیت ملی، فقط اظهار نظر محلی",
@@ -3159,23 +3101,11 @@
       "topic": "حادثه",
       "until": 1798304728.1699939
     },
-    "v5|مسکو: برای ایده «cis+۱» پزشکیان ارزش زیادی قائل و آن را بررسی می کنیم": {
-      "ok": true,
-      "reason": "ai groq/openai/gpt-oss-20b score=7 happened=True scope=world: موسسه روسی به ایده «CIS+۱» اهمیت می‌دهد",
-      "topic": "سیاست",
-      "until": 1798380142.4066813
-    },
     "v5|مسکو: نیروگاه حرارتی شماره ۴ کی یف هدف قرار گرفت": {
       "ok": true,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=8 happened=True scope=world: حمله نظامی روسیه به زیرساخت انرژی در جنگ اوکراین.",
       "topic": "نظامی",
       "until": 1798358701.4931803
-    },
-    "v5|مشاور قالیباف: ترامپ و آیزنکوت برای ترور سطح بالای مقامات ایران توافق کرده اند": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=False scope=iran_national: Speculative analysis by an advisor, not an official government decision.",
-      "topic": "سیاست",
-      "until": 1798293920.9976482
     },
     "v5|مصرف روزانه گاز قزوین به حدود ۱۳ میلیون متر مکعب رسید": {
       "ok": false,
@@ -3200,12 +3130,6 @@
       "reason": "ai gemini/gemini-3.1-flash-lite score=2 happened=True scope=iran_national: اظهارات کلی و تکراری معاون رئیس‌جمهور درباره اهمیت انرژی در امنیت ملی.",
       "topic": "اقتصاد",
       "until": 1798297456.1415467
-    },
-    "v5|معاون رییس جمهور: کاهش ۲۰ درصدی مصرف گاز خانگی سبب توقف مازوت سوزی نیروگاه ها می شود": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=3 happened=False scope=iran_national: اظهارنظر و شرط‌گذاری مقام دولتی درباره کاهش مصرف گاز و مازوت‌سوزی.",
-      "topic": "اقتصاد",
-      "until": 1798380162.16333
     },
     "v5|معاون وزیر دفاع بشار اسد و پسرش دستگیر شدند": {
       "ok": true,
@@ -3285,12 +3209,6 @@
       "topic": "حادثه",
       "until": 1798347884.6871078
     },
-    "v5|نتانیاهو مخفیانه چیزی را امضا کرد که علنا درباره غزه رد می کند": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: Report on a signed international agreement by a head of government.",
-      "topic": "سیاست",
-      "until": 1798293921.01746
-    },
     "v5|نجات ۱۸ فرد گمشده در تالاب حیات وحش میانکاله بهشهر": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=True scope=local: Local rescue operation, does not meet national or international significance criteria.",
@@ -3315,17 +3233,11 @@
       "topic": "اقتصاد",
       "until": 1798310073.7838976
     },
-    "v5|نساجی در وطنی از شکست گریخت/ توقف صنعت نفت در شب بازگشت سرخ پوشان": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=3 happened=True scope=local: نتیجه بازی معمولی لیگ برتر فوتبال، اهمیت ملی ندارد",
-      "topic": "ورزش",
-      "until": 1798293900.206705
-    },
     "v5|نشاط و سلامت در زنجان با ورزش همگانی توسعه می یابد": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite score=1 happened=True scope=local: خبر محلی و استانی درباره برنامه‌های ورزشی عمومی در زنجان.",
       "topic": "ورزش",
-      "until": 1798380154.3367748
+      "until": 1798380518.4706626
     },
     "v5|نشت گاز ویلایی در تنکابن جان ۲ نفر را گرفت": {
       "ok": false,
@@ -3382,10 +3294,10 @@
       "until": 1798374899.3700473
     },
     "v5|هم زمان با تشدید تدابیر امنیتی؛ پرواز جنگنده در آسمان بغداد": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=8 happened=True scope=world: پرواز جنگنده در آسمان بغداد و تشدید تدابیر امنیتی؛ تحولات امنیتی منطقه بحرانی.",
+      "ok": false,
+      "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=True scope=world: Routine security measures and flight without specific incident or attack.",
       "topic": "نظامی",
-      "until": 1798380162.146093
+      "until": 1798380533.4601772
     },
     "v5|همایش ملی «نقش ملت مبعوث در تحول حکمرانی وطن» برگزار می شود": {
       "ok": false,
@@ -3684,12 +3596,6 @@
       "topic": "نظامی",
       "until": 1798358701.4602277
     },
-    "v5|کندوان یک طرفه شد/ ممنوعیت تردد کامیون تا صبح شنبه ادامه دارد": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=True scope=local: Routine traffic management and road restrictions are local news.",
-      "topic": "جامعه",
-      "until": 1798293920.9871402
-    },
     "v5|کنعانی زادگان: بهترین تیم ایران و آسیا هستیم/ دوست داریم طارمی به پرسپولیس بیاید": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Captain's opinion, no concrete event",
@@ -3767,9 +3673,9 @@
     },
     "v5|یک بالگرد نظامی در سودان جنوبی سقوط کرد؛ ۱۵ نفر کشته شدند": {
       "ok": true,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=world: سقوط بالگرد نظامی با ۱۵ کشته؛ سوانح بزرگ با تلفات بالا خبر جهانی است.",
+      "reason": "ai gemini/gemini-3.1-flash-lite batch score=7 happened=True scope=world: Major accident with 15 deaths is significant world news.",
       "topic": "حادثه",
-      "until": 1798380162.137314
+      "until": 1798380533.4492133
     },
     "v5|یک مشاور تحصیلی: رقابت ناسالم دانشگاهی احساس ناکافی بودن را در دانشجویان تشدید می کند": {
       "ok": false,
@@ -3961,6 +3867,15 @@
     }
   },
   "_event_judge_log": [
+    {
+      "head": "عراقچی: بازگشایی تنگه هرمز به پایان جنگ بستگی دارد ⚡️ عباس عراقچی وزیر امور خارجه ایران اعلام کرد که بازگشایی ",
+      "id": "266b4231e7",
+      "match": "",
+      "model": "gemini/gemini-3.1-flash-lite",
+      "t": 1798194937,
+      "verdict": "new",
+      "why": "This is a new statement regarding the Strait of Hormuz."
+    },
     {
       "head": "دستکم ۱۱۵ کشته در پی وقوع سیل در کینشاسا ⚡️ باران های شدید و سیل چند روز اخیر در کینشاسا، پایتخت جمهوری دموکرا",
       "id": "187096016a",
@@ -4484,32 +4399,22 @@
       "why": "Different incident involving a third oil tanker in Strait of Hormuz."
     },
     {
-      "head": "سقوط بالگرد نظامی در سودان جنوبی با ۱۵ کشته ⚡️ سقوط یک بالگرد نظامی در ایالت واراپ سودان جنوبی منجر به جان باخ",
-      "id": "a589020fd3",
+      "head": "سقوط بالگرد نظامی در سودان جنوبی با ۱۵ کشته ⚡️ نیروهای دفاع مردمی سودان جنوبی تأیید کردند که در پی سقوط یک بال",
+      "id": "831436e8b0",
       "match": "",
       "model": "mistral/open-mistral-nemo",
-      "t": 1798293770,
+      "t": 1798294140,
       "verdict": "new",
-      "why": "سودان جنوبی، بالگرد نظامی، ایالت واراپ"
+      "why": "سقوط بالگرد نظامی در سودان جنوبی جدید است"
     },
     {
-      "confirm": "groq/openai/gpt-oss-120b:new",
-      "head": "سفر نیمه کاره هیئت بلندپایه عراقی به تهران پس از تنش ها و تهدید کتائب حزب الله ⚡️ هیئت بلندپایه عراقی که به دس",
-      "id": "78aa73cdb3",
-      "match": "حمله حزب الله عراق به پایگاه آمریکایی در کویت",
-      "model": "mistral/open-mistral-nemo",
-      "t": 1798293782,
-      "verdict": "unconfirmed-repeat",
-      "why": "تهدید کتائب حزب الله و سفر نیمه‌کاره عراقی"
-    },
-    {
-      "head": "پرواز جنگنده در آسمان بغداد هم زمان با تشدید تدابیر امنیتی ⚡️ جنگنده های ارتش هم زمان با تشدید تدابیر امنیتی د",
-      "id": "1c86a9d4e8",
+      "head": "افزایش ۴۰ درصدی ضریب حقوق کارمندان دولت در لایحه بودجه ⚡️ لایحه بودجه ۱۴۰۶ افزایش حقوق کارکنان دولت را به صورت",
+      "id": "ab828faf52",
       "match": "",
-      "model": "groq/openai/gpt-oss-120b",
-      "t": 1798293810,
+      "model": "gemini/gemini-3.5-flash-lite",
+      "t": 1798294173,
       "verdict": "new",
-      "why": "No similar fighter jet incident in recent posts"
+      "why": "موضوع افزایش حقوق کارمندان در لیاحه بودجه جدید است"
     }
   ],
   "_importance_rescue_log": [
@@ -5039,39 +4944,39 @@
       "title": "کشف ۱۰۰۰ تن پیاز دپوشده در فارس/ محموله با قیمت مصوب توزیع می شود"
     },
     {
-      "ai": "ai gemini/gemini-3.1-flash-lite score=8 happened=True scope=world: تنش دیپلماتیک و امنیتی میان ایران و عراق در سطح عالی",
-      "rescued": true,
-      "rule": "routine-statement",
-      "t": 1798293741,
-      "title": "تنش ایران و عراق؛ گزارش ها از سفر نیمه کاره هیئت بلندپایه عراقی به تهران"
-    },
-    {
-      "ai": "ai groq/openai/gpt-oss-20b score=7 happened=True scope=world: موسسه روسی به ایده «CIS+۱» اهمیت می‌دهد",
-      "rescued": true,
-      "rule": "strict-source-below-importance(9<10)",
-      "t": 1798293742,
-      "title": "مسکو: برای ایده «CIS+۱» پزشکیان ارزش زیادی قائل و آن را بررسی می کنیم"
-    },
-    {
-      "ai": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=iran_national: انتصاب مدیر میانی دولتی اهمیت ملی و درجه یک ندارد",
+      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=iran_national: نقش مهم در نظارت بیمه، اما تأثیر محدود.",
       "rescued": false,
       "rule": "below-event-threshold",
-      "t": 1798293749,
+      "t": 1798294087,
       "title": "ابراهیم نوروزی دستگردی معاون نظارت بیمه مرکزی شد"
     },
     {
-      "ai": "ai gemini/gemini-3.5-flash-lite score=3 happened=False scope=iran_national: اعلام بسته سیاستی در آینده و فرمایشی است",
+      "ai": "ai groq/openai/gpt-oss-20b score=3 happened=False scope=iran_national: Policy announcement on expired export FX commitments, pending implementation.",
       "rescued": false,
       "rule": "routine-metaphorical-topic",
-      "t": 1798293750,
+      "t": 1798294087,
       "title": "تعیین تکلیف تعهدات ارزی منقضی شده صادراتی"
     },
     {
       "ai": "ai gemini/gemini-3.1-flash-lite score=1 happened=True scope=local: خبر محلی و استانی درباره برنامه‌های ورزشی عمومی در زنجان.",
       "rescued": false,
       "rule": "routine-metaphorical-topic",
-      "t": 1798293754,
+      "t": 1798294118,
       "title": "نشاط و سلامت در زنجان با ورزش همگانی توسعه می یابد"
+    },
+    {
+      "ai": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=local: خبر استانی و جلسه محلی کارگروه تسهیل تولید گیلان اهمیت ملی ندارد",
+      "rescued": false,
+      "rule": "local-routine-low-value",
+      "t": 1798294123,
+      "title": "مدیرکل صمت گیلان: ۱۸۲ مصوبه کارگری تسهیل یا رفع موانع اجرایی شده است"
+    },
+    {
+      "ai": "ai gemini/gemini-3.5-flash-lite score=3 happened=True scope=iran_national: ثبت روزانه سرماخوردگی دانش‌آموزان در مدارس، خبر روزمره و روتین اداری است.",
+      "rescued": false,
+      "rule": "routine-metaphorical-topic",
+      "t": 1798294130,
+      "title": "ابتلای دانش آموزان به سرماخوردگی و آنفلوآنزا در سامانه ثبت می شود"
     }
   ],
   "_join_button_cleanup_done": true,
@@ -5472,77 +5377,41 @@
     {
       "h": [
         "الت",
-        "بختن",
+        "بختند",
         "بلگرد",
+        "تد",
         "جن",
         "جنب",
+        "دفع",
         "سد",
-        "منجر",
         "نفر",
         "ورپ"
       ],
-      "t": 1798293774.575593,
-      "title": "سقوط بالگرد نظامی در سودان جنوبی با ۱۵ کشته ⚡️ سقوط یک بالگرد نظامی در ایالت واراپ سودان جنوبی منجر به جان باختن ۱۵ نفر "
+      "t": 1798294141.705769,
+      "title": "سقوط بالگرد نظامی در سودان جنوبی با ۱۵ کشته ⚡️ نیروهای دفاع مردمی سودان جنوبی تأیید کردند که در پی سقوط یک بالگرد نظامی "
     },
     {
       "h": [
-        "الل",
-        "بزم",
-        "بلندپ",
-        "تنش",
-        "تهدد",
-        "حزب",
-        "دستر",
-        "رزن",
-        "رفت",
-        "ره",
-        "سفر",
-        "مسل",
-        "نخست",
-        "نم",
-        "هت",
-        "کتب",
-        "کر",
-        "گردد"
+        "افزش",
+        "بدج",
+        "ترکب",
+        "ثبت",
+        "حقق",
+        "درصد",
+        "رشد",
+        "صرت",
+        "ضرب",
+        "لح",
+        "مبلغ",
+        "همر",
+        "کرمند",
+        "کرکن"
       ],
-      "t": 1798293784.0500855,
-      "title": "سفر نیمه کاره هیئت بلندپایه عراقی به تهران پس از تنش ها و تهدید کتائب حزب الله ⚡️ هیئت بلندپایه عراقی که به دستور نخست و"
-    },
-    {
-      "h": [
-        "اسم",
-        "بغدد",
-        "تدبر",
-        "تشدد",
-        "جنگند",
-        "درمدند",
-        "زمن",
-        "فرز"
-      ],
-      "t": 1798293812.3866165,
-      "title": "پرواز جنگنده در آسمان بغداد هم زمان با تشدید تدابیر امنیتی ⚡️ جنگنده های ارتش هم زمان با تشدید تدابیر امنیتی در عراق، بر"
+      "t": 1798294174.269385,
+      "title": "افزایش ۴۰ درصدی ضریب حقوق کارمندان دولت در لایحه بودجه ⚡️ لایحه بودجه ۱۴۰۶ افزایش حقوق کارکنان دولت را به صورت ترکیبی با"
     }
   ],
   "_published_incidents": [
-    {
-      "a": [
-        "الل",
-        "حزب"
-      ],
-      "cities": [
-        "کویت"
-      ],
-      "kind": "attack",
-      "places": [
-        "کویت"
-      ],
-      "regions": [
-        "gulf"
-      ],
-      "t": 1798229091.8644252,
-      "title": "حمله حزب الله عراق به پایگاه آمریکایی در کویت ⚡️ حزب الله عراق اعلام کرد که یک پایگاه آمریکایی در کویت را هدف قرار داده ",
-      "toll": 0
-    },
     {
       "a": [
         "اتش",
@@ -5699,17 +5568,17 @@
     {
       "a": [
         "الت",
-        "بختن",
+        "بختند",
         "بلگرد",
-        "منجر",
+        "دفع",
         "ورپ"
       ],
       "cities": [],
       "kind": "crash",
       "places": [],
       "regions": [],
-      "t": 1798293774.5853152,
-      "title": "سقوط بالگرد نظامی در سودان جنوبی با ۱۵ کشته ⚡️ سقوط یک بالگرد نظامی در ایالت واراپ سودان جنوبی منجر به جان باختن ۱۵ نفر ",
+      "t": 1798294141.716327,
+      "title": "سقوط بالگرد نظامی در سودان جنوبی با ۱۵ کشته ⚡️ نیروهای دفاع مردمی سودان جنوبی تأیید کردند که در پی سقوط یک بالگرد نظامی ",
       "toll": 15
     }
   ],
@@ -7757,11 +7626,13 @@
     },
     {
       "k": [
+        "ارتش",
         "اسم",
         "اضطرر",
         "الت",
-        "انفجر",
-        "بختن",
+        "انتقل",
+        "اندک",
+        "بختند",
         "برخستن",
         "بررس",
         "بلگرد",
@@ -7770,21 +7641,21 @@
         "جن",
         "جنب",
         "حدث",
-        "حمل",
+        "خلب",
+        "خهد",
         "درگر",
         "دفع",
+        "زد",
         "سد",
         "سقط",
-        "ضمن",
         "علت",
         "فرد",
         "فن",
         "قم",
-        "متر",
         "مجدد",
         "مجرح",
         "مردم",
-        "منجر",
+        "من",
         "منفجر",
         "نر",
         "نظم",
@@ -7794,92 +7665,53 @@
         "کشت",
         "کمت"
       ],
-      "t": 1798293774.5668397,
-      "title": "سقوط بالگرد نظامی در سودان جنوبی با ۱۵ کشته ⚡️ سقوط یک بالگرد نظامی در ایالت واراپ سودان جنوبی منجر به جان باختن ۱۵ نفر "
+      "t": 1798294141.6946623,
+      "title": "سقوط بالگرد نظامی در سودان جنوبی با ۱۵ کشته ⚡️ نیروهای دفاع مردمی سودان جنوبی تأیید کردند که در پی سقوط یک بالگرد نظامی "
     },
     {
       "k": [
-        "احزب",
-        "ار",
-        "الل",
-        "امنت",
-        "بزم",
-        "بغدد",
-        "بلندپ",
-        "تحل",
-        "تصمم",
-        "تفق",
-        "تنش",
-        "تهدد",
-        "تهر",
-        "حزب",
-        "حل",
-        "خلع",
-        "دستر",
-        "دلل",
-        "دچر",
-        "ربط",
-        "رزن",
-        "رسدند",
-        "رفت",
-        "ره",
-        "رهبر",
-        "سس",
-        "سفر",
-        "سلح",
-        "شر",
-        "شع",
-        "عرق",
-        "فد",
-        "فشر",
-        "فض",
-        "مذکر",
-        "مسل",
-        "مقم",
-        "مهر",
-        "نتج",
-        "نخست",
-        "ندرد",
-        "نفذ",
-        "نم",
-        "هت",
-        "همهنگ",
-        "وزر",
-        "پرلم",
-        "کتب",
-        "کر",
-        "کشر",
-        "گر",
-        "گردد"
+        "افزش",
+        "بدج",
+        "بربر",
+        "بن",
+        "ترکب",
+        "تعن",
+        "تم",
+        "ثبت",
+        "حدقل",
+        "حقق",
+        "درصد",
+        "درفت",
+        "دلت",
+        "رسدن",
+        "رشد",
+        "سقف",
+        "صرت",
+        "ضرب",
+        "قبل",
+        "لح",
+        "مبلغ",
+        "معدل",
+        "ملن",
+        "نسبت",
+        "نشن",
+        "هزر",
+        "هفت",
+        "همر",
+        "کرمند",
+        "کرکن"
       ],
-      "t": 1798293784.0412836,
-      "title": "سفر نیمه کاره هیئت بلندپایه عراقی به تهران پس از تنش ها و تهدید کتائب حزب الله ⚡️ هیئت بلندپایه عراقی که به دستور نخست و"
-    },
-    {
-      "k": [
-        "ارتش",
-        "اسم",
-        "اقدم",
-        "امنت",
-        "بغدد",
-        "تدبر",
-        "تشدد",
-        "تصر",
-        "جنگند",
-        "درمدند",
-        "رسن",
-        "زمن",
-        "عرق",
-        "فرز",
-        "منتشر",
-        "پتخت",
-        "پرز"
-      ],
-      "t": 1798293812.3778806,
-      "title": "پرواز جنگنده در آسمان بغداد هم زمان با تشدید تدابیر امنیتی ⚡️ جنگنده های ارتش هم زمان با تشدید تدابیر امنیتی در عراق، بر"
+      "t": 1798294174.2491553,
+      "title": "افزایش ۴۰ درصدی ضریب حقوق کارمندان دولت در لایحه بودجه ⚡️ لایحه بودجه ۱۴۰۶ افزایش حقوق کارکنان دولت را به صورت ترکیبی با"
     }
   ],
   "_telegram_errors": [
+    {
+      "error": "ReadTimeout: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=12)",
+      "method": "sendPhoto",
+      "outcome": "ambiguous",
+      "t": 1793954070.4723916
+    },
     {
       "error": "ReadTimeout: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=12)",
       "method": "sendPhoto",
@@ -8473,12 +8305,6 @@
       "method": "sendVideo",
       "outcome": "ambiguous",
       "t": 1798131941.313793
-    },
-    {
-      "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-      "method": "sendPhoto",
-      "outcome": "ambiguous",
-      "t": 1798293774.555542
     }
   ],
   "_text_polish": {
@@ -8490,7 +8316,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1798293593
+    "at": 1798293890
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -8504,14 +8330,18 @@
     "last_failure": 1791935762,
     "last_status": 402
   },
+  "gemini:gemini-3.1-flash-lite": {
+    "last_quality_failure": 1798294148,
+    "last_status": 422
+  },
   "gemini:gemini-3.6-flash": {
-    "disabled_until": 1798294041.0,
-    "last_failure": 1798293741,
+    "disabled_until": 1798294417.0,
+    "last_failure": 1798294117,
     "last_status": 599
   },
   "gemini:gemini-3.8-flash": {
-    "disabled_until": 1798294026.0,
-    "last_failure": 1798293726,
+    "disabled_until": 1798294402.0,
+    "last_failure": 1798294102,
     "last_status": 599
   },
   "github:openai/gpt-4.1-mini": {
@@ -8528,8 +8358,8 @@
   },
   "groq:openai/gpt-oss-120b": {
     "daily_quota_rest": true,
-    "disabled_until": 1798293908.5110238,
-    "last_failure": 1798288576,
+    "disabled_until": 1798297758.356726,
+    "last_failure": 1798294087,
     "last_status": 429
   },
   "groq:openai/gpt-oss-20b": {
