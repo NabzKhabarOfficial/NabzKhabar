@@ -1,10 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
-      "t": 1798236248
-    },
-    {
       "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
       "t": 1798236248
     },
@@ -159,6 +155,10 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-20b held 1x",
       "t": 1798247067
+    },
+    {
+      "e": "EDITOR BATCH: 3/3 via groq/openai/gpt-oss-120b",
+      "t": 1798248867
     }
   ],
   "_ai_pace": {
@@ -180,7 +180,7 @@
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-26",
-      "n": 5
+      "n": 9
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-12-26",
@@ -518,10 +518,10 @@
       },
       "groq:openai/gpt-oss-120b": {
         "429": 1,
-        "calls": 5,
+        "calls": 9,
         "last_429": "{\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m2z997apea7tvg54y2e1wwnw` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need ",
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 3,
+        "ok": 7,
         "other": 1
       },
       "groq:openai/gpt-oss-20b": {
@@ -1200,12 +1200,6 @@
       "topic": "فناوری",
       "until": 1798328067.8959434
     },
-    "v5|a christmas message from the international space station": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=world: Christmas message from ISS, low news significance",
-      "topic": "فناوری",
-      "until": 1798247073.5197968
-    },
     "v5|a ukrainian soldier prays for peace on christmas": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=2 happened=True scope=world: انسانی و محلی، فاقد اهمیت راهبردی یا ملی بزرگ",
@@ -1277,6 +1271,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite score=5 happened=True scope=world: اختلال گسترده در پروازها و قطعی برق در آمریکا به دلیل طوفان",
       "topic": "آب و هوا",
       "until": 1798320857.4371202
+    },
+    "v5|iranians mark christmas amid war and economic hardship": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=1 happened=True scope=iran_national: cultural observation, low news value",
+      "topic": "جامعه",
+      "until": 1798335267.0013855
     },
     "v5|kyiv, moscow trade blame over ceasefire violations": {
       "ok": true,
@@ -1938,6 +1938,12 @@
       "topic": "نظامی",
       "until": 1798284874.0608215
     },
+    "v5|به جای افزایش تولید گاز، به مدیریت تقاضا اولویت دهیم": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=2 happened=True scope=iran_national: expert opinion, no concrete decision",
+      "topic": "اقتصاد",
+      "until": 1798335266.989994
+    },
     "v5|بهره گیری از ظرفیت بازار کشورهای عضو اکو با رفع موانع داخلی": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=False scope=local: اظهارات رئیس اتحادیه استانی درباره موانع تجاری اکو اهمیت سراسری ندارد",
@@ -1967,12 +1973,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=7 happened=True scope=world: تماس نخستپیر اسرائیل با مقامات آمریکایی و طرح غزه",
       "topic": "سیاست",
       "until": 1798254207.0234942
-    },
-    "v5|تبریک متفاوت کریسمس توسط پدافندهوایی سپاه/ تصویر نمادین رصد موقعیت بابانوئل سوار بر سورتمه در سال نو میلادی": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=iran_national: پیام تبلیغی سپاه در کریسمس",
-      "topic": "نظامی",
-      "until": 1798247074.2235358
     },
     "v5|تجارت خراسان شمالی با افغانستان زیر بار مشکلات لجستیکی و مالیاتی": {
       "ok": false,
@@ -2045,6 +2045,12 @@
       "reason": "ai mistral/open-mistral-nemo batch score=7 happened=True scope=world: ترور ناکام نظامی ارشد روس در مسکو، با اعلام رسمی سرویس امنیت روسیه",
       "topic": "نظامی",
       "until": 1798268743.6570392
+    },
+    "v5|ترینیداد و توباگو دیپلمات هایش را از کوبا خارج می کند": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=3 happened=True scope=world: دولت کوچک، تأثیر محدود بر روابط بین‌المللی",
+      "topic": "سیاست",
+      "until": 1798335265.4425995
     },
     "v5|تشدید تنش در مرزهای سودان با اتیوپی/خارطوم نشست فوری شورای امنیت را خواستار شد": {
       "ok": true,
@@ -2339,6 +2345,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: حمله نظامی به پایگاه آمریکا در منطقه جنگی محسوب می‌شود.",
       "topic": "نظامی",
       "until": 1798315484.263469
+    },
+    "v5|حمله سایبری به سایت فرودگاه بین المللی لبنان": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=3 happened=True scope=world: minor cyber incident, limited impact",
+      "topic": "فناوری",
+      "until": 1798335266.9781604
     },
     "v5|حمله سایبری مشکوک با هوش مصنوعی به گمرک کره جنوبی": {
       "ok": false,
@@ -2667,12 +2679,6 @@
       "topic": "سیاست",
       "until": 1798326266.360685
     },
-    "v5|سلاح جدید کشورها برای جنگ و صلح": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b batch score=1 happened=True scope=local: Opinion piece on tech diplomacy, no concrete event",
-      "topic": "فناوری",
-      "until": 1798248855.7544348
-    },
     "v5|سنت شکنی تاریخی تویوتا در تولید خودرو": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite score=6 happened=True scope=world: تغییر تاریخی بزرگترین خودروساز جهان در تولید خودروهای هیبریدی",
@@ -2840,12 +2846,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=3 happened=True scope=local: مسابقات قهرمانی کشور کشتی فرنگی داخلی و استانی محسوب می‌شود",
       "topic": "ورزش",
       "until": 1798286739.1670213
-    },
-    "v5|طوفان شب کریسمس، هرج و مرج پرواز و هشدار سیل را در آمریکا به همراه داشت": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b batch score=3 happened=True scope=world: Severe US storm, flood warnings, no casualties reported",
-      "topic": "آب و هوا",
-      "until": 1798248855.7283628
     },
     "v5|عراقچی: بازگشایی تنگه هرمز به پایان جنگ بستگی دارد": {
       "ok": true,
@@ -3246,12 +3246,6 @@
       "topic": "ورزش",
       "until": 1798252437.0713084
     },
-    "v5|نیکزاد: دزد سرگردنه از دور کمین کرده تا مانع صادرات و واردات شود/ اجازه ندادیم دشمن حتی یکی از کانتینرهای ما را بمباران کند": {
-      "ok": true,
-      "reason": "ai groq/openai/gpt-oss-120b batch score=2 happened=True scope=iran_national: Political claim, no verified incident or decision",
-      "topic": "سیاست",
-      "until": 1798248855.7417734
-    },
     "v5|هشدار حمله هوایی در پایگاه انگلیس در قبرس": {
       "ok": true,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=world: هشدار حمله هوایی در پایگاه نظامی خارجی مرتبط با درگیری منطقه ای",
@@ -3591,12 +3585,6 @@
       "topic": "جامعه",
       "until": 1798259671.3396726
     },
-    "v5|کمبود بیش از ۷۰ درصدی امکانات و ملزومات پزشکی در غزه": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.1-flash-lite score=5 happened=True scope=world: بحران انسانی و کمبود شدید تجهیزات پزشکی در منطقه جنگی غزه",
-      "topic": "سلامت",
-      "until": 1798247072.6991885
-    },
     "v5|کمین کلاهبرداران و هکرها برای حمله در تعطیلات": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=False scope=world: General warning about potential cyber threats, not a specific event.",
@@ -3740,12 +3728,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=iran_national: اخبار اداری شهرداری ها و اوراق مشارکت اهمیت ملی ندارد",
       "topic": "اقتصاد",
       "until": 1798274143.50861
-    },
-    "v5|۲۹۹ شب از حضور چنارانی ها در تجمعات خیابانی": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Local night gathering, no national significance",
-      "topic": "جامعه",
-      "until": 1798248854.2737439
     },
     "v5|۳ دی ۱۲۹۳؛ آتش بس کریسمس جنگ جهانی اول برقرار شد": {
       "ok": false,
@@ -4500,13 +4482,6 @@
   ],
   "_importance_rescue_log": [
     {
-      "ai": "ai gemini/gemini-3.1-flash-lite score=3 happened=True scope=iran_national: صعود به مرحله حذفی مسابقات اسنوکر قهرمانی آسیا اهمیت ملی ندارد.",
-      "rescued": false,
-      "rule": "strict-source-below-importance(7<10)",
-      "t": 1798214659,
-      "title": "اسنوکر ٦ توپ تیمی آسیا؛ تیم ایران به مرحله حذفی رسید"
-    },
-    {
       "ai": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=local: مسابقه لیگ برتر فوتسال شهرستانی اهمیت ملی ندارد",
       "rescued": false,
       "rule": "foreign-local-preselection",
@@ -5058,6 +5033,13 @@
       "rule": "local-routine-low-value",
       "t": 1798245286,
       "title": "۳۰۰ شب عهد با ایران؛ مردم دیار سلطان میدان را خالی نکردند"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=3 happened=True scope=world: دولت کوچک، تأثیر محدود بر روابط بین‌المللی",
+      "rescued": false,
+      "rule": "foreign-local-preselection",
+      "t": 1798248865,
+      "title": "ترینیداد و توباگو دیپلمات هایش را از کوبا خارج می کند"
     }
   ],
   "_join_button_cleanup_done": true,
@@ -8632,7 +8614,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1798246904
+    "at": 1798248702
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -8667,13 +8649,6 @@
     "last_error": "bad body JSONDecodeError: OK\r\n",
     "last_failure": 1791936876,
     "last_status": 599
-  },
-  "groq:openai/gpt-oss-120b": {
-    "daily_quota_rest": true,
-    "disabled_until": 1798247073.3658493,
-    "last_failure": 1798243473,
-    "last_quality_failure": 1798243473,
-    "last_status": 429
   },
   "groq:openai/gpt-oss-20b": {
     "last_quality_failure": 1798246675,
