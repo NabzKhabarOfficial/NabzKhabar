@@ -1,14 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1798319085
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1798319085
-    },
-    {
       "e": "EDITOR GATE gemini/gemini-3.8-flash: HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"statu",
       "t": 1798319096
     },
@@ -159,32 +151,40 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 4x, groq:openai/gpt-oss-20b held 4x",
       "t": 1798328074
+    },
+    {
+      "e": "EDITOR BATCH: 2/2 via groq/openai/gpt-oss-120b",
+      "t": 1798329845
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 1x",
+      "t": 1798329870
     }
   ],
   "_ai_pace": {
     "gemini:gemini-3.1-flash-lite": {
       "day": "2026-12-26",
-      "n": 100
+      "n": 102
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-26",
-      "n": 165
+      "n": 166
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-26",
-      "n": 69
+      "n": 70
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-12-26",
-      "n": 64
+      "n": 65
     },
     "groq:openai/gpt-oss-120b": {
-      "day": "2026-12-26",
-      "n": 90
+      "day": "2026-12-27",
+      "n": 5
     },
     "groq:openai/gpt-oss-20b": {
-      "day": "2026-12-26",
-      "n": 90
+      "day": "2026-12-27",
+      "n": 4
     },
     "openrouter:*": {
       "day": "2026-12-26",
@@ -192,107 +192,6 @@
     }
   },
   "_ai_usage": {
-    "2026-12-23": {
-      "gemini:gemini-3.1-flash-lite": {
-        "429": 0,
-        "calls": 136,
-        "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 130,
-        "other": 6
-      },
-      "gemini:gemini-3.5-flash-lite": {
-        "429": 0,
-        "calls": 228,
-        "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 195,
-        "other": 33
-      },
-      "gemini:gemini-3.6-flash": {
-        "429": 55,
-        "calls": 81,
-        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
-        "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 9,
-        "other": 17
-      },
-      "gemini:gemini-3.8-flash": {
-        "429": 56,
-        "calls": 73,
-        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
-        "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 0,
-        "other": 17
-      },
-      "groq:openai/gpt-oss-120b": {
-        "429": 1,
-        "calls": 90,
-        "last_429": "{\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m2z997apea7tvg54y2e1wwnw` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6089, Requested 2483. Please try again in 4.29s. ",
-        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"ma",
-        "ok": 67,
-        "other": 22
-      },
-      "groq:openai/gpt-oss-20b": {
-        "429": 0,
-        "calls": 90,
-        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 62,
-        "other": 28
-      },
-      "mistral:ministral-8b-latest": {
-        "429": 11,
-        "calls": 20,
-        "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "ok": 9,
-        "other": 0
-      },
-      "mistral:open-mistral-nemo": {
-        "429": 87,
-        "calls": 236,
-        "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "ok": 149,
-        "other": 0
-      },
-      "openrouter:google/gemma-4-26b-a4b-it:free": {
-        "429": 5,
-        "calls": 5,
-        "last_429": "{\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.a",
-        "ok": 0,
-        "other": 0
-      },
-      "openrouter:google/gemma-4-31b-it:free": {
-        "429": 3,
-        "calls": 3,
-        "last_429": "{\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/wo",
-        "ok": 0,
-        "other": 0
-      },
-      "openrouter:liquid/lfm-3-1.7b:free": {
-        "429": 2,
-        "calls": 2,
-        "last_429": "{\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"liquid/lfm-3-1.7b:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/worksp",
-        "ok": 0,
-        "other": 0
-      },
-      "openrouter:nvidia/nemotron-3.5-super-vl:free": {
-        "429": 0,
-        "calls": 2,
-        "ok": 2,
-        "other": 0
-      },
-      "openrouter:openrouter/free": {
-        "429": 0,
-        "calls": 17,
-        "ok": 17,
-        "other": 0
-      },
-      "openrouter:particle-ai/particle-1:free": {
-        "429": 1,
-        "calls": 2,
-        "last_429": "{\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"particle-ai/particle-1:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/w",
-        "ok": 1,
-        "other": 0
-      }
-    },
     "2026-12-24": {
       "gemini:gemini-3.1-flash-lite": {
         "429": 0,
@@ -583,6 +482,55 @@
         "429": 2,
         "calls": 3,
         "last_429": "{\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"particle-ai/particle-1:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/w",
+        "ok": 1,
+        "other": 0
+      }
+    },
+    "2026-12-27": {
+      "gemini:gemini-3.1-flash-lite": {
+        "429": 0,
+        "calls": 2,
+        "ok": 2,
+        "other": 0
+      },
+      "gemini:gemini-3.5-flash-lite": {
+        "429": 0,
+        "calls": 1,
+        "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
+        "ok": 0,
+        "other": 1
+      },
+      "gemini:gemini-3.6-flash": {
+        "429": 1,
+        "calls": 1,
+        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
+        "ok": 0,
+        "other": 0
+      },
+      "gemini:gemini-3.8-flash": {
+        "429": 1,
+        "calls": 1,
+        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
+        "ok": 0,
+        "other": 0
+      },
+      "groq:openai/gpt-oss-120b": {
+        "429": 1,
+        "calls": 5,
+        "last_429": "{\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m2z997apea7tvg54y2e1wwnw` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need ",
+        "ok": 4,
+        "other": 0
+      },
+      "groq:openai/gpt-oss-20b": {
+        "429": 0,
+        "calls": 4,
+        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
+        "ok": 2,
+        "other": 2
+      },
+      "mistral:open-mistral-nemo": {
+        "429": 0,
+        "calls": 1,
         "ok": 1,
         "other": 0
       }
@@ -1145,12 +1093,6 @@
   ],
   "_digest_last_date": "2026-12-26",
   "_editor_gate_cache": {
-    "v5|2026 was the year ai pace-quitting became a thing": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=False scope=world: Speculative trend analysis about future AI industry behavior.",
-      "topic": "فناوری",
-      "until": 1798328067.8959434
-    },
     "v5|6 changes coming to android phones in 2027": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=False scope=world: Speculative tech article about future features, not a concrete event.",
@@ -1247,6 +1189,12 @@
       "topic": "جامعه",
       "until": 1798335267.0013855
     },
+    "v5|is it safe to leave led lights on 24/7?": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=False scope=local: Consumer advice article, no major event",
+      "topic": "فناوری",
+      "until": 1798416243.9006062
+    },
     "v5|israeli attacks on gaza kill at least 11 palestinians, including child": {
       "ok": true,
       "reason": "ai gemini/gemini-3.6-flash batch score=8 happened=True scope=world: حملات نظامی با بیش از ۱۰ کشته در منطقه جنگی",
@@ -1270,12 +1218,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=3 happened=True scope=world: رخداد سیاسی محلی در قبرس شمالی اهمیت جهانی ندارد",
       "topic": "سیاست",
       "until": 1798329862.9008834
-    },
-    "v5|russia launches missile attack on kyiv after christmas ceasefire expires": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.1-flash-lite batch score=9 happened=True scope=world: Major military escalation in a capital city during an active war.",
-      "topic": "نظامی",
-      "until": 1798328067.8797543
     },
     "v5|russia restarts strikes across ukraine": {
       "ok": true,
@@ -1769,12 +1711,6 @@
       "topic": "سلامت",
       "until": 1798394713.6715882
     },
-    "v5|انجام ۶۹۸ مورد پیوند عضو در ۹ ماه نخست سال در مشهد/ بیش از ۵۰۰ نفر در لیست پیوند کلیه": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=local: آمار پیوند عضو در مشهد محلی و استانی است",
-      "topic": "سلامت",
-      "until": 1798328060.185018
-    },
     "v5|انفجار منزل مسکونی در مشهد ۲ مصدوم بر جا گذاشت": {
       "ok": true,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=True scope=local: Minor residential incident with low casualty count, local news.",
@@ -1840,6 +1776,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite score=7 happened=True scope=world: بازداشت مقام ارشد نظامی دولت سوریه تحولی مهم در تحولات این کشور است.",
       "topic": "سیاست",
       "until": 1798342461.5706427
+    },
+    "v5|بازنگری اساسی در نظام آموزش عالی ژاپن": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=False scope=world: Japan higher‑education reform, low impact internationally",
+      "topic": "سیاست",
+      "until": 1798416242.6788468
     },
     "v5|بالاده با ۷ زمینلرزه لرزید/ثبت زلزله ۴ در رستم کلا و ۴.۹ در سیه چشمه": {
       "ok": false,
@@ -2051,12 +1993,6 @@
       "topic": "جامعه",
       "until": 1798349691.4034934
     },
-    "v5|تعطیلی و غیرفعال شدن ۴۰۰ واحد فست فود در مشهد طی یک سال گذشته": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=True scope=local: Local business closures in a single city, not national-level economic news.",
-      "topic": "اقتصاد",
-      "until": 1798328067.888124
-    },
     "v5|تعیین تکلیف تعهدات ارزی منقضی شده صادراتی": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-20b score=3 happened=False scope=iran_national: Policy announcement on expired export FX commitments, pending implementation.",
@@ -2200,6 +2136,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=True scope=local: Local incident involving a single individual.",
       "topic": "حادثه",
       "until": 1798391108.24334
+    },
+    "v5|جنگ با ایران چه نقاط ضعفی از کشورهای خلیج فارس را آشکار کرد؟": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=2 happened=False scope=local: تحلیل بدون رویداد واقعی",
+      "topic": "نظامی",
+      "until": 1798416245.0077705
     },
     "v5|جو کنت: حمله نظامی آمریکا به کوبا اشتباهی بزرگ خواهد بود": {
       "ok": false,
@@ -2747,6 +2689,12 @@
       "topic": "نظامی",
       "until": 1798369544.8638875
     },
+    "v5|سیاستمدار آلمانی: نارضایتی شهروندان اروپا از تامین مالی کی یف رو به افزایش است": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=1 happened=True scope=world: اظهار نظر بدون تصمیم ملموس",
+      "topic": "سیاست",
+      "until": 1798416245.015436
+    },
     "v5|سیصد و یکمین شب تجمعات مردم کرج": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: تجمعات مردم کرج، دفاع از وطن",
@@ -2836,12 +2784,6 @@
       "reason": "ai groq/openai/gpt-oss-120b score=2 happened=False scope=iran_national: Discussion on AI in universities, no concrete event",
       "topic": "فناوری",
       "until": 1798336990.841464
-    },
-    "v5|طاهری: تبعیت از ولایت فقیه راه عبور از مشکلات و مقابله با دشمنان است": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=iran_national: سخنان روتین نماینده مجلس خبرگان درباره ولایت فقیه",
-      "topic": "سیاست",
-      "until": 1798328065.264031
     },
     "v5|طاهری: ۳۰۰شب حضور مردم در تجمعات نماد استقامت و ایستادگی ملت ایران است": {
       "ok": false,
@@ -3028,6 +2970,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite score=3 happened=True scope=iran_national: قهرمانی در تور تنیس آنتالیا اهمیت ملی یا بین‌المللی سطح اول ندارد.",
       "topic": "ورزش",
       "until": 1798371335.824249
+    },
+    "v5|قیس الخزعلی: تعدی به تصاویر شهدا تعرض به کرامت همه است": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: بیانیه سیاسی، بدون اثر ملموس",
+      "topic": "سیاست",
+      "until": 1798416243.397652
     },
     "v5|قیمت گوجه فرنگی از ۳۰۰ هزار تومان بالاتر رفت/ وزارت کشاورزی وعده کاهش قیمت داد": {
       "ok": false,
@@ -3842,12 +3790,6 @@
       "topic": "حادثه",
       "until": 1798380533.4492133
     },
-    "v5|یک مشاور تحصیلی: رقابت ناسالم دانشگاهی احساس ناکافی بودن را در دانشجویان تشدید می کند": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=local: محیط دانشگاهی باعث احساس ناکافی بودن می‌شود",
-      "topic": "جامعه",
-      "until": 1798329838.7922637
-    },
     "v5|یک چاه گاز از خواب ۸ ساله به تولید بازگشت": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=True scope=iran_national: Routine industrial maintenance and operational update for a single well.",
@@ -3908,23 +3850,11 @@
       "topic": "جامعه",
       "until": 1798349691.3945618
     },
-    "v5|۳۰۰ امین شب تجمعات مردمی در بیرجند": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: 300th night of public gatherings in Birjand",
-      "topic": "سیاست",
-      "until": 1798329839.8826447
-    },
     "v5|۳۰۰ شب اقتدار یاسوجی ها در خیابان؛ سوگ زینب کبری(س) با حضور پرشور مردم": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=local: تجمع مذهبی محلی در یاسوج اهمیت ملی ندارد",
       "topic": "جامعه",
       "until": 1798344535.865725
-    },
-    "v5|۳۰۰ شب ایستادگی در قزوین": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: Local protest in Qazvin, 300 nights of resistance",
-      "topic": "سیاست",
-      "until": 1798329839.2045271
     },
     "v5|۳۰۰ شب عهد با ایران؛ مردم دیار سلطان میدان را خالی نکردند": {
       "ok": false,
@@ -3972,7 +3902,7 @@
   "_editorial_blocks": {
     "ukraine: one killed, 13 wounded in kyiv as christmas ceasefire ends": {
       "reason": "content_duplicate",
-      "until": 1798326314.4938602
+      "until": 1798351449.2664037
     },
     "ارتش رژیم صهیونیستی مدعی ترور فرمانده ارشد حزب الله در لبنان شد": {
       "reason": "content_duplicate",
@@ -4595,27 +4525,6 @@
   ],
   "_importance_rescue_log": [
     {
-      "ai": "ai gemini/gemini-3.1-flash-lite score=1 happened=True scope=local: Routine provincial statement regarding local gatherings, lacks national strategic significanc",
-      "rescued": false,
-      "rule": "strict-source-below-importance(7<10)",
-      "t": 1798297517,
-      "title": "حضور حماسی ۳۰۰ شب مردم مرکزی،عهدی ناگسستنی با امام شهید است"
-    },
-    {
-      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=iran_national: تقدیر از ظرفیت علمی دانشگاه‌های ایران توسط اساتید چینی و پاکستانی",
-      "rescued": false,
-      "rule": "strict-source-below-importance(8<10)",
-      "t": 1798299322,
-      "title": "ظرفیت های علمی چشمگیر دانشگاه های ایران از دید اساتید چینی و پاکستانی"
-    },
-    {
-      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=iran_national: نامزد فتوستالیست، نه نتیجه، اخبار ورزشی محلی",
-      "rescued": false,
-      "rule": "strict-source-below-importance(8<10)",
-      "t": 1798299323,
-      "title": "ستاره های گیتی پسند و پالایش نفت اصفهان در بین نامزدهای بهترین فوتسالیست جهان"
-    },
-    {
       "ai": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=local: برگزاری جشنواره خیران مدرسه ساز استانی رویداد محلی و کم اهمیت است.",
       "rescued": false,
       "rule": "local-routine-low-value",
@@ -5153,6 +5062,27 @@
       "rule": "strict-source-below-importance(8<10)",
       "t": 1798326292,
       "title": "قهرمان جهان: تجهیزات رشته پاورلیفتینگ در خراسان رضوی بسیار اندک است"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=False scope=world: Japan higher‑education reform, low impact internationally",
+      "rescued": false,
+      "rule": "foreign-local-preselection",
+      "t": 1798329842,
+      "title": "بازنگری اساسی در نظام آموزش عالی ژاپن"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: بیانیه سیاسی، بدون اثر ملموس",
+      "rescued": false,
+      "rule": "below-event-threshold",
+      "t": 1798329843,
+      "title": "قیس الخزعلی: تعدی به تصاویر شهدا تعرض به کرامت همه است"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=False scope=local: Consumer advice article, no major event",
+      "rescued": false,
+      "rule": "no-concrete-event",
+      "t": 1798329843,
+      "title": "Is it safe to leave LED lights on 24/7?"
     }
   ],
   "_join_button_cleanup_done": true,
@@ -8512,7 +8442,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1798327884
+    "at": 1798329685
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -8527,19 +8457,19 @@
     "last_status": 402
   },
   "gemini:gemini-3.5-flash-lite": {
-    "disabled_until": 1798328365.0,
-    "last_failure": 1798328065,
+    "disabled_until": 1798330165.0,
+    "last_failure": 1798329865,
     "last_status": 503
   },
   "gemini:gemini-3.6-flash": {
-    "disabled_until": 1798328652,
-    "last_failure": 1798328052,
+    "disabled_until": 1798330455,
+    "last_failure": 1798329855,
     "last_status": 429
   },
   "gemini:gemini-3.8-flash": {
-    "disabled_until": 1798328352.0,
-    "last_failure": 1798328052,
-    "last_status": 503
+    "disabled_until": 1798330451,
+    "last_failure": 1798329851,
+    "last_status": 429
   },
   "github:openai/gpt-4.1-mini": {
     "disabled_until": 1791937176.0,
@@ -8553,8 +8483,14 @@
     "last_failure": 1791936876,
     "last_status": 599
   },
+  "groq:openai/gpt-oss-120b": {
+    "daily_quota_rest": true,
+    "disabled_until": 1798333446.3985958,
+    "last_failure": 1798329846,
+    "last_status": 429
+  },
   "groq:openai/gpt-oss-20b": {
-    "last_quality_failure": 1798302980,
+    "last_quality_failure": 1798329868,
     "last_status": 422
   },
   "groq:qwen/qwen3-32b": {
