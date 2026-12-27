@@ -1,10 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR GATE gemini/gemini-3.6-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
-      "t": 1798320871
-    },
-    {
       "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
       "t": 1798320876
     },
@@ -159,32 +155,36 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-20b held 4x",
       "t": 1798333445
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 7x, groq:openai/gpt-oss-20b held 4x",
+      "t": 1798336329
     }
   ],
   "_ai_pace": {
     "gemini:gemini-3.1-flash-lite": {
       "day": "2026-12-26",
-      "n": 106
+      "n": 107
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-26",
-      "n": 174
+      "n": 178
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-26",
-      "n": 72
+      "n": 76
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-12-26",
-      "n": 67
+      "n": 71
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-27",
-      "n": 10
+      "n": 11
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-12-27",
-      "n": 8
+      "n": 11
     },
     "openrouter:*": {
       "day": "2026-12-26",
@@ -489,50 +489,50 @@
     "2026-12-27": {
       "gemini:gemini-3.1-flash-lite": {
         "429": 0,
-        "calls": 6,
-        "ok": 6,
+        "calls": 7,
+        "ok": 7,
         "other": 0
       },
       "gemini:gemini-3.5-flash-lite": {
         "429": 0,
-        "calls": 9,
+        "calls": 13,
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 7,
+        "ok": 11,
         "other": 2
       },
       "gemini:gemini-3.6-flash": {
-        "429": 3,
-        "calls": 3,
+        "429": 7,
+        "calls": 7,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "ok": 0,
         "other": 0
       },
       "gemini:gemini-3.8-flash": {
-        "429": 3,
-        "calls": 3,
+        "429": 6,
+        "calls": 6,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "ok": 0,
         "other": 0
       },
       "groq:openai/gpt-oss-120b": {
         "429": 1,
-        "calls": 10,
+        "calls": 11,
         "last_429": "{\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m2z997apea7tvg54y2e1wwnw` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need ",
-        "ok": 9,
+        "ok": 10,
         "other": 0
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 8,
-        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 5,
-        "other": 3
+        "calls": 11,
+        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"ma",
+        "ok": 7,
+        "other": 4
       },
       "mistral:open-mistral-nemo": {
-        "429": 1,
-        "calls": 8,
+        "429": 5,
+        "calls": 16,
         "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "ok": 7,
+        "ok": 11,
         "other": 0
       }
     }
@@ -1082,6 +1082,13 @@
       "level": 5,
       "t": 1798331703.3001235,
       "title": "شهادت عضو دفتر حماس در کرانه باختری در حمله اسرائیل",
+      "urgent": false
+    },
+    {
+      "label": "نظامی",
+      "level": 5,
+      "t": 1798336326.3245013,
+      "title": "حمله اسرائیل به ساختمان مسکونی در دوحه الحص، یک شهید و دو زخمی",
       "urgent": false
     }
   ],
@@ -3939,6 +3946,10 @@
       "reason": "content_duplicate",
       "until": 1798351449.2664037
     },
+    "ادعای خبرنگار آکسیوس: ارتش اسرائیل روز شنبه در حمله ای هوایی تلاش کرد «بلال ابوعیسی»، فرمانده ارشد نظامی حزب الله، را ترور کند / به گفته یک مقام ارتش اسرائیل، هنوز مشخص نیست این حم": {
+      "reason": "content_duplicate",
+      "until": 1798357853.549586
+    },
     "ارتش رژیم صهیونیستی مدعی ترور فرمانده ارشد حزب الله در لبنان شد": {
       "reason": "content_duplicate",
       "until": 1798342508.977386
@@ -3955,6 +3966,10 @@
       "reason": "content_duplicate",
       "until": 1798355044.027421
     },
+    "المیادین: در پی حمله اسرائیل به یک ساختمان مسکونی در منطقه «دوحه الحص» یک نفر شهید و دو نفر زخمی شدند": {
+      "reason": "content_duplicate",
+      "until": 1798357911.917615
+    },
     "انفجار در نزدیکی بیروت؛ ارتش صهیونیستی مدعی هدف قرار دادن فرمانده حزب الله شد": {
       "reason": "content_duplicate",
       "until": 1798355033.9473395
@@ -3963,6 +3978,10 @@
       "at": 1798319138.0924764,
       "reason": "policy_scope_blocked",
       "until": 1798340738.0924764
+    },
+    "ببینید / تصاویری از محل حمله اسرائیل به لبنان": {
+      "reason": "content_duplicate",
+      "until": 1798357871.8652165
     },
     "تصویری از بلال ابوعیسی؛ رئیس ستاد نظامی حزب الله که هدف اسرائیل قرار گرفت": {
       "reason": "content_duplicate",
@@ -4018,26 +4037,6 @@
     }
   },
   "_event_judge_log": [
-    {
-      "confirm": "groq/openai/gpt-oss-120b:repeat",
-      "head": "سخنگوی سپاه: ناو جنگی آمریکا در دریا به جهنم تبدیل می شود ⚡️ سخنگوی سپاه پاسداران، حسین محبی، در نشست خبری هشد",
-      "id": "9d2d97c43d",
-      "match": "سپاه: تجاوز به ایران، تولید نفت و گاز خاورمیانه را فلج می کند",
-      "model": "mistral/open-mistral-nemo",
-      "t": 1798216564,
-      "verdict": "repeat",
-      "why": "هشدار سپاه به ناوهای آمریکا در دریا"
-    },
-    {
-      "confirm": "gemini/gemini-3.5-flash-lite:repeat",
-      "head": "سخنگوی سپاه: ناو جنگی آمریکا در دریا به جهنم تبدیل می شود ⚡️ سخنگوی سپاه پاسداران، حسین محبی، در نشست خبری هشد",
-      "id": "9d2d97c43d",
-      "match": "سپاه: تجاوز به ایران، تولید نفت و گاز خاورمیانه را فلج می کند",
-      "model": "mistral/open-mistral-nemo",
-      "t": 1798216565,
-      "verdict": "repeat",
-      "why": "هشدار سپاه به ناوهای آمریکا در دریا"
-    },
     {
       "head": "قانون کشاورزی جدید آمریکا؛ کانون تنش تجاری با اروپا ⚡️ قانون جدید کشاورزی آمریکا با نادیده گرفتن حقوق مالکیت م",
       "id": "fde2e6548d",
@@ -4568,6 +4567,26 @@
       "t": 1798331702,
       "verdict": "new",
       "why": "شهادت فرمانده حماس در حمله اسرائیل، موضوع جدید"
+    },
+    {
+      "confirm": "gemini/gemini-3.1-flash-lite:repeat",
+      "head": "حمله اسرائیل به ساختمان مسکونی در دوحه الحص، یک شهید و دو زخمی ⚡️ حمله اسرائیل به ساختمان مسکونی در دوحه الحص ",
+      "id": "e8cfd7f33f",
+      "match": "حمله هوایی اسرائیل به جنوب لبنان با یک شهید و چند زخمی",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "t": 1798336299,
+      "verdict": "repeat",
+      "why": "حمله اسرائیل به جنوب لبنان با تلفات مشابه قبلاً منتشر شده است."
+    },
+    {
+      "confirm": "mistral/open-mistral-nemo:new",
+      "head": "حمله اسرائیل به ساختمان مسکونی در دوحه الحص، یک شهید و دو زخمی ⚡️ حمله اسرائیل به ساختمان مسکونی در دوحه الحص ",
+      "id": "e8cfd7f33f",
+      "match": "حمله هوایی اسرائیل به جنوب لبنان با یک شهید و چند زخمی",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "t": 1798336325,
+      "verdict": "unconfirmed-repeat",
+      "why": "حمله اسرائیل به لبنان با یک شهید در مورد ۴ گزارش شده است"
     }
   ],
   "_importance_rescue_log": [
@@ -5138,47 +5157,6 @@
   "_published_heads": [
     {
       "h": [
-        "اقدم",
-        "انجم",
-        "تکد",
-        "خهد",
-        "زمن",
-        "سخنگ",
-        "سعد",
-        "عمل",
-        "مسلح",
-        "یبد",
-        "یفت",
-        "یمن"
-      ],
-      "t": 1798290325.956136,
-      "title": "سخنگوی نیروهای مسلح یمن: عملیات نظامی در عربستان سعودی ادامه دارد ⚡️ سخنگوی نیروهای مسلح یمن از انجام سه عملیات نظامی در"
-    },
-    {
-      "h": [
-        "اتش",
-        "بدن",
-        "برخرد",
-        "تج",
-        "تنگ",
-        "در",
-        "دچر",
-        "سز",
-        "سمن",
-        "شرق",
-        "متخلف",
-        "ممنع",
-        "من",
-        "نفتکش",
-        "هرمز",
-        "هشدر",
-        "ورد"
-      ],
-      "t": 1798290381.503562,
-      "title": "آتش سوزی سومین نفتکش متخلف در شرق تنگه هرمز ⚡️ نیروی دریایی ارتش اعلام کرد سومین نفتکش که بدون توجه به هشدارها وارد منطق"
-    },
-    {
-      "h": [
         "الت",
         "بختند",
         "بلگرد",
@@ -5483,6 +5461,19 @@
       ],
       "t": 1798331703.2777696,
       "title": "شهادت عضو دفتر حماس در کرانه باختری در حمله اسرائیل ⚡️ جنبش مقاومت اسلامی فلسطین (حماس) شهادت شکیب باهر العویوی ملقب به "
+    },
+    {
+      "h": [
+        "الحص",
+        "بعث",
+        "دح",
+        "سختم",
+        "شهد",
+        "مسکن",
+        "نفر"
+      ],
+      "t": 1798336326.3084269,
+      "title": "حمله اسرائیل به ساختمان مسکونی در دوحه الحص، یک شهید و دو زخمی ⚡️ حمله اسرائیل به ساختمان مسکونی در دوحه الحص باعث کشته "
     }
   ],
   "_published_incidents": [
@@ -5788,185 +5779,31 @@
       "t": 1798331703.289082,
       "title": "شهادت عضو دفتر حماس در کرانه باختری در حمله اسرائیل ⚡️ جنبش مقاومت اسلامی فلسطین (حماس) شهادت شکیب باهر العویوی ملقب به ",
       "toll": 0
+    },
+    {
+      "a": [
+        "الحص",
+        "بعث",
+        "سختم",
+        "مسکن"
+      ],
+      "cities": [
+        "دوحه"
+      ],
+      "kind": "attack",
+      "places": [
+        "دوحه"
+      ],
+      "regions": [
+        "gulf"
+      ],
+      "t": 1798336326.3166416,
+      "title": "حمله اسرائیل به ساختمان مسکونی در دوحه الحص، یک شهید و دو زخمی ⚡️ حمله اسرائیل به ساختمان مسکونی در دوحه الحص باعث کشته ",
+      "toll": 0
     }
   ],
   "_published_incidents_v2": true,
   "_published_stories": [
-    {
-      "k": [
-        "است",
-        "اطرف",
-        "انفجر",
-        "برج",
-        "تخل",
-        "ثن",
-        "دست",
-        "دلل",
-        "دکسن",
-        "سکن",
-        "شرکت",
-        "شم",
-        "شنش",
-        "محل",
-        "مد",
-        "مصدم",
-        "مفقد",
-        "مقم",
-        "منطق",
-        "مهب",
-        "نفر",
-        "نگرن",
-        "هزر",
-        "وقع",
-        "پنج",
-        "چن",
-        "کرخن",
-        "گذشت"
-      ],
-      "t": 1798202178.5260832,
-      "title": "انفجار در کارخانه مواد شیمیایی چین با پنج مفقود و تخلیه هزار نفر ⚡️ وقوع انفجار مهیب در کارخانه مواد شیمیایی شرکت دکسین "
-    },
-    {
-      "k": [
-        "ابرز",
-        "اتم",
-        "ار",
-        "اسب",
-        "الملل",
-        "النف",
-        "امنت",
-        "انرژ",
-        "اژنس",
-        "بررس",
-        "بزرس",
-        "بزگشت",
-        "تسس",
-        "تضمن",
-        "تکرر",
-        "حمل",
-        "حکم",
-        "خددر",
-        "خرج",
-        "دد",
-        "درفت",
-        "دسترس",
-        "دلل",
-        "دم",
-        "رس",
-        "سزم",
-        "شدند",
-        "شر",
-        "صدر",
-        "طر",
-        "غرب",
-        "فعلت",
-        "مجز",
-        "مختل",
-        "مخل",
-        "مدم",
-        "مستلزم",
-        "مسک",
-        "مضع",
-        "معتبر",
-        "ملد",
-        "منط",
-        "نرضت",
-        "نزد",
-        "نشدن",
-        "نشست",
-        "نمند",
-        "هست",
-        "وشنگتن",
-        "ون",
-        "ژن",
-        "کشر"
-      ],
-      "s": "مسکو",
-      "t": 1798203978.3453448,
-      "title": "مسکو: بازگشت بازرسان آژانس به ایران منوط به ارائه تضمین های امنیتی است ⚡️ میخائیل اولیانوف، نماینده دائم روسیه نزد سازما"
-    },
-    {
-      "k": [
-        "ابزر",
-        "استفد",
-        "اسک",
-        "اشترک",
-        "افزر",
-        "افزش",
-        "انجم",
-        "اپن",
-        "برخردر",
-        "تعمل",
-        "تند",
-        "تپ",
-        "جگزن",
-        "حضر",
-        "دستر",
-        "رن",
-        "رهنم",
-        "سرعت",
-        "سهم",
-        "شندن",
-        "صت",
-        "صفح",
-        "عرض",
-        "عمل",
-        "فرم",
-        "قبلت",
-        "لزم",
-        "محدد",
-        "مرحل",
-        "مشهد",
-        "معرف",
-        "نرم",
-        "نم",
-        "نمش",
-        "هفتگ",
-        "همره",
-        "وژ",
-        "پشن",
-        "کر",
-        "کربر",
-        "کلک",
-        "کنترل"
-      ],
-      "t": 1798205703.4465547,
-      "title": "اوپن ای آی «اسکای دایو» را برای مک معرفی کرد: دستیار صوتی که کاربران را در کنترل رایانه همراهی می کند ⚡️ اوپن ای آی قابل"
-    },
-    {
-      "k": [
-        "اتش",
-        "اظهر",
-        "اقدم",
-        "اکرن",
-        "تصف",
-        "تفق",
-        "تمدد",
-        "حرم",
-        "حل",
-        "خطرنک",
-        "خند",
-        "دبرکل",
-        "درخست",
-        "رت",
-        "رس",
-        "ضمن",
-        "طرفن",
-        "فنلند",
-        "متهم",
-        "مرک",
-        "مشک",
-        "مطرح",
-        "نت",
-        "نقض",
-        "همبستگ",
-        "کرسمس",
-        "کشر",
-        "یکدگر"
-      ],
-      "t": 1798205736.3943284,
-      "title": "مارک روته نقض حریم هوایی فنلاند توسط روسیه را خطرناک خواند ⚡️ مارک روته، دبیرکل ناتو، ضمن اعلام همبستگی با فنلاند، نقض ح"
-    },
     {
       "k": [
         "اظهر",
@@ -7667,6 +7504,23 @@
       ],
       "t": 1798331703.2661269,
       "title": "شهادت عضو دفتر حماس در کرانه باختری در حمله اسرائیل ⚡️ جنبش مقاومت اسلامی فلسطین (حماس) شهادت شکیب باهر العویوی ملقب به "
+    },
+    {
+      "k": [
+        "اسرل",
+        "الحص",
+        "بعث",
+        "حمل",
+        "دح",
+        "زخم",
+        "سختم",
+        "شهد",
+        "مسکن",
+        "نفر",
+        "کشت"
+      ],
+      "t": 1798336326.3003461,
+      "title": "حمله اسرائیل به ساختمان مسکونی در دوحه الحص، یک شهید و دو زخمی ⚡️ حمله اسرائیل به ساختمان مسکونی در دوحه الحص باعث کشته "
     }
   ],
   "_telegram_errors": [
@@ -8280,7 +8134,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1798335087
+    "at": 1798336163
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -8294,19 +8148,14 @@
     "last_failure": 1791935762,
     "last_status": 402
   },
-  "gemini:gemini-3.5-flash-lite": {
-    "disabled_until": 1798333724.0,
-    "last_failure": 1798333424,
-    "last_status": 503
-  },
   "gemini:gemini-3.6-flash": {
-    "disabled_until": 1798333996,
-    "last_failure": 1798333396,
+    "disabled_until": 1798336863,
+    "last_failure": 1798336263,
     "last_status": 429
   },
   "gemini:gemini-3.8-flash": {
-    "disabled_until": 1798333992,
-    "last_failure": 1798333392,
+    "disabled_until": 1798336858,
+    "last_failure": 1798336258,
     "last_status": 429
   },
   "github:openai/gpt-4.1-mini": {
@@ -8320,10 +8169,6 @@
     "last_error": "bad body JSONDecodeError: OK\r\n",
     "last_failure": 1791936876,
     "last_status": 599
-  },
-  "groq:openai/gpt-oss-20b": {
-    "last_quality_failure": 1798329868,
-    "last_status": 422
   },
   "groq:qwen/qwen3-32b": {
     "disabled_until": 1792151656.0,
