@@ -180,7 +180,7 @@
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-27",
-      "n": 6
+      "n": 10
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-12-27",
@@ -516,9 +516,9 @@
       },
       "groq:openai/gpt-oss-120b": {
         "429": 1,
-        "calls": 6,
+        "calls": 10,
         "last_429": "{\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m2z997apea7tvg54y2e1wwnw` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need ",
-        "ok": 5,
+        "ok": 9,
         "other": 0
       },
       "groq:openai/gpt-oss-20b": {
@@ -530,9 +530,9 @@
       },
       "mistral:open-mistral-nemo": {
         "429": 1,
-        "calls": 7,
+        "calls": 8,
         "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "ok": 6,
+        "ok": 7,
         "other": 0
       }
     }
@@ -2851,6 +2851,12 @@
       "topic": "فناوری",
       "until": 1798385722.4615827
     },
+    "v5|ظهور نسل جدید درمان های مبتنی بر سلول های بنیادی خون بندناف برای درمان آرتروز": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: محصول جدید درمانی، اثر محدود و محلی",
+      "topic": "سلامت",
+      "until": 1798421652.574198
+    },
     "v5|عراقچی در گفت وگو با رسانه روسی: امیدواریم عقل سلیم در کاخ سفید حاکم شود": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: وزیر اظهار امیدواری، بدون تصمیم یا اقدام ملموس",
@@ -3622,6 +3628,15 @@
       "topic": "جامعه",
       "until": 1798365962.4485748
     },
+    "v5|چند اشتباه خانگی که مصرف گاز را در زمستان افزایش می دهد": {
+      "happened": false,
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=1 happened=False scope=local: آموزش صرفه‌جویی گاز، خبر مهم نیست",
+      "scope": "local",
+      "score": 1,
+      "topic": "اقتصاد",
+      "until": 1798421653.4367568
+    },
     "v5|کارخانه قند سوم کرمانشاه؛ کلنگی که هنوز به ساخت نرسیده است": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=False scope=local: تأخیر در ساخت کارخانه قند محلی و غیرمهم برای سطح ملی",
@@ -3915,6 +3930,10 @@
     "iran war live: israel claims killing hezbollah official; iraq on high alert": {
       "reason": "content_duplicate",
       "until": 1798353311.497635
+    },
+    "russia restarts strikes across ukraine": {
+      "reason": "content_duplicate",
+      "until": 1798356857.1657116
     },
     "ukraine: one killed, 13 wounded in kyiv as christmas ceasefire ends": {
       "reason": "content_duplicate",
@@ -4553,13 +4572,6 @@
   ],
   "_importance_rescue_log": [
     {
-      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: استاندار درباره توسعه صنعتی و فناوری در استان گفت",
-      "rescued": false,
-      "rule": "no-concrete-event",
-      "t": 1798301078,
-      "title": "توسعه صنعتی آذربایجان غربی بر محور فناوری و تکمیل زنجیره ارزش دنبال می شود"
-    },
-    {
       "ai": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=iran_national: Political statement, no concrete event",
       "rescued": false,
       "rule": "no-concrete-event",
@@ -5111,6 +5123,13 @@
       "rule": "strict-source-below-importance(8<10)",
       "t": 1798333389,
       "title": "روایت قمی ها از آقای ایرانشهر"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: محصول جدید درمانی، اثر محدود و محلی",
+      "rescued": false,
+      "rule": "strict-source-below-importance(9<10)",
+      "t": 1798335252,
+      "title": "ظهور نسل جدید درمان های مبتنی بر سلول های بنیادی خون بندناف برای درمان آرتروز"
     }
   ],
   "_join_button_cleanup_done": true,
@@ -8261,7 +8280,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1798333308
+    "at": 1798335087
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -8301,12 +8320,6 @@
     "last_error": "bad body JSONDecodeError: OK\r\n",
     "last_failure": 1791936876,
     "last_status": 599
-  },
-  "groq:openai/gpt-oss-120b": {
-    "daily_quota_rest": true,
-    "disabled_until": 1798333446.3985958,
-    "last_failure": 1798329846,
-    "last_status": 429
   },
   "groq:openai/gpt-oss-20b": {
     "last_quality_failure": 1798329868,
