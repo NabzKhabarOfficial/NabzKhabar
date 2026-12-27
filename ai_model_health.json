@@ -1,26 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR GATE gemini/gemini-3.8-flash: HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"statu",
-      "t": 1798319096
-    },
-    {
-      "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1798319110
-    },
-    {
-      "e": "EDITOR BATCH groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1798319110
-    },
-    {
-      "e": "EDITOR BATCH gemini/gemini-3.6-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
-      "t": 1798319110
-    },
-    {
-      "e": "EDITOR BATCH: 3/3 via gemini/gemini-3.5-flash-lite",
-      "t": 1798319118
-    },
-    {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 7x, groq:openai/gpt-oss-20b held 5x",
       "t": 1798319138
     },
@@ -159,6 +139,26 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 1x",
       "t": 1798329870
+    },
+    {
+      "e": "EDITOR BATCH groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1798331684
+    },
+    {
+      "e": "EDITOR BATCH gemini/gemini-3.8-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
+      "t": 1798331684
+    },
+    {
+      "e": "EDITOR BATCH gemini/gemini-3.6-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
+      "t": 1798331688
+    },
+    {
+      "e": "EDITOR BATCH: 2/2 via gemini/gemini-3.5-flash-lite",
+      "t": 1798331694
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-20b held 5x",
+      "t": 1798331719
     }
   ],
   "_ai_pace": {
@@ -168,23 +168,23 @@
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-26",
-      "n": 166
+      "n": 171
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-26",
-      "n": 70
+      "n": 71
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-12-26",
-      "n": 65
+      "n": 66
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-27",
-      "n": 5
+      "n": 6
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-12-27",
-      "n": 4
+      "n": 6
     },
     "openrouter:*": {
       "day": "2026-12-26",
@@ -495,62 +495,49 @@
       },
       "gemini:gemini-3.5-flash-lite": {
         "429": 0,
-        "calls": 1,
+        "calls": 6,
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 0,
+        "ok": 5,
         "other": 1
       },
       "gemini:gemini-3.6-flash": {
-        "429": 1,
-        "calls": 1,
+        "429": 2,
+        "calls": 2,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "ok": 0,
         "other": 0
       },
       "gemini:gemini-3.8-flash": {
-        "429": 1,
-        "calls": 1,
+        "429": 2,
+        "calls": 2,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "ok": 0,
         "other": 0
       },
       "groq:openai/gpt-oss-120b": {
         "429": 1,
-        "calls": 5,
+        "calls": 6,
         "last_429": "{\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m2z997apea7tvg54y2e1wwnw` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need ",
-        "ok": 4,
+        "ok": 5,
         "other": 0
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 4,
+        "calls": 6,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 2,
+        "ok": 4,
         "other": 2
       },
       "mistral:open-mistral-nemo": {
-        "429": 0,
-        "calls": 1,
-        "ok": 1,
+        "429": 1,
+        "calls": 4,
+        "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
+        "ok": 3,
         "other": 0
       }
     }
   },
   "_daily_items": [
-    {
-      "label": "نظامی",
-      "level": 3,
-      "t": 1798155225.9641426,
-      "title": "پدافند هوایی ارتش یک پهپاد در جنوب جزیره قشم منهدم کرد",
-      "urgent": false
-    },
-    {
-      "label": "موضع‌گیری",
-      "level": 4,
-      "t": 1798158856.3759875,
-      "title": "ایران می گوید ۱۴ تانکر به مین های تنگه هرمز برخورد کردند",
-      "urgent": false
-    },
     {
       "label": "نظامی",
       "level": 3,
@@ -1089,10 +1076,23 @@
       "t": 1798326366.0812907,
       "title": "زخمی شدن ۴۰ تن در درگیری های تل آویو",
       "urgent": false
+    },
+    {
+      "label": "نظامی",
+      "level": 5,
+      "t": 1798331703.3001235,
+      "title": "شهادت عضو دفتر حماس در کرانه باختری در حمله اسرائیل",
+      "urgent": false
     }
   ],
   "_digest_last_date": "2026-12-26",
   "_editor_gate_cache": {
+    "v5|10 devices that can be powered by an ethernet cable": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=iran_national: دستور راهنمایی، تأثیر محدود",
+      "topic": "فناوری",
+      "until": 1798418084.070642
+    },
     "v5|6 changes coming to android phones in 2027": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=False scope=world: Speculative tech article about future features, not a concrete event.",
@@ -1177,6 +1177,12 @@
       "topic": "سیاست",
       "until": 1798367703.546446
     },
+    "v5|iran war live: israel claims killing hezbollah official; iraq on high alert": {
+      "ok": true,
+      "reason": "ai gemini/gemini-3.5-flash-lite batch score=9 happened=True scope=world: Major military escalation, targeted killing of Hezbollah official.",
+      "topic": "نظامی",
+      "until": 1798418094.4186995
+    },
     "v5|iran war live: tehran sees no serious us moves on ceasefire talks": {
       "ok": true,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=8 happened=True scope=world: موضع‌گیری رسمی وزیر خارجه ایران درباره مذاکرات آتش‌بس با آمریکا.",
@@ -1212,12 +1218,6 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: Major natural disaster with significant death toll exceeding threshold.",
       "topic": "حادثه",
       "until": 1798365966.7141807
-    },
-    "v5|pro-unification parties agree to form northern cyprus government": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=3 happened=True scope=world: رخداد سیاسی محلی در قبرس شمالی اهمیت جهانی ندارد",
-      "topic": "سیاست",
-      "until": 1798329862.9008834
     },
     "v5|russia restarts strikes across ukraine": {
       "ok": true,
@@ -1735,6 +1735,12 @@
       "topic": "نظامی",
       "until": 1798353341.0875258
     },
+    "v5|انگلیس در مسیر تبدیل به بزرگ ترین اقتصاد اروپا": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=world: تحلیل روند اقتصادی انگلستان",
+      "topic": "اقتصاد",
+      "until": 1798418083.5997796
+    },
     "v5|اهالی علم قاره کهن در مورد ایران چه گفتند": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=local: حاشیه علمی و برگزاری همایش دانشگاهی، فاقد اهمیت ملی",
@@ -1782,12 +1788,6 @@
       "reason": "ai groq/openai/gpt-oss-120b score=2 happened=False scope=world: Japan higher‑education reform, low impact internationally",
       "topic": "سیاست",
       "until": 1798416242.6788468
-    },
-    "v5|بالاده با ۷ زمینلرزه لرزید/ثبت زلزله ۴ در رستم کلا و ۴.۹ در سیه چشمه": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b batch score=3 happened=True scope=local: Series of minor quakes, no major impact",
-      "topic": "آب و هوا",
-      "until": 1798329865.3660526
     },
     "v5|ببینید/ ۱۸ فرد مفقودی در تالاب میانکاله پیدا شدند": {
       "ok": false,
@@ -2214,6 +2214,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=True scope=iran_national: Routine statistical report on insurance industry performance.",
       "topic": "اقتصاد",
       "until": 1798394737.478562
+    },
+    "v5|حماس شهادت عضو دفتر خود در کرانه باختری در حمله رژیم اسرائیل را تسلیت گفت": {
+      "ok": true,
+      "reason": "ai gemini/gemini-3.5-flash-lite batch score=8 happened=True scope=world: Killing of a prominent Hamas commander by Israeli strike.",
+      "topic": "نظامی",
+      "until": 1798418094.4306002
     },
     "v5|حماس شهادت مقام ارشد خود در حمله اسرائیل به غزه را تأیید کرد": {
       "ok": true,
@@ -2658,12 +2664,6 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=True scope=world: Opinion of a single senator, not an official government policy decision.",
       "topic": "سیاست",
       "until": 1798351508.7659934
-    },
-    "v5|سه سال پنهان کاری و دروغ؛ راز قتل یک زن در بریتانیا چگونه فاش شد؟": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: جرم قتل در بریتانیا، پرونده محلی",
-      "topic": "قضایی",
-      "until": 1798329864.0713384
     },
     "v5|سوءتدبیر و کمبود سرمایه گذاری عامل ناترازی انرژی است": {
       "ok": false,
@@ -3226,15 +3226,6 @@
       "topic": "جامعه",
       "until": 1798383913.4041362
     },
-    "v5|نامه ادعایی قطر علیه ایران به سازمان ملل و شورای امنیت": {
-      "happened": true,
-      "ok": true,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=8 happened=True scope=world: اقدام رسمی قطر علیه ایران در سازمان ملل",
-      "scope": "world",
-      "score": 8,
-      "topic": "نظامی",
-      "until": 1798331687.6109545
-    },
     "v5|نان در جاده، مرگ در تعقیب وگریز؛ روایت تلخ سوخت بران بلوچ": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-120b score=3 happened=True scope=local: Local fuel‑smuggling accident, limited casualties, provincial issue",
@@ -3592,12 +3583,6 @@
       "topic": "جامعه",
       "until": 1798365962.4485748
     },
-    "v5|چرا مداخله در چرخه فساد هیچگاه از سطح اقدامات پراکنده و واکنشی فراتر نرفته است؟": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=iran_national: Report recommends independent anti-corruption body",
-      "topic": "سیاست",
-      "until": 1798331674.184435
-    },
     "v5|کارخانه قند سوم کرمانشاه؛ کلنگی که هنوز به ساخت نرسیده است": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=False scope=local: تأخیر در ساخت کارخانه قند محلی و غیرمهم برای سطح ملی",
@@ -3711,12 +3696,6 @@
       "score": 8,
       "topic": "نظامی",
       "until": 1798337010.3545077
-    },
-    "v5|گزارش یورنیوز از سالروز زلزله بم؛ جلوه ای از همبستگی جهانی در تاریخ معاصر ایران": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b batch score=2 happened=True scope=local: Anniversary commemoration, low impact",
-      "topic": "جامعه",
-      "until": 1798329865.3579893
     },
     "v5|گفت وگوی تلفنی وزرای امور خارجه ایران وکوبا": {
       "ok": false,
@@ -3856,12 +3835,6 @@
       "topic": "جامعه",
       "until": 1798344535.865725
     },
-    "v5|۳۰۰ شب عهد با ایران؛ مردم دیار سلطان میدان را خالی نکردند": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=local: مراسم محلی و استانی درباره وفاداری مردمی، فاقد اهمیت ملی.",
-      "topic": "جامعه",
-      "until": 1798331686.7025223
-    },
     "v5|۳۰۰ شب پایداری هگمتانه برای انقلاب و ایران": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=1 happened=True scope=local: Local commemorative event; lacks national strategic significance.",
@@ -3900,6 +3873,10 @@
     }
   },
   "_editorial_blocks": {
+    "iran war live: israel claims killing hezbollah official; iraq on high alert": {
+      "reason": "content_duplicate",
+      "until": 1798353311.497635
+    },
     "ukraine: one killed, 13 wounded in kyiv as christmas ceasefire ends": {
       "reason": "content_duplicate",
       "until": 1798351449.2664037
@@ -3971,15 +3948,6 @@
     }
   },
   "_event_judge_log": [
-    {
-      "head": "هشدار سخنگوی سپاه درباره آسیب پذیری ناوهای هواپیمابر آمریکا ⚡️ سخنگوی سپاه با اشاره به حجم بالای سوخت و مهمات ",
-      "id": "67498b8681",
-      "match": "",
-      "model": "mistral/open-mistral-nemo",
-      "t": 1798213879,
-      "verdict": "new",
-      "why": "هیچ ارتباط با رویدادهای قبلی وجود ندارد"
-    },
     {
       "confirm": "groq/openai/gpt-oss-120b:repeat",
       "head": "سخنگوی سپاه: ناو جنگی آمریکا در دریا به جهنم تبدیل می شود ⚡️ سخنگوی سپاه پاسداران، حسین محبی، در نشست خبری هشد",
@@ -4521,23 +4489,18 @@
       "t": 1798326365,
       "verdict": "new",
       "why": "درگیری های تل آویو در لیست منتشر نشده است."
+    },
+    {
+      "head": "شهادت عضو دفتر حماس در کرانه باختری در حمله اسرائیل ⚡️ جنبش مقاومت اسلامی فلسطین (حماس) شهادت شکیب باهر العویو",
+      "id": "1451458137",
+      "match": "",
+      "model": "mistral/open-mistral-nemo",
+      "t": 1798331702,
+      "verdict": "new",
+      "why": "شهادت فرمانده حماس در حمله اسرائیل، موضوع جدید"
     }
   ],
   "_importance_rescue_log": [
-    {
-      "ai": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=local: برگزاری جشنواره خیران مدرسه ساز استانی رویداد محلی و کم اهمیت است.",
-      "rescued": false,
-      "rule": "local-routine-low-value",
-      "t": 1798299332,
-      "title": "بیست وهشتمین جشنواره خیران مدرسه ساز هرمزگان برگزار شد"
-    },
-    {
-      "ai": "ai gemini/gemini-3.5-flash-lite score=7 happened=True scope=world: گفتگوی تلفنی وزیر خارجه عراق و موضع رسمی درباره تنش",
-      "rescued": true,
-      "rule": "strict-source-below-importance(8<10)",
-      "t": 1798299336,
-      "title": "فؤاد حسین: عراق امید زیادی به رایزنی های هیات عراقی در تهران دارد"
-    },
     {
       "ai": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=local: آمار منطقه‌ای و استانی مربوط به اوتیسم فاقد اهمیت ملی است.",
       "rescued": false,
@@ -5083,98 +5046,26 @@
       "rule": "no-concrete-event",
       "t": 1798329843,
       "title": "Is it safe to leave LED lights on 24/7?"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=world: تحلیل روند اقتصادی انگلستان",
+      "rescued": false,
+      "rule": "below-event-threshold",
+      "t": 1798331683,
+      "title": "انگلیس در مسیر تبدیل به بزرگ ترین اقتصاد اروپا"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=iran_national: دستور راهنمایی، تأثیر محدود",
+      "rescued": false,
+      "rule": "no-concrete-event",
+      "t": 1798331684,
+      "title": "10 devices that can be powered by an Ethernet cable"
     }
   ],
   "_join_button_cleanup_done": true,
   "_mistral_nemo_purge_v1": 1792089848,
   "_mistral_nemo_purge_v2": 1792091005,
   "_published_heads": [
-    {
-      "h": [
-        "ازمن",
-        "استقلل",
-        "استن",
-        "الهل",
-        "انجم",
-        "بشگ",
-        "تفق",
-        "تم",
-        "جذب",
-        "در",
-        "سردر",
-        "شبب",
-        "فتبل",
-        "لزم",
-        "مذکر",
-        "مل",
-        "مهجم",
-        "پستن",
-        "چندن"
-      ],
-      "t": 1798283199.206214,
-      "title": "سردار آزمون در آستانه پیوستن به استقلال ⚡️ باشگاه استقلال پس از چندین دور مذاکره با شباب الاهلی امارات، توافقات لازم را "
-    },
-    {
-      "h": [
-        "ازسرگر",
-        "اطرف",
-        "اعترض",
-        "الل",
-        "برت",
-        "ترندز",
-        "تعطل",
-        "حزب",
-        "درگر",
-        "شدت",
-        "نخست",
-        "نزدک",
-        "هدر",
-        "همزم",
-        "کخ",
-        "کرسمس"
-      ],
-      "t": 1798284968.5415456,
-      "title": "تیراندازی در نزدیکی کاخ نخست وزیری لبنان ⚡️ درگیری میان هواداران حزب الله و نیروهای امنیتی لبنان در اطراف کاخ نخست وزیری"
-    },
-    {
-      "h": [
-        "ارض",
-        "اشغل",
-        "تصمم",
-        "خدش",
-        "دد",
-        "سفر",
-        "شخص",
-        "شگر",
-        "مجر",
-        "مک",
-        "نستم",
-        "نکرد",
-        "هکب",
-        "ورد"
-      ],
-      "t": 1798286785.3845856,
-      "title": "مایک هاکبی: شوگر دَدی اسرائیل نیستیم و ترامپ خودش به ایران حمله کرد ⚡️ مایک هاکبی، سفیر آمریکا در اراضی اشغالی، اعلام کر"
-    },
-    {
-      "h": [
-        "ابل",
-        "بزرگ",
-        "بمر",
-        "تبدل",
-        "ترخ",
-        "ترن",
-        "دمکرتک",
-        "شع",
-        "مرگ",
-        "نفر",
-        "هزر",
-        "هفت",
-        "کنگ"
-      ],
-      "t": 1798286835.318307,
-      "title": "بیش از هفت هزار کشته در بزرگ ترین شیوع ایبولا در جمهوری دموکراتیک کنگو ⚡️ شیوع ایبولا در جمهوری دموکراتیک کنگو با مرگ بی"
-    },
     {
       "h": [
         "اقدم",
@@ -5494,39 +5385,37 @@
       ],
       "t": 1798326366.069922,
       "title": "زخمی شدن ۴۰ تن در درگیری های تل آویو ⚡️ درگیری میان معترضان راست گرا و نیروهای پلیس در بزرگراه ایالون تل آویو تاکنون ۴۰ "
+    },
+    {
+      "h": [
+        "اببهر",
+        "ازد",
+        "اسر",
+        "اسلم",
+        "الخلل",
+        "الع",
+        "اهل",
+        "بختر",
+        "بهر",
+        "تد",
+        "تسلت",
+        "جنبش",
+        "حمس",
+        "دفتر",
+        "شهدت",
+        "شکب",
+        "عض",
+        "فرمنده",
+        "فلسطن",
+        "مقمت",
+        "ملقب",
+        "کرن"
+      ],
+      "t": 1798331703.2777696,
+      "title": "شهادت عضو دفتر حماس در کرانه باختری در حمله اسرائیل ⚡️ جنبش مقاومت اسلامی فلسطین (حماس) شهادت شکیب باهر العویوی ملقب به "
     }
   ],
   "_published_incidents": [
-    {
-      "a": [
-        "اثر",
-        "اذربج",
-        "استندر",
-        "بحر",
-        "تبرز",
-        "سلب",
-        "طبق",
-        "مدرت",
-        "مدرکل",
-        "مسکن",
-        "منزل",
-        "نشت",
-        "وقع"
-      ],
-      "cities": [
-        "تبریز"
-      ],
-      "kind": "flood",
-      "places": [
-        "تبریز"
-      ],
-      "regions": [
-        "iran_north"
-      ],
-      "t": 1798263305.3127263,
-      "title": "انفجار گاز در منزل مسکونی در تبریز ⚡️ مدیرکل مدیریت بحران استانداری آذربایجان شرقی از وقوع انفجار بر اثر نشت گاز در یک م",
-      "toll": 0
-    },
     {
       "a": [
         "بکحرم",
@@ -5792,198 +5681,47 @@
       "t": 1798326319.5813296,
       "title": "حمله هوایی عربستان به کاخ جمهوری صنعا ⚡️ جنگنده های عربستان کاخ جمهوری در بخش التحریر صنعا را بمباران کردند.",
       "toll": 0
+    },
+    {
+      "a": [
+        "اببهر",
+        "ازد",
+        "اسر",
+        "اسلم",
+        "الخلل",
+        "الع",
+        "اهل",
+        "بختر",
+        "بهر",
+        "تسلت",
+        "جنبش",
+        "حمس",
+        "دفتر",
+        "شکب",
+        "فرمنده",
+        "فلسطن",
+        "مقمت",
+        "ملقب",
+        "کرن"
+      ],
+      "cities": [
+        "الخلیل"
+      ],
+      "kind": "attack",
+      "places": [
+        "الخلیل",
+        "کرانه باختری"
+      ],
+      "regions": [
+        "westbank"
+      ],
+      "t": 1798331703.289082,
+      "title": "شهادت عضو دفتر حماس در کرانه باختری در حمله اسرائیل ⚡️ جنبش مقاومت اسلامی فلسطین (حماس) شهادت شکیب باهر العویوی ملقب به ",
+      "toll": 0
     }
   ],
   "_published_incidents_v2": true,
   "_published_stories": [
-    {
-      "k": [
-        "ابد",
-        "اجر",
-        "ار",
-        "اشر",
-        "اطلعت",
-        "الملل",
-        "امدگ",
-        "امر",
-        "امرز",
-        "امنت",
-        "انک",
-        "تج",
-        "تحل",
-        "تررسم",
-        "ترکب",
-        "تسع",
-        "تشکند",
-        "تهدد",
-        "تکد",
-        "جد",
-        "حقق",
-        "خرج",
-        "خستر",
-        "ددر",
-        "دلت",
-        "دنبل",
-        "رس",
-        "سزم",
-        "سنت",
-        "شمل",
-        "شنگ",
-        "ضدتررسم",
-        "عض",
-        "غرب",
-        "فرتر",
-        "فنر",
-        "معن",
-        "ملت",
-        "نش",
-        "نظهر",
-        "نن",
-        "نگرن",
-        "همکر",
-        "وزرت",
-        "پدد",
-        "پدر",
-        "کشر",
-        "کظم",
-        "کمت"
-      ],
-      "t": 1798198501.9888272,
-      "title": "آمادگی ایران برای توسعه همکاری های امنیتی و ضدتروریسم با سازمان شانگهای ⚡️ کاظم غریب آبادی، معاون امور حقوقی و بین الملل"
-    },
-    {
-      "k": [
-        "اتق",
-        "احتمل",
-        "اسب",
-        "اسرل",
-        "اسمعل",
-        "امزش",
-        "انجم",
-        "بدن",
-        "برن",
-        "ترر",
-        "تم",
-        "تهر",
-        "تکد",
-        "جذب",
-        "حذف",
-        "حضر",
-        "حمس",
-        "دخلت",
-        "دد",
-        "ددن",
-        "دست",
-        "دفتر",
-        "دلل",
-        "رس",
-        "سبق",
-        "سس",
-        "عمل",
-        "عملت",
-        "فرد",
-        "فرصت",
-        "قبل",
-        "قطر",
-        "محل",
-        "مسد",
-        "مضع",
-        "مطرح",
-        "نخست",
-        "نخستن",
-        "ندشتند",
-        "نر",
-        "نمشخص",
-        "نکرد",
-        "هرگز",
-        "هن",
-        "وزر"
-      ],
-      "s": "رئیس سابق موساد",
-      "t": 1798198532.944071,
-      "title": "رئیس سابق موساد: ترور هنیه در تهران توسط عوامل محلی آموزش دیده انجام شد ⚡️ دیوید بارنئا، رئیس سابق موساد، اعلام کرد که ت"
-    },
-    {
-      "k": [
-        "الت",
-        "امر",
-        "بختن",
-        "تشع",
-        "جر",
-        "جن",
-        "حمل",
-        "خبر",
-        "خبرپختنخ",
-        "خرج",
-        "زخم",
-        "سخنگ",
-        "شدت",
-        "شهرست",
-        "شهرند",
-        "محکم",
-        "محکمت",
-        "مرسم",
-        "مسلحن",
-        "منجر",
-        "وزرت",
-        "پکست",
-        "پکستن"
-      ],
-      "t": 1798200356.6698456,
-      "title": "محکومیت حمله مسلحانه در پاکستان ⚡️ سخنگوی وزارت امور خارجه حمله مسلحانه در ایالت خیبرپختونخوای پاکستان را به شدت محکوم ک"
-    },
-    {
-      "k": [
-        "بندر",
-        "تعدد",
-        "حمل",
-        "رس",
-        "زخم",
-        "صرت",
-        "عربست",
-        "عس",
-        "منطق",
-        "کشت",
-        "گذشت"
-      ],
-      "t": 1798200370.1325443,
-      "title": "حمله هوایی عربستان به بندر راس عیسی: دو کشته و زخمی ها ⚡️ حمله هوایی عربستان به بندر راس عیسی دو کشته و تعدادی زخمی به ج"
-    },
-    {
-      "k": [
-        "اتش",
-        "اختلل",
-        "ادسن",
-        "اطرف",
-        "اعزم",
-        "ال",
-        "انفجر",
-        "برق",
-        "تسس",
-        "حدث",
-        "سز",
-        "سع",
-        "سکن",
-        "شبک",
-        "شرکت",
-        "متعلق",
-        "منجر",
-        "منطق",
-        "مهب",
-        "نر",
-        "نرک",
-        "نرگ",
-        "نس",
-        "نشن",
-        "همر",
-        "وقع",
-        "کرسمس",
-        "کن",
-        "کنز"
-      ],
-      "t": 1798200430.7863042,
-      "title": "انفجار مهیب در نیروگاه برق نیویورک و وقوع آتش سوزی ⚡️ انفجار مهیبی در یک نیروگاه برق متعلق به شرکت کان ادیسون در منطقه ک"
-    },
     {
       "k": [
         "است",
@@ -7829,6 +7567,36 @@
       ],
       "t": 1798326366.058306,
       "title": "زخمی شدن ۴۰ تن در درگیری های تل آویو ⚡️ درگیری میان معترضان راست گرا و نیروهای پلیس در بزرگراه ایالون تل آویو تاکنون ۴۰ "
+    },
+    {
+      "k": [
+        "اببهر",
+        "ازد",
+        "اسر",
+        "اسرل",
+        "اسلم",
+        "الخلل",
+        "الع",
+        "اهل",
+        "بختر",
+        "بهر",
+        "تد",
+        "تسلت",
+        "جنبش",
+        "حمس",
+        "حمل",
+        "دفتر",
+        "شهدت",
+        "شکب",
+        "عض",
+        "فرمنده",
+        "فلسطن",
+        "مقمت",
+        "ملقب",
+        "کرن"
+      ],
+      "t": 1798331703.2661269,
+      "title": "شهادت عضو دفتر حماس در کرانه باختری در حمله اسرائیل ⚡️ جنبش مقاومت اسلامی فلسطین (حماس) شهادت شکیب باهر العویوی ملقب به "
     }
   ],
   "_telegram_errors": [
@@ -8442,7 +8210,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1798329685
+    "at": 1798331490
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -8456,19 +8224,14 @@
     "last_failure": 1791935762,
     "last_status": 402
   },
-  "gemini:gemini-3.5-flash-lite": {
-    "disabled_until": 1798330165.0,
-    "last_failure": 1798329865,
-    "last_status": 503
-  },
   "gemini:gemini-3.6-flash": {
-    "disabled_until": 1798330455,
-    "last_failure": 1798329855,
+    "disabled_until": 1798332288,
+    "last_failure": 1798331688,
     "last_status": 429
   },
   "gemini:gemini-3.8-flash": {
-    "disabled_until": 1798330451,
-    "last_failure": 1798329851,
+    "disabled_until": 1798332284,
+    "last_failure": 1798331684,
     "last_status": 429
   },
   "github:openai/gpt-4.1-mini": {
