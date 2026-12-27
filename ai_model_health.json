@@ -1,30 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "AI PACE: groq:openai/gpt-oss-120b held 7x, groq:openai/gpt-oss-20b held 5x",
-      "t": 1798319138
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1798320855
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1798320855
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1798320856
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1798320856
-    },
-    {
-      "e": "EDITOR GATE gemini/gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=15)",
-      "t": 1798320871
-    },
-    {
       "e": "EDITOR GATE gemini/gemini-3.6-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
       "t": 1798320871
     },
@@ -159,24 +135,48 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-20b held 5x",
       "t": 1798331719
+    },
+    {
+      "e": "EDITOR BATCH groq/openai/gpt-oss-20b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
+      "t": 1798333391
+    },
+    {
+      "e": "EDITOR BATCH gemini/gemini-3.8-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
+      "t": 1798333392
+    },
+    {
+      "e": "EDITOR BATCH gemini/gemini-3.6-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
+      "t": 1798333396
+    },
+    {
+      "e": "EDITOR BATCH gemini/gemini-3.5-flash-lite: no usable verdict",
+      "t": 1798333404
+    },
+    {
+      "e": "EDITOR BATCH: 7/7 via gemini/gemini-3.1-flash-lite",
+      "t": 1798333406
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-20b held 4x",
+      "t": 1798333445
     }
   ],
   "_ai_pace": {
     "gemini:gemini-3.1-flash-lite": {
       "day": "2026-12-26",
-      "n": 102
+      "n": 106
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-26",
-      "n": 171
+      "n": 174
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-26",
-      "n": 71
+      "n": 72
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-12-26",
-      "n": 66
+      "n": 67
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-27",
@@ -184,7 +184,7 @@
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-12-27",
-      "n": 6
+      "n": 8
     },
     "openrouter:*": {
       "day": "2026-12-26",
@@ -489,27 +489,27 @@
     "2026-12-27": {
       "gemini:gemini-3.1-flash-lite": {
         "429": 0,
-        "calls": 2,
-        "ok": 2,
+        "calls": 6,
+        "ok": 6,
         "other": 0
       },
       "gemini:gemini-3.5-flash-lite": {
         "429": 0,
-        "calls": 6,
+        "calls": 9,
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 5,
-        "other": 1
+        "ok": 7,
+        "other": 2
       },
       "gemini:gemini-3.6-flash": {
-        "429": 2,
-        "calls": 2,
+        "429": 3,
+        "calls": 3,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "ok": 0,
         "other": 0
       },
       "gemini:gemini-3.8-flash": {
-        "429": 2,
-        "calls": 2,
+        "429": 3,
+        "calls": 3,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "ok": 0,
         "other": 0
@@ -523,16 +523,16 @@
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 6,
+        "calls": 8,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 4,
-        "other": 2
+        "ok": 5,
+        "other": 3
       },
       "mistral:open-mistral-nemo": {
         "429": 1,
-        "calls": 4,
+        "calls": 7,
         "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "ok": 3,
+        "ok": 6,
         "other": 0
       }
     }
@@ -1459,6 +1459,12 @@
       "topic": "سیاست",
       "until": 1798389286.9363024
     },
+    "v5|ادعای خبرنگار آکسیوس: ارتش اسرائیل روز شنبه در حمله ای هوایی تلاش کرد «بلال ابوعیسی»، فرمانده ارشد نظامی حزب الله، را ترور کند / به گفته یک مقام ارتش اسرائیل، هنوز مشخص نیست این حم": {
+      "ok": true,
+      "reason": "ai gemini/gemini-3.1-flash-lite batch score=7 happened=True scope=world: Report on an Israeli assassination attempt against a senior Hezbollah commander.",
+      "topic": "نظامی",
+      "until": 1798419806.4255996
+    },
     "v5|ادعای رژیم صهیونیستی درباره ترور یک مقام حماس در نوار غزه": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=4 happened=False scope=world: Unverified claim regarding an assassination; lacks confirmation of the event.",
@@ -1657,6 +1663,12 @@
       "topic": "سیاست",
       "until": 1798360547.4543326
     },
+    "v5|الجزیره: حمله هوایی اسرائیل به جبل لبنان / ادعای ارتش رژیم صهیونیستی: یک فرمانده ارشد شاخه نظامی حزب الله را هدف قرار دادیم": {
+      "ok": true,
+      "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: Israeli airstrike targeting a senior commander in Lebanon.",
+      "topic": "نظامی",
+      "until": 1798419806.4005582
+    },
     "v5|الغدیر: خبر بازگشت هادی العامری از تهران صحت ندارد": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=3 happened=True scope=world: Denial of a rumor regarding an Iraqi political figure's travel.",
@@ -1668,6 +1680,12 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=world: حمله هوایی اسرائیل به جنوب بیروت و تلفات آن رویداد جنگی است",
       "topic": "نظامی",
       "until": 1798405518.7008486
+    },
+    "v5|المیادین: در پی حمله اسرائیل به یک ساختمان مسکونی در منطقه «دوحه الحص» یک نفر شهید و دو نفر زخمی شدند": {
+      "ok": true,
+      "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: Casualties reported following an Israeli airstrike in Lebanon.",
+      "topic": "نظامی",
+      "until": 1798419806.4335945
     },
     "v5|المیادین: مذاکرات هیات عراقی با مقام های ایرانی مثبت بود": {
       "ok": false,
@@ -1710,6 +1728,12 @@
       "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: آمار تماس‌های اورژانس، خبر محلی بدون اثر گسترده",
       "topic": "سلامت",
       "until": 1798394713.6715882
+    },
+    "v5|انفجار در نزدیکی بیروت؛ ارتش صهیونیستی مدعی هدف قرار دادن فرمانده حزب الله شد": {
+      "ok": true,
+      "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: Explosion and military strike near Beirut involving a Hezbollah commander.",
+      "topic": "نظامی",
+      "until": 1798419806.4086292
     },
     "v5|انفجار منزل مسکونی در مشهد ۲ مصدوم بر جا گذاشت": {
       "ok": true,
@@ -1788,6 +1812,12 @@
       "reason": "ai groq/openai/gpt-oss-120b score=2 happened=False scope=world: Japan higher‑education reform, low impact internationally",
       "topic": "سیاست",
       "until": 1798416242.6788468
+    },
+    "v5|ببینید / تصاویری از محل حمله اسرائیل به لبنان": {
+      "ok": true,
+      "reason": "ai gemini/gemini-3.1-flash-lite batch score=7 happened=True scope=world: Visual coverage of an Israeli military strike in Lebanon.",
+      "topic": "نظامی",
+      "until": 1798419806.4415877
     },
     "v5|ببینید/ ۱۸ فرد مفقودی در تالاب میانکاله پیدا شدند": {
       "ok": false,
@@ -1974,6 +2004,12 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=2 happened=False scope=iran_national: سالروز و بازخوانی رویداد تاریخی گذشته است",
       "topic": "جامعه",
       "until": 1798369544.8819869
+    },
+    "v5|تصاویر: همه برای بم؛ روایت تصویری روزهای پس از زلزله در سال ۱۳۸۲": {
+      "ok": false,
+      "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=True scope=iran_national: Historical retrospective on the Bam earthquake; not a current event.",
+      "topic": "جامعه",
+      "until": 1798419806.4173605
     },
     "v5|تصاویر؛ چهره خشن کریسمس": {
       "ok": true,
@@ -2467,6 +2503,12 @@
       "topic": "جامعه",
       "until": 1798403716.8950028
     },
+    "v5|روایت قمی ها از آقای ایرانشهر": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: Historical narrative about exile days",
+      "topic": "جامعه",
+      "until": 1798419789.5129235
+    },
     "v5|روایت کاوش در «چشمه علی» برای کودکان شهر ری": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=local: خبر محلی و فرهنگی مربوط به کاوش باستان‌شناسی در شهر ری",
@@ -2766,6 +2808,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=False scope=iran_national: Routine news roundup containing speculation and non-strategic local market news.",
       "topic": "سیاست",
       "until": 1798346020.112476
+    },
+    "v5|صداوسیما: غالب رسانه های مقاومت می گویند اصل شهادت یکی از مسئولان ارشد حزب الله، قطعی است/ ارتش اسرائیل: بلال ابوعیسی، رئیس ستاد حزب الله را هدف قرار دادیم/ اکسیوس: اسرائیل در حمله": {
+      "ok": true,
+      "reason": "ai gemini/gemini-3.1-flash-lite batch score=9 happened=True scope=world: Targeting of a senior Hezbollah commander in an active war zone.",
+      "topic": "نظامی",
+      "until": 1798419806.3916924
     },
     "v5|صدای انفجارهای کنترل شده فردا یکشنبه در کرمانشاه شنیده می شود": {
       "ok": false,
@@ -3544,15 +3592,6 @@
       "topic": "ورزش",
       "until": 1798353313.7653608
     },
-    "v5|پکن: محدود کردن صادرات تراشه به چین باعث هرج و مرج جهانی می شود": {
-      "happened": false,
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=world: China warns of retaliation if US restricts chip exports",
-      "scope": "world",
-      "score": 2,
-      "topic": "فناوری",
-      "until": 1798333072.1253817
-    },
     "v5|پیش بینی آینده جنگ ایران و آمریکا در ۲۰۲۷": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=False scope=world: Speculative analysis about future scenarios, not a concrete event.",
@@ -3893,6 +3932,14 @@
       "reason": "content_duplicate",
       "until": 1798340735.996613
     },
+    "الجزیره: حمله هوایی اسرائیل به جبل لبنان / ادعای ارتش رژیم صهیونیستی: یک فرمانده ارشد شاخه نظامی حزب الله را هدف قرار دادیم": {
+      "reason": "content_duplicate",
+      "until": 1798355044.027421
+    },
+    "انفجار در نزدیکی بیروت؛ ارتش صهیونیستی مدعی هدف قرار دادن فرمانده حزب الله شد": {
+      "reason": "content_duplicate",
+      "until": 1798355033.9473395
+    },
     "انفجار منزل مسکونی در مشهد ۲ مصدوم بر جا گذاشت": {
       "at": 1798319138.0924764,
       "reason": "policy_scope_blocked",
@@ -3933,6 +3980,10 @@
     "شهید و زخمی شدن ۵۱ یمنی در حملات ۴۸ ساعت گذشته عربستان": {
       "reason": "content_duplicate",
       "until": 1798335371.2517035
+    },
+    "صداوسیما: غالب رسانه های مقاومت می گویند اصل شهادت یکی از مسئولان ارشد حزب الله، قطعی است/ ارتش اسرائیل: بلال ابوعیسی، رئیس ستاد حزب الله را هدف قرار دادیم/ اکسیوس: اسرائیل در حمله": {
+      "reason": "content_duplicate",
+      "until": 1798355017.6284266
     },
     "عراقچی: ادامه عضویت ایران در معاهده npt زیر سؤال است": {
       "reason": "content_duplicate",
@@ -4502,13 +4553,6 @@
   ],
   "_importance_rescue_log": [
     {
-      "ai": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=local: آمار منطقه‌ای و استانی مربوط به اوتیسم فاقد اهمیت ملی است.",
-      "rescued": false,
-      "rule": "strict-source-below-importance(8<10)",
-      "t": 1798299343,
-      "title": "سالانه ۱۰۰ مورد جدید ابتلا به اوتیسم در خوزستان شناسایی می شود"
-    },
-    {
       "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: استاندار درباره توسعه صنعتی و فناوری در استان گفت",
       "rescued": false,
       "rule": "no-concrete-event",
@@ -5060,6 +5104,13 @@
       "rule": "no-concrete-event",
       "t": 1798331684,
       "title": "10 devices that can be powered by an Ethernet cable"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: Historical narrative about exile days",
+      "rescued": false,
+      "rule": "strict-source-below-importance(8<10)",
+      "t": 1798333389,
+      "title": "روایت قمی ها از آقای ایرانشهر"
     }
   ],
   "_join_button_cleanup_done": true,
@@ -8210,7 +8261,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1798331490
+    "at": 1798333308
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -8224,14 +8275,19 @@
     "last_failure": 1791935762,
     "last_status": 402
   },
+  "gemini:gemini-3.5-flash-lite": {
+    "disabled_until": 1798333724.0,
+    "last_failure": 1798333424,
+    "last_status": 503
+  },
   "gemini:gemini-3.6-flash": {
-    "disabled_until": 1798332288,
-    "last_failure": 1798331688,
+    "disabled_until": 1798333996,
+    "last_failure": 1798333396,
     "last_status": 429
   },
   "gemini:gemini-3.8-flash": {
-    "disabled_until": 1798332284,
-    "last_failure": 1798331684,
+    "disabled_until": 1798333992,
+    "last_failure": 1798333392,
     "last_status": 429
   },
   "github:openai/gpt-4.1-mini": {
