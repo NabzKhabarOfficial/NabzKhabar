@@ -1,10 +1,11 @@
 {
   "ai_pool": {},
-  "all_selected_blocked": true,
+  "all_selected_blocked": false,
   "ambiguous_publications": 0,
-  "checked_at": "2026-12-27T23:33:21.972521+00:00",
+  "checked_at": "2026-12-28T00:04:24.067325+00:00",
   "diagnostics": [
-    "All selected stories were blocked or reconciled without a confirmed publication.",
+    "Selected stories did not reach confirmed publication.",
+    "Publication attempts failed or raised exceptions.",
     "Editorial gate blocked one or more candidates."
   ],
   "editorial_blocked": [
@@ -18,18 +19,18 @@
     },
     {
       "error": "",
-      "reason": "editor_gate: cached:ai gemini/gemini-3.1-flash-lite batch score=3 happened=True scope=world: Ceremonies and funerals are low priority according to instructions.",
-      "result": "editorial_blocked",
-      "source": "",
-      "title": "Hezbollah holds funeral for commander killed in Israeli strike",
-      "url": ""
-    },
-    {
-      "error": "",
       "reason": "editor_gate: cached:ai gemini/gemini-3.5-flash-lite batch score=3 happened=False scope=iran_national: نظر و تحلیل یک استاد دانشگاه درباره شرایط حساس.",
       "result": "editorial_blocked",
       "source": "",
       "title": "بیژن عبدالکریمی: ترور فرمانده حزب الله نشان می دهد که در شرایط حساسی هستیم",
+      "url": ""
+    },
+    {
+      "error": "",
+      "reason": "editor_gate: cached:ai groq/openai/gpt-oss-120b batch score=2 happened=True scope=local: Funeral ceremony, low impact despite security context",
+      "result": "editorial_blocked",
+      "source": "",
+      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
       "url": ""
     },
     {
@@ -66,6 +67,14 @@
     },
     {
       "error": "",
+      "reason": "editor_gate: ai groq/openai/gpt-oss-120b score=2 happened=False scope=world: تحلیل مقاله، بدون رویداد ملموس",
+      "result": "editorial_blocked",
+      "source": "",
+      "title": "چین یا آمریکا؛ چه کسی در رقابت هوش مصنوعی پیشی می گیرد؟",
+      "url": ""
+    },
+    {
+      "error": "",
       "reason": "editor_gate: cached:ai gemini/gemini-3.1-flash-lite batch score=3 happened=False scope=world: Speculative social media post by a former official, not a policy.",
       "result": "editorial_blocked",
       "source": "",
@@ -74,23 +83,51 @@
     },
     {
       "error": "",
-      "reason": "editor_gate: ai gemini/gemini-3.1-flash-lite score=3 happened=True scope=world: Election results in Serbia are not considered top-tier for Iranian audience.",
+      "reason": "editor_gate: ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=world: واکنش سخنگوی حماس بیانیه سیاسی است و رویداد مشخصی محسوب نمی شود.",
       "result": "editorial_blocked",
       "source": "",
-      "title": "نامزد «فهرست دانشجویی» در انتخابات ریاست جمهوری صربستان اعلام پیروزی کرد",
+      "title": "حماس: سکوت «شورای صلح» در قبال نقض های اسرائیل، پوشش سیاسی برای ادامه جنایات این رژیم است",
       "url": ""
     }
   ],
-  "failed_publication_attempts": [],
-  "failed_publications": 0,
+  "failed_publication_attempts": [
+    {
+      "error": "",
+      "result": "failed",
+      "source": "irna.ir",
+      "started_at": "2026-12-28T00:03:45.714946+00:00",
+      "title": "وقوع انفجارهای شدید در بیروت",
+      "url": "https://irna.ir/news/86360983/%D9%88%D9%82%D9%88%D8%B9-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1%D9%87%D8%A7%DB%8C-%D8%B4%D8%AF%DB%8C%D8%AF-%D8%AF%D8%B1-%D8%A8%DB%8C%D8%B1%D9%88%D8%AA"
+    }
+  ],
+  "failed_publications": 1,
   "feed_summary": {},
   "important_missed": [],
-  "missed_selected_stories": [],
+  "missed_selected_stories": [
+    {
+      "intelligence_score": 17,
+      "monitor_reason": "selected-but-not-published",
+      "publication_tier": 4,
+      "source": "irna.ir",
+      "title": "وقوع انفجارهای شدید در بیروت",
+      "url": "https://irna.ir/news/86360983/%D9%88%D9%82%D9%88%D8%B9-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1%D9%87%D8%A7%DB%8C-%D8%B4%D8%AF%DB%8C%D8%AF-%D8%AF%D8%B1-%D8%A8%DB%8C%D8%B1%D9%88%D8%AA"
+    }
+  ],
   "no_publication_candidate": false,
   "publication_gap": true,
   "published": 0,
   "run_status": "success",
-  "selected_for_publication": 9,
-  "skipped_duplicate": [],
-  "status": "editorial_blocked"
+  "selected_for_publication": 12,
+  "skipped_duplicate": [
+    {
+      "error": "",
+      "reason": "recent-semantic-history",
+      "result": "skipped_duplicate",
+      "source": "news.sky.com",
+      "started_at": "2026-12-28T00:03:50.807539+00:00",
+      "title": "Israel warns it will strike 'without mercy' after killing Hezbollah commander in Lebanon",
+      "url": "https://news.sky.com/story/israel-warns-it-will-strike-without-mercy-after-killing-hezbollah-commander-in-lebanon-13627948"
+    }
+  ],
+  "status": "publication_failure"
 }
