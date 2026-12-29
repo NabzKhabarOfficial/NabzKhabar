@@ -1,26 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR GATE gemini/gemini-3.6-flash: HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"statu",
-      "t": 1798497218
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1798497222
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1798497226
-    },
-    {
-      "e": "EDITOR BATCH groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1798497233
-    },
-    {
-      "e": "EDITOR BATCH: 3/3 via gemini/gemini-3.1-flash-lite",
-      "t": 1798497235
-    },
-    {
       "e": "AI PACE: groq:openai/gpt-oss-20b held 8x",
       "t": 1798497275
     },
@@ -159,6 +139,26 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 5x",
       "t": 1798511679
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1798513410
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1798513411
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1798513411
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1798513413
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 6x",
+      "t": 1798513441
     }
   ],
   "_ai_pace": {
@@ -168,23 +168,23 @@
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-28",
-      "n": 224
+      "n": 225
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-28",
-      "n": 99
+      "n": 100
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-12-28",
-      "n": 98
+      "n": 99
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-29",
-      "n": 14
+      "n": 16
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-12-29",
-      "n": 10
+      "n": 16
     },
     "openrouter:*": {
       "day": "2026-12-28",
@@ -501,42 +501,42 @@
       },
       "gemini:gemini-3.5-flash-lite": {
         "429": 0,
-        "calls": 2,
-        "ok": 2,
+        "calls": 3,
+        "ok": 3,
         "other": 0
       },
       "gemini:gemini-3.6-flash": {
-        "429": 2,
-        "calls": 3,
+        "429": 3,
+        "calls": 4,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "ok": 1,
         "other": 0
       },
       "gemini:gemini-3.8-flash": {
-        "429": 2,
-        "calls": 2,
+        "429": 3,
+        "calls": 3,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "ok": 0,
         "other": 0
       },
       "groq:openai/gpt-oss-120b": {
         "429": 0,
-        "calls": 14,
+        "calls": 16,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 11,
+        "ok": 13,
         "other": 3
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 10,
-        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 6,
-        "other": 4
+        "calls": 16,
+        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"ma",
+        "ok": 11,
+        "other": 5
       },
       "mistral:open-mistral-nemo": {
         "429": 0,
-        "calls": 5,
-        "ok": 5,
+        "calls": 6,
+        "ok": 6,
         "other": 0
       }
     }
@@ -1411,6 +1411,15 @@
       "topic": "نظامی",
       "until": 1798529684.4425273
     },
+    "v5|آمریکا و کوبا؛ از جنگ استقلال تا حمله نظامی، ۱۲۸ سال تقابل واشنگتن و هاوانا": {
+      "happened": false,
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b score=0 happened=False scope=world: Historical overview, no current event",
+      "scope": "world",
+      "score": 0,
+      "topic": "سیاست",
+      "until": 1798599813.920839
+    },
     "v5|آیا جنگنده f35 توانایی سوپرکروز دارد؟": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=1 happened=False scope=world: بررسی فنی و مشخصات نظامی یک جنگنده، خبری نیست",
@@ -1632,6 +1641,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: Mass casualty event in a regional war zone.",
       "topic": "حادثه",
       "until": 1798538725.4723217
+    },
+    "v5|افزایش کرایه تاکسی در مشهد تا پایان سال منتفی است/ فرسودگی ۳۰ درصد ناوگان های تاکسیرانی": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=local: بیانیه مدیرعامل، بدون تغییر نرخ کرایه",
+      "topic": "اقتصاد",
+      "until": 1798599811.9356291
     },
     "v5|افشای همکاری واشنگتن، پاریس و تل آویو برای تضعیف حزب الله لبنان": {
       "ok": false,
@@ -1947,6 +1962,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=False scope=local: Routine advice on disaster preparedness, not a specific event.",
       "topic": "سلامت",
       "until": 1798536871.4035223
+    },
+    "v5|تابلوی هفت خوان رستم در آرامگاه فردوسی؛ اثری فاخر که هنوز در قابی شایسته قرار نگرفته است": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=iran_national: نقاشی در آرامگاه فردوسی بدون قاب مناسب",
+      "topic": "جامعه",
+      "until": 1798599812.40639
     },
     "v5|تبعید شد اما از مردم جدا نشد": {
       "ok": false,
@@ -2481,6 +2502,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=6 happened=True scope=world: Official statement by a head of state regarding international relations.",
       "topic": "سیاست",
       "until": 1798563881.4883342
+    },
+    "v5|حمیدی: ۲۰۰ بهبودیافته اعتیاد در گلستان آموزش مهارتی می بینند": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: برنامه آموزش رایگان برای ۲۰۰ نفر اعتیادآور",
+      "topic": "سیاست",
+      "until": 1798599811.2552419
     },
     "v5|خاطرات هاشمی ۷ دی ۱۳۸۲: آمار کشته های زلزله بم تا عصر امروز ۲۲ هزار نفر شده": {
       "ok": false,
@@ -3499,6 +3526,12 @@
       "topic": "سلامت",
       "until": 1798581823.2760303
     },
+    "v5|مدیرکل صداوسیمای استان: خیبر بخشی ازهویت و سرمایه اجتماعی لرستان است": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: همایش محلی ورزشی، اثر محدود بر کل کشور",
+      "topic": "ورزش",
+      "until": 1798599810.6786933
+    },
     "v5|مسافران در لغو پروازهایشان چه حقوقی دارند؟": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=1 happened=False scope=local: مقاله آموزشی و حقوقی درباره لغو پروازها است.",
@@ -3795,6 +3828,12 @@
       "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: بیانیه سیاسی بدون تصمیم یا رویداد ملموس",
       "topic": "سیاست",
       "until": 1798598027.4819047
+    },
+    "v5|نوسازی۶۰۰ تقاطع پایتخت برای جلوگیری ازخاموشی چراغ های راهنمایی/فعالیت۱۰۰۰ دوربین پلاک خوان": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=False scope=local: Traffic upgrades, local city infrastructure announcement",
+      "topic": "جامعه",
+      "until": 1798599809.9739013
     },
     "v5|نگاهداری: باید از فرصت پساجنگ برای ساختن ایران مطلوب استفاده کنیم": {
       "ok": false,
@@ -4538,7 +4577,7 @@
     },
     "سردار محبی: ترامپ زیر فشار جنگ ارتباط خود را با واقعیت از دست داده است": {
       "reason": "content_duplicate",
-      "until": 1798511707.3078153
+      "until": 1798535041.400498
     },
     "سفیر کوبا در سازمان ملل: هیچ مذاکره ای با آمریکا پیش از حمله نظامی انجام نشد": {
       "reason": "content_duplicate",
@@ -5138,41 +5177,6 @@
   ],
   "_importance_rescue_log": [
     {
-      "ai": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=local: گزارش محلی و احساسی درباره سال های تبعید و خاطرات مردم گنبد",
-      "rescued": false,
-      "rule": "strict-source-below-importance(7<10)",
-      "t": 1798475748,
-      "title": "روایت مردم گنبد از مهربانی های رهبر شهید و دلتنگی برای ایشان"
-    },
-    {
-      "ai": "ai gemini/gemini-3.1-flash-lite score=8 happened=True scope=world: اعلام مواضع رسمی وزیر خارجه و وزیر دفاع آمریکا درباره کوبا",
-      "rescued": true,
-      "rule": "strict-source-below-importance(7<10)",
-      "t": 1798475758,
-      "title": "روبیو: کوبا نباید سلاح داشته باشد؛ هگست: با هاوانا در تماسیم"
-    },
-    {
-      "ai": "ai gemini/gemini-3.5-flash-lite score=3 happened=True scope=iran_national: اظهارات کلی رئیس جمهور درباره مصرف انرژی بدون تصمیم اجرایی مشخص",
-      "rescued": false,
-      "rule": "below-event-threshold",
-      "t": 1798475763,
-      "title": "پزشکیان: اصلاح الگوی مصرف انرژی ضرورتی اجتناب ناپذیر برای عبور از شرایط دشوار کشور است"
-    },
-    {
-      "ai": "ai groq/openai/gpt-oss-120b score=8 happened=True scope=world: Europe condemns US military strike on Cuba",
-      "rescued": true,
-      "rule": "final-scope-preselection",
-      "t": 1798477451,
-      "title": "موج محکومیت اروپایی ها علیه حمله نظامی آمریکا به کوبا"
-    },
-    {
-      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=iran_national: Statement on combined jihad, no concrete event",
-      "rescued": false,
-      "rule": "routine-statement",
-      "t": 1798477452,
-      "title": "سردار جوانی: جهاد ترکیبی باید به گفتمان غالب کشور تبدیل شود"
-    },
-    {
       "ai": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=local: رونمایی از پلتفرم استعدادیابی محلی و رویداد نمایشگاهی، فاقد اهمیت ملی.",
       "rescued": false,
       "rule": "local-routine-low-value",
@@ -5696,6 +5700,41 @@
       "rule": "foreign-local-preselection",
       "t": 1798511654,
       "title": "رکورد منفی منچستریونایتد؛ آخرین کلین شیت در بین ۹۲ تیم فوتبال انگلیس"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=False scope=local: Traffic upgrades, local city infrastructure announcement",
+      "rescued": false,
+      "rule": "strict-source-below-importance(9<10)",
+      "t": 1798513409,
+      "title": "نوسازی۶۰۰ تقاطع پایتخت برای جلوگیری ازخاموشی چراغ های راهنمایی/فعالیت۱۰۰۰ دوربین پلاک خوان"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: همایش محلی ورزشی، اثر محدود بر کل کشور",
+      "rescued": false,
+      "rule": "local-routine-low-value",
+      "t": 1798513410,
+      "title": "مدیرکل صداوسیمای استان: خیبر بخشی ازهویت و سرمایه اجتماعی لرستان است"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: برنامه آموزش رایگان برای ۲۰۰ نفر اعتیادآور",
+      "rescued": false,
+      "rule": "routine-metaphorical-topic",
+      "t": 1798513411,
+      "title": "حمیدی: ۲۰۰ بهبودیافته اعتیاد در گلستان آموزش مهارتی می بینند"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=local: بیانیه مدیرعامل، بدون تغییر نرخ کرایه",
+      "rescued": false,
+      "rule": "foreign-local-preselection",
+      "t": 1798513411,
+      "title": "افزایش کرایه تاکسی در مشهد تا پایان سال منتفی است/ فرسودگی ۳۰ درصد ناوگان های تاکسیرانی"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=iran_national: نقاشی در آرامگاه فردوسی بدون قاب مناسب",
+      "rescued": false,
+      "rule": "below-event-threshold",
+      "t": 1798513412,
+      "title": "تابلوی هفت خوان رستم در آرامگاه فردوسی؛ اثری فاخر که هنوز در قابی شایسته قرار نگرفته است"
     }
   ],
   "_join_button_cleanup_done": true,
@@ -9041,7 +9080,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1798511523
+    "at": 1798513288
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -9061,14 +9100,14 @@
     "last_status": 422
   },
   "gemini:gemini-3.6-flash": {
-    "disabled_until": 1798510451,
-    "last_failure": 1798509851,
+    "disabled_until": 1798514026,
+    "last_failure": 1798513426,
     "last_status": 429
   },
   "gemini:gemini-3.8-flash": {
-    "disabled_until": 1798511944.0,
-    "last_failure": 1798511644,
-    "last_status": 599
+    "disabled_until": 1798514021,
+    "last_failure": 1798513421,
+    "last_status": 429
   },
   "github:openai/gpt-4.1-mini": {
     "disabled_until": 1791937176.0,
@@ -9081,10 +9120,6 @@
     "last_error": "bad body JSONDecodeError: OK\r\n",
     "last_failure": 1791936876,
     "last_status": 599
-  },
-  "groq:openai/gpt-oss-20b": {
-    "last_quality_failure": 1798511661,
-    "last_status": 422
   },
   "groq:qwen/qwen3-32b": {
     "disabled_until": 1792151656.0,

@@ -1,19 +1,20 @@
 {
   "ai_pool": {},
-  "all_selected_blocked": true,
+  "all_selected_blocked": false,
   "ambiguous_publications": 0,
-  "checked_at": "2026-12-29T02:34:39.510646+00:00",
+  "checked_at": "2026-12-29T03:04:01.521073+00:00",
   "diagnostics": [
-    "All selected stories were blocked or reconciled without a confirmed publication.",
+    "Selected stories did not reach confirmed publication.",
+    "Publication attempts failed or raised exceptions.",
     "Editorial gate blocked one or more candidates."
   ],
   "editorial_blocked": [
     {
       "error": "",
-      "reason": "editor_gate: cached:ai gemini/gemini-3.5-flash-lite batch score=2 happened=False scope=world: تحلیل اقتصادی و بررسی علل تورم روسیه، نه خبر رویداد.",
+      "reason": "editor_gate: ai groq/openai/gpt-oss-20b score=0 happened=False scope=world: Historical overview, no current event",
       "result": "editorial_blocked",
       "source": "",
-      "title": "چه شد که تورم روسیه با وجود تحریم ها رشد انفجاری نکرد؟",
+      "title": "آمریکا و کوبا؛ از جنگ استقلال تا حمله نظامی، ۱۲۸ سال تقابل واشنگتن و هاوانا",
       "url": ""
     },
     {
@@ -30,14 +31,6 @@
       "result": "editorial_blocked",
       "source": "",
       "title": "ادعای ترامپ: حمله به کوبا با استقبال گسترده ای در داخل آمریکا روبه رو شد",
-      "url": ""
-    },
-    {
-      "error": "",
-      "reason": "editor_gate: cached:ai gemini/gemini-3.5-flash-lite batch score=1 happened=True scope=world: نظر شخصیت ورزشی درباره صلح جهانی کم اهمیت است.",
-      "result": "editorial_blocked",
-      "source": "",
-      "title": "رونالدو: جنگ را در جهان متوقف کنید",
       "url": ""
     },
     {
@@ -106,7 +99,7 @@
     },
     {
       "error": "",
-      "reason": "editor_gate: ai groq/openai/gpt-oss-20b score=2 happened=False scope=iran_national: Political statement, no concrete event",
+      "reason": "editor_gate: cached:ai groq/openai/gpt-oss-20b score=2 happened=False scope=iran_national: Political statement, no concrete event",
       "result": "editorial_blocked",
       "source": "",
       "title": "ایزدی: کوبا نه برنامه هسته ای دارد نه موشک بالستیک اما ...",
@@ -129,11 +122,29 @@
       "url": ""
     }
   ],
-  "failed_publication_attempts": [],
-  "failed_publications": 0,
+  "failed_publication_attempts": [
+    {
+      "error": "",
+      "result": "failed",
+      "source": "yjc.ir",
+      "started_at": "2026-12-29T03:03:34.550550+00:00",
+      "title": "نباید ترور در عراق و لبنان ادامه پیدا کند",
+      "url": "https://yjc.ir/fa/news/9163134/نباید-ترور-در-عراق-و-لبنان-ادامه-پیدا-کند"
+    }
+  ],
+  "failed_publications": 1,
   "feed_summary": {},
   "important_missed": [],
-  "missed_selected_stories": [],
+  "missed_selected_stories": [
+    {
+      "intelligence_score": 17,
+      "monitor_reason": "selected-but-not-published",
+      "publication_tier": 4,
+      "source": "yjc.ir",
+      "title": "نباید ترور در عراق و لبنان ادامه پیدا کند",
+      "url": "https://yjc.ir/fa/news/9163134/نباید-ترور-در-عراق-و-لبنان-ادامه-پیدا-کند"
+    }
+  ],
   "no_publication_candidate": false,
   "publication_gap": true,
   "published": 0,
@@ -144,11 +155,11 @@
       "error": "",
       "reason": "recent-semantic-history",
       "result": "skipped_duplicate",
-      "source": "entekhab.ir",
-      "started_at": "2026-12-29T02:34:15.743234+00:00",
-      "title": "پوتین نقض حریم هوایی فنلاند با موشک روسی را پذیرفت؛ « نقص فنی عامل این حادثه بود؛ دیگر تکرار نخواهد شد»",
-      "url": "https://entekhab.ir/fa/news/954844/پوتین-نقض-حریم-هوایی-فنلاند-با-موشک-روسی-را-پذیرفت-نقص-فنی-عامل-این-حادثه-بود-دیگر-تکرار-نخواهد-شد"
+      "source": "yjc.ir",
+      "started_at": "2026-12-29T03:03:54.152874+00:00",
+      "title": "سردار محبی: ترامپ زیر فشار جنگ ارتباط خود را با واقعیت از دست داده است",
+      "url": "https://yjc.ir/fa/news/9163338/سردار-محبی-ترامپ-زیر-فشار-جنگ-ارتباط-خود-را-با-واقعیت-از-دست-داده-است"
     }
   ],
-  "status": "editorial_blocked"
+  "status": "publication_failure"
 }
