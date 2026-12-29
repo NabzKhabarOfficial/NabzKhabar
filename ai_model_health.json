@@ -1,22 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "AI PACE: groq:openai/gpt-oss-20b held 8x",
-      "t": 1798497275
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1798499007
-    },
-    {
-      "e": "EDITOR GATE gemini/gemini-3.8-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
-      "t": 1798499007
-    },
-    {
-      "e": "EDITOR GATE gemini/gemini-3.6-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
-      "t": 1798499012
-    },
-    {
       "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
       "t": 1798499017
     },
@@ -159,6 +143,22 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 6x",
       "t": 1798513441
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1798515228
+    },
+    {
+      "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1798515230
+    },
+    {
+      "e": "EDITOR BATCH: 2/2 via groq/openai/gpt-oss-20b",
+      "t": 1798515231
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 2x",
+      "t": 1798515231
     }
   ],
   "_ai_pace": {
@@ -180,11 +180,11 @@
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-29",
-      "n": 16
+      "n": 18
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-12-29",
-      "n": 16
+      "n": 18
     },
     "openrouter:*": {
       "day": "2026-12-28",
@@ -521,16 +521,16 @@
       },
       "groq:openai/gpt-oss-120b": {
         "429": 0,
-        "calls": 16,
+        "calls": 18,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 13,
+        "ok": 15,
         "other": 3
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 16,
+        "calls": 18,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"ma",
-        "ok": 11,
+        "ok": 13,
         "other": 5
       },
       "mistral:open-mistral-nemo": {
@@ -1261,12 +1261,6 @@
       "topic": "سیاست",
       "until": 1798578965.1824527
     },
-    "v5|us lawmakers warn against military action in cuba as fears of attack grow": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=8 happened=True scope=world: هشدار مقام‌های آمریکایی درباره اقدام نظامی علیه کوبا و تحولات امنیتی منطقه",
-      "topic": "نظامی",
-      "until": 1798515214.326474
-    },
     "v5|us strikes cuba live: trump announces havana port attacks": {
       "ok": true,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=9 happened=True scope=world: Major military strike by a superpower against another nation.",
@@ -1873,6 +1867,12 @@
       "topic": "قضایی",
       "until": 1798572890.240273
     },
+    "v5|باند سه نفره سارقان اماکن خصوصی در آزادشهر متلاشی شد": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: Three thieves arrested, 27 thefts discovered",
+      "topic": "قضایی",
+      "until": 1798601629.373119
+    },
     "v5|بانک مرکزی: انتخاب عناوین ۴۱ گانه «بابت» ارتباطی با موضوعات مالیاتی ندارد": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=True scope=iran_national: Routine clarification by Central Bank regarding tax rumors.",
@@ -2185,6 +2185,12 @@
       "topic": "سیاست",
       "until": 1798590809.5197508
     },
+    "v5|تظاهرات سراسری آمریکایی ها در اعتراض به جنگ افروزی ترامپ علیه کوبا": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=2 happened=True scope=local: US protest about Trump war on Cuba",
+      "topic": "سیاست",
+      "until": 1798601631.5057938
+    },
     "v5|تظاهرات مردم و رهبران کوبا مقابل سفارت آمریکا در هاوانا": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: Protest in Havana against US attack",
@@ -2298,12 +2304,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=local: مصدومیت بازیکن استقلال خبری محلی و کم‌اهمیت برای کانال است.",
       "topic": "ورزش",
       "until": 1798549449.2554095
-    },
-    "v5|جزئیات انفجار های مهیب در ضاحیه جنوبی بیروت": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=5 happened=True scope=world: انفجار در ضاحیه بیروت و تکذیب حمله اسرائیل توسط حزب‌الله",
-      "topic": "حادثه",
-      "until": 1798515214.3542492
     },
     "v5|جزئیات طرح بهینه سازی رایگان منازل برای کاهش مصرف گاز در قم": {
       "ok": false,
@@ -2718,12 +2718,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=local: اعتراف مقام استانی به مشکلات مالی پرسنل، خبری محلی و غیرمهم",
       "topic": "سلامت",
       "until": 1798529674.648698
-    },
-    "v5|رئیس کمیسیون اقتصادی مجلس: ترمیم حقوق و دستمزدها رویکرد اصلی مجلس در بودجه ۱۴۰۶ است": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=3 happened=False scope=iran_national: اظهارنظر روتین نماینده مجلس درباره رویکردها برای بودجه آینده و رکود تورمی",
-      "topic": "اقتصاد",
-      "until": 1798515214.340876
     },
     "v5|رئیس کمیسیون عمران مجلس: حکمرانی اقتصادی کشور نیازمند مهندسی جدید است": {
       "ok": false,
@@ -3169,12 +3163,6 @@
       "topic": "جامعه",
       "until": 1798524301.3311338
     },
-    "v5|شکستی دیگر برای عربستان در لحج/فرمانده نیروهای وابسته به سعودی کشته شد": {
-      "ok": true,
-      "reason": "ai groq/openai/gpt-oss-120b batch score=7 happened=True scope=world: Commander killed in Yemen war, regional conflict casualty",
-      "topic": "نظامی",
-      "until": 1798513877.1418552
-    },
     "v5|شیر و میان وعده رایگان به مدارس ابتدایی فارس رسید": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=local: خبر محلی و استانی درباره توزیع شیر در مدارس",
@@ -3240,6 +3228,12 @@
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=iran_national: بیان سیاسی، بدون رویداد جدید",
       "topic": "سیاست",
       "until": 1798560339.9210966
+    },
+    "v5|عبور از حکمرانی جزیره ای وزارتخانه ها با تبدیل تفویض اختیار صوری به اقتدار اجرایی": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=False scope=local: Provincial admin issue, limited national relevance",
+      "topic": "سیاست",
+      "until": 1798601628.0474346
     },
     "v5|عراقچی با وزیرخارجه سلطنت عمان گفت و گو کرد": {
       "ok": false,
@@ -3433,12 +3427,6 @@
       "topic": "سیاست",
       "until": 1798554875.4019942
     },
-    "v5|لیلاز: وضع اقتصادی مان خوب نیست و مشروعیت به پایین تر سطح رسیده است": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=False scope=local: Opinion interview, no concrete event",
-      "topic": "اقتصاد",
-      "until": 1798515206.6676652
-    },
     "v5|لیگ برتر بسکتبال - گلنور اصفهان و شهرداری گرگان": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=local: مسابقه لیگ برتر بسکتبال اهمیت ملی یا بین‌المللی ندارد",
@@ -3501,12 +3489,6 @@
       "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: خبر محلی، تعطیلی مدارس استان",
       "topic": "جامعه",
       "until": 1798572865.4258509
-    },
-    "v5|مدال های باشگاه من از تهران و مازندران بیشتر بود/استاندار خوزستان به وعده هایش عمل نمی کند": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: Coach criticizes governor for unmet Olympic promises",
-      "topic": "ورزش",
-      "until": 1798515207.902735
     },
     "v5|مدنی زاده: از اقتصاد جنگ زده به سمت اقتصاد توسعه حرکت کنیم": {
       "ok": false,
@@ -3624,6 +3606,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=True scope=world: Routine rhetoric and condemnation by a regional official.",
       "topic": "سیاست",
       "until": 1798563881.4988217
+    },
+    "v5|مقصد محموله های گاز مایع روسیه تغییر کرد": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=3 happened=False scope=world: Russia shifts LNG after EU ban",
+      "topic": "اقتصاد",
+      "until": 1798601631.5186846
     },
     "v5|منادی: مأموریت نهضت سوادآموزی باید فراتر از آموزش خواندن و نوشتن باشد": {
       "ok": false,
@@ -3949,12 +3937,6 @@
       "topic": "جامعه",
       "until": 1798527812.0365934
     },
-    "v5|واریز ۱۲.۲ همت کارانه به حساب کارکنان حوزه سلامت": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: Routine budget allocation to health sector, not major national impact",
-      "topic": "سلامت",
-      "until": 1798515207.4196873
-    },
     "v5|واکنش ایران به حمله آمریکا به کوبا": {
       "ok": true,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=iran_national: Official Iranian government condemnation of a major international military conflict.",
@@ -4054,12 +4036,6 @@
       "topic": "اقتصاد",
       "until": 1798531589.1262088
     },
-    "v5|وزیر جنگ پیشین اسرائیل: جنگ علیه ایران و ترور رهبرش اشتباه محض بود": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b batch score=2 happened=True scope=local: Former minister's opinion, no official decision",
-      "topic": "سیاست",
-      "until": 1798513877.151523
-    },
     "v5|وزیر خارجه ایتالیا: حمله به کوبا مرحله جدیدی از بحران است": {
       "ok": true,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: Official reaction to a major international military conflict.",
@@ -4137,12 +4113,6 @@
       "reason": "ai gemini/gemini-3.1-flash-lite score=2 happened=True scope=local: گزارش استانی و جزئی از عملکرد تسهیلات اشتغال‌زایی در زنجان",
       "topic": "اقتصاد",
       "until": 1798585417.5637255
-    },
-    "v5|پرونده اخلال اقتصادی ۹۴ میلیارد ریالی در علی آبادکتول تشکیل شد": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: Case of 94B rial economic disruption in Aliabadkotal",
-      "topic": "اقتصاد",
-      "until": 1798515208.3492098
     },
     "v5|پرونده قضایی مفقود شدن دختر ۱۹ ساله اهوازی تشکیل شد": {
       "ok": false,
@@ -4276,12 +4246,6 @@
       "topic": "سیاست",
       "until": 1798549467.5047054
     },
-    "v5|کارشناس منطقه: موجودیت شیعه در لبنان در خطر است/ترورهای بیشتری علیه حزب الله در راه است": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b batch score=1 happened=False scope=local: Expert speculation, no concrete event",
-      "topic": "سیاست",
-      "until": 1798513877.1320372
-    },
     "v5|کارچاق کن ها پشت درِ دادگاه؛ فروش رأی با وعده نفوذ و اسناد جعلی": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=False scope=iran_national: Routine report on judicial efforts without a specific new event.",
@@ -4414,12 +4378,6 @@
       "topic": "سیاست",
       "until": 1798518830.7565007
     },
-    "v5|گرگان با منفی ۳ درجه سردترین شهر گلستان شد": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: محلی، تأثیر محدود، نه‌قابل‌توجه ملی",
-      "topic": "آب و هوا",
-      "until": 1798513874.3784192
-    },
     "v5|گزارش شفافیت مدیریت و پایش حریق منتشر شد": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite score=2 happened=True scope=iran_national: انتشار گزارش عملکرد اداری و محیط زیستی یک سازمان دولتی است.",
@@ -4471,12 +4429,6 @@
       "topic": "حادثه",
       "until": 1798571104.8056817
     },
-    "v5|۱۵ هزار کلاس درس تهران نیازمند مقاوم سازی": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.1-flash-lite score=2 happened=True scope=local: گزارش استانی درباره وضعیت کلاس‌های درس و برنامه‌های نوسازی مدارس تهران.",
-      "topic": "جامعه",
-      "until": 1798515208.9203298
-    },
     "v5|۲ شرور مسلح به قداره در خیابان شفق اصفهان دستگیر شدند": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: محلی، دستگیری دو نفر مسلح، بدون تلفات یا خسارت",
@@ -4507,6 +4459,12 @@
       "topic": "جامعه",
       "until": 1798576454.0399568
     },
+    "v5|۴ پیشنهاد برای اصلاح تقویم تصمیم گیریِ دستمزد و حقوق ۱۴۰۶ بازنشستگان": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: Proposal, no concrete decision, limited national impact",
+      "topic": "اقتصاد",
+      "until": 1798601628.8259802
+    },
     "v5|۵۷ درصد کارگران آسیب دیده از جنگ در ساوه به چرخه اشتغال بازگشتند": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=1 happened=True scope=local: Routine local administrative report regarding employment in a specific city.",
@@ -4530,12 +4488,6 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=True scope=world: Casualties are below the threshold of 10 for major world news.",
       "topic": "حادثه",
       "until": 1798518830.7659857
-    },
-    "v5|۸ زخمی در درگیری نیروهای امنیتی لبنان با طرفداران مقاومت": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b batch score=3 happened=True scope=local: Local clash in Beirut, limited injuries, not major",
-      "topic": "نظامی",
-      "until": 1798513877.1218472
     },
     "v5|۹ هزار و ۸۳۴ حمله عربستان به یمن از زمان تشدید تنش": {
       "ok": false,
@@ -5177,27 +5129,6 @@
   ],
   "_importance_rescue_log": [
     {
-      "ai": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=local: رونمایی از پلتفرم استعدادیابی محلی و رویداد نمایشگاهی، فاقد اهمیت ملی.",
-      "rescued": false,
-      "rule": "local-routine-low-value",
-      "t": 1798477453,
-      "title": "رونمایی پلتفرم استعدادیابی فعالان صنایع خلاق توسط شرکت های پارک ملی علوم و فناوری های نرم"
-    },
-    {
-      "ai": "ai gemini/gemini-3.1-flash-lite score=2 happened=True scope=iran_national: انتشار گزارش عملکرد اداری و محیط زیستی یک سازمان دولتی است.",
-      "rescued": false,
-      "rule": "strict-source-below-importance(7<10)",
-      "t": 1798477465,
-      "title": "گزارش شفافیت مدیریت و پایش حریق منتشر شد"
-    },
-    {
-      "ai": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=local: کشف مواد مخدر در یک شهرستان کوچک محلی است",
-      "rescued": false,
-      "rule": "no-concrete-event",
-      "t": 1798477470,
-      "title": "خودروی حامل ۱۲ کیلوگرم تریاک در میامی توقیف شد"
-    },
-    {
       "ai": "ai groq/openai/gpt-oss-20b score=8 happened=True scope=world: دولت اروگوئه مخالفت قاطع با حمله آمریکا به کوبا اعلام کرد",
       "rescued": true,
       "rule": "foreign-local-preselection",
@@ -5735,6 +5666,27 @@
       "rule": "below-event-threshold",
       "t": 1798513412,
       "title": "تابلوی هفت خوان رستم در آرامگاه فردوسی؛ اثری فاخر که هنوز در قابی شایسته قرار نگرفته است"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=False scope=local: Provincial admin issue, limited national relevance",
+      "rescued": false,
+      "rule": "routine-metaphorical-topic",
+      "t": 1798515228,
+      "title": "عبور از حکمرانی جزیره ای وزارتخانه ها با تبدیل تفویض اختیار صوری به اقتدار اجرایی"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: Proposal, no concrete decision, limited national impact",
+      "rescued": false,
+      "rule": "strict-source-below-importance(9<10)",
+      "t": 1798515228,
+      "title": "۴ پیشنهاد برای اصلاح تقویم تصمیم گیریِ دستمزد و حقوق ۱۴۰۶ بازنشستگان"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: Three thieves arrested, 27 thefts discovered",
+      "rescued": false,
+      "rule": "no-concrete-event",
+      "t": 1798515229,
+      "title": "باند سه نفره سارقان اماکن خصوصی در آزادشهر متلاشی شد"
     }
   ],
   "_join_button_cleanup_done": true,
@@ -9080,7 +9032,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1798513288
+    "at": 1798515093
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
