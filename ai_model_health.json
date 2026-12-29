@@ -1,18 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "AI PACE: groq:openai/gpt-oss-120b held 8x, groq:openai/gpt-oss-20b held 7x",
-      "t": 1798492596
-    },
-    {
-      "e": "EDITOR BATCH: 2/2 via groq/openai/gpt-oss-120b",
-      "t": 1798494099
-    },
-    {
-      "e": "AI PACE: groq:openai/gpt-oss-120b held 1x",
-      "t": 1798494112
-    },
-    {
       "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
       "t": 1798495423
     },
@@ -159,6 +147,18 @@
     {
       "e": "EDITOR BATCH: 4/4 via groq/openai/gpt-oss-120b",
       "t": 1798502628
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
+      "t": 1798504405
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
+      "t": 1798504406
+    },
+    {
+      "e": "EDITOR BATCH: 2/2 via groq/openai/gpt-oss-120b",
+      "t": 1798504409
     }
   ],
   "_ai_pace": {
@@ -180,11 +180,11 @@
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-29",
-      "n": 1
+      "n": 4
     },
     "groq:openai/gpt-oss-20b": {
-      "day": "2026-12-28",
-      "n": 90
+      "day": "2026-12-29",
+      "n": 2
     },
     "openrouter:*": {
       "day": "2026-12-28",
@@ -495,8 +495,15 @@
     "2026-12-29": {
       "groq:openai/gpt-oss-120b": {
         "429": 0,
-        "calls": 1,
-        "ok": 1,
+        "calls": 4,
+        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"ma",
+        "ok": 2,
+        "other": 2
+      },
+      "groq:openai/gpt-oss-20b": {
+        "429": 0,
+        "calls": 2,
+        "ok": 2,
         "other": 0
       }
     }
@@ -1147,6 +1154,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite score=1 happened=True scope=world: Lifestyle and personal health story of a foreign media personality.",
       "topic": "جامعه",
       "until": 1798585429.9218466
+    },
+    "v5|how canada is turning its cultural hits into a soft power play": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=world: Canada's cultural strategy is a soft power move, not a headline event.",
+      "topic": "سیاست",
+      "until": 1798590807.5326238
     },
     "v5|how trump’s fuel embargo is devastating healthcare in cuba": {
       "ok": false,
@@ -2162,6 +2175,12 @@
       "topic": "نظامی",
       "until": 1798529684.425085
     },
+    "v5|تظاهرات در شهرهای مختلف جهان در اعتراض به حمله آمریکا به کوبا": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=3 happened=True scope=world: پروtestهای جهانی، اما تاثیر محدود",
+      "topic": "سیاست",
+      "until": 1798590809.5197508
+    },
     "v5|تظاهرات مردم و رهبران کوبا مقابل سفارت آمریکا در هاوانا": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: Protest in Havana against US attack",
@@ -2654,6 +2673,12 @@
       "topic": "سیاست",
       "until": 1798551251.0773427
     },
+    "v5|رئیس جمهور برزیل: حملات آمریکا به کوبا، شورای امنیت را به چالش می کشد": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=2 happened=True scope=world: بیانیه رئیس‌جمهور، اما بر پایهٔ واقعهٔ ناموجود",
+      "topic": "سیاست",
+      "until": 1798590809.5322905
+    },
     "v5|رئیس جمهور کلمبیا قاطعانه از حمله آمریکا به کوبا حمایت کرد": {
       "ok": true,
       "reason": "ai groq/openai/gpt-oss-20b score=8 happened=True scope=world: رئیس جمهور کلمبیا حمایت از حمله آمریکا به کوبا اعلام کرد",
@@ -3091,6 +3116,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=1 happened=False scope=local: روایت تاریخی و غیرخبری از یک واقعه قدیمی",
       "topic": "جامعه",
       "until": 1798522459.7103179
+    },
+    "v5|شبکه ملی اطلاعات نزدیک خط پایانی/چالش اصلی تازه آغاز شد": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=iran_national: Progress update, not a major national or international event",
+      "topic": "فناوری",
+      "until": 1798590806.0791798
     },
     "v5|شبکه های اجتماعی، اصلاح قانون اساسی و آینده اروپا؛ آخرین دستورکار مکرون پیش از ترک الیزه": {
       "ok": false,
@@ -5229,20 +5260,6 @@
   ],
   "_importance_rescue_log": [
     {
-      "ai": "ai gemini/gemini-3.5-flash-lite score=2 happened=False scope=iran_national: اظهارات تشریفاتی مقام پارلمانی درباره روابط با چین اهمیت راهبردی ندارد",
-      "rescued": false,
-      "rule": "strict-source-below-importance(8<10)",
-      "t": 1798472100,
-      "title": "تقویت روابط راهبردی با چین از اولویت های راهبردی ایران است"
-    },
-    {
-      "ai": "ai gemini/gemini-3.6-flash score=3 happened=True scope=local: حادثه محلی با مصدومان کمتر از ۱۰ نفر",
-      "rescued": false,
-      "rule": "below-event-threshold",
-      "t": 1798472116,
-      "title": "مسمومیت با گار مونوکسیدکربن هفت کارگر ساوه ای را راهی بیمارستان کرد"
-    },
-    {
       "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=iran_national: Trump claims Iranians break promises during talks",
       "rescued": false,
       "rule": "routine-statement",
@@ -5787,6 +5804,20 @@
       "rule": "foreign-local-preselection",
       "t": 1798500832,
       "title": "Second seed Van Veen out after superb Gurney comeback"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=iran_national: Progress update, not a major national or international event",
+      "rescued": false,
+      "rule": "strict-source-below-importance(9<10)",
+      "t": 1798504406,
+      "title": "شبکه ملی اطلاعات نزدیک خط پایانی/چالش اصلی تازه آغاز شد"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=world: Canada's cultural strategy is a soft power move, not a headline event.",
+      "rescued": false,
+      "rule": "foreign-local-preselection",
+      "t": 1798504407,
+      "title": "How Canada is turning its cultural hits into a soft power play"
     }
   ],
   "_join_button_cleanup_done": true,
@@ -9161,7 +9192,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1798502522
+    "at": 1798504304
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
