@@ -1,14 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1798495424
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1798495424
-    },
-    {
       "e": "EDITOR GATE gemini/gemini-3.8-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
       "t": 1798495424
     },
@@ -159,6 +151,14 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 1x",
       "t": 1798506251
+    },
+    {
+      "e": "EDITOR BATCH: 3/3 via groq/openai/gpt-oss-120b",
+      "t": 1798508021
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 1x",
+      "t": 1798508045
     }
   ],
   "_ai_pace": {
@@ -168,23 +168,23 @@
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-28",
-      "n": 222
+      "n": 223
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-28",
-      "n": 95
+      "n": 96
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-12-28",
-      "n": 95
+      "n": 96
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-29",
-      "n": 8
+      "n": 10
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-12-29",
-      "n": 3
+      "n": 4
     },
     "openrouter:*": {
       "day": "2026-12-28",
@@ -493,23 +493,44 @@
       }
     },
     "2026-12-29": {
+      "gemini:gemini-3.5-flash-lite": {
+        "429": 0,
+        "calls": 1,
+        "ok": 1,
+        "other": 0
+      },
+      "gemini:gemini-3.6-flash": {
+        "429": 1,
+        "calls": 1,
+        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
+        "ok": 0,
+        "other": 0
+      },
+      "gemini:gemini-3.8-flash": {
+        "429": 1,
+        "calls": 1,
+        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
+        "ok": 0,
+        "other": 0
+      },
       "groq:openai/gpt-oss-120b": {
         "429": 0,
-        "calls": 8,
+        "calls": 10,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"ma",
-        "ok": 6,
+        "ok": 8,
         "other": 2
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 3,
+        "calls": 4,
+        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
         "ok": 3,
-        "other": 0
+        "other": 1
       },
       "mistral:open-mistral-nemo": {
         "429": 0,
-        "calls": 2,
-        "ok": 2,
+        "calls": 4,
+        "ok": 4,
         "other": 0
       }
     }
@@ -1108,6 +1129,13 @@
       "level": 5,
       "t": 1798506248.1074672,
       "title": "سخنگوی نهاد امداد و نجات غزه: بیش از یک هزار و هشتصد نفر از زمان آتش بس کشته شدند",
+      "urgent": false
+    },
+    {
+      "label": "موضع‌گیری",
+      "level": 5,
+      "t": 1798508044.2639992,
+      "title": "جلالی: با استدلال آمریکا در تجاوز به کوبا، همه کشورها باید به همسایگان حمله کنند",
       "urgent": false
     }
   ],
@@ -2181,6 +2209,12 @@
       "topic": "سیاست",
       "until": 1798558500.1179087
     },
+    "v5|تلاش دموکرات ها برای متوقف کردن جنگ های ترامپ": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=1 happened=False scope=local: Intentions, no action taken yet",
+      "topic": "سیاست",
+      "until": 1798594421.3943007
+    },
     "v5|تلاش رژیم اسرائیل برای ایجاد یک جنگ ترکیبی": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=2 happened=False scope=world: تحلیل و ادعا درباره تلاش‌ها بدون ذکر رویداد ملموس",
@@ -2294,6 +2328,12 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=3 happened=True scope=local: خبر جنایی محلی در سطح استان مازندران و فاقد مقیاس ملی.",
       "topic": "قضایی",
       "until": 1798522462.8402057
+    },
+    "v5|جلالی: با استدلال آمریکا در تجاوز به کوبا، همه کشورها باید به همسایگان حمله کنند": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=7 happened=True scope=iran_national: Official position, hypothetical, sets aggressive stance",
+      "topic": "سیاست",
+      "until": 1798594421.405967
     },
     "v5|جنگ های آینده را دانشمندان جوان ایران فرماندهی می کنند/ دولت بر تفویض اختیار به استان ها و مهار تورم مصمم است": {
       "ok": false,
@@ -2780,12 +2820,6 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=False scope=world: Routine diplomatic commentary on past events, lacks immediate strategic impact.",
       "topic": "سیاست",
       "until": 1798562177.5027905
-    },
-    "v5|روایت قمی ها از روزهای تبعید رهبر شهید در ایرانشهر": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=local: Local recollection of historical exile",
-      "topic": "جامعه",
-      "until": 1798508009.6328385
     },
     "v5|روایت مردم گنبد از مهربانی های رهبر شهید و دلتنگی برای ایشان": {
       "ok": false,
@@ -3405,12 +3439,6 @@
       "topic": "اقتصاد",
       "until": 1798578351.017954
     },
-    "v5|لاوروف: روسیه به دنبال صلح پایدار در اوکراین است": {
-      "ok": true,
-      "reason": "ai groq/openai/gpt-oss-20b score=7 happened=True scope=world: رئیس‌جمهور روسیه اعلام آمادگی برای گفت‌وگو",
-      "topic": "سیاست",
-      "until": 1798508008.2690616
-    },
     "v5|لاوروف: عملیات نظامی روسیه تا دستیابی به توافق ادامه می یابد": {
       "ok": true,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: اعلام موضع رسمی وزیر خارجه روسیه درباره ادامه جنگ",
@@ -3515,12 +3543,6 @@
       "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: Official statement, no concrete decision",
       "topic": "سلامت",
       "until": 1798581823.2760303
-    },
-    "v5|مراقب پولشویی از حسابتان باشید!": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=iran_national: هشدار عمومی درباره کلاهبرداری رمزارز و پولشویی فاقد ارزش خبری درجه یک است.",
-      "topic": "جامعه",
-      "until": 1798508011.261909
     },
     "v5|مسافران در لغو پروازهایشان چه حقوقی دارند؟": {
       "ok": false,
@@ -3986,6 +4008,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=iran_national: Official position of Iran's Foreign Minister on a major international conflict.",
       "topic": "سیاست",
       "until": 1798544266.0613158
+    },
+    "v5|واکنش عمادالدین باقی به حمله آمریکا به کوبا: دولت وحشی ترامپ به زیر کشیده نشود، جنگ جهانی سوم را راه می اندازد": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=2 happened=True scope=iran_national: Speculative commentary, no concrete event",
+      "topic": "سیاست",
+      "until": 1798594421.379837
     },
     "v5|واکنش های کرملین، قانونگذار و سناتور روس: حمله آمریکا به کوبا تجاوزکارانه و بی دلیل بود": {
       "ok": true,
@@ -4576,15 +4604,6 @@
   },
   "_event_judge_log": [
     {
-      "head": "حملات شدید به ضاحیه جنوبی بیروت و سکوت تل آویو درباره مسؤولیت آن ⚡️ بامداد دوشنبه در پی حملات مسلحانه اسرائیلی",
-      "id": "77e48c570b",
-      "match": "محکومیت اقدام مسلحانه اسرائیل در جنوب بیروت از سوی تهران",
-      "model": "mistral/open-mistral-nemo",
-      "t": 1798418114,
-      "verdict": "repeat",
-      "why": "same attack in Beirut South, Israeli strikes"
-    },
-    {
       "head": "افزایش بودجه دفاعی تهران و ادعای سرنگونی پهپاد آمریکایی ⚡️ تهران از افزایش بودجه دفاعی خود خبر داد و مدعی شد ی",
       "id": "65ce090cc0",
       "match": "",
@@ -5138,6 +5157,16 @@
       "t": 1798506242,
       "verdict": "new",
       "why": "گزارش جدید در مورد کشته‌شدگان پس از آتش‌بس غزه"
+    },
+    {
+      "confirm": "gemini/gemini-3.5-flash-lite:reaction",
+      "head": "جلالی: با استدلال آمریکا در تجاوز به کوبا، همه کشورها باید به همسایگان حمله کنند ⚡️ سفیر جمهوری اسلامی ایران د",
+      "id": "d75077a395",
+      "match": "حمله نظامی آمریکا به بندر هاوانا و واکنش های جهانی",
+      "model": "mistral/open-mistral-nemo",
+      "t": 1798508027,
+      "verdict": "unconfirmed-repeat",
+      "why": "حمله آمریکا به کوبا و واکنش‌های جهانی"
     }
   ],
   "_importance_rescue_log": [
@@ -5708,27 +5737,6 @@
   "_published_heads": [
     {
       "h": [
-        "اقدم",
-        "تقف",
-        "تهددکنند",
-        "جهن",
-        "حقق",
-        "حکمت",
-        "خستر",
-        "دنست",
-        "صلح",
-        "عمل",
-        "فر",
-        "محکم",
-        "نقض",
-        "وشنگتن",
-        "کب"
-      ],
-      "t": 1798463086.5359442,
-      "title": "چین حمله آمریکا به کوبا را تهدیدکننده صلح جهانی دانست ⚡️ چین با محکوم کردن حمله نظامی آمریکا به کوبا، این اقدام را نقض ح"
-    },
-    {
-      "h": [
         "ال",
         "بندر",
         "تسست",
@@ -6067,6 +6075,21 @@
       ],
       "t": 1798506248.0981436,
       "title": "سخنگوی نهاد امداد و نجات غزه: بیش از یک هزار و هشتصد نفر از زمان آتش بس کشته شدند ⚡️ محمود بصل، سخنگوی سازمان امداد و نج"
+    },
+    {
+      "h": [
+        "استدلل",
+        "اسلم",
+        "تجز",
+        "جلل",
+        "حد",
+        "سخف",
+        "سفر",
+        "همسگ",
+        "کب"
+      ],
+      "t": 1798508044.2533808,
+      "title": "جلالی: با استدلال آمریکا در تجاوز به کوبا، همه کشورها باید به همسایگان حمله کنند ⚡️ سفیر جمهوری اسلامی ایران در روسیه، ج"
     }
   ],
   "_published_incidents": [
@@ -8413,6 +8436,31 @@
       ],
       "t": 1798506248.0883284,
       "title": "سخنگوی نهاد امداد و نجات غزه: بیش از یک هزار و هشتصد نفر از زمان آتش بس کشته شدند ⚡️ محمود بصل، سخنگوی سازمان امداد و نج"
+    },
+    {
+      "k": [
+        "ار",
+        "استدلل",
+        "اسلم",
+        "امرک",
+        "تجز",
+        "جلل",
+        "جمهر",
+        "حد",
+        "حمل",
+        "درند",
+        "رس",
+        "رکرد",
+        "سخف",
+        "سفر",
+        "متجزن",
+        "همسگ",
+        "کب",
+        "کشر"
+      ],
+      "s": "جلالی",
+      "t": 1798508044.2404704,
+      "title": "جلالی: با استدلال آمریکا در تجاوز به کوبا، همه کشورها باید به همسایگان حمله کنند ⚡️ سفیر جمهوری اسلامی ایران در روسیه، ج"
     }
   ],
   "_telegram_errors": [
@@ -9026,7 +9074,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1798506120
+    "at": 1798507884
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
