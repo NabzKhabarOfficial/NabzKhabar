@@ -1,27 +1,29 @@
 {
   "ai_pool": {},
-  "all_selected_blocked": true,
+  "all_selected_blocked": false,
   "ambiguous_publications": 0,
-  "checked_at": "2026-12-29T00:33:29.776912+00:00",
+  "checked_at": "2026-12-29T01:04:11.422017+00:00",
   "diagnostics": [
-    "All selected stories were blocked or reconciled without a confirmed publication.",
+    "Selected stories did not reach confirmed publication.",
+    "Publication attempts failed or raised exceptions.",
     "Editorial gate blocked one or more candidates."
   ],
   "editorial_blocked": [
+    {
+      "error": "",
+      "reason": "final_guard:media-source",
+      "result": "editorial_blocked",
+      "source": "entekhab.ir",
+      "started_at": "2026-12-29T01:03:49.157176+00:00",
+      "title": "رویترز: حمله آمریکا به کوبا، متحدان واشنگتن را دچار اختلاف کرد / مکزیک و فرانسه حمله آمریکا به این کشور را محکوم کردند، اما کلمبیا حمایت قاطعی از این اقدام به عمل آورد / برخی دیگر",
+      "url": "https://entekhab.ir/fa/news/954846/رویترز-حمله-آمریکا-به-کوبا-متحدان-واشنگتن-را-دچار-اختلاف-کرد-مکزیک-و-فرانسه-حمله-آمریکا-به-این-کشور-را-محکوم-کردند-اما-کلمبیا-حمایت-قاطعی-از-این-اقدام-به-عمل-آورد-برخی-دیگر-از-قدرت-های-جهان-نیز-برای-پرهیز-از-رویارویی-علنی-با-واشنگتن-موضع-محتاطانه-ای-اتخاذ-کردند"
+    },
     {
       "error": "",
       "reason": "editor_gate: cached:ai gemini/gemini-3.5-flash-lite batch score=2 happened=False scope=world: تحلیل اقتصادی و بررسی علل تورم روسیه، نه خبر رویداد.",
       "result": "editorial_blocked",
       "source": "",
       "title": "چه شد که تورم روسیه با وجود تحریم ها رشد انفجاری نکرد؟",
-      "url": ""
-    },
-    {
-      "error": "",
-      "reason": "editor_gate: cached:ai gemini/gemini-3.5-flash-lite batch score=3 happened=True scope=world: تجمعات اعتراضی پراکنده در اروپا اهمیت سطح اول جهانی ندارد.",
-      "result": "editorial_blocked",
-      "source": "",
-      "title": "برگزاری تجمعات اعتراضی در اروپا برای محکومیت حمله آمریکا به کوبا",
       "url": ""
     },
     {
@@ -42,6 +44,14 @@
     },
     {
       "error": "",
+      "reason": "editor_gate: cached:ai groq/openai/gpt-oss-120b batch score=1 happened=False scope=local: Speculative claim, no actual attack occurred.",
+      "result": "editorial_blocked",
+      "source": "",
+      "title": "ترامپ چرا به کوبا حمله کرد و آیا به همین یک حمله بسنده می کند؟",
+      "url": ""
+    },
+    {
+      "error": "",
       "reason": "editor_gate: cached:ai groq/openai/gpt-oss-120b batch score=3 happened=True scope=local: Small-scale shooting, limited casualties, no broader impact.",
       "result": "editorial_blocked",
       "source": "",
@@ -54,6 +64,14 @@
       "result": "editorial_blocked",
       "source": "",
       "title": "تصاویر: آتش سوزی مهیب انبار مواد غذایی در جاده مخصوص",
+      "url": ""
+    },
+    {
+      "error": "",
+      "reason": "editor_gate: cached:ai groq/openai/gpt-oss-120b batch score=2 happened=True scope=local: Public opposition, no concrete policy change yet.",
+      "result": "editorial_blocked",
+      "source": "",
+      "title": "Morocco’s Israel ties face public opposition over Gaza war",
       "url": ""
     },
     {
@@ -90,14 +108,6 @@
     },
     {
       "error": "",
-      "reason": "editor_gate: cached:ai groq/openai/gpt-oss-120b batch score=3 happened=True scope=world: پروtestهای جهانی، اما تاثیر محدود",
-      "result": "editorial_blocked",
-      "source": "",
-      "title": "تظاهرات در شهرهای مختلف جهان در اعتراض به حمله آمریکا به کوبا",
-      "url": ""
-    },
-    {
-      "error": "",
       "reason": "editor_gate: cached:ai gemini/gemini-3.5-flash-lite batch score=2 happened=False scope=iran_national: نظر و تحلیل یک فرد درباره تحولات بین‌المللی.",
       "result": "editorial_blocked",
       "source": "",
@@ -113,16 +123,34 @@
       "url": ""
     }
   ],
-  "failed_publication_attempts": [],
-  "failed_publications": 0,
+  "failed_publication_attempts": [
+    {
+      "error": "",
+      "result": "failed",
+      "source": "france24.com",
+      "started_at": "2026-12-29T01:04:09.406044+00:00",
+      "title": "Death toll in Gaza Strip reaches 75,000, health ministry says",
+      "url": "https://france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says"
+    }
+  ],
+  "failed_publications": 1,
   "feed_summary": {},
   "important_missed": [],
-  "missed_selected_stories": [],
+  "missed_selected_stories": [
+    {
+      "intelligence_score": 12,
+      "monitor_reason": "selected-but-not-published",
+      "publication_tier": 4,
+      "source": "france24.com",
+      "title": "Death toll in Gaza Strip reaches 75,000, health ministry says",
+      "url": "https://france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says"
+    }
+  ],
   "no_publication_candidate": false,
-  "publication_gap": true,
-  "published": 0,
+  "publication_gap": false,
+  "published": 1,
   "run_status": "success",
-  "selected_for_publication": 13,
+  "selected_for_publication": 16,
   "skipped_duplicate": [],
-  "status": "editorial_blocked"
+  "status": "publication_failure"
 }

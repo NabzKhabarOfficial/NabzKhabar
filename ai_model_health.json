@@ -2,14 +2,6 @@
   "_ai_extra_log": [
     {
       "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1798495423
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1798495423
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
       "t": 1798495424
     },
     {
@@ -159,6 +151,14 @@
     {
       "e": "EDITOR BATCH: 2/2 via groq/openai/gpt-oss-120b",
       "t": 1798504409
+    },
+    {
+      "e": "EDITOR BATCH: 4/4 via groq/openai/gpt-oss-120b",
+      "t": 1798506228
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 1x",
+      "t": 1798506251
     }
   ],
   "_ai_pace": {
@@ -180,11 +180,11 @@
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-29",
-      "n": 4
+      "n": 8
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-12-29",
-      "n": 2
+      "n": 3
     },
     "openrouter:*": {
       "day": "2026-12-28",
@@ -495,12 +495,18 @@
     "2026-12-29": {
       "groq:openai/gpt-oss-120b": {
         "429": 0,
-        "calls": 4,
+        "calls": 8,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"ma",
-        "ok": 2,
+        "ok": 6,
         "other": 2
       },
       "groq:openai/gpt-oss-20b": {
+        "429": 0,
+        "calls": 3,
+        "ok": 3,
+        "other": 0
+      },
+      "mistral:open-mistral-nemo": {
         "429": 0,
         "calls": 2,
         "ok": 2,
@@ -509,13 +515,6 @@
     }
   },
   "_daily_items": [
-    {
-      "label": "نظامی",
-      "level": 5,
-      "t": 1798331703.3001235,
-      "title": "شهادت عضو دفتر حماس در کرانه باختری در حمله اسرائیل",
-      "urgent": false
-    },
     {
       "label": "نظامی",
       "level": 5,
@@ -1103,6 +1102,13 @@
       "t": 1798500846.1138718,
       "title": "هزاران فلسطینی در جنگ اسرائیل بر علیه غزه کشته شدند",
       "urgent": false
+    },
+    {
+      "label": "نظامی",
+      "level": 5,
+      "t": 1798506248.1074672,
+      "title": "سخنگوی نهاد امداد و نجات غزه: بیش از یک هزار و هشتصد نفر از زمان آتش بس کشته شدند",
+      "urgent": false
     }
   ],
   "_digest_last_date": "2026-12-28",
@@ -1143,6 +1149,12 @@
       "topic": "اقتصاد",
       "until": 1798511615.5805361
     },
+    "v5|death toll in gaza strip reaches 75,000, health ministry says": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=8 happened=True scope=world: Health ministry cites 75,000 deaths, major humanitarian disaster.",
+      "topic": "سیاست",
+      "until": 1798592628.1365573
+    },
     "v5|death toll in israel’s genocidal war on gaza rises to 75,000": {
       "ok": true,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=8 happened=True scope=world: افزایش تلفات جنگ غزه به ۷۵ هزار نفر.",
@@ -1161,23 +1173,11 @@
       "topic": "سیاست",
       "until": 1798590807.5326238
     },
-    "v5|how trump’s fuel embargo is devastating healthcare in cuba": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.1-flash-lite score=3 happened=True scope=world: گزارش تحلیلی سازمان ملل درباره وضعیت کوبا، فاقد رویداد فوری و کلیدی است.",
-      "topic": "سیاست",
-      "until": 1798504457.5060842
-    },
     "v5|indian students detained during protest against us strike on cuba": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=True scope=world: Minor protest incident, does not meet the threshold for top-tier news.",
       "topic": "جامعه",
       "until": 1798562177.529172
-    },
-    "v5|iran war live: tehran to boost defence spending, claims to down us drone": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=8 happened=True scope=world: انهدام پهپاد آمریکا و آتش گرفتن تانکرها در هرمز",
-      "topic": "نظامی",
-      "until": 1798504464.9743521
     },
     "v5|live updates: trump says u.s. has launched military strike on cuba": {
       "ok": true,
@@ -1185,11 +1185,11 @@
       "topic": "نظامی",
       "until": 1798535102.9739895
     },
-    "v5|m 5.0 - 31 km sw of ashkāsham, afghanistan": {
+    "v5|morocco’s israel ties face public opposition over gaza war": {
       "ok": false,
-      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=world: Moderate earthquake, no casualties reported.",
-      "topic": "آب و هوا",
-      "until": 1798506209.3407362
+      "reason": "ai groq/openai/gpt-oss-120b batch score=2 happened=True scope=local: Public opposition, no concrete policy change yet.",
+      "topic": "سیاست",
+      "until": 1798592628.1180785
     },
     "v5|one dead, five injured in ‘targeted’ attack at a sikh temple in california": {
       "ok": false,
@@ -1214,12 +1214,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=world: مسابقات دارت جزو خبرهای سطح اول محسوب نمی‌شود.",
       "topic": "ورزش",
       "until": 1798587232.4331756
-    },
-    "v5|serbia’s saicic set to win presidential vote": {
-      "ok": true,
-      "reason": "ai groq/openai/gpt-oss-120b score=7 happened=True scope=world: Serbian presidential election result announced",
-      "topic": "سیاست",
-      "until": 1798506208.5239153
     },
     "v5|strikes on cuba highlight latin america’s split over u.s. policy": {
       "ok": false,
@@ -1466,12 +1460,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=3 happened=True scope=world: اختلال سایبری دانشگاهی یک رویداد محلی و غیرمرتبط با سطح اول است.",
       "topic": "فناوری",
       "until": 1798544217.1167707
-    },
-    "v5|ادعای بی اطلاعی ارتش رژیم صهیونیستی از حمله به بیروت": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=6 happened=True scope=world: تکذیب حمله نظامی در بیروت توسط ارتش اسرائیل",
-      "topic": "نظامی",
-      "until": 1798504464.9445207
     },
     "v5|ادعای ترامپ: آمریکا پیش از آغاز حملات، به رهبران کوبا هشدار داده بود؛ آن ها می دانستند که اگر اوضاع را اصلاح نکنند، ما این حمله را انجام خواهیم داد/ این عملیات در واکنش به انباشته": {
       "ok": true,
@@ -1761,12 +1749,6 @@
       "topic": "حادثه",
       "until": 1798509824.5422127
     },
-    "v5|انفجارهای شدید در ضاحیه جنوبی بیروت و ادعای بی اطلاعی تل آویو از آن": {
-      "ok": true,
-      "reason": "ai groq/openai/gpt-oss-20b batch score=7 happened=True scope=world: Explosions in Beirut, Israel denies involvement.",
-      "topic": "حادثه",
-      "until": 1798506210.8988302
-    },
     "v5|انفجارهای کنترل شده در دزفول": {
       "ok": true,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=True scope=local: اطلاع‌رسانی درباره عملیات روتین نظامی در سطح شهرستان است.",
@@ -2055,6 +2037,12 @@
       "topic": "نظامی",
       "until": 1798541535.532937
     },
+    "v5|ترامپ چرا به کوبا حمله کرد و آیا به همین یک حمله بسنده می کند؟": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=1 happened=False scope=local: Speculative claim, no actual attack occurred.",
+      "topic": "سیاست",
+      "until": 1798592628.1082218
+    },
     "v5|ترامپ: آمریکا پیش از آغاز حملات، به رهبران کوبا هشدار داده بود؛ آن ها می دانستند که اگر اوضاع را اصلاح نکنند، ما این حمله را انجام خواهیم داد/ این عملیات در واکنش به انباشته کردن ح": {
       "ok": true,
       "reason": "ai gemini/gemini-3.1-flash-lite score=8 happened=True scope=world: اظهارات رئیس‌جمهور آمریکا درباره حمله نظامی به یک کشور خارجی",
@@ -2085,6 +2073,12 @@
       "topic": "نظامی",
       "until": 1798562177.5419326
     },
+    "v5|ترامپ: مادورو در میامی با اتهامات بیشتری روبه رو خواهد شد": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=world: Trump's claim, no concrete action taken",
+      "topic": "سیاست",
+      "until": 1798592625.5835795
+    },
     "v5|ترامپ: مدتی بود حمله به کوبا را بررسی می کردم؛ این عملیات «واقعاً موفقیت آمیز» بود / هیچ کس هدف گلوله قرار نگرفت / پیش از انجام حمله، با اعضای کنگره تماس گرفته شده بود / انجام حملا": {
       "ok": true,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=9 happened=True scope=world: اعتراف رئیس‌جمهور آمریکا به حمله نظامی به کوبا و موفقیت آن.",
@@ -2108,12 +2102,6 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=9 happened=True scope=world: Major military attack by a world power on another country.",
       "topic": "نظامی",
       "until": 1798533272.8617628
-    },
-    "v5|تشدید تنش ها میان آمریکا و کوبا/ دموکرات ها و جمهوری خواهان درباره حمله احتمالی ترامپ هشدار دادند - اقتصادنیوز سایت مرجع اقتصاد ایران": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=3 happened=False scope=world: هشدار درباره حمله احتمالی و تحلیل تنش‌ها",
-      "topic": "سیاست",
-      "until": 1798504464.9595206
     },
     "v5|تشدید محدودیت های گوگل بر هوش مصنوعی برای جلوگیری از سوءاستفاده در شکستن الگوریتم های رمزگذاری": {
       "ok": false,
@@ -2367,12 +2355,6 @@
       "topic": "جامعه",
       "until": 1798583633.0112832
     },
-    "v5|حماس: سکوت شورای صلح در برابر نقض آتش بس غزه پرسش برانگیز است": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=4 happened=False scope=world: انتقاد لفظی و موضع‌گیری مقامات حماس",
-      "topic": "سیاست",
-      "until": 1798504464.9889107
-    },
     "v5|حماسه حضور مردم زنجان در سیصد و سومین اجتماع شبانه": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=local: گردهمایی محلی و تکراری در زنجان اهمیت ملی ندارد",
@@ -2384,12 +2366,6 @@
       "reason": "ai gemini/gemini-3.6-flash batch score=8 happened=True scope=world: حمله نظامی آمریکا به کوبا و موضع رسمی وزیر خارجه ایران",
       "topic": "نظامی",
       "until": 1798554901.9406002
-    },
-    "v5|حملات شدید به ضاحیه جنوبی بیروت/ تل آویو مسؤولیت حمله را برعهده نمی گیرد": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=8 happened=True scope=world: انفجارها و حملات شدید در ضاحیه بیروت",
-      "topic": "نظامی",
-      "until": 1798504465.0028286
     },
     "v5|حمله آمریکا به کوبا بازار های جهانی را تحت تاثیر قرار داد": {
       "ok": true,
@@ -2504,12 +2480,6 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=6 happened=True scope=world: Official statement by a head of state regarding international relations.",
       "topic": "سیاست",
       "until": 1798563881.4883342
-    },
-    "v5|حکمت متعالیه ملاصدرا؛ پشتوانه فلسفی نظریه ولایت فقیه": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.1-flash-lite score=1 happened=True scope=iran_national: محتوای نظری و فلسفی است و فاقد ارزش خبری فوری است.",
-      "topic": "جامعه",
-      "until": 1798504444.8931723
     },
     "v5|خاطرات هاشمی ۷ دی ۱۳۸۲: آمار کشته های زلزله بم تا عصر امروز ۲۲ هزار نفر شده": {
       "ok": false,
@@ -2762,12 +2732,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=4 happened=False scope=world: اظهارنظر درباره برنامه‌ای در آینده دور (۲۰۲۷)",
       "topic": "نظامی",
       "until": 1798571126.3720841
-    },
-    "v5|رسانه های لبنان: بر اثر وقوع انفجار در ضاحیه بیروت چندین نفر شهید و زخمی شدند": {
-      "ok": true,
-      "reason": "ai groq/openai/gpt-oss-20b batch score=7 happened=True scope=world: Explosion in Beirut kills and injures people.",
-      "topic": "حادثه",
-      "until": 1798506210.8851898
     },
     "v5|رستمی: مرد ۵۰ ساله مفقودشده در محور جاجرم به امیرآباد نجات پیدا کرد": {
       "ok": false,
@@ -3558,12 +3522,6 @@
       "topic": "جامعه",
       "until": 1798508011.261909
     },
-    "v5|مردم تربت جام مقتدرانه در تجمعات شبانه حضور دارند": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=local: تجمع محلی وroutine در یک شهرستان کوچک ارزش خبری ندارد.",
-      "topic": "جامعه",
-      "until": 1798504453.29148
-    },
     "v5|مسافران در لغو پروازهایشان چه حقوقی دارند؟": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=1 happened=False scope=local: مقاله آموزشی و حقوقی درباره لغو پروازها است.",
@@ -3825,6 +3783,12 @@
       "topic": "سیاست",
       "until": 1798541535.48052
     },
+    "v5|نهاد امداد و نجات غزه: بیش از یک هزار و ۸۰۰ نفر از زمان اعلام آتش بس شهید شدند": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=7 happened=True scope=world: Reported thousands killed after ceasefire, major casualties.",
+      "topic": "سیاست",
+      "until": 1798592628.127328
+    },
     "v5|نهضت سوادآموزی، از آموزش زندانیان تا تربیت پزشک و قاضی/ نگاهی بر چالش مهارت آموزی": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=iran_national: گزارش توصیفی و سالگرد نهضت سوادآموزی خبری از رویداد مهم ندارد.",
@@ -3902,12 +3866,6 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=True scope=local: Routine traffic regulation announcement for Tehran city.",
       "topic": "جامعه",
       "until": 1798524294.3532774
-    },
-    "v5|هشدار کانادا به شهروندانش درباره سفر به کوبا": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=world: هشدار مسافرتی روتین کانادا و توصیه‌های دیپلماتیک اهمیت درجه یک ندارد",
-      "topic": "سیاست",
-      "until": 1798504452.6674097
     },
     "v5|هشدار یک اقتصاددان: بودجه ۱۴۰۶ در تله رکود تورمی/ سرانه هر ایرانی حدود ۱۱۱ میلیون تومان برآورد می شود": {
       "ok": false,
@@ -4181,12 +4139,6 @@
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: پلمب چهار مرکز غیرمجاز در ساری",
       "topic": "سلامت",
       "until": 1798541492.3417082
-    },
-    "v5|پناه آوردن حیات وحش به شهرها؛ مردم چه کنند؟": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: آگاهی عمومی، خطر کم، اثر محدود",
-      "topic": "آب و هوا",
-      "until": 1798504423.9567199
     },
     "v5|پوتین نقض حریم هوایی فنلاند با موشک روسی را پذیرفت؛ « نقص فنی عامل این حادثه بود؛ دیگر تکرار نخواهد شد»": {
       "ok": true,
@@ -4515,12 +4467,6 @@
       "topic": "جامعه",
       "until": 1798581848.245764
     },
-    "v5|۳۰۲ شب از ایستادگی مردم خلیل آباد و حضور پرشور در خیابان ها": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Local street gathering, no national significance",
-      "topic": "جامعه",
-      "until": 1798506207.753307
-    },
     "v5|۳۰۳ شب از اقتدار و اتحاد مردم مشهد در خیابان ها": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=local: تجمع محلی در مشهد؛ فاقد ارزش خبری ملی یا بین‌المللی.",
@@ -4565,47 +4511,17 @@
     }
   },
   "_editorial_blocks": {
-    "death toll in israel’s genocidal war on gaza rises to 75,000": {
-      "at": 1798472168.1372986,
-      "reason": "final_guard:old-event",
-      "until": 1798493768.1372986
-    },
     "russian strikes kill 8 in ukraine as putin confirms missile entered finland": {
       "reason": "content_duplicate",
       "until": 1798506431.8625922
-    },
-    "ادعای ترامپ: تهدید اصلی درباره ایران از بین رفته بود؛ برای مثال، به عملیاتی اشاره می کنم که در آن بمب افکن های b-۲ ما وارد عمل شدند و سه سایت [اتمی] آنها را به شدت بمباران کردند /": {
-      "reason": "content_duplicate",
-      "until": 1798497590.5133228
-    },
-    "ادعای ترامپ: جنگ ایران در مراحل پایانی خود قرار دارد / نیروی فضایی آمریکا فعالیت محدودی را در تأسیسات هسته ای «کوه کلنگ» ایران مشاهده کرده، هرچند این فعالیت ها چندان زیاد نبوده / ت": {
-      "reason": "content_duplicate",
-      "until": 1798499125.256808
     },
     "ای بی سی نیوز : پوتین ورود موشک روسی به خاک فنلاند را «غیرعمدی» خواند": {
       "reason": "content_duplicate",
       "until": 1798508147.2347155
     },
-    "بیانیه دولت کوبا: حمله آمریکا نقض آشکار حقوق بین الملل و منشور ملل متحد است": {
-      "reason": "content_duplicate",
-      "until": 1798493731.7884107
-    },
     "ترامپ خطاب به مکرون : مساله حمله به کوبا ربطی به پاریس ندارد": {
       "reason": "content_duplicate",
       "until": 1798509934.8194191
-    },
-    "ترامپ پس از حمله به کوبا: اگر اقدام تلافی جویانه نکنند، حملات بیشتری انجام نمی دهیم": {
-      "reason": "content_duplicate",
-      "until": 1798504537.116861
-    },
-    "ترامپ: حمایت ونس از این حمله؟ فعلاً چیزی نمی گویم، اما روزی در مورد آن صحبت خواهم کرد/ رسانه های رسمی کوبا: آمریکا به تأسیساتی در بندر هاوانا حمله کرده/ ایتالیا: واشنگتن از انجام ح": {
-      "reason": "content_duplicate",
-      "until": 1798486569.5307631
-    },
-    "ترامپ: مدتی بود حمله به کوبا را بررسی می کردم؛ این عملیات «واقعاً موفقیت آمیز» بود / هیچ کس هدف گلوله قرار نگرفت / پیش از انجام حمله، با اعضای کنگره تماس گرفته شده بود / انجام حملا": {
-      "at": 1798470413.5608823,
-      "reason": "final_guard:media-source",
-      "until": 1798492013.5608823
     },
     "حادثه برای یک نفتکش دیگر در نزدیکی سواحل عمان": {
       "reason": "content_duplicate",
@@ -4620,32 +4536,14 @@
       "reason": "content_duplicate",
       "until": 1798509927.0037377
     },
-    "رئیس جمهور کلمبیا قاطعانه از حمله آمریکا به کوبا حمایت کرد": {
-      "at": 1798468644.451805,
-      "reason": "final_guard:ai-contradiction",
-      "until": 1798490244.451805
-    },
-    "روابط دیپلماتیک هاوانا با واشنگتن قطع شد": {
-      "at": 1798470413.5608823,
-      "reason": "final_guard:ai-contradiction",
-      "until": 1798492013.5608823
-    },
     "رویترز: حمله آمریکا به کوبا، متحدان واشنگتن را دچار اختلاف کرد / مکزیک و فرانسه حمله آمریکا به این کشور را محکوم کردند، اما کلمبیا حمایت قاطعی از این اقدام به عمل آورد / برخی دیگر": {
-      "at": 1798483017.3953607,
-      "reason": "final_guard:ai-contradiction",
-      "until": 1798504617.3953607
-    },
-    "سخنگوی حزب عدالت و توسعه ترکیه: آنکارا با حملات آمریکا به کوبا مخالف است / هیچ کشوری نباید با هدف تغییر نظام حکومتی اش از سوی کشور دیگری مورد حمله قرار گیرد": {
-      "reason": "content_duplicate",
-      "until": 1798495713.3140666
+      "at": 1798506251.311172,
+      "reason": "final_guard:media-source",
+      "until": 1798527851.311172
     },
     "سردار محبی: ترامپ زیر فشار جنگ ارتباط خود را با واقعیت از دست داده است": {
       "reason": "content_duplicate",
       "until": 1798511707.3078153
-    },
-    "سریع: عربستان ۲۰۴ بار در ۲۴ ساعت اخیر به یمن حمله کرد": {
-      "reason": "content_duplicate",
-      "until": 1798500912.2070339
     },
     "سفیر کوبا در سازمان ملل: هیچ مذاکره ای با آمریکا پیش از حمله نظامی انجام نشد": {
       "reason": "content_duplicate",
@@ -4659,17 +4557,9 @@
       "reason": "content_duplicate",
       "until": 1798513606.662623
     },
-    "شومر: حمله به کوبا بدون مشورت با کنگره انجام شد": {
-      "reason": "content_duplicate",
-      "until": 1798495788.5003138
-    },
     "مجلس نمایندگان آمریکا هفته آتی درباره اختیارات جنگی ترامپ در ارتباط با کوبا رای گیری میکند": {
       "reason": "content_duplicate",
       "until": 1798514184.306829
-    },
-    "موج محکومیت اروپایی ها علیه حمله نظامی آمریکا به کوبا": {
-      "reason": "content_duplicate",
-      "until": 1798499112.841895
     },
     "نباید ترور در عراق و لبنان ادامه پیدا کند": {
       "reason": "content_duplicate",
@@ -4682,26 +4572,9 @@
     "پوتین نقض حریم هوایی فنلاند با موشک روسی را پذیرفت؛ « نقص فنی عامل این حادثه بود؛ دیگر تکرار نخواهد شد»": {
       "reason": "content_duplicate",
       "until": 1798509990.940468
-    },
-    "کالاس حمله نظامی آمریکا به کوبا را زیر سوال برد و خواستار جلوگیری از تشدید تنش شد": {
-      "reason": "content_duplicate",
-      "until": 1798499096.8595653
-    },
-    "کوبا قطع روابط دیپلماتیک خود با آمریکا را اعلام کرد": {
-      "reason": "content_duplicate",
-      "until": 1798493727.5246828
     }
   },
   "_event_judge_log": [
-    {
-      "head": "حملات شدید به ضاحیه جنوبی بیروت و سکوت تل آویو درباره مسؤولیت آن ⚡️ بامداد دوشنبه در پی حملات مسلحانه اسرائیلی",
-      "id": "77e48c570b",
-      "match": "محکومیت اقدام مسلحانه اسرائیل در جنوب بیروت از سوی تهران",
-      "model": "mistral/open-mistral-nemo",
-      "t": 1798418113,
-      "verdict": "repeat",
-      "why": "same attack in South Beirut, Israeli strikes"
-    },
     {
       "head": "حملات شدید به ضاحیه جنوبی بیروت و سکوت تل آویو درباره مسؤولیت آن ⚡️ بامداد دوشنبه در پی حملات مسلحانه اسرائیلی",
       "id": "77e48c570b",
@@ -5256,16 +5129,18 @@
       "t": 1798500844,
       "verdict": "new",
       "why": "جنگ اسرائیل-غزه موضوع جدید، غیرمستقیم مرتبط با کوبا/ایران"
+    },
+    {
+      "head": "سخنگوی نهاد امداد و نجات غزه: بیش از یک هزار و هشتصد نفر از زمان آتش بس کشته شدند ⚡️ محمود بصل، سخنگوی سازمان ",
+      "id": "daf255205a",
+      "match": "",
+      "model": "mistral/open-mistral-nemo",
+      "t": 1798506242,
+      "verdict": "new",
+      "why": "گزارش جدید در مورد کشته‌شدگان پس از آتش‌بس غزه"
     }
   ],
   "_importance_rescue_log": [
-    {
-      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=iran_national: Trump claims Iranians break promises during talks",
-      "rescued": false,
-      "rule": "routine-statement",
-      "t": 1798473938,
-      "title": "دونالد ترامپ: ایرانی ها می خواهند گفت وگو کنند، اما هربار که با آن ها حرف می زنید، زیر قولشان می زنند!"
-    },
     {
       "ai": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=iran_national: بیان سیاسی، بدون رویداد جدید",
       "rescued": false,
@@ -5818,58 +5693,19 @@
       "rule": "foreign-local-preselection",
       "t": 1798504407,
       "title": "How Canada is turning its cultural hits into a soft power play"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=world: Trump's claim, no concrete action taken",
+      "rescued": false,
+      "rule": "foreign-local-preselection",
+      "t": 1798506225,
+      "title": "ترامپ: مادورو در میامی با اتهامات بیشتری روبه رو خواهد شد"
     }
   ],
   "_join_button_cleanup_done": true,
   "_mistral_nemo_purge_v1": 1792089848,
   "_mistral_nemo_purge_v2": 1792091005,
   "_published_heads": [
-    {
-      "h": [
-        "اسد",
-        "بشر",
-        "خرج",
-        "سفر",
-        "مصر",
-        "نخستن"
-      ],
-      "t": 1798450490.0228906,
-      "title": "سفر وزیر خارجه مصر به سوریه پس از سقوط بشار اسد ⚡️ این نخستین سفر وزیر خارجه مصر به سوریه پس از سقوط بشار اسد است."
-    },
-    {
-      "h": [
-        "جزر",
-        "دبر",
-        "قصد",
-        "مجدد",
-        "ندرد",
-        "ندرم",
-        "کب"
-      ],
-      "t": 1798452348.5565834,
-      "title": "ترامپ: قصد حمله مجدد به کوبا را نداریم ⚡️ دونالد ترامپ، رئیس جمهور آمریکا در پی حمله نظامی به کوبا اعلام کرد که این کشور"
-    },
-    {
-      "h": [
-        "افت",
-        "بت",
-        "بزر",
-        "بعث",
-        "بندر",
-        "دد",
-        "رزش",
-        "سز",
-        "طل",
-        "نقر",
-        "هن",
-        "کب",
-        "کرخن",
-        "کن",
-        "کهش"
-      ],
-      "t": 1798455197.322381,
-      "title": "حمله آمریکا به کوبا: بازار طلا و نقره ریزش کرد، بیت کوین افت قیمت دید ⚡️ آمریکا به یک کارخانه کشتی سازی در بندر هاوانا ح"
-    },
     {
       "h": [
         "اقدم",
@@ -6211,6 +6047,26 @@
       ],
       "t": 1798492023.4487877,
       "title": "کاهش ذخایر اضطراری نفت آمریکا به کف چهار دهه ای ⚡️ آمریکا ذخایر اضطراری نفت خود را به پایین ترین سطح در بیش از چهار دهه "
+    },
+    {
+      "h": [
+        "اتش",
+        "امدد",
+        "بصل",
+        "زمن",
+        "سخنگ",
+        "سزم",
+        "شدند",
+        "شهد",
+        "محمد",
+        "نجت",
+        "نفر",
+        "نهد",
+        "هزر",
+        "هشتصد"
+      ],
+      "t": 1798506248.0981436,
+      "title": "سخنگوی نهاد امداد و نجات غزه: بیش از یک هزار و هشتصد نفر از زمان آتش بس کشته شدند ⚡️ محمود بصل، سخنگوی سازمان امداد و نج"
     }
   ],
   "_published_incidents": [
@@ -6387,60 +6243,6 @@
   ],
   "_published_incidents_v2": true,
   "_published_stories": [
-    {
-      "k": [
-        "ار",
-        "اسرل",
-        "اسلم",
-        "اقدم",
-        "امر",
-        "برت",
-        "بن",
-        "تهر",
-        "جمهر",
-        "جنب",
-        "حمل",
-        "خرج",
-        "شددترن",
-        "صدر",
-        "لحن",
-        "محکم",
-        "محکمت",
-        "مسلحن",
-        "وزرت"
-      ],
-      "t": 1798371347.7304924,
-      "title": "محکومیت اقدام مسلحانه اسرائیل در جنوب بیروت از سوی تهران ⚡️ وزارت امور خارجه جمهوری اسلامی ایران با صدور بیانیه ای، حمله"
-    },
-    {
-      "k": [
-        "ارزش",
-        "اغز",
-        "افزش",
-        "امرک",
-        "بت",
-        "بهترن",
-        "ترم",
-        "ثبت",
-        "جنگ",
-        "خرمن",
-        "درصد",
-        "دست",
-        "دلر",
-        "سلن",
-        "شخص",
-        "طل",
-        "عملکرد",
-        "فشر",
-        "وجد",
-        "پش",
-        "کن",
-        "گرفتن",
-        "یفت"
-      ],
-      "t": 1798373053.3935504,
-      "title": "دولار آمریکا در سال ۲۰۲۶ با پیشی گرفتن از طلا و بیت کوین، بهترین عملکرد سالانه خود را از سال ۲۰۲۲ ثبت کرد ⚡️ دولار آمریک"
-    },
     {
       "k": [
         "اسرل",
@@ -8579,6 +8381,38 @@
       ],
       "t": 1798500846.0993562,
       "title": "هزاران فلسطینی در جنگ اسرائیل بر علیه غزه کشته شدند ⚡️ هزاران فلسطینی در جنگ اسرائیل بر علیه غزه کشته و زخمی شده اند. ▫️"
+    },
+    {
+      "k": [
+        "اتش",
+        "امدد",
+        "بسر",
+        "بصل",
+        "درصد",
+        "دشر",
+        "زمن",
+        "زندگ",
+        "سخنگ",
+        "سزم",
+        "سکن",
+        "شدند",
+        "شرط",
+        "شصت",
+        "شهد",
+        "غزه",
+        "محمد",
+        "نجت",
+        "نر",
+        "نفر",
+        "نهد",
+        "هزر",
+        "هشتصد",
+        "پنج",
+        "چدر",
+        "کشت"
+      ],
+      "t": 1798506248.0883284,
+      "title": "سخنگوی نهاد امداد و نجات غزه: بیش از یک هزار و هشتصد نفر از زمان آتش بس کشته شدند ⚡️ محمود بصل، سخنگوی سازمان امداد و نج"
     }
   ],
   "_telegram_errors": [
@@ -9192,7 +9026,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1798504304
+    "at": 1798506120
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -9236,12 +9070,6 @@
     "last_error": "bad body JSONDecodeError: OK\r\n",
     "last_failure": 1791936876,
     "last_status": 599
-  },
-  "groq:openai/gpt-oss-120b": {
-    "daily_quota_rest": true,
-    "disabled_until": 1798500858.824208,
-    "last_failure": 1798497208,
-    "last_status": 429
   },
   "groq:qwen/qwen3-32b": {
     "disabled_until": 1792151656.0,
