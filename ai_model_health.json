@@ -1,26 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1798664617
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1798664617
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1798664617
-    },
-    {
-      "e": "EDITOR GATE gemini/gemini-3.8-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
-      "t": 1798664617
-    },
-    {
-      "e": "EDITOR GATE gemini/gemini-3.6-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
-      "t": 1798664622
-    },
-    {
       "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
       "t": 1798664627
     },
@@ -159,6 +139,26 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-20b held 7x",
       "t": 1798670061
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
+      "t": 1798671804
+    },
+    {
+      "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1798671805
+    },
+    {
+      "e": "EDITOR BATCH groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1798671805
+    },
+    {
+      "e": "EDITOR BATCH: 2/2 via gemini/gemini-3.8-flash",
+      "t": 1798671834
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 3x, groq:openai/gpt-oss-20b held 3x",
+      "t": 1798671850
     }
   ],
   "_ai_pace": {
@@ -168,23 +168,23 @@
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-30",
-      "n": 186
+      "n": 188
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-30",
-      "n": 78
+      "n": 79
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-12-30",
-      "n": 78
+      "n": 80
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-30",
-      "n": 85
+      "n": 90
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-12-30",
-      "n": 89
+      "n": 90
     },
     "openrouter:*": {
       "day": "2026-12-30",
@@ -502,40 +502,40 @@
       },
       "gemini:gemini-3.5-flash-lite": {
         "429": 0,
-        "calls": 273,
+        "calls": 275,
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 237,
+        "ok": 239,
         "other": 36
       },
       "gemini:gemini-3.6-flash": {
-        "429": 77,
-        "calls": 92,
+        "429": 78,
+        "calls": 93,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
         "ok": 8,
         "other": 7
       },
       "gemini:gemini-3.8-flash": {
-        "429": 80,
-        "calls": 95,
+        "429": 81,
+        "calls": 97,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 1,
+        "ok": 2,
         "other": 14
       },
       "groq:openai/gpt-oss-120b": {
         "429": 6,
-        "calls": 85,
+        "calls": 90,
         "last_429": "{\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m2z997apea7tvg54y2e1wwnw` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need ",
-        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 59,
-        "other": 20
+        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"ma",
+        "ok": 63,
+        "other": 21
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 89,
+        "calls": 90,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 53,
+        "ok": 54,
         "other": 36
       },
       "mistral:ministral-8b-latest": {
@@ -1359,12 +1359,6 @@
       "topic": "جامعه",
       "until": 1798684433.2829342
     },
-    "v5|five star leeds thrash hull to move into top four": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=world: لیگ برتر فوتبال انگلیس جزو اخبار درجه یک نیست.",
-      "topic": "ورزش",
-      "until": 1798670031.6301868
-    },
     "v5|german police suspect leverkusen explosion that killed eight was deliberate": {
       "ok": true,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=7 happened=True scope=world: Explosion with multiple deaths is a major international incident.",
@@ -1662,6 +1656,12 @@
       "topic": "جامعه",
       "until": 1798734881.0357466
     },
+    "v5|آکسیوس مدعی برگزاری نشست ترامپ با تیم امنیت ملی درمورد ایران شد": {
+      "ok": false,
+      "reason": "ai gemini/gemini-3.8-flash batch score=4 happened=False scope=world: گزارش رسانه‌ای درباره قصد برگزاری جلسه در آینده، رویداد قطعی رخ‌داده نیست.",
+      "topic": "سیاست",
+      "until": 1798758234.7216356
+    },
     "v5|آکسیوس: دیدار 3 ساعته ونس با مشاور امنیت ملی اسرائیل درباره ادامه مسیر جنگ با ایران/لاپید به واشنگتن می رود": {
       "ok": true,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: High-level diplomatic meeting regarding regional war and military strategy.",
@@ -1892,6 +1892,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=True scope=local: Ceremonial event for a past incident; does not constitute new news.",
       "topic": "جامعه",
       "until": 1798743839.0041084
+    },
+    "v5|استقبال الزیدی از اعلام آمادگی گروه های مقاومت برای ساماندهی سلاح": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=world: Political statement, no concrete event",
+      "topic": "سیاست",
+      "until": 1798758205.1368585
     },
     "v5|اسرائیل هیوم: احتمال حمله دوباره آمریکا به ایران همچنان مطرح است؛ نگرانی کشورهای خلیج فارس از حملات تهران": {
       "ok": false,
@@ -2712,6 +2718,12 @@
       "topic": "سلامت",
       "until": 1798704366.5468729
     },
+    "v5|جان باختن یک شهروند سوری در حمله نیروهای اسرائیلی به روستایی در حومه درعا": {
+      "ok": false,
+      "reason": "ai gemini/gemini-3.8-flash batch score=3 happened=True scope=world: حمله با تلفات محدود یک نفر، زیر آستانه اخبار مهم بین‌المللی.",
+      "topic": "نظامی",
+      "until": 1798758234.7361097
+    },
     "v5|جانشین سپاه بم: هیچ توطئه ای، اراده ملت ایران در مسیر حق را نمی شکند": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite score=1 happened=False scope=local: سخنان کلی و شعارگونه مقامات محلی، اخبار درجه یک محسوب نمی‌شود.",
@@ -2823,11 +2835,11 @@
       "topic": "اقتصاد",
       "until": 1798706097.0592039
     },
-    "v5|حماسه حضور مردم قم در سیصد و چهارمین اجتماع شبانه": {
+    "v5|حل ۸۰ درصد مشکلات بردسکن با تقویت رویکرد محله محوری امکان پذیر است": {
       "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Local political rally in Qom, no broader significance",
-      "topic": "سیاست",
-      "until": 1798671831.8682113
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=False scope=local: Local administrative plan, no concrete outcome, limited national impact",
+      "topic": "جامعه",
+      "until": 1798758203.5191772
     },
     "v5|حماسه ۹ دی در شب ۳۰۵ حضور؛ سمنانی ها سنگ تمام گذاشتند": {
       "ok": false,
@@ -3030,12 +3042,6 @@
       "topic": "ورزش",
       "until": 1798724142.018391
     },
-    "v5|دو جنگنده اف-۱۶ آمریکایی در آریزونا به یکدیگر برخورد کرده و آتش گرفتند": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=6 happened=True scope=world: برخورد دو جنگنده آمریکایی و آتش‌سوزی در فرودگاه.",
-      "topic": "حادثه",
-      "until": 1798670035.3050966
-    },
     "v5|دو کشتی گیر کردستانی به فینال رقابت های انتخابی تیم ملی راه یافتند": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=True scope=local: Provincial level sports news regarding national team selection qualifiers.",
@@ -3161,12 +3167,6 @@
       "reason": "ai groq/openai/gpt-oss-120b batch score=2 happened=False scope=local: Future statement, not a concrete event",
       "topic": "اقتصاد",
       "until": 1798706097.07857
-    },
-    "v5|رهبر کره شمالی حمله آمریکا به کوبا را محکوم کرد": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=3 happened=True scope=world: محکومیت لحنی و مواضع سخنرانی بدون اهمیت استراتژیک جدید.",
-      "topic": "سیاست",
-      "until": 1798670035.3194587
     },
     "v5|روایت کرملین از رایزنی ترامپ و پوتین": {
       "ok": false,
@@ -3834,6 +3834,12 @@
       "topic": "جامعه",
       "until": 1798691695.6069202
     },
+    "v5|مردم ایران تربیت یافته مکتب اسلام و رهبری هستند": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: Routine political statement, no concrete decision or event",
+      "topic": "سیاست",
+      "until": 1798758202.9021142
+    },
     "v5|مرز ریمدان در مسیر تبدیل به قطب تجارت و ترانزیت ایران و پاکستان": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-120b score=3 happened=True scope=local: اعلام طرح‌های سرمایه‌گذاری، اثر محدود ملی",
@@ -4275,6 +4281,12 @@
       "topic": "حادثه",
       "until": 1798747487.1639063
     },
+    "v5|واژگونی پژو ۲۰۶ در اتوبان تهران ـ قم با ۲ مصدوم": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: ۲ نفر مصدوم، حادثه جاده‌ای محلی",
+      "topic": "حادثه",
+      "until": 1798758201.555938
+    },
     "v5|واکنش آموزش و پرورش به برگزاری همایش زبان انگلیسی در تهران": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: مؤسسه آموزشی واکنش نشان داد",
@@ -4304,6 +4316,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=True scope=iran_national: Routine political commentary by a parliament member on foreign events.",
       "topic": "سیاست",
       "until": 1798709689.8773448
+    },
+    "v5|وحدت و تبعیت از ولایت، رمز اقتدار جامعه اسلامی است": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: Routine political remark, no concrete decision or impact",
+      "topic": "سیاست",
+      "until": 1798758202.1672719
     },
     "v5|وزارت اطلاعات: ۴ هسته عملیاتی گروهک تروریستی - تکفیری در جنوب شرق منهدم شدند": {
       "ok": true,
@@ -4742,12 +4760,6 @@
       "reason": "ai gemini/gemini-3.1-flash-lite score=2 happened=True scope=world: اظهارات غیرراهبردی و تبلیغاتی یک مقام حوثی درباره کوبا.",
       "topic": "سیاست",
       "until": 1798693432.6448646
-    },
-    "v5|یک سال پس از دستگیری مادورو؛ ونزوئلا چه تغییری کرده و بر سر اتحادش با ایران چه آمده است؟": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=3 happened=False scope=world: مقاله تحلیلی و مرور رویدادهای گذشته.",
-      "topic": "سیاست",
-      "until": 1798670035.3332758
     },
     "v5|یک پیش بینی در مورد سرنوشت ترامپ!": {
       "ok": false,
@@ -5543,41 +5555,6 @@
   ],
   "_importance_rescue_log": [
     {
-      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=iran_national: Statement about historical wound, no new event",
-      "rescued": false,
-      "rule": "strict-source-below-importance(8<10)",
-      "t": 1798643072,
-      "title": "صالحی: زخم میناب همیشه در حافظه تاریخی ملت ایران ماندگار خواهد بود"
-    },
-    {
-      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=iran_national: فعالیت ۲۳ شعبه استانی بنیاد ایرانشناسی",
-      "rescued": false,
-      "rule": "no-concrete-event",
-      "t": 1798643073,
-      "title": "۲۳ شعبه استانی ایران شناسی در کشور فعال است"
-    },
-    {
-      "ai": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=local: کشف پیاز احتکاری در یک شهرستان کوچک محلی است",
-      "rescued": false,
-      "rule": "no-concrete-event",
-      "t": 1798643103,
-      "title": "کشف ۵۵۰ تن پیاز احتکاری از ۴ انبار در عجب شیر"
-    },
-    {
-      "ai": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=iran_national: سخنان کلی وزیر علوم درباره حکمرانی و کیفیت زندگی",
-      "rescued": false,
-      "rule": "below-event-threshold",
-      "t": 1798643104,
-      "title": "وزیر علوم: معیار اصلی موفقیت حکمرانی، کیفیت زندگی مردم است"
-    },
-    {
-      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: Regional trade cooperation, limited national impact",
-      "rescued": false,
-      "rule": "no-concrete-event",
-      "t": 1798644449,
-      "title": "همگرایی تبریز و شانگهای برای گشایش مسیرهای نوین تجاری و ترانزیتی"
-    },
-    {
       "ai": "ai gemini/gemini-3.1-flash-lite score=2 happened=True scope=iran_national: اظهارات تشریفاتی رئیس‌جمهور درباره ورزشکاران فاقد ارزش خبری فوری است.",
       "rescued": false,
       "rule": "routine-metaphorical-topic",
@@ -6101,6 +6078,41 @@
       "rule": "routine-statement",
       "t": 1798670023,
       "title": "تصمیم گیری درباره موج جدیدی از حملات علیه ایران قرار است فردا در نشستی در واشنگتن انجام شود/گفته می شود ترامپ به ازسرگیر"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: ۲ نفر مصدوم، حادثه جاده‌ای محلی",
+      "rescued": false,
+      "rule": "strict-source-below-importance(8<10)",
+      "t": 1798671801,
+      "title": "واژگونی پژو ۲۰۶ در اتوبان تهران ـ قم با ۲ مصدوم"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: Routine political remark, no concrete decision or impact",
+      "rescued": false,
+      "rule": "below-event-threshold",
+      "t": 1798671802,
+      "title": "وحدت و تبعیت از ولایت، رمز اقتدار جامعه اسلامی است"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: Routine political statement, no concrete decision or event",
+      "rescued": false,
+      "rule": "strict-source-below-importance(8<10)",
+      "t": 1798671802,
+      "title": "مردم ایران تربیت یافته مکتب اسلام و رهبری هستند"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=False scope=local: Local administrative plan, no concrete outcome, limited national impact",
+      "rescued": false,
+      "rule": "strict-source-below-importance(9<10)",
+      "t": 1798671803,
+      "title": "حل ۸۰ درصد مشکلات بردسکن با تقویت رویکرد محله محوری امکان پذیر است"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=world: Political statement, no concrete event",
+      "rescued": false,
+      "rule": "strict-source-below-importance(7<10)",
+      "t": 1798671805,
+      "title": "استقبال الزیدی از اعلام آمادگی گروه های مقاومت برای ساماندهی سلاح"
     }
   ],
   "_join_button_cleanup_done": true,
@@ -10563,7 +10575,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1798669893
+    "at": 1798671702
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -10578,14 +10590,14 @@
     "last_status": 402
   },
   "gemini:gemini-3.6-flash": {
-    "disabled_until": 1798670608,
-    "last_failure": 1798670008,
+    "disabled_until": 1798672437,
+    "last_failure": 1798671837,
     "last_status": 429
   },
   "gemini:gemini-3.8-flash": {
-    "disabled_until": 1798670308.0,
-    "last_failure": 1798670008,
-    "last_status": 503
+    "disabled_until": 1798672441,
+    "last_failure": 1798671841,
+    "last_status": 429
   },
   "github:openai/gpt-4.1-mini": {
     "disabled_until": 1791937176.0,
