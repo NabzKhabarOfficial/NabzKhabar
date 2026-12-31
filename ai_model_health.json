@@ -1,18 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "AI PACE: groq:openai/gpt-oss-120b held 10x, groq:openai/gpt-oss-20b held 10x",
-      "t": 1798673682
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
-      "t": 1798675409
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
-      "t": 1798675409
-    },
-    {
       "e": "EDITOR GATE gemini/gemini-3.6-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
       "t": 1798675409
     },
@@ -159,32 +147,44 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 2x, groq:openai/gpt-oss-20b held 2x",
       "t": 1798682636
+    },
+    {
+      "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1798684420
+    },
+    {
+      "e": "EDITOR BATCH: 3/3 via groq/openai/gpt-oss-20b",
+      "t": 1798684421
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 7x, groq:openai/gpt-oss-20b held 5x",
+      "t": 1798684488
     }
   ],
   "_ai_pace": {
     "gemini:gemini-3.1-flash-lite": {
       "day": "2026-12-30",
-      "n": 131
+      "n": 132
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-30",
-      "n": 213
+      "n": 217
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-30",
-      "n": 87
+      "n": 90
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-12-30",
-      "n": 88
+      "n": 91
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2026-12-31",
-      "n": 12
+      "n": 14
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2026-12-31",
-      "n": 12
+      "n": 14
     },
     "openrouter:*": {
       "day": "2026-12-30",
@@ -496,50 +496,50 @@
     "2026-12-31": {
       "gemini:gemini-3.1-flash-lite": {
         "429": 0,
-        "calls": 2,
-        "ok": 2,
+        "calls": 3,
+        "ok": 3,
         "other": 0
       },
       "gemini:gemini-3.5-flash-lite": {
         "429": 0,
-        "calls": 15,
+        "calls": 19,
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 14,
+        "ok": 18,
         "other": 1
       },
       "gemini:gemini-3.6-flash": {
-        "429": 5,
-        "calls": 6,
+        "429": 8,
+        "calls": 9,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "ok": 1,
         "other": 0
       },
       "gemini:gemini-3.8-flash": {
-        "429": 5,
-        "calls": 5,
+        "429": 8,
+        "calls": 8,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "ok": 0,
         "other": 0
       },
       "groq:openai/gpt-oss-120b": {
         "429": 0,
-        "calls": 12,
+        "calls": 14,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 9,
+        "ok": 11,
         "other": 3
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 12,
+        "calls": 14,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"ma",
-        "ok": 8,
+        "ok": 10,
         "other": 4
       },
       "mistral:open-mistral-nemo": {
-        "429": 1,
-        "calls": 9,
+        "429": 3,
+        "calls": 14,
         "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "ok": 8,
+        "ok": 11,
         "other": 0
       }
     }
@@ -1216,6 +1216,13 @@
       "t": 1798682259.8794396,
       "title": "کشتی های بیشتری در تنگه هرمز در آتش می افتند",
       "urgent": false
+    },
+    {
+      "label": "نظامی",
+      "level": 5,
+      "t": 1798684452.683584,
+      "title": "استونی برنامه های ناتو برای حمله به روسیه را رد کرد",
+      "urgent": false
     }
   ],
   "_digest_last_date": "2026-12-30",
@@ -1484,6 +1491,12 @@
       "topic": "سیاست",
       "until": 1798751016.399797
     },
+    "v5|«روزی که موشک ها فرود آمدند»؛ روایت نیویورک تایمز از جنایت مدرسه میناب": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-120b score=8 happened=True scope=iran_national: School attack kills children, national security impact",
+      "topic": "حادثه",
+      "until": 1798770818.902128
+    },
     "v5|«سیراف» بر کرانه یونسکو؛ گام های نهایی پایتخت تجاری خلیج فارس برای ثبت جهانی": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite score=2 happened=False scope=local: این خبر مربوط به اقدامات اداری و محلی برای ثبت یک اثر است.",
@@ -1580,6 +1593,12 @@
       "topic": "سیاست",
       "until": 1798727674.523388
     },
+    "v5|آمریکا از کنار گذاشتن سامانه اس-۴۰۰ توسط ترکیه استقبال کرد": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=8 happened=True scope=world: US welcomes Turkey's S-400 removal.",
+      "topic": "سیاست",
+      "until": 1798770821.8816595
+    },
     "v5|آمریکا و کوبا؛ داستان دو قرن رفاقت، خیانت، جنگ و دشمنی": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=2 happened=False scope=world: مقاله تحخیلی و تاریخی درباره روابط آمریکا و کوبا.",
@@ -1603,6 +1622,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: High-level diplomatic meeting regarding regional war and military strategy.",
       "topic": "سیاست",
       "until": 1798689833.107689
+    },
+    "v5|آیزنکوت به شکست در تحقق اهداف جنگ غزه اذعان کرد/تدوین دکترین امنیتی جدید رژیم اسرائیل": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=8 happened=True scope=world: PM acknowledges Gaza war failure, new doctrine.",
+      "topic": "سیاست",
+      "until": 1798770821.8682566
     },
     "v5|آینده درآمدهای ارزی ایران در گرو توسعه پالایشگاه ها": {
       "ok": false,
@@ -1856,6 +1881,12 @@
       "topic": "سیاست",
       "until": 1798758205.1368585
     },
+    "v5|استونی وجود هر گونه برنامه در ناتو برای حمله به روسیه را رد کرد": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=8 happened=True scope=world: Official statement denies NATO attack plans.",
+      "topic": "سیاست",
+      "until": 1798770821.8544693
+    },
     "v5|اسرائیل هیوم: احتمال حمله دوباره آمریکا به ایران همچنان مطرح است؛ نگرانی کشورهای خلیج فارس از حملات تهران": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=False scope=world: Speculation and media claims regarding potential future military actions.",
@@ -1939,12 +1970,6 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: Mass casualty event involving over 10 deaths in a conflict zone.",
       "topic": "حادثه",
       "until": 1798742045.4610903
-    },
-    "v5|افزایش خطر زوال عقل در بازماندگان سکته مغزی": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=False scope=iran_national: Study on dementia risk, no major event",
-      "topic": "سلامت",
-      "until": 1798684417.3195305
     },
     "v5|افزایش قربانیان ناآرامی های بنگلادش به ۱۷ نفر افزایش یافت": {
       "ok": true,
@@ -2374,12 +2399,6 @@
       "score": 6,
       "topic": "نظامی",
       "until": 1798730893.6316676
-    },
-    "v5|بنکداران خواستار ورود اصناف به توزیع شکر شدند/ بازار در انتظار تنظیم": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: Bankers demand sugar distribution reform, limited national economic relevance",
-      "topic": "اقتصاد",
-      "until": 1798684416.5116444
     },
     "v5|بنیاد مستضعفان برای حفظ پایداری امنیت غذایی به بورس می آید": {
       "ok": false,
@@ -3575,6 +3594,12 @@
       "topic": "حادثه",
       "until": 1798711511.3894126
     },
+    "v5|عوامل خطر سکته مغزی چیست؟": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=False scope=iran_national: General health stats, no concrete event",
+      "topic": "سلامت",
+      "until": 1798770819.8451004
+    },
     "v5|غیبت سرپرست کاروان ورزش ایران و دبیرکل کمیته المپیک در مراسم تجلیل": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=iran_national: حاشیه‌ای و کم‌اهمیت؛ غیبت مقامات در مراسم تجلیل.",
@@ -4009,12 +4034,6 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=1 happened=True scope=local: Local search and rescue operation in a small town.",
       "topic": "جامعه",
       "until": 1798702058.3672733
-    },
-    "v5|نوروزی: بصیرت مردم پروژه براندازی در فتنه ۸۸ را ناکام گذاشت": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=local: Commentary on 1978 revolution, no concrete event",
-      "topic": "سیاست",
-      "until": 1798684418.0766122
     },
     "v5|نگاهداری: بازآفرینی اقتصادی به معنای ایجاد موتورهای جدید خلق ثروت برای کشور است": {
       "ok": false,
@@ -4823,150 +4842,37 @@
       "reason": "content_duplicate",
       "until": 1798697047.8832386
     },
-    "massive el niño-fuelled storm hits california, floods san francisco airport tarmac": {
-      "at": 1798646864.3603888,
-      "reason": "policy_scope_blocked",
-      "until": 1798668464.3603888
-    },
-    "netanyahu denies knowledge of israel intel-sharing on iran drones in cuba": {
-      "reason": "content_duplicate",
-      "until": 1798682696.1983483
-    },
-    "nvidia funded an explosion of ai companies — now it might leave them hanging": {
-      "at": 1798639717.369467,
-      "reason": "final_guard:opinion",
-      "until": 1798661317.369467
-    },
-    "russia and ukraine carry out deadly strikes ahead of new year ceasefire": {
-      "reason": "content_duplicate",
-      "until": 1798655778.670347
-    },
-    "russia strikes kyiv, damaging kindergarten ahead of new year ceasefire": {
-      "reason": "content_duplicate",
-      "until": 1798671920.9192708
-    },
     "second 48-hour ceasefire between ukraine and russia takes effect": {
       "reason": "content_duplicate",
       "until": 1798697052.4599159
     },
-    "آلمان حمله نظامی آمریکا به کوبا را مغایر با حقوق بین الملل دانست": {
+    "آمریکا از کنار گذاشتن سامانه اس-۴۰۰ توسط ترکیه استقبال کرد": {
       "reason": "content_duplicate",
-      "until": 1798662964.0399566
+      "until": 1798706029.5550663
     },
-    "ارتش لبنان در خصوص حمله پهپادی به یک اتوبوس در طرابلس: دو تبعه سوری را که اندکی پیش از هدف قرار گرفتن اتوبوس از آن فرار کرده بودند، بازداشت کردیم / بر اساس بررسی های اولیه میدانی،": {
-      "reason": "content_duplicate",
-      "until": 1798679115.4052815
-    },
-    "اسرائیل هیوم: مذاکرات سه ساعته ونس و رئیس شورای امنیت ملی اسرائیل درباره ادامه جنگ با ایران / ویتکاف و شماری از مقام های ارشد امنیتی و اطلاعاتی دو کشور نیز در این گفت وگوها حضور دا": {
-      "reason": "content_duplicate",
-      "until": 1798680865.7500074
-    },
-    "افزایش تلفات حمله اوکراین به کورسک روسیه؛۱۵ نفر کشته و ۴۰ تن زخمی شدند": {
-      "reason": "content_duplicate",
-      "until": 1798677267.586245
-    },
-    "انصارالله: ادعای حمله موشکی ما به شهر تعز بی اساس است / در هیچ یک از مراحل گذشته شهر تعز را با موشک بالستیک هدف قرار ندادیم": {
-      "reason": "content_duplicate",
-      "until": 1798668464.0618708
-    },
-    "انصارالله: ۴ عملیات نظامی ویژه علیه اهدافی در عمق خاک عربستان از جمله حمله به نیروگاهی در ریاض و حمله به بندر جده و جیزان انجام دادیم": {
-      "reason": "content_duplicate",
-      "until": 1798680947.4186082
-    },
-    "انفجار ظرفیت های دیجیتال در البرز؛ شناسایی ۱۲ هزار فعال آزادکار در حوزه فناوری اطلاعات": {
-      "at": 1798652170.85984,
-      "reason": "ai_unavailable_persian_fallback",
-      "until": 1798653370.85984
-    },
-    "انفجارهایی که حوالی ساعت ۱۱ صبح امروز در قشم شنیده شدند، در دریا رخ داده و اصابتی در قشم صورت نگرفته": {
-      "reason": "content_duplicate",
-      "until": 1798654004.311406
-    },
-    "بمباران مناطق مسکونی در استان لحج یمن؛ یک زن شهید و ۲ نفر زخمی شدند": {
-      "reason": "content_duplicate",
-      "until": 1798666167.8792412
-    },
-    "حزب الله ادعای رژیم صهیونیستی برای توجیه حمله به اتوبوس را رد کرد": {
-      "reason": "content_duplicate",
-      "until": 1798684450.6595328
-    },
-    "حمله به خودرو پلیس در پاکستان؛ ۵ مأمور کشته شدند": {
-      "at": 1798644951.010112,
-      "reason": "policy_scope_blocked",
-      "until": 1798666551.010112
-    },
-    "حمله هوایی عربستان به خودرویی در یمن ۱۲ شهید بر جا گذاشت": {
-      "reason": "content_duplicate",
-      "until": 1798663063.6450758
-    },
-    "خرید جنگنده اف-۳۵ از آمریکا؛ ترکیه پدافند روسی اس-۴۰۰ را از خاکش خارج کرد": {
-      "reason": "content_duplicate",
-      "until": 1798671853.3151748
-    },
-    "خسارت حمله به تأسیسات گازی معادل ۲۳۰ میلیون مترمکعب تولید روزانه بود": {
-      "reason": "content_duplicate",
-      "until": 1798657567.8315225
-    },
-    "دراپ سایت: حمله انصارالله به یک نفتکش در پالایشگاه جازان عربستان": {
-      "reason": "content_duplicate",
-      "until": 1798653997.8587914
-    },
-    "شمار قربانیان حمله اوکراین به شهر لوگوف روسیه به ۱۸ نفر افزایش یافت": {
-      "reason": "content_duplicate",
-      "until": 1798684443.1119578
+    "آیزنکوت به شکست در تحقق اهداف جنگ غزه اذعان کرد/تدوین دکترین امنیتی جدید رژیم اسرائیل": {
+      "at": 1798684488.5790877,
+      "reason": "final_guard:ai-contradiction",
+      "until": 1798706088.5790877
     },
     "عراقچی: حمله به مدرسه میناب عامدانه و با هدف مشخص صورت گرفته است": {
       "reason": "content_duplicate",
       "until": 1798691641.5799363
     },
-    "عراقچی: هیچ تردیدی نیست که حمله به مدرسه میناب عامدانه و با هدف مشخص صورت گرفته / دو بار زدند که وقتی امدادگران جمع می شوند دوباره بزنند تا تعداد شهدا را بالاتر ببرند؛ بدون تردید ا": {
-      "reason": "content_duplicate",
-      "until": 1798679052.3227167
-    },
-    "مسکو: سکوت غرب باعث حس مصونیت اوکراین در حمله به زاپروژیا شده است": {
-      "reason": "content_duplicate",
-      "until": 1798661254.6712441
-    },
     "نتانیاهو: حمله اسرائیل به ایران تاکنون شش بار به تعویق افتاده است": {
       "reason": "content_duplicate",
       "until": 1798686256.4358244
-    },
-    "هویت دومین کشته شده انفجار «امنیتی» ملارد اعلام شد": {
-      "reason": "content_duplicate",
-      "until": 1798662918.6889021
-    },
-    "هویت شهدای حمله تروریستی صفادشت ملارد اعلام شد": {
-      "reason": "content_duplicate",
-      "until": 1798659499.8014264
     },
     "پاسخگو کردن آمریکا در محاکم بین المللی بابت جنایت میناب را قاطعانه دنبال می کنیم": {
       "reason": "content_duplicate",
       "until": 1798686248.5794044
     },
-    "کارشناسان سازمان ملل: حمله آمریکا به کوبا اقدامی متجاوزانه و نقض آشکار منشور ملل متحد است": {
-      "reason": "content_duplicate",
-      "until": 1798657552.923238
-    },
     "گزارش ها از حمله موشکی یمن به ریاض؛ توقف پروازها در فرودگاه الدمام عربستان": {
       "reason": "content_duplicate",
       "until": 1798700624.38868
-    },
-    "یمن از حمله به چهار هدف زیرساختی در عربستان خبر داد": {
-      "reason": "content_duplicate",
-      "until": 1798675565.1329904
     }
   },
   "_event_judge_log": [
-    {
-      "confirm": "gemini/gemini-3.5-flash-lite:repeat",
-      "head": "سرگردانی مسافران در فرودگاه های کوبا در پی حمله آمریکا ⚡️ لغو پروازهای شماری از شرکت های هواپیمایی به مقصد و م",
-      "id": "c02465c257",
-      "match": "کشته شدن دختر ۱۰ ساله فلسطینی بر اثر تیراندازی اسرائیل در غزه",
-      "model": "mistral/open-mistral-nemo",
-      "t": 1798610704,
-      "verdict": "repeat",
-      "why": "سرگردانی مسافران پس از حمله آمریکا به کوبا"
-    },
     {
       "confirm": "mistral/ministral-8b-latest:repeat",
       "head": "ترامپ: منشأ تسلیحات کوبا شاید ایران باشد؛ آماده حمله دوباره هستیم ⚡️ دونالد ترامپ، رئیس جمهور آمریکا، پس از حم",
@@ -5505,23 +5411,18 @@
       "t": 1798682258,
       "verdict": "new",
       "why": "موضوع جدید: حوادث کشتی در تنگه هرمز"
+    },
+    {
+      "head": "استونی برنامه های ناتو برای حمله به روسیه را رد کرد ⚡️ رئیس جمهور استونی اعلام کرد که کشورهای عضو سازمان پیمان",
+      "id": "9e58738563",
+      "match": "",
+      "model": "mistral/open-mistral-nemo",
+      "t": 1798684451,
+      "verdict": "new",
+      "why": "موضوع جدید: رد برنامه‌های ناتو برای حمله به روسیه"
     }
   ],
   "_importance_rescue_log": [
-    {
-      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=local: Local water management operation announced",
-      "rescued": false,
-      "rule": "final-scope-preselection",
-      "t": 1798652040,
-      "title": "ایمن سازی زیرگذراسلام آباد شهرضادربرابر سیلاب؛۱۴۰۰۰مترمکعب آب تخلیه شد"
-    },
-    {
-      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=local: افتتاح بیمارستان جدید در شهر کمالشهر",
-      "rescued": false,
-      "rule": "no-concrete-event",
-      "t": 1798652040,
-      "title": "آغاز به کار بیمارستان کمالشهر از هفته آینده؛ ظرفیت ۱۳۰ تختخوابی تا دهه فجر"
-    },
     {
       "ai": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=local: دیدار نماینده مجلس با وزیر درباره امور محلی و دانشگاهی است",
       "rescued": false,
@@ -6067,28 +5968,26 @@
       "rule": "below-event-threshold",
       "t": 1798682250,
       "title": "تعویض پلاک خودرو؛ مراحل، مدارک و نکات مهم"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=8 happened=True scope=iran_national: School attack kills children, national security impact",
+      "rescued": true,
+      "rule": "final-scope-preselection",
+      "t": 1798684418,
+      "title": "«روزی که موشک ها فرود آمدند»؛ روایت نیویورک تایمز از جنایت مدرسه میناب"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=False scope=iran_national: General health stats, no concrete event",
+      "rescued": false,
+      "rule": "below-event-threshold",
+      "t": 1798684419,
+      "title": "عوامل خطر سکته مغزی چیست؟"
     }
   ],
   "_join_button_cleanup_done": true,
   "_mistral_nemo_purge_v1": 1792089848,
   "_mistral_nemo_purge_v2": 1792091005,
   "_published_heads": [
-    {
-      "h": [
-        "ارژنتن",
-        "بزرگ",
-        "رشتر",
-        "زلزل",
-        "زمن",
-        "شل",
-        "لرز",
-        "لرزند",
-        "مرز",
-        "مقس"
-      ],
-      "t": 1798639687.0263157,
-      "title": "زلزله ۵.۸۱ ریشتری در مرز آرژانتین و شیلی ⚡️ زمین لرزه ای به بزرگی ۵.۸۱ در مقیاس ریشتر منطقه مرزی میان آرژانتین و شیلی را"
-    },
     {
       "h": [
         "اطلع",
@@ -6477,55 +6376,28 @@
       ],
       "t": 1798682259.8649008,
       "title": "کشتی های بیشتری در تنگه هرمز در آتش می افتند ⚡️ کشتی های بیشتری در تنگه هرمز به دلیل برخورد با مین ها در آتش می افتند."
+    },
+    {
+      "h": [
+        "اتلنتک",
+        "استن",
+        "بخش",
+        "برنم",
+        "تصرف",
+        "خک",
+        "سزم",
+        "شمل",
+        "عض",
+        "نت",
+        "ندرند",
+        "هچ",
+        "پم"
+      ],
+      "t": 1798684452.6566591,
+      "title": "استونی برنامه های ناتو برای حمله به روسیه را رد کرد ⚡️ رئیس جمهور استونی اعلام کرد که کشورهای عضو سازمان پیمان آتلانتیک "
     }
   ],
   "_published_incidents": [
-    {
-      "a": [
-        "اتش",
-        "بدند",
-        "تنگ",
-        "قچق",
-        "متخلف",
-        "نفتکش",
-        "هرمز",
-        "هشدر",
-        "وقع",
-        "پسدر"
-      ],
-      "cities": [],
-      "kind": "fire",
-      "places": [
-        "تنگه هرمز"
-      ],
-      "regions": [
-        "hormuz"
-      ],
-      "t": 1798612503.050032,
-      "title": "انفجار دو نفتکش در شرق و غرب تنگه هرمز و هشدار سپاه ⚡️ نیروی دریایی سپاه پاسداران از وقوع انفجار و آتش سوزی در دو نفتکش ",
-      "toll": 0
-    },
-    {
-      "a": [
-        "افت",
-        "انرژ",
-        "تسس",
-        "جهن",
-        "سعد",
-        "معمل",
-        "همزم",
-        "وجد",
-        "چهرشنب",
-        "کهش"
-      ],
-      "cities": [],
-      "kind": "attack",
-      "places": [],
-      "regions": [],
-      "t": 1798614333.5316088,
-      "title": "افت قیمت جهانی نفت همزمان با حملات به تأسیسات عربستان ⚡️ بهای نفت در معاملات اولیه امروز چهارشنبه با وجود حملات جدید به ",
-      "toll": 0
-    },
     {
       "a": [
         "ارمک",
@@ -6831,6 +6703,23 @@
       ],
       "t": 1798677225.9596362,
       "title": "حملات هوایی عربستان به استان های تعز و عمران در یمن ⚡️ عربستان سعودی با انجام حملات هوایی علیه چندین منطقه در استان های ",
+      "toll": 0
+    },
+    {
+      "a": [
+        "اتلنتک",
+        "استن",
+        "برنم",
+        "تصرف",
+        "سزم",
+        "ندرند"
+      ],
+      "cities": [],
+      "kind": "attack",
+      "places": [],
+      "regions": [],
+      "t": 1798684452.670174,
+      "title": "استونی برنامه های ناتو برای حمله به روسیه را رد کرد ⚡️ رئیس جمهور استونی اعلام کرد که کشورهای عضو سازمان پیمان آتلانتیک ",
       "toll": 0
     }
   ],
@@ -9346,6 +9235,29 @@
       ],
       "t": 1798682259.8500962,
       "title": "کشتی های بیشتری در تنگه هرمز در آتش می افتند ⚡️ کشتی های بیشتری در تنگه هرمز به دلیل برخورد با مین ها در آتش می افتند."
+    },
+    {
+      "k": [
+        "اتلنتک",
+        "استن",
+        "بخش",
+        "برنم",
+        "تصرف",
+        "جمهر",
+        "حمل",
+        "خک",
+        "رس",
+        "سزم",
+        "شمل",
+        "عض",
+        "نت",
+        "ندرند",
+        "هچ",
+        "پم",
+        "کشر"
+      ],
+      "t": 1798684452.6431396,
+      "title": "استونی برنامه های ناتو برای حمله به روسیه را رد کرد ⚡️ رئیس جمهور استونی اعلام کرد که کشورهای عضو سازمان پیمان آتلانتیک "
     }
   ],
   "_telegram_errors": [
@@ -9959,7 +9871,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1798682534
+    "at": 1798684293
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -9974,13 +9886,13 @@
     "last_status": 402
   },
   "gemini:gemini-3.6-flash": {
-    "disabled_until": 1798683222,
-    "last_failure": 1798682622,
+    "disabled_until": 1798685032,
+    "last_failure": 1798684432,
     "last_status": 429
   },
   "gemini:gemini-3.8-flash": {
-    "disabled_until": 1798683226,
-    "last_failure": 1798682626,
+    "disabled_until": 1798685036,
+    "last_failure": 1798684436,
     "last_status": 429
   },
   "github:openai/gpt-4.1-mini": {
