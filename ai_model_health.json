@@ -1,34 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
-      "t": 1798757207
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1798757212
-    },
-    {
-      "e": "EDITOR BATCH groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1798757215
-    },
-    {
-      "e": "EDITOR BATCH: 3/3 via gemini/gemini-3.5-flash-lite",
-      "t": 1798757220
-    },
-    {
-      "e": "AI PACE: groq:openai/gpt-oss-120b held 1x, groq:openai/gpt-oss-20b held 6x",
-      "t": 1798757251
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1798758192
-    },
-    {
-      "e": "EDITOR GATE gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=15)",
-      "t": 1798758207
-    },
-    {
       "e": "EDITOR GATE gemini/gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=15)",
       "t": 1798758222
     },
@@ -159,32 +131,60 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 7x, groq:openai/gpt-oss-20b held 5x",
       "t": 1798767260
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1798769004
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
+      "t": 1798769005
+    },
+    {
+      "e": "EDITOR GATE gemini/gemini-3.6-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
+      "t": 1798769005
+    },
+    {
+      "e": "EDITOR GATE gemini/gemini-3.8-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
+      "t": 1798769010
+    },
+    {
+      "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1798769015
+    },
+    {
+      "e": "EDITOR BATCH: 3/3 via groq/openai/gpt-oss-20b",
+      "t": 1798769016
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 7x, groq:openai/gpt-oss-20b held 5x",
+      "t": 1798769074
     }
   ],
   "_ai_pace": {
     "gemini:gemini-3.1-flash-lite": {
       "day": "2026-12-31",
-      "n": 119
+      "n": 121
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-31",
-      "n": 203
+      "n": 207
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-31",
-      "n": 81
+      "n": 84
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-12-31",
-      "n": 83
+      "n": 86
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2027-01-01",
-      "n": 10
+      "n": 12
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2027-01-01",
-      "n": 10
+      "n": 12
     },
     "openrouter:*": {
       "day": "2026-12-31",
@@ -496,49 +496,49 @@
     "2027-01-01": {
       "gemini:gemini-3.1-flash-lite": {
         "429": 0,
-        "calls": 6,
-        "ok": 6,
+        "calls": 8,
+        "ok": 8,
         "other": 0
       },
       "gemini:gemini-3.5-flash-lite": {
         "429": 0,
-        "calls": 10,
-        "ok": 10,
+        "calls": 14,
+        "ok": 14,
         "other": 0
       },
       "gemini:gemini-3.6-flash": {
+        "429": 12,
+        "calls": 12,
+        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
+        "ok": 0,
+        "other": 0
+      },
+      "gemini:gemini-3.8-flash": {
         "429": 9,
         "calls": 9,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "ok": 0,
         "other": 0
       },
-      "gemini:gemini-3.8-flash": {
-        "429": 8,
-        "calls": 8,
-        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
-        "ok": 0,
-        "other": 0
-      },
       "groq:openai/gpt-oss-120b": {
         "429": 0,
-        "calls": 10,
+        "calls": 12,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 7,
+        "ok": 9,
         "other": 3
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 10,
+        "calls": 12,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 6,
-        "other": 4
+        "ok": 7,
+        "other": 5
       },
       "mistral:open-mistral-nemo": {
-        "429": 3,
-        "calls": 9,
+        "429": 4,
+        "calls": 13,
         "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "ok": 6,
+        "ok": 9,
         "other": 0
       }
     }
@@ -1250,6 +1250,20 @@
       "t": 1798767250.7120082,
       "title": "اصابت پرتابه ناشناس به یک نفتکش در نزدیکی سواحل عمان",
       "urgent": false
+    },
+    {
+      "label": "نظامی",
+      "level": 3,
+      "t": 1798769027.3410287,
+      "title": "رهبر کره شمالی از موفقیت پدافند هوایی این کشور خبر داد",
+      "urgent": false
+    },
+    {
+      "label": "حادثه",
+      "level": 3,
+      "t": 1798769073.0885627,
+      "title": "دست کم ۶۰ کشته بر اثر سقوط بهمن در کشمیر",
+      "urgent": false
     }
   ],
   "_digest_last_date": "2026-12-31",
@@ -1272,11 +1286,11 @@
       "topic": "حادثه",
       "until": 1798810483.8484695
     },
-    "v5|bishop says more than 30 christians beheaded in mozambique": {
+    "v5|at least 60 dead after avalanche buries kashmir village": {
       "ok": true,
-      "reason": "ai groq/openai/gpt-oss-20b score=7 happened=True scope=world: Massive beheading of Christians in Mozambique, international condemnation.",
-      "topic": "حادثه",
-      "until": 1798767262.829101
+      "reason": "ai groq/openai/gpt-oss-20b batch score=7 happened=True scope=world: Avalanche kills 60 in Kashmir",
+      "topic": "آب و هوا",
+      "until": 1798855416.686968
     },
     "v5|bus crash in eastern turkiye kills at least 23 people, injures 25": {
       "ok": true,
@@ -1289,12 +1303,6 @@
       "reason": "ai groq/openai/gpt-oss-20b score=7 happened=True scope=world: 23 dead, 25 injured in Turkish highway crash",
       "topic": "حادثه",
       "until": 1798851839.8875353
-    },
-    "v5|california's rose parade postponed for first time ever over relentless storm": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=3 happened=True scope=world: لغو رویداد فرهنگی در آمریکا به دلیل شرایط جوی",
-      "topic": "جامعه",
-      "until": 1798767266.9553516
     },
     "v5|canadian auto industry, battered by trump tariffs, prepares for new ones": {
       "ok": false,
@@ -1773,12 +1781,6 @@
       "topic": "سلامت",
       "until": 1798841001.6747463
     },
-    "v5|ارتش اسرائیل اجساد ۶ نفر را تحویل سوریه داد": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.1-flash-lite batch score=6 happened=True scope=world: Official handover of bodies involving military forces in a conflict zone.",
-      "topic": "نظامی",
-      "until": 1798767272.92777
-    },
     "v5|ارتش پاکستان از کشته شدن ۴۵ شبه نظامی در این کشور خبر داد": {
       "happened": true,
       "ok": true,
@@ -1848,6 +1850,12 @@
       "topic": "سیاست",
       "until": 1798812272.6151326
     },
+    "v5|استقبال چینی ها از سال جدید میلادی با نمایش پهپادی در آسمان": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=2 happened=True scope=world: Chinese New Year drone display",
+      "topic": "جامعه",
+      "until": 1798855416.6744235
+    },
     "v5|استوری مهران غفوریان به مناسبت تولد شهید ماکان نصیری": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite score=2 happened=True scope=local: Celebrity social media post regarding a personal tribute is not news.",
@@ -1871,12 +1879,6 @@
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=world: Snap settles teen addiction claims for $500M",
       "topic": "اقتصاد",
       "until": 1798799639.293888
-    },
-    "v5|اسنپ چت به پرداخت ۵۰۰ میلیون دلار برای حل و فصل پرونده مربوط به امنیت کودکان در آمریکا موافقت کرد": {
-      "ok": true,
-      "reason": "ai groq/openai/gpt-oss-120b score=7 happened=True scope=world: Snap settlement $500M child safety case",
-      "topic": "فناوری",
-      "until": 1798767228.1488051
     },
     "v5|اصابت پرتابه ناشناس به یک نفتکش نزدیک سواحل عمان": {
       "ok": true,
@@ -2148,12 +2150,6 @@
       "topic": "جامعه",
       "until": 1798806855.7603664
     },
-    "v5|تاکر کارلسون: جنگ جدید آمریکا موجب تسلیم ایران نخواهد شد": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=False scope=iran_national: Opinion piece by a commentator, not an official policy decision.",
-      "topic": "سیاست",
-      "until": 1798767272.900039
-    },
     "v5|تبادل ۷۰۰ اسیر میان روسیه و اوکراین با میانجیگری آمریکا و امارات": {
       "ok": true,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: Major prisoner exchange involving international mediation in a global conflict.",
@@ -2297,12 +2293,6 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=True scope=local: تخصیص بودجه عمرانی برای یک مرز خاص، خبری محلی و روتین است.",
       "topic": "اقتصاد",
       "until": 1798785288.731688
-    },
-    "v5|تعویض پلاک خودرو؛ مراحل، مدارک و نکات مهم": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=1 happened=False scope=local: راهنمای اداری، رویداد مهمی نیست",
-      "topic": "اقتصاد",
-      "until": 1798768650.8669631
     },
     "v5|تعیین هشت محور برای گردشگری کشور": {
       "ok": false,
@@ -2651,12 +2641,6 @@
       "reason": "ai groq/openai/gpt-oss-20b score=0 happened=False scope=local: Dubna not an element, claim false",
       "topic": "فناوری",
       "until": 1798841002.6124446
-    },
-    "v5|دولت برای پروژه های عمرانی روی منابع جدید حساب باز کرد/ کارشناسان چه می گویند؟": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=3 happened=True scope=iran_national: پیشنهاد بودجه عمرانی و نظرات کارشناسی، رویداد فوری و ملموس نیست",
-      "topic": "اقتصاد",
-      "until": 1798767262.2028577
     },
     "v5|دیاز کانل: اختلافات کوبا و آمریکا را می توان با گفت وگو حل کرد": {
       "ok": false,
@@ -3318,12 +3302,6 @@
       "topic": "حادثه",
       "until": 1798792430.286497
     },
-    "v5|فیبرنوری تهران زیر سایه موانع شهری ماند/ اینترنت پرسرعت در انتظار هماهنگی دستگاه ها": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: محلی، زیرساخت‌های شهری، اثر محدود",
-      "topic": "فناوری",
-      "until": 1798767228.5683615
-    },
     "v5|فیلمبردار شبکه الجزیره در حمله پهپادی به هتلی در سودان کشته شد": {
       "ok": true,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=7 happened=True scope=world: کشته شدن خبرنگار در منطقه جنگی و وقوع انفجارهای متعدد.",
@@ -3491,6 +3469,12 @@
       "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Single fatal accident, no broader impact",
       "topic": "حادثه",
       "until": 1798806812.861168
+    },
+    "v5|مسئول کیفیت اینترنت چه کسی است؟": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=False scope=iran_national: Discussion, no concrete event or decision",
+      "topic": "فناوری",
+      "until": 1798855403.886666
     },
     "v5|مسجدجامعی: نسل های آینده باید از جنایت مدرسه میناب آگاه باشند": {
       "ok": false,
@@ -4158,6 +4142,12 @@
       "topic": "ورزش",
       "until": 1798774401.5572793
     },
+    "v5|کاهش ۳۸ درصدی خطر سقوط سالمندان با تغییرات ساده در خانه + راهکارها": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Routine health advice, low impact",
+      "topic": "سلامت",
+      "until": 1798855404.9461622
+    },
     "v5|کتاب تصویری \"اینجا یک مدرسه بود\" با حضور وزیر ارشاد در قم رونمایی شد": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=local: رونمایی کتاب و مراسم فرهنگی در قم اهمیت ملی ندارد",
@@ -4278,6 +4268,12 @@
       "topic": "جامعه",
       "until": 1798830199.6285377
     },
+    "v5|کیم جونگ اون از موفقیت پدافند هوایی کره شمالی در رهگیری موشک های بالستیک خبر داد": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=7 happened=True scope=world: North Korea claims successful missile interception",
+      "topic": "نظامی",
+      "until": 1798855416.6614761
+    },
     "v5|کیم: کره شمالی به سطح بسیار بالایی از فناوری نظامی رسیده است": {
       "ok": true,
       "reason": "ai groq/openai/gpt-oss-120b score=7 happened=True scope=world: Kim's claim signals heightened regional security concerns",
@@ -4307,6 +4303,12 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=local: خبر محلی و استانی مربوط به افتتاح بازارچه در میاندورود",
       "topic": "اقتصاد",
       "until": 1798826676.2509532
+    },
+    "v5|گردان های سیدالشهدا: عراق سال جدید را بدون حضور نظامی آمریکا آغاز می کند": {
+      "ok": false,
+      "reason": "ai gemini/gemini-3.5-flash-lite score=5 happened=True scope=world: اظهارات مقام عراقی درباره پایان حضور نظامی آمریکا",
+      "topic": "نظامی",
+      "until": 1798855414.660249
     },
     "v5|گروسی حملات اوکراین به نیروگاه های هسته ای روسیه را محکوم کرد": {
       "ok": true,
@@ -4373,12 +4375,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=world: یادبود تاریخی و رویداد گذشته با ارزش خبری درجه یک نیست.",
       "topic": "فناوری",
       "until": 1798787111.5151598
-    },
-    "v5|۱۵ پیش بینی درباره آینده هوش مصنوعی در سال ۲۰۲۷": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.1-flash-lite batch score=1 happened=False scope=world: Speculative predictions about future technology, not a concrete event.",
-      "topic": "فناوری",
-      "until": 1798767272.914089
     },
     "v5|۱۸ مدرسه سنگی خطرآفرین در کرمانشاه نوسازی شد": {
       "ok": false,
@@ -4464,15 +4460,6 @@
       "topic": "جامعه",
       "until": 1798830213.1750865
     },
-    "v5|۶ منطقه تهران در بالاترین رده ریسک زلزله/اسکان ۴.۲ میلیون در مناطق با ریسک زیاد زلزله": {
-      "happened": false,
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=local: Risk map shows 4.2M in high risk zones",
-      "scope": "local",
-      "score": 2,
-      "topic": "آب و هوا",
-      "until": 1798768653.207545
-    },
     "v5|۷ هزار لیتر گازوئیل قاچاق از یک شرکت تولیدی در قزوین کشف شد": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=1 happened=True scope=local: Minor local police report regarding fuel smuggling in Qazvin.",
@@ -4526,24 +4513,6 @@
     }
   },
   "_event_judge_log": [
-    {
-      "head": "پایان دوران دبیرکلی آنتونیو گوتیرش در سازمان ملل ⚡️ آنتونیو گوتیرش با پایان دوره مسئولیت خود به دبیرکل سازمان ",
-      "id": "ec56e5cfae",
-      "match": "",
-      "model": "mistral/ministral-8b-latest",
-      "t": 1798686323,
-      "verdict": "new",
-      "why": "دورانی جدید دبیرکل سازمان ملل"
-    },
-    {
-      "head": "درگذشت ستارگان فوتبال در سال ۲۰۲۶ ⚡️ یک ستاره پیشین تیم ملی ایتالیا در میان مهمترین چهره هایی قرار دارد که در ",
-      "id": "401749284e",
-      "match": "",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "t": 1798689885,
-      "verdict": "new",
-      "why": "The post is about football stars dying in 2026, which is unrelated to any published item."
-    },
     {
       "head": "سقوط هواپیمای نظامی در اکوادور با کشته و مجروح شدن چند نفر ⚡️ وزارت دفاع ملی اکوادور سقوط این هواپیمای نظامی ر",
       "id": "3b19a52204",
@@ -5072,30 +5041,28 @@
       "t": 1798767250,
       "verdict": "new",
       "why": "This is a new incident involving a tanker near Oman."
+    },
+    {
+      "head": "رهبر کره شمالی از موفقیت پدافند هوایی این کشور خبر داد ⚡️ رهبر کره شمالی از موفقیت یک سامانه پدافند هوایی بومی",
+      "id": "a0aeb26f40",
+      "match": "",
+      "model": "mistral/open-mistral-nemo",
+      "t": 1798769026,
+      "verdict": "new",
+      "why": "کره شمالی موضوع جدید، غیرمتعلق به لیست"
+    },
+    {
+      "confirm": "gemini/gemini-3.5-flash-lite:update",
+      "head": "دست کم ۶۰ کشته بر اثر سقوط بهمن در کشمیر ⚡️ سقوط مهیب بهمن در روستایی دورافتاده در منطقه گورز کشمیر دست کم ۶۰ ",
+      "id": "b50d5d70a9",
+      "match": "احتمال مرگ حدود ۶۰ نفر در پی سقوط بهمن در کشمیر تحت کنترل هند",
+      "model": "mistral/open-mistral-nemo",
+      "t": 1798769054,
+      "verdict": "unconfirmed-repeat",
+      "why": "سقوط بهمن کشمیر، تلفات مشابه، منطقه یکسان"
     }
   ],
   "_importance_rescue_log": [
-    {
-      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Club transfer talks, not national-level significance",
-      "rescued": true,
-      "rule": "foreign-local-preselection",
-      "t": 1798733052,
-      "title": "بمب نقل وانتقالاتی تراکتور؛ آقای گل پرسپولیس در یک قدمی تبریز/ واکنش سحرخیزان به جذب آزمون"
-    },
-    {
-      "ai": "ai gemini/gemini-3.5-flash-lite score=3 happened=True scope=local: کشف ماینر و سلاح در کرج خبری محلی است",
-      "rescued": false,
-      "rule": "routine-metaphorical-topic",
-      "t": 1798733081,
-      "title": "کشف ۲۵ماینر غیرمجاز و انواع سلاح جنگی و مهمات در خانه ای در کرج"
-    },
-    {
-      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: افتتاح پارک در سمیرم",
-      "rescued": false,
-      "rule": "local-routine-low-value",
-      "t": 1798733081,
-      "title": "رئیس سازمان منابع طبیعی سرجنگلبانی و پارک زندگی سمیرم را افتتاح کرد"
-    },
     {
       "ai": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=local: بازدید وزیر از طرح‌های صنعتی استانی اهمیت ملی ندارد",
       "rescued": false,
@@ -5634,6 +5601,27 @@
       "rule": "no-concrete-event",
       "t": 1798767197,
       "title": "فعالیت ۱۹۰۰۰۰ پرستار در نظام سلامت / سهم پرستاران از منابع سلامت به ۱۵ درصد برسد"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=False scope=iran_national: Discussion, no concrete event or decision",
+      "rescued": false,
+      "rule": "strict-source-below-importance(9<10)",
+      "t": 1798769003,
+      "title": "مسئول کیفیت اینترنت چه کسی است؟"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Routine health advice, low impact",
+      "rescued": false,
+      "rule": "routine-metaphorical-topic",
+      "t": 1798769004,
+      "title": "کاهش ۳۸ درصدی خطر سقوط سالمندان با تغییرات ساده در خانه + راهکارها"
+    },
+    {
+      "ai": "ai gemini/gemini-3.5-flash-lite score=5 happened=True scope=world: اظهارات مقام عراقی درباره پایان حضور نظامی آمریکا",
+      "rescued": false,
+      "rule": "foreign-local-preselection",
+      "t": 1798769014,
+      "title": "گردان های سیدالشهدا: عراق سال جدید را بدون حضور نظامی آمریکا آغاز می کند"
     }
   ],
   "_join_button_cleanup_done": true,
@@ -6137,6 +6125,48 @@
       ],
       "t": 1798767250.686317,
       "title": "اصابت پرتابه ناشناس به یک نفتکش در نزدیکی سواحل عمان ⚡️ سازمان عملیات تجاری دریایی انگلیس از برخورد یک پرتابه ناشناس به "
+    },
+    {
+      "h": [
+        "انهدم",
+        "بلستک",
+        "بم",
+        "رهبر",
+        "سمن",
+        "شمل",
+        "مشک",
+        "مفقت",
+        "پدفند",
+        "کره"
+      ],
+      "t": 1798769027.3161962,
+      "title": "رهبر کره شمالی از موفقیت پدافند هوایی این کشور خبر داد ⚡️ رهبر کره شمالی از موفقیت یک سامانه پدافند هوایی بومی در انهدام"
+    },
+    {
+      "h": [
+        "اثر",
+        "امددرسن",
+        "بدن",
+        "برج",
+        "بهمن",
+        "درفتد",
+        "دست",
+        "دشر",
+        "دلل",
+        "رب",
+        "رست",
+        "ره",
+        "شرط",
+        "عمل",
+        "مسدد",
+        "مهب",
+        "نمسعد",
+        "کشمر",
+        "گذشت",
+        "گرز"
+      ],
+      "t": 1798769073.0749297,
+      "title": "دست کم ۶۰ کشته بر اثر سقوط بهمن در کشمیر ⚡️ سقوط مهیب بهمن در روستایی دورافتاده در منطقه گورز کشمیر دست کم ۶۰ کشته برجای"
     }
   ],
   "_published_incidents": [
@@ -6391,137 +6421,26 @@
       "t": 1798767250.6993437,
       "title": "اصابت پرتابه ناشناس به یک نفتکش در نزدیکی سواحل عمان ⚡️ سازمان عملیات تجاری دریایی انگلیس از برخورد یک پرتابه ناشناس به ",
       "toll": 0
+    },
+    {
+      "a": [
+        "انهدم",
+        "بلستک",
+        "رهبر",
+        "مفقت",
+        "کره"
+      ],
+      "cities": [],
+      "kind": "attack",
+      "places": [],
+      "regions": [],
+      "t": 1798769027.3288336,
+      "title": "رهبر کره شمالی از موفقیت پدافند هوایی این کشور خبر داد ⚡️ رهبر کره شمالی از موفقیت یک سامانه پدافند هوایی بومی در انهدام",
+      "toll": 0
     }
   ],
   "_published_incidents_v2": true,
   "_published_stories": [
-    {
-      "k": [
-        "است",
-        "اسرل",
-        "اطلع",
-        "امرک",
-        "انهدم",
-        "بزگشتند",
-        "بلچست",
-        "بند",
-        "تکفر",
-        "جن",
-        "جنب",
-        "خرد",
-        "خند",
-        "دستگر",
-        "دشمن",
-        "دمن",
-        "رسد",
-        "سست",
-        "شدند",
-        "شرر",
-        "شررت",
-        "شرق",
-        "عمل",
-        "عملت",
-        "فرب",
-        "فرد",
-        "متلش",
-        "مسلح",
-        "ند",
-        "هست",
-        "وبست",
-        "وزرت",
-        "چهر",
-        "کشت",
-        "کشر",
-        "گرهک"
-      ],
-      "t": 1798637769.1578293,
-      "title": "انهدام چهار هسته مسلح در جنوب شرق کشور توسط وزارت اطلاعات ⚡️ وزارت اطلاعات از انهدام چهار هسته عملیاتی گروهک های مسلح تک"
-    },
-    {
-      "k": [
-        "ابهر",
-        "اذر",
-        "اسرل",
-        "اصغر",
-        "انفجر",
-        "بن",
-        "تبرز",
-        "تدفن",
-        "تردد",
-        "تشع",
-        "جمع",
-        "حدث",
-        "حمل",
-        "خدر",
-        "دنش",
-        "رخدد",
-        "رسم",
-        "رنند",
-        "شرکت",
-        "شهدت",
-        "صفدشت",
-        "عل",
-        "عمل",
-        "عملت",
-        "متخصص",
-        "مسر",
-        "مسلح",
-        "مسلحن",
-        "ملرد",
-        "منبع",
-        "نس",
-        "هدف",
-        "پکر",
-        "کرشنس",
-        "کشت",
-        "یزدهم"
-      ],
-      "t": 1798637810.6924264,
-      "title": "شهادت متخصص دانش بنیان در پی عملیات مسلحانه اسرائیل در ملارد ⚡️ پیکر علی اصغر ابهری، متخصص شرکت دانش بنیان که در حادثه م"
-    },
-    {
-      "k": [
-        "اثر",
-        "احتمل",
-        "ارد",
-        "اشر",
-        "الم",
-        "امک",
-        "انجم",
-        "انفجر",
-        "بحرن",
-        "بدن",
-        "بشد",
-        "بعث",
-        "بمرست",
-        "حضر",
-        "دختر",
-        "دد",
-        "زخم",
-        "سختم",
-        "سل",
-        "شهر",
-        "طبق",
-        "عمد",
-        "فرپش",
-        "لرکزن",
-        "مرد",
-        "مصحب",
-        "مقم",
-        "ندرد",
-        "نفر",
-        "هشت",
-        "هفت",
-        "وجد",
-        "وضعت",
-        "پلس",
-        "چهر",
-        "کر",
-        "کشت"
-      ],
-      "t": 1798637853.0628107,
-      "title": "پلیس آلمان به احتمال عمدی بودن انفجار در لئورکوزن و کشته شدن هشت نفر اشاره کرد ⚡️ پلیس آلمان به احتمال این که مردی که ان"
-    },
     {
       "k": [
         "ارژنتن",
@@ -9082,6 +9001,60 @@
       ],
       "t": 1798767250.6726966,
       "title": "اصابت پرتابه ناشناس به یک نفتکش در نزدیکی سواحل عمان ⚡️ سازمان عملیات تجاری دریایی انگلیس از برخورد یک پرتابه ناشناس به "
+    },
+    {
+      "k": [
+        "انهدم",
+        "بلستک",
+        "بم",
+        "رهبر",
+        "سمن",
+        "شمل",
+        "مشک",
+        "مفقت",
+        "پدفند",
+        "کره",
+        "کشر"
+      ],
+      "t": 1798769027.3035214,
+      "title": "رهبر کره شمالی از موفقیت پدافند هوایی این کشور خبر داد ⚡️ رهبر کره شمالی از موفقیت یک سامانه پدافند هوایی بومی در انهدام"
+    },
+    {
+      "k": [
+        "اثر",
+        "امدد",
+        "امددرسن",
+        "انتقل",
+        "بدن",
+        "برج",
+        "بهمن",
+        "تلش",
+        "درفتد",
+        "دست",
+        "دشر",
+        "دلل",
+        "رب",
+        "رست",
+        "رسدن",
+        "ره",
+        "زخم",
+        "سقط",
+        "شرط",
+        "عمل",
+        "مسدد",
+        "منطق",
+        "مهب",
+        "نر",
+        "نظم",
+        "نمسعد",
+        "هستند",
+        "کشت",
+        "کشمر",
+        "گذشت",
+        "گرز"
+      ],
+      "t": 1798769073.0614133,
+      "title": "دست کم ۶۰ کشته بر اثر سقوط بهمن در کشمیر ⚡️ سقوط مهیب بهمن در روستایی دورافتاده در منطقه گورز کشمیر دست کم ۶۰ کشته برجای"
     }
   ],
   "_telegram_errors": [
@@ -9695,7 +9668,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1798767092
+    "at": 1798768902
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -9710,13 +9683,13 @@
     "last_status": 402
   },
   "gemini:gemini-3.6-flash": {
-    "disabled_until": 1798767814,
-    "last_failure": 1798767214,
+    "disabled_until": 1798769605,
+    "last_failure": 1798769005,
     "last_status": 429
   },
   "gemini:gemini-3.8-flash": {
-    "disabled_until": 1798767819,
-    "last_failure": 1798767219,
+    "disabled_until": 1798769610,
+    "last_failure": 1798769010,
     "last_status": 429
   },
   "github:openai/gpt-4.1-mini": {
