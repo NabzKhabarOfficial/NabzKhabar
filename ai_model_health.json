@@ -1,18 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR GATE gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=15)",
-      "t": 1798757200
-    },
-    {
-      "e": "EDITOR GATE gemini/gemini-3.8-flash: HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"statu",
-      "t": 1798757206
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m2z997apea7tvg54y2e1wwnw` service tier `on_demand` on requests pe",
-      "t": 1798757206
-    },
-    {
       "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
       "t": 1798757207
     },
@@ -159,32 +147,44 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 10x, groq:openai/gpt-oss-20b held 7x",
       "t": 1798765501
+    },
+    {
+      "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1798767198
+    },
+    {
+      "e": "EDITOR BATCH: 2/2 via groq/openai/gpt-oss-20b",
+      "t": 1798767199
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 7x, groq:openai/gpt-oss-20b held 5x",
+      "t": 1798767260
     }
   ],
   "_ai_pace": {
     "gemini:gemini-3.1-flash-lite": {
       "day": "2026-12-31",
-      "n": 117
+      "n": 119
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-31",
-      "n": 200
+      "n": 203
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-31",
-      "n": 78
+      "n": 81
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-12-31",
-      "n": 80
+      "n": 83
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2027-01-01",
-      "n": 8
+      "n": 10
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2027-01-01",
-      "n": 8
+      "n": 10
     },
     "openrouter:*": {
       "day": "2026-12-31",
@@ -496,61 +496,54 @@
     "2027-01-01": {
       "gemini:gemini-3.1-flash-lite": {
         "429": 0,
-        "calls": 4,
-        "ok": 4,
+        "calls": 6,
+        "ok": 6,
         "other": 0
       },
       "gemini:gemini-3.5-flash-lite": {
         "429": 0,
-        "calls": 7,
-        "ok": 7,
+        "calls": 10,
+        "ok": 10,
         "other": 0
       },
       "gemini:gemini-3.6-flash": {
-        "429": 6,
-        "calls": 6,
+        "429": 9,
+        "calls": 9,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "ok": 0,
         "other": 0
       },
       "gemini:gemini-3.8-flash": {
-        "429": 5,
-        "calls": 5,
+        "429": 8,
+        "calls": 8,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "ok": 0,
         "other": 0
       },
       "groq:openai/gpt-oss-120b": {
         "429": 0,
-        "calls": 8,
+        "calls": 10,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 5,
+        "ok": 7,
         "other": 3
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 8,
+        "calls": 10,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 4,
+        "ok": 6,
         "other": 4
       },
       "mistral:open-mistral-nemo": {
         "429": 3,
-        "calls": 5,
+        "calls": 9,
         "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "ok": 2,
+        "ok": 6,
         "other": 0
       }
     }
   },
   "_daily_items": [
-    {
-      "label": "موضع‌گیری",
-      "level": 4,
-      "t": 1798592696.2055767,
-      "title": "واکنش وزارت خارجه به مصوبه کره جنوبی درباره تنگه هرمز",
-      "urgent": false
-    },
     {
       "label": "موضع‌گیری",
       "level": 4,
@@ -1250,6 +1243,13 @@
       "t": 1798765453.377995,
       "title": "قیمت برق در اروپا به بالاترین سطح از زمان بحران انرژی ۲۰۲۲ رسید",
       "urgent": false
+    },
+    {
+      "label": "نظامی",
+      "level": 4,
+      "t": 1798767250.7120082,
+      "title": "اصابت پرتابه ناشناس به یک نفتکش در نزدیکی سواحل عمان",
+      "urgent": false
     }
   ],
   "_digest_last_date": "2026-12-31",
@@ -1877,6 +1877,12 @@
       "reason": "ai groq/openai/gpt-oss-120b score=7 happened=True scope=world: Snap settlement $500M child safety case",
       "topic": "فناوری",
       "until": 1798767228.1488051
+    },
+    "v5|اصابت پرتابه ناشناس به یک نفتکش نزدیک سواحل عمان": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=8 happened=True scope=world: Missile strike on tanker near Oman",
+      "topic": "نظامی",
+      "until": 1798853599.649352
     },
     "v5|اصلاح سقف قیمت بازار برق روی میز هیات تنظیم برق قرار گرفت": {
       "ok": false,
@@ -3300,6 +3306,12 @@
       "topic": "نظامی",
       "until": 1798783440.7904706
     },
+    "v5|فعالیت ۱۹۰۰۰۰ پرستار در نظام سلامت / سهم پرستاران از منابع سلامت به ۱۵ درصد برسد": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: Policy announcement on nurses' budget share, limited national significance",
+      "topic": "سلامت",
+      "until": 1798853597.7879014
+    },
     "v5|فوت یک راننده کامیونت بدلیل استفاده از پیک نیک در کابین خودرو": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=local: مرگ یک راننده در تصادف یا گازگرفتگی محلی است",
@@ -3737,6 +3749,12 @@
       "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Domestic women's league match, not top-tier national significance",
       "topic": "ورزش",
       "until": 1798812230.2820644
+    },
+    "v5|نیوزنیشن به نقل از منبعی در سنتکام، حمله آمریکا به ایران را تکذیب کرد/ العربیه از قول مقام آمریکایی: هیچ حمله ای به ایران انجام نداده ایم/ استانداری هرمزگان: هیچ اصابتی در بندرعباس": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=8 happened=True scope=iran_national: US denies attack on Iran",
+      "topic": "سیاست",
+      "until": 1798853599.6631286
     },
     "v5|نیوزنیشن به نقل از منبعی در سنتکام، حمله به ایران را تکذیب کرد/ العربیه از قول مقام آمریکایی: هیچ حمله ای به ایران انجام نداده ایم/ استانداری هرمزگان: هیچ اصابتی در بندرعباس، سیریک": {
       "ok": false,
@@ -4260,6 +4278,12 @@
       "topic": "جامعه",
       "until": 1798830199.6285377
     },
+    "v5|کیم: کره شمالی به سطح بسیار بالایی از فناوری نظامی رسیده است": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-120b score=7 happened=True scope=world: Kim's claim signals heightened regional security concerns",
+      "topic": "نظامی",
+      "until": 1798853597.2183053
+    },
     "v5|گاز ۶۶ هزار ویلای پرمصرف و ۲۶۲ اقامتگاه تفریحی دولتی در مازندران قطع شد": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=True scope=local: Provincial administrative action regarding utility management in one specific province.",
@@ -4457,9 +4481,9 @@
     }
   },
   "_editorial_blocks": {
-    "deadly avalanche smothers village in kashmir, with scores feared dead": {
+    "bus crash on highway in northeast turkey kills 23 people": {
       "reason": "content_duplicate",
-      "until": 1798761955.763437
+      "until": 1798788860.0711505
     },
     "iranian foreign minister says tehran ‘ready for war’ as us mulls next steps": {
       "reason": "content_duplicate",
@@ -4470,6 +4494,10 @@
       "reason": "final_guard:headline-body-gap",
       "until": 1798767325.1230788
     },
+    "اصابت پرتابه ناشناس به یک نفتکش نزدیک سواحل عمان": {
+      "reason": "content_duplicate",
+      "until": 1798788837.5157192
+    },
     "ترامپ: در جنگ با ایران ۱۸ نظامی آمریکایی کشته شدند": {
       "reason": "content_duplicate",
       "until": 1798770882.1961522
@@ -4478,17 +4506,9 @@
       "reason": "content_duplicate",
       "until": 1798769199.7195418
     },
-    "تشدید حوادث تروریستی در بلوچستان پاکستان؛ ۴۱ تن کشته شدند": {
-      "reason": "content_duplicate",
-      "until": 1798761887.7036111
-    },
     "سازمان عملیات تجارت دریایی انگلیس: یک نفتکش در شمال صحار در آب های عمان با اصابت یک پرتابه منفجر شد": {
       "reason": "content_duplicate",
       "until": 1798787101.9306762
-    },
-    "سقوط مرگبار اتوبوس گردشگری در ترکیه؛ ۲۳ کشته و ۲۵ زخمی": {
-      "reason": "content_duplicate",
-      "until": 1798765451.9394147
     },
     "سناتور آمریکایی: ما قادر به نابودی پهپادها، موشک ها و برنامه هسته ای ایران نیستیم": {
       "at": 1798757251.709119,
@@ -4499,43 +4519,13 @@
       "reason": "content_duplicate",
       "until": 1798767272.4450247
     },
-    "نابودی روستای دورافتاده و ۶۵ کشته و صدها مفقودی بر اثر بهمن در هند": {
-      "reason": "content_duplicate",
-      "until": 1798765495.5641785
-    },
-    "وزیر جنگ اسرائیل: دستورالعمل های جنگ با ایران تغییری نکرده است": {
-      "reason": "content_duplicate",
-      "until": 1798760441.5898497
-    },
-    "پاکستان: ۲۲ شبه نظامی در عملیات های نزدیک مرز افغانستان کشته شدند": {
-      "reason": "content_duplicate",
-      "until": 1798761904.9446325
-    },
-    "پزشکیان: قبل از جنگ، از قائد شهید دستور گرفتیم که مسئله با آمریکا را حل کنیم": {
-      "at": 1798737013.1767135,
-      "reason": "final_guard:ai-contradiction",
-      "until": 1798758613.1767135
+    "نیوزنیشن به نقل از منبعی در سنتکام، حمله آمریکا به ایران را تکذیب کرد/ العربیه از قول مقام آمریکایی: هیچ حمله ای به ایران انجام نداده ایم/ استانداری هرمزگان: هیچ اصابتی در بندرعباس": {
+      "at": 1798767260.090219,
+      "reason": "final_guard:media-source",
+      "until": 1798788860.090219
     }
   },
   "_event_judge_log": [
-    {
-      "head": "کشتی های بیشتری در تنگه هرمز در آتش می افتند ⚡️ کشتی های بیشتری در تنگه هرمز به دلیل برخورد با مین ها در آتش م",
-      "id": "6ebe4f7075",
-      "match": "",
-      "model": "mistral/open-mistral-nemo",
-      "t": 1798682258,
-      "verdict": "new",
-      "why": "موضوع جدید: حوادث کشتی در تنگه هرمز"
-    },
-    {
-      "head": "استونی برنامه های ناتو برای حمله به روسیه را رد کرد ⚡️ رئیس جمهور استونی اعلام کرد که کشورهای عضو سازمان پیمان",
-      "id": "9e58738563",
-      "match": "",
-      "model": "mistral/open-mistral-nemo",
-      "t": 1798684451,
-      "verdict": "new",
-      "why": "موضوع جدید: رد برنامه‌های ناتو برای حمله به روسیه"
-    },
     {
       "head": "پایان دوران دبیرکلی آنتونیو گوتیرش در سازمان ملل ⚡️ آنتونیو گوتیرش با پایان دوره مسئولیت خود به دبیرکل سازمان ",
       "id": "ec56e5cfae",
@@ -5063,23 +5053,28 @@
       "t": 1798765501,
       "verdict": "repeat",
       "why": "انفجار نفتکش در آب‌های عمان مشابه حادثه تنگه هرمز است"
+    },
+    {
+      "confirm": "gemini/gemini-3.1-flash-lite:repeat",
+      "head": "اصابت پرتابه ناشناس به یک نفتکش در نزدیکی سواحل عمان ⚡️ سازمان عملیات تجاری دریایی انگلیس از برخورد یک پرتابه ",
+      "id": "ebd731e170",
+      "match": "امضای قانون ممنوعیت شرط بندی روی جنگ و مرگ توسط ترامپ",
+      "model": "mistral/open-mistral-nemo",
+      "t": 1798767228,
+      "verdict": "repeat",
+      "why": "انفجار نفتکش ناشناس در نزدیکی عمان"
+    },
+    {
+      "head": "اصابت پرتابه ناشناس به یک نفتکش در نزدیکی سواحل عمان ⚡️ سازمان عملیات تجاری دریایی انگلیس از برخورد یک پرتابه ",
+      "id": "ebd731e170",
+      "match": "",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "t": 1798767250,
+      "verdict": "new",
+      "why": "This is a new incident involving a tanker near Oman."
     }
   ],
   "_importance_rescue_log": [
-    {
-      "ai": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=local: سخنان فرمایشی استاندار درباره وحدت اقوام و ادیان، محلی و کم اهمیت است.",
-      "rescued": false,
-      "rule": "no-concrete-event",
-      "t": 1798731252,
-      "title": "سرمست: همزیستی مسالمت آمیز اقوام و ادیان در ایران مایه افتخار است"
-    },
-    {
-      "ai": "ai gemini/gemini-3.1-flash-lite score=3 happened=True scope=world: اظهار امیدواری یک مقام رسمی درباره پایان اشغالگری، فاقد تصمیم اجرایی است.",
-      "rescued": false,
-      "rule": "strict-source-below-importance(8<10)",
-      "t": 1798731259,
-      "title": "جوزف عون: امیدوارم اشغالگری اسرائیل در لبنان پایان یابد!"
-    },
     {
       "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Club transfer talks, not national-level significance",
       "rescued": true,
@@ -5625,55 +5620,26 @@
       "rule": "final-scope-preselection",
       "t": 1798765439,
       "title": "Bus crash on highway in northeast Turkey kills 23 people"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=7 happened=True scope=world: Kim's claim signals heightened regional security concerns",
+      "rescued": true,
+      "rule": "no-concrete-event",
+      "t": 1798767197,
+      "title": "کیم: کره شمالی به سطح بسیار بالایی از فناوری نظامی رسیده است"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: Policy announcement on nurses' budget share, limited national significance",
+      "rescued": false,
+      "rule": "no-concrete-event",
+      "t": 1798767197,
+      "title": "فعالیت ۱۹۰۰۰۰ پرستار در نظام سلامت / سهم پرستاران از منابع سلامت به ۱۵ درصد برسد"
     }
   ],
   "_join_button_cleanup_done": true,
   "_mistral_nemo_purge_v1": 1792089848,
   "_mistral_nemo_purge_v2": 1792091005,
   "_published_heads": [
-    {
-      "h": [
-        "افزش",
-        "انعکس",
-        "تعطل",
-        "تغر",
-        "جشن",
-        "حذف",
-        "خندگ",
-        "درخت",
-        "سنت",
-        "غرب",
-        "مهمن",
-        "هزن",
-        "کرسمس",
-        "گرن"
-      ],
-      "t": 1798722296.6346574,
-      "title": "انعکاس هزینه های جنگ علیه ایران در گرانی جشن سال نو در آمریکا ⚡️ رسانه های آمریکایی و غربی از افزایش هزینه های تعطیلات س"
-    },
-    {
-      "h": [
-        "ازنکت",
-        "انتشر",
-        "اکس",
-        "تسلحت",
-        "تهدد",
-        "خست",
-        "خنث",
-        "درخست",
-        "دفع",
-        "شبک",
-        "فر",
-        "نمتعرف",
-        "پشن",
-        "پم",
-        "کتس",
-        "گد",
-        "یسرل"
-      ],
-      "t": 1798722307.4096527,
-      "title": "درخواست وزیر دفاع پیشین اسرائیل برای حمله فوری به ایران ⚡️ یسرائیل کاتس، وزیر دفاع پیشین اسرائیل، با انتشار پیامی در شبک"
-    },
     {
       "h": [
         "استقبل",
@@ -6148,104 +6114,32 @@
       ],
       "t": 1798765453.3661988,
       "title": "قیمت برق در اروپا به بالاترین سطح از زمان بحران انرژی ۲۰۲۲ رسید ⚡️ قیمت برق در اروپا در پایان سال ۲۰۲۶ به بالاترین سطح ا"
+    },
+    {
+      "h": [
+        "اصبت",
+        "انگلس",
+        "بدن",
+        "برخرد",
+        "تجر",
+        "در",
+        "سحل",
+        "سزم",
+        "شمل",
+        "صحر",
+        "عمل",
+        "عمن",
+        "مل",
+        "نزدک",
+        "نشنس",
+        "نفتکش",
+        "پرتب"
+      ],
+      "t": 1798767250.686317,
+      "title": "اصابت پرتابه ناشناس به یک نفتکش در نزدیکی سواحل عمان ⚡️ سازمان عملیات تجاری دریایی انگلیس از برخورد یک پرتابه ناشناس به "
     }
   ],
   "_published_incidents": [
-    {
-      "a": [
-        "ادر",
-        "اکدر",
-        "حضر",
-        "دفع",
-        "سرنشن",
-        "نمد",
-        "هنرد",
-        "وزرت",
-        "پنج",
-        "چند"
-      ],
-      "cities": [],
-      "kind": "crash",
-      "places": [],
-      "regions": [],
-      "t": 1798695292.1942215,
-      "title": "سقوط هواپیمای نظامی در اکوادور با کشته و مجروح شدن چند نفر ⚡️ وزارت دفاع ملی اکوادور سقوط این هواپیمای نظامی را تأیید کر",
-      "toll": 0
-    },
-    {
-      "a": [
-        "افرد",
-        "امض",
-        "بزر",
-        "بند",
-        "تررسم",
-        "جدد",
-        "شرط",
-        "صرح",
-        "فعلت",
-        "قنن",
-        "مرگ",
-        "ممنع",
-        "ممنعت"
-      ],
-      "cities": [],
-      "kind": "attack",
-      "places": [],
-      "regions": [],
-      "t": 1798697094.2152958,
-      "title": "امضای قانون ممنوعیت شرط بندی روی جنگ و مرگ توسط ترامپ ⚡️ دونالد ترامپ رئیس جمهور آمریکا قانون جدیدی را امضا کرد که فعالی",
-      "toll": 0
-    },
-    {
-      "a": [
-        "اتش",
-        "اطرف",
-        "الت",
-        "تخل",
-        "تسس",
-        "تگزس",
-        "حدث",
-        "خطرنک",
-        "دستر",
-        "شرکت",
-        "شعع",
-        "صدر",
-        "منجر",
-        "مکس",
-        "وقع",
-        "گلف"
-      ],
-      "cities": [],
-      "kind": "fire",
-      "places": [],
-      "regions": [],
-      "t": 1798698910.80295,
-      "title": "انفجار و آتش سوزی در تأسیسات نفتی تگزاس و دستور تخلیه مناطق اطراف ⚡️ وقوع انفجار و آتش سوزی مواد خطرناک در تأسیسات شرکت ",
-      "toll": 0
-    },
-    {
-      "a": [
-        "برج",
-        "دهم",
-        "سعد",
-        "مجدل",
-        "پتخت",
-        "پنجشنب"
-      ],
-      "cities": [
-        "ریاض"
-      ],
-      "kind": "attack",
-      "places": [
-        "ریاض"
-      ],
-      "regions": [
-        "gulf"
-      ],
-      "t": 1798700756.139491,
-      "title": "شنیده شدن صدای انفجار در نزدیکی برج مجدول ریاض ⚡️ بامداد پنجشنبه دهم دی ماه، صدای انفجاری در ریاض پایتخت عربستان سعودی ش",
-      "toll": 0
-    },
     {
       "a": [
         "ازسرگر",
@@ -6474,40 +6368,33 @@
       "t": 1798754625.4378834,
       "title": "دریافت گزارش اسرائیل درباره کوبا توسط ترامپ ⚡️ این ارزیابی ها از سوی اسرائیل و درباره احتمال هدف قرارگرفتن اقامتگاه او د",
       "toll": 0
+    },
+    {
+      "a": [
+        "انگلس",
+        "بدن",
+        "برخرد",
+        "تجر",
+        "سحل",
+        "سزم",
+        "صحر",
+        "عمل",
+        "عمن",
+        "نشنس",
+        "نفتکش",
+        "پرتب"
+      ],
+      "cities": [],
+      "kind": "attack",
+      "places": [],
+      "regions": [],
+      "t": 1798767250.6993437,
+      "title": "اصابت پرتابه ناشناس به یک نفتکش در نزدیکی سواحل عمان ⚡️ سازمان عملیات تجاری دریایی انگلیس از برخورد یک پرتابه ناشناس به ",
+      "toll": 0
     }
   ],
   "_published_incidents_v2": true,
   "_published_stories": [
-    {
-      "k": [
-        "ارز",
-        "بزپردخت",
-        "بنک",
-        "تنند",
-        "ثبت",
-        "خدظهر",
-        "درفت",
-        "درند",
-        "رس",
-        "رل",
-        "سد",
-        "سرم",
-        "سمن",
-        "سپرد",
-        "فرصت",
-        "مردم",
-        "مرکز",
-        "مظف",
-        "ممنع",
-        "ممنعت",
-        "هستند",
-        "همن",
-        "پردخت",
-        "گذر"
-      ],
-      "t": 1798636003.0422888,
-      "title": "ممنوعیت پرداخت ریالی به جای سپرده ارزی توسط بانک مرکزی ⚡️ رئیس بانک مرکزی اعلام کرد که بانک ها موظف هستند سپرده های ارزی"
-    },
     {
       "k": [
         "است",
@@ -9167,6 +9054,34 @@
       ],
       "t": 1798765453.3537755,
       "title": "قیمت برق در اروپا به بالاترین سطح از زمان بحران انرژی ۲۰۲۲ رسید ⚡️ قیمت برق در اروپا در پایان سال ۲۰۲۶ به بالاترین سطح ا"
+    },
+    {
+      "k": [
+        "اصبت",
+        "انفجر",
+        "انگلس",
+        "بدن",
+        "برخرد",
+        "تجر",
+        "خدم",
+        "دد",
+        "در",
+        "سحل",
+        "سزم",
+        "شمل",
+        "صحر",
+        "عمل",
+        "عمن",
+        "مل",
+        "نزدک",
+        "نشنس",
+        "نفتکش",
+        "وقع",
+        "پرتب",
+        "کشت"
+      ],
+      "t": 1798767250.6726966,
+      "title": "اصابت پرتابه ناشناس به یک نفتکش در نزدیکی سواحل عمان ⚡️ سازمان عملیات تجاری دریایی انگلیس از برخورد یک پرتابه ناشناس به "
     }
   ],
   "_telegram_errors": [
@@ -9780,7 +9695,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1798765318
+    "at": 1798767092
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -9795,13 +9710,13 @@
     "last_status": 402
   },
   "gemini:gemini-3.6-flash": {
-    "disabled_until": 1798766025,
-    "last_failure": 1798765425,
+    "disabled_until": 1798767814,
+    "last_failure": 1798767214,
     "last_status": 429
   },
   "gemini:gemini-3.8-flash": {
-    "disabled_until": 1798766029,
-    "last_failure": 1798765429,
+    "disabled_until": 1798767819,
+    "last_failure": 1798767219,
     "last_status": 429
   },
   "github:openai/gpt-4.1-mini": {
@@ -9818,12 +9733,6 @@
   },
   "groq:openai/gpt-oss-120b": {
     "last_quality_failure": 1798763637,
-    "last_status": 422
-  },
-  "groq:openai/gpt-oss-20b": {
-    "daily_quota_rest": true,
-    "last_failure": 1798747446,
-    "last_quality_failure": 1798763638,
     "last_status": 422
   },
   "groq:qwen/qwen3-32b": {
