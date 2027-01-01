@@ -1,22 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR GATE gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=15)",
-      "t": 1798829180
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1798829183
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1798829183
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1798829186
-    },
-    {
       "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
       "t": 1798829186
     },
@@ -159,32 +143,48 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 2x, groq:openai/gpt-oss-20b held 2x",
       "t": 1798833961
+    },
+    {
+      "e": "EDITOR GATE gemini/gemini-3.8-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
+      "t": 1798835636
+    },
+    {
+      "e": "EDITOR GATE gemini/gemini-3.6-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
+      "t": 1798835640
+    },
+    {
+      "e": "EDITOR BATCH: 5/5 via gemini/gemini-3.5-flash-lite",
+      "t": 1798835667
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 2x, groq:openai/gpt-oss-20b held 1x",
+      "t": 1798835710
     }
   ],
   "_ai_pace": {
     "gemini:gemini-3.1-flash-lite": {
       "day": "2027-01-01",
-      "n": 79
+      "n": 82
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2027-01-01",
-      "n": 132
+      "n": 140
     },
     "gemini:gemini-3.6-flash": {
       "day": "2027-01-01",
-      "n": 57
+      "n": 59
     },
     "gemini:gemini-3.8-flash": {
       "day": "2027-01-01",
-      "n": 57
+      "n": 59
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2027-01-01",
-      "n": 80
+      "n": 81
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2027-01-01",
-      "n": 80
+      "n": 81
     },
     "openrouter:*": {
       "day": "2027-01-01",
@@ -496,29 +496,29 @@
     "2027-01-01": {
       "gemini:gemini-3.1-flash-lite": {
         "429": 0,
-        "calls": 115,
+        "calls": 118,
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 113,
+        "ok": 116,
         "other": 2
       },
       "gemini:gemini-3.5-flash-lite": {
         "429": 0,
-        "calls": 193,
+        "calls": 201,
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 183,
+        "ok": 191,
         "other": 10
       },
       "gemini:gemini-3.6-flash": {
-        "429": 49,
-        "calls": 64,
+        "429": 51,
+        "calls": 66,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
         "ok": 6,
         "other": 9
       },
       "gemini:gemini-3.8-flash": {
-        "429": 46,
-        "calls": 56,
+        "429": 48,
+        "calls": 58,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
         "ok": 5,
@@ -526,18 +526,18 @@
       },
       "groq:openai/gpt-oss-120b": {
         "429": 6,
-        "calls": 80,
+        "calls": 81,
         "last_429": "{\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m2z997apea7tvg54y2e1wwnw` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need ",
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 63,
+        "ok": 64,
         "other": 11
       },
       "groq:openai/gpt-oss-20b": {
         "429": 2,
-        "calls": 80,
+        "calls": 81,
         "last_429": "{\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m2z997apea7tvg54y2e1wwnw` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need m",
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 55,
+        "ok": 56,
         "other": 23
       },
       "mistral:ministral-8b-latest": {
@@ -548,10 +548,10 @@
         "other": 0
       },
       "mistral:open-mistral-nemo": {
-        "429": 52,
-        "calls": 152,
+        "429": 55,
+        "calls": 157,
         "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "ok": 100,
+        "ok": 102,
         "other": 0
       },
       "openrouter:google/gemma-4-26b-a4b-it:free": {
@@ -1218,6 +1218,20 @@
       "t": 1798833957.8238003,
       "title": "ترامپ امروز درباره ایران نشست امنیتی برگزار می کند",
       "urgent": false
+    },
+    {
+      "label": "حادثه",
+      "level": 5,
+      "t": 1798835683.6569877,
+      "title": "حمله قایق های انفجاری یمن به اهداف سعودی در دریای سرخ",
+      "urgent": false
+    },
+    {
+      "label": "هشدار",
+      "level": 3,
+      "t": 1798835709.6353526,
+      "title": "هشدار اهالی کشمیر پیش از ریزش مرگبار بهمن نادیده گرفته شد",
+      "urgent": false
     }
   ],
   "_digest_last_date": "2027-01-01",
@@ -1276,12 +1290,6 @@
       "topic": "نظامی",
       "until": 1798913055.7186368
     },
-    "v5|everton to open talks with espanyol striker fernandez": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=False scope=world: Routine transfer speculation; not a decisive match or title result.",
-      "topic": "ورزش",
-      "until": 1798835663.9692345
-    },
     "v5|family rush to rescue coffin as floods sweep away funeral vehicle in peru": {
       "happened": true,
       "ok": false,
@@ -1311,12 +1319,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=4 happened=True scope=world: گزارش توصیفی و حاشیه‌ای از صنایع دفاعی اوکراین",
       "topic": "فناوری",
       "until": 1798886056.5600297
-    },
-    "v5|gurez avalanche in kashmir region reported days after it struck": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=True scope=world: Local natural disaster without mass casualties reported.",
-      "topic": "حادثه",
-      "until": 1798835664.0306218
     },
     "v5|hundreds of thousands march in istanbul in solidarity with gaza": {
       "ok": false,
@@ -1588,6 +1590,12 @@
       "topic": "سیاست",
       "until": 1798841002.1535904
     },
+    "v5|اجتماع ۳۰۷ شبانه مردم ارومیه در تجدید بیعت با رهبری انقلاب": {
+      "ok": false,
+      "reason": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=local: تجمع محلی و استانی حمایت از رهبری، بدون اهمیت ملی.",
+      "topic": "جامعه",
+      "until": 1798922053.429103
+    },
     "v5|اجرای ۱۸ برنامه فرهنگی و ورزشی هفته مقاومت در کهگیلویه و بویراحمد": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=local: خبر محلی و استانی برنامه‌های فرهنگی بسیج ارزش ملی ندارد",
@@ -1672,12 +1680,6 @@
       "topic": "سیاست",
       "until": 1798916641.0502305
     },
-    "v5|ادعای ترامپ درباره احتمال حمله پهپادی کوبا به منزلش در فلوریدا": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=False scope=world: Unverified claim by a former official regarding a personal threat.",
-      "topic": "سیاست",
-      "until": 1798835663.9442885
-    },
     "v5|ادعای ترامپ: اسرائیل اطلاعات مربوط به پهپادهای کوبایی را در اختیار ما قرار داد؛ پهپادهایی که می توانستند اقامتگاه من را هدف قرار دهند": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=False scope=world: Unverified claim by a political figure regarding security threats.",
@@ -1719,15 +1721,6 @@
       "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: آمار خدمات مراقبتی سالمندان، خبر محلی",
       "topic": "سلامت",
       "until": 1798841001.6747463
-    },
-    "v5|ارتش پاکستان از کشته شدن ۴۵ شبه نظامی در این کشور خبر داد": {
-      "happened": true,
-      "ok": true,
-      "reason": "ai mistral/open-mistral-nemo score=6 happened=True scope=world: ۴۵ کشته شبه‌نظامی در عملیات پاکستان، ۲۳ سرباز کشته شدند",
-      "scope": "world",
-      "score": 6,
-      "topic": "نظامی",
-      "until": 1798833904.752527
     },
     "v5|اردوی جهادی پزشکی در شاهرود؛ ۵۰۰ خدمت درمانی به مردم محروم ارائه شد": {
       "ok": false,
@@ -1782,12 +1775,6 @@
       "reason": "ai groq/openai/gpt-oss-20b batch score=2 happened=True scope=world: Chinese New Year drone display",
       "topic": "جامعه",
       "until": 1798855416.6744235
-    },
-    "v5|استوری مهران غفوریان به مناسبت تولد شهید ماکان نصیری": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.1-flash-lite score=2 happened=True scope=local: Celebrity social media post regarding a personal tribute is not news.",
-      "topic": "جامعه",
-      "until": 1798835641.8708498
     },
     "v5|اشتغال اتباع خارجی در نانوایی ها، میوه فروشی ها و سوپرمارکت های فارس ممنوع است": {
       "ok": false,
@@ -1974,6 +1961,12 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=iran_national: انتقاد رسانه ای داخلی از سعید جلیلی درباره مواضعش اهمیت ملی درجه یک ندارد",
       "topic": "سیاست",
       "until": 1798859294.858772
+    },
+    "v5|انسداد دو محور مواصلاتی دلگان به دلیل جاری شدن سیلاب": {
+      "ok": false,
+      "reason": "ai gemini/gemini-3.5-flash-lite batch score=2 happened=True scope=local: خبر محلی و استانی درباره مسدود شدن راه در دلگان",
+      "topic": "آب و هوا",
+      "until": 1798922067.42761
     },
     "v5|انسداد محور خاش به ایرانشهر در پی بارندگی و جاری شدن سیلاب": {
       "ok": false,
@@ -2251,18 +2244,6 @@
       "topic": "سیاست",
       "until": 1798905826.9498198
     },
-    "v5|ترامپ: در جنگ با ایران ۱۸ نظامی آمریکایی کشته شدند": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: Major claim regarding casualties in a conflict involving Iran.",
-      "topic": "نظامی",
-      "until": 1798835663.9812975
-    },
-    "v5|ترامپ: هنوز درباره ایران تصمیم نگرفته ام": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.1-flash-lite score=8 happened=True scope=world: اظهارنظر رئیس‌جمهور آمریکا درباره سیاست‌های نظامی و تقابل با ایران",
-      "topic": "سیاست",
-      "until": 1798833854.9552853
-    },
     "v5|ترامپ: هیچ اتفاق قریب الوقوعی درباره ایران در دستور کار نیست/وزیر خارجه مصر شنبه به تهران می آید/نیوزنیشن به نقل از منبعی در سنتکام، حمله آمریکا به ایران را تکذیب کرد/ العربیه از ق": {
       "ok": true,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=9 happened=True scope=world: Official position by a head of state on regional conflict.",
@@ -2301,12 +2282,6 @@
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: تصادف سه خودرو، سه مصدوم، حادثه محلی",
       "topic": "حادثه",
       "until": 1798860826.5106483
-    },
-    "v5|تصادف مرگبار در آزادراه تهران–پردیس": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.1-flash-lite score=2 happened=True scope=local: تصادف جاده‌ای با تلفات محدود در سطح محلی اهمیت ملی ندارد.",
-      "topic": "حادثه",
-      "until": 1798835654.4134004
     },
     "v5|تغییر سازوکار فروش نفت به پالایشگاه ها؛ عرضه نفت در بورس انرژی ریالی می شود": {
       "ok": true,
@@ -2395,12 +2370,6 @@
       "topic": "آب و هوا",
       "until": 1798882438.8489456
     },
-    "v5|ثبت بیش از ۱۰۴ هزار نقض حقوق فلسطینیان در کرانه باختری و قدس در ۲۰۲۶": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=3 happened=True scope=world: گزارش آماری نهادهای حقوقی درباره مناطق اشغالی اهمیت درجه اول جهانی ندارد",
-      "topic": "جامعه",
-      "until": 1798833863.3212736
-    },
     "v5|ثبت بین المللی ۶ گونه جدید زعفران؛ شناسایی تنوع ژنتیکی از زاگرس تا البرز": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: Scientific discovery, limited immediate impact",
@@ -2470,15 +2439,6 @@
       "topic": "حادثه",
       "until": 1798878902.6754026
     },
-    "v5|جزئیات تازه حداد عادل از حمله به بیت رهبری": {
-      "happened": true,
-      "ok": true,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=9 happened=True scope=iran_national: جزئیات رسمی و مهم از حمله نظامی به بیت رهبری",
-      "scope": "iran_national",
-      "score": 9,
-      "topic": "نظامی",
-      "until": 1798833899.0891607
-    },
     "v5|جشن سال نو میلادی در اروپا با ۳ کشته و ده ها زخمی همراه بود": {
       "ok": true,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=6 happened=True scope=world: Accidents with multiple casualties in Europe qualify as world news.",
@@ -2533,12 +2493,6 @@
       "topic": "سیاست",
       "until": 1798911207.8251824
     },
-    "v5|حضور مردم مهم ترین پشتوانه استحکام درونی نظام است": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=local: سخنان نماینده مجلس درباره حمایت مردمی خبری روتین و غیرسرنوشت‌ساز است.",
-      "topic": "سیاست",
-      "until": 1798835658.7351542
-    },
     "v5|حمایت تسهیلاتی از دهیاری های فارس در جهت ایجاد درآمد پایدار": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Local financing support for village solar projects",
@@ -2592,6 +2546,12 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=6 happened=True scope=world: حمله سایبری و اختلال در خدمات هویتی فرانسه",
       "topic": "فناوری",
       "until": 1798882402.0864396
+    },
+    "v5|حمله قایق های انفجاری یمن به اهداف سعودی در دریای سرخ": {
+      "ok": true,
+      "reason": "ai gemini/gemini-3.5-flash-lite batch score=8 happened=True scope=world: حمله نظامی و انفجاری در دریای سرخ و منطقه جنگی",
+      "topic": "نظامی",
+      "until": 1798922067.439581
     },
     "v5|حکمرانی داده مبنا در وزارت نفت وارد مرحله اجرا شد": {
       "ok": false,
@@ -2674,20 +2634,17 @@
       "topic": "اقتصاد",
       "until": 1798900445.518512
     },
-    "v5|دستگیری ۲ سارق و توقیف ۲۴ وسیله نقلیه متخلف در سلسله": {
-      "happened": true,
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=local: خبر دستگیری سارقان و تخلفات در سطح شهرستانی محلی است",
-      "scope": "local",
-      "score": 1,
-      "topic": "قضایی",
-      "until": 1798833903.4390635
-    },
     "v5|دستگیری ۲ سارق و یک مالخر با کشف ۲۸ فقره سرقت در بروجرد": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: دستگیری سارقین در بروجرد",
       "topic": "قضایی",
       "until": 1798918428.9922469
+    },
+    "v5|دستگیری ۴ قاچاقچی سلاح و کشف ۴۲۰۰ فشنگ جنگی در اندیمشک": {
+      "ok": false,
+      "reason": "ai gemini/gemini-3.5-flash-lite batch score=3 happened=True scope=local: دستگیری قاچاقچیان سلاح در سطح یک شهرستان (اندیمشک)",
+      "topic": "قضایی",
+      "until": 1798922067.4514291
     },
     "v5|دشمن جرأت حمله به ایران را ندارد": {
       "ok": false,
@@ -3007,23 +2964,17 @@
       "topic": "سیاست",
       "until": 1798891687.9471862
     },
-    "v5|سفیر ایران با خانواده زندانی ایرانی در انگلیس دیدار کرد": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=iran_national: دیدار سفیر با خانواده زندانی رویداد روتین دیپلماتیک است و اولویت ندارد.",
-      "topic": "سیاست",
-      "until": 1798835650.3793106
-    },
     "v5|سفیر ایران به پاپ:جهان باید ازمنطق زور عبور کند/ضرورت اتحاد رهبران دینی برای پایان جنگ ها": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=True scope=iran_national: Routine diplomatic message; lacks strategic policy change or concrete decision.",
       "topic": "سیاست",
       "until": 1798837462.8991933
     },
-    "v5|سفیر ایران: جهان تاوان جنگی را می دهد که ضرورتی نداشت/مسئولیت مشترک تهران و رم در قبال صلح": {
+    "v5|سقوط لندکروز به دره در محور تالش ـ خلخال؛ ۳ نفر مصدوم شدند": {
       "ok": false,
-      "reason": "ai gemini/gemini-3.1-flash-lite batch score=4 happened=True scope=iran_national: Routine diplomatic rhetoric regarding peace and diplomacy.",
-      "topic": "سیاست",
-      "until": 1798835664.0188532
+      "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=local: تصادف جاده‌ای محلی با مصدومیت محدود، فاقد اهمیت ملی یا بین‌المللی",
+      "topic": "حادثه",
+      "until": 1798922045.1577585
     },
     "v5|سقوط مرگبار جوان به داخل چاه در جاده حیدره همدان": {
       "ok": false,
@@ -3169,12 +3120,6 @@
       "topic": "نظامی",
       "until": 1798911217.2614763
     },
-    "v5|طعنه تحلیلگر عرب زبان به ترامپ: ایرانی ها شما را شکست دادند و به زانو درآوردند": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.1-flash-lite score=2 happened=False scope=iran_national: تحلیل شخصی و نظر یک تحلیلگر سیاسی است و خبر محسوب نمی‌شود.",
-      "topic": "سیاست",
-      "until": 1798833846.4580636
-    },
     "v5|طغیان رودخانه، محور بندرخمیر – بندرلنگه در هرمزگان را مسدود کرد": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite score=2 happened=True scope=local: مسدود شدن یک محور جاده‌ای محلی به دلیل طغیان رودخانه فصلی",
@@ -3301,12 +3246,6 @@
       "topic": "ورزش",
       "until": 1798902261.491675
     },
-    "v5|قیس قریشی: این آخرین جنگ ما است/ اگر شانسی برای تاب آوری قائلم، به خاطر عرضه ای است که در جنگ ۴۰ روزه دیدیم": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=False scope=iran_national: Personal opinion and speculation expressed during a debate.",
-      "topic": "سیاست",
-      "until": 1798835664.006794
-    },
     "v5|قیمت نفت با جهش ۶ درصدی به استقبال سال ۲۰۲۷ رفت": {
       "ok": true,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: جهش ۶ درصدی قیمت نفت یک شوک اقتصادی جهانی است.",
@@ -3348,6 +3287,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite score=2 happened=True scope=iran_national: اظهارات انتقادی یک مقام محلی درباره وضعیت اقتصادی، فاقد تصمیم اجرایی است.",
       "topic": "سیاست",
       "until": 1798893241.8355827
+    },
+    "v5|محور ایرانشهر–دلگان به دلیل طغیان رودخانه ها مسدود شد": {
+      "ok": false,
+      "reason": "ai gemini/gemini-3.5-flash-lite batch score=2 happened=True scope=local: مسدود شدن جاده محلی در پی سیلاب",
+      "topic": "آب و هوا",
+      "until": 1798922067.4633205
     },
     "v5|محکومیت شدید جنایات رژیم تروریستی در غزه در اولین روز از سال نو میلادی": {
       "ok": true,
@@ -3579,6 +3524,12 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=local: تقدیر مقامات استانی از موکب‌داران و مداحان، خبری محلی و غیرمهم است.",
       "topic": "جامعه",
       "until": 1798911215.3762925
+    },
+    "v5|میدان آزادی سنندج در موج ۳۰۷ اجتماع شبانه میزبان مردم شد": {
+      "ok": false,
+      "reason": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=local: تجمع محلی شبانه در سنندج فاقد اهمیت ملی است",
+      "topic": "جامعه",
+      "until": 1798922051.6195753
     },
     "v5|میدان رشادت وارد مرحله تازه توسعه می شود/تولید ۳۵ هزار بشکه نفت در روز": {
       "ok": false,
@@ -3856,12 +3807,6 @@
       "topic": "سیاست",
       "until": 1798907636.163909
     },
-    "v5|وزیر علوم: ماندگاری در تاریخ تنها از مسیر خدمت به جامعه می گذرد": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=1 happened=False scope=local: سخنان معمولی وزیر علوم درباره خدمت به جامعه",
-      "topic": "جامعه",
-      "until": 1798833861.010481
-    },
     "v5|وزیر فرهنگ: آغاز سال نو میلادی، مجالی برای تأمل در مسئولیت مشترک ملت ها در قبال صلح است": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=iran_national: پیام تبریک وزیر فرهنگ یک مقام رسمی است و رویداد مهمی محسوب نمی شود.",
@@ -3946,12 +3891,6 @@
       "topic": "ورزش",
       "until": 1798904050.099699
     },
-    "v5|پایان کار رضائیان در فولاد": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=3 happened=True scope=local: جدایی یک بازیکن فوتبال از باشگاه محلی اهمیت ملی ندارد",
-      "topic": "ورزش",
-      "until": 1798833853.5477245
-    },
     "v5|پرونده طلای جهانی در ۲۰۲۶؛ اونس ۳۵۵۳ دلار شد": {
       "ok": true,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=7 happened=True scope=world: Significant global market movement in gold prices.",
@@ -3963,18 +3902,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=local: خبر محلی و مربوط به پروژه مسکن در دهدشت",
       "topic": "جامعه",
       "until": 1798862613.8085916
-    },
-    "v5|پوتین در پیام سال نو: در جنگ اوکراین پیروز خواهیم شد": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=True scope=world: Routine New Year rhetoric; does not change the war status.",
-      "topic": "سیاست",
-      "until": 1798835663.9569297
-    },
-    "v5|پولیتیکو: وزارت خارجه آمریکا علی معتمدی، مقام نزدیک به منتقدان جنگ ایران را اخراج کرد": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.1-flash-lite batch score=5 happened=True scope=world: Personnel change in US State Department; minor strategic impact.",
-      "topic": "سیاست",
-      "until": 1798835663.9933712
     },
     "v5|پیام نوله به منتظران بازنشستگی صربیناتور": {
       "ok": false,
@@ -4054,12 +3981,6 @@
       "topic": "سلامت",
       "until": 1798855404.9461622
     },
-    "v5|کتاب تصویری \"اینجا یک مدرسه بود\" با حضور وزیر ارشاد در قم رونمایی شد": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=local: رونمایی کتاب و مراسم فرهنگی در قم اهمیت ملی ندارد",
-      "topic": "جامعه",
-      "until": 1798835645.9991345
-    },
     "v5|کد اضطراری هواپیمای آمریکا در نزدیکی عمان؛ سرنوشت هواپیما نامعلوم است": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=6 happened=True scope=world: Emergency signal from a military aircraft in a sensitive region.",
@@ -4083,6 +4004,12 @@
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: رئیس دانشگاه درباره تحول فرهنگی صحبت کرد",
       "topic": "جامعه",
       "until": 1798913000.238145
+    },
+    "v5|کوبا: پهپادهای تولید شده در مجتمع نظامی بمباران شده برای اهداف دفاعی ساخته می شدند": {
+      "ok": true,
+      "reason": "ai gemini/gemini-3.5-flash-lite batch score=6 happened=True scope=world: واکنش رسمی کوبا به بمباران مجتمع نظامی توسط آمریکا",
+      "topic": "نظامی",
+      "until": 1798922067.4116774
     },
     "v5|کوروش احمدی: حمله به کوبا محصول بوالهوسی ترامپ است": {
       "ok": false,
@@ -4234,6 +4161,12 @@
       "topic": "جامعه",
       "until": 1798866199.3268485
     },
+    "v5|۲۵۶ هنرمند در هفدهمین رویداد موسیقایی ورامین؛ برگزیدگان معرفی شدند": {
+      "ok": false,
+      "reason": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=local: رویداد فرهنگی محلی و شهرستانی است و ارزش خبری ملی یا بین‌المللی ندارد.",
+      "topic": "جامعه",
+      "until": 1798922057.647465
+    },
     "v5|۲۶ نظامی اسرائیلی در سال ۲۰۲۶ خودکشی کردند": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=6 happened=True scope=world: آمار بالای خودکشی نظامیان ارتش اسرائیل در سال ۲۰۲۶.",
@@ -4245,6 +4178,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=5 happened=True scope=world: Minor casualties from New Year incidents; lacks major strategic impact.",
       "topic": "حادثه",
       "until": 1798900452.345713
+    },
+    "v5|۳مصدوم حادثه رانندگی محور زاهدان – بم": {
+      "ok": false,
+      "reason": "ai gemini/gemini-3.1-flash-lite score=1 happened=True scope=local: تصادف جاده‌ای کوچک و محلی فاقد اهمیت ملی یا بین‌المللی است.",
+      "topic": "حادثه",
+      "until": 1798922061.7289636
     },
     "v5|۳۰ درصد خودروهای پلاک تهران به مراکز معاینه فنی مراجعه نمی کنند": {
       "ok": false,
@@ -4376,30 +4315,16 @@
       "reason": "content_duplicate",
       "until": 1798832162.6904683
     },
+    "کوبا: پهپادهای تولید شده در مجتمع نظامی بمباران شده برای اهداف دفاعی ساخته می شدند": {
+      "reason": "content_duplicate",
+      "until": 1798857274.0170243
+    },
     "۳ کشته و ده ها زخمی در حوادثِ شب سال نو در اروپا": {
       "reason": "content_duplicate",
       "until": 1798835723.2623246
     }
   },
   "_event_judge_log": [
-    {
-      "head": "سر بریده شدن شمار زیادی از کاتولیک ها در موزامبیک توسط داعش ⚡️ شبه نظامیان وابسته به حکومت اسلامی در شمال موزا",
-      "id": "f2626e3355",
-      "match": "",
-      "model": "mistral/open-mistral-nemo",
-      "t": 1798752843,
-      "verdict": "new",
-      "why": "موضوع جدید: حمله داعش به کاتولیک‌ها در موزامبیک"
-    },
-    {
-      "head": "دریافت گزارش اسرائیل درباره کوبا توسط ترامپ ⚡️ این ارزیابی ها از سوی اسرائیل و درباره احتمال هدف قرارگرفتن اقا",
-      "id": "8a3087b724",
-      "match": "",
-      "model": "mistral/open-mistral-nemo",
-      "t": 1798754624,
-      "verdict": "new",
-      "why": "مورد جدید، مرتبط با گزارش اسرائیلی به ترامپ"
-    },
     {
       "head": "افت ارزش ۷۹ درصد از سهام شرکت های بورسی عربستان ⚡️ ارزش حدود ۷۹ درصد از سهام شرکت های بورسی عربستان در سال ۲۰۲",
       "id": "3f175cda78",
@@ -4929,44 +4854,27 @@
       "t": 1798833957,
       "verdict": "new",
       "why": "ترامپ امروز نشست امنیتی جدیدی درباره ایران برگزار می کند."
+    },
+    {
+      "head": "حمله قایق های انفجاری یمن به اهداف سعودی در دریای سرخ ⚡️ قایق های انفجاری یمن به اهدافی متعلق به عربستان سعودی",
+      "id": "254bd61d04",
+      "match": "",
+      "model": "groq/openai/gpt-oss-120b",
+      "t": 1798835682,
+      "verdict": "new",
+      "why": "No matching incident found"
+    },
+    {
+      "head": "هشدار اهالی کشمیر پیش از ریزش مرگبار بهمن نادیده گرفته شد ⚡️ نیروهای امدادی در هند تاکنون موفق به یافتن پنج با",
+      "id": "cbe3240cb3",
+      "match": "دست کم ۶۰ کشته بر اثر سقوط بهمن در کشمیر",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "t": 1798835708,
+      "verdict": "update",
+      "why": "Updated casualty figures for the Kashmir avalanche incident."
     }
   ],
   "_importance_rescue_log": [
-    {
-      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: خبر محلی درباره رهاسازی آب سد",
-      "rescued": false,
-      "rule": "strict-source-below-importance(7<10)",
-      "t": 1798808616,
-      "title": "رهاسازی آب سد چپرآباد و کانی سیب به سوی دریاچه ارومیه"
-    },
-    {
-      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: ورزش محلی، مسابقه کشتی آزاد",
-      "rescued": false,
-      "rule": "strict-source-below-importance(8<10)",
-      "t": 1798808616,
-      "title": "سنندج؛ کانون رقابت مدعیان کشتی آزاد ایران"
-    },
-    {
-      "ai": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=local: نظر شخصی امام جمعه درباره سازمان ملل، رودداد مهم نیست",
-      "rescued": false,
-      "rule": "local-routine-low-value",
-      "t": 1798808647,
-      "title": "امام جمعه اردبیل: تمام کشورها انحلال سازمان ملل را درخواست کنند"
-    },
-    {
-      "ai": "ai gemini/gemini-3.1-flash-lite score=2 happened=False scope=local: Routine local demand for implementation of judicial travel resolutions.",
-      "rescued": false,
-      "rule": "routine-statement",
-      "t": 1798808651,
-      "title": "مردم منتظر آثار عملی سفر مسئولان قضایی هستند؛برخورد قاطع با گران فروشی"
-    },
-    {
-      "ai": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=local: خبر ورزشی محلی و غیرمهم در سطح کلان کشور",
-      "rescued": false,
-      "rule": "no-concrete-event",
-      "t": 1798808655,
-      "title": "تیم والیبال استقلال در مشهد می ماند"
-    },
     {
       "ai": "ai gemini/gemini-3.5-flash-lite score=7 happened=True scope=world: مقام ارشد اماراتی بر دیپلماسی و حل اختلافات با ایران تاکید کرد",
       "rescued": true,
@@ -5491,6 +5399,41 @@
       "rule": "final-scope-preselection",
       "t": 1798833828,
       "title": "طوفان برق ۴۰۰ هزار خانوار را در فرانسه قطع کرد"
+    },
+    {
+      "ai": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=local: تصادف جاده‌ای محلی با مصدومیت محدود، فاقد اهمیت ملی یا بین‌المللی",
+      "rescued": false,
+      "rule": "strict-source-below-importance(9<10)",
+      "t": 1798835645,
+      "title": "سقوط لندکروز به دره در محور تالش ـ خلخال؛ ۳ نفر مصدوم شدند"
+    },
+    {
+      "ai": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=local: تجمع محلی شبانه در سنندج فاقد اهمیت ملی است",
+      "rescued": false,
+      "rule": "local-routine-low-value",
+      "t": 1798835651,
+      "title": "میدان آزادی سنندج در موج ۳۰۷ اجتماع شبانه میزبان مردم شد"
+    },
+    {
+      "ai": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=local: تجمع محلی و استانی حمایت از رهبری، بدون اهمیت ملی.",
+      "rescued": false,
+      "rule": "strict-source-below-importance(9<10)",
+      "t": 1798835653,
+      "title": "اجتماع ۳۰۷ شبانه مردم ارومیه در تجدید بیعت با رهبری انقلاب"
+    },
+    {
+      "ai": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=local: رویداد فرهنگی محلی و شهرستانی است و ارزش خبری ملی یا بین‌المللی ندارد.",
+      "rescued": false,
+      "rule": "no-concrete-event",
+      "t": 1798835657,
+      "title": "۲۵۶ هنرمند در هفدهمین رویداد موسیقایی ورامین؛ برگزیدگان معرفی شدند"
+    },
+    {
+      "ai": "ai gemini/gemini-3.1-flash-lite score=1 happened=True scope=local: تصادف جاده‌ای کوچک و محلی فاقد اهمیت ملی یا بین‌المللی است.",
+      "rescued": false,
+      "rule": "below-event-threshold",
+      "t": 1798835661,
+      "title": "۳مصدوم حادثه رانندگی محور زاهدان – بم"
     }
   ],
   "_join_button_cleanup_done": true,
@@ -5981,67 +5924,44 @@
       ],
       "t": 1798833957.8155463,
       "title": "ترامپ امروز درباره ایران نشست امنیتی برگزار می کند ⚡️ دونالد ترامپ پس از رایزنی با آیزنکوت درباره ایران در روز گذشته، ام"
+    },
+    {
+      "h": [
+        "اهدف",
+        "در",
+        "سرخ",
+        "سعد",
+        "قق",
+        "متعلق",
+        "یمن"
+      ],
+      "t": 1798835683.6328714,
+      "title": "حمله قایق های انفجاری یمن به اهداف سعودی در دریای سرخ ⚡️ قایق های انفجاری یمن به اهدافی متعلق به عربستان سعودی در دریای "
+    },
+    {
+      "h": [
+        "امدد",
+        "اهل",
+        "بزمند",
+        "بهمن",
+        "تکنن",
+        "جسد",
+        "رزش",
+        "مرگبر",
+        "مفق",
+        "ندد",
+        "هشدر",
+        "هند",
+        "وقع",
+        "پنج",
+        "کشمر",
+        "یفتن"
+      ],
+      "t": 1798835709.623241,
+      "title": "هشدار اهالی کشمیر پیش از ریزش مرگبار بهمن نادیده گرفته شد ⚡️ نیروهای امدادی در هند تاکنون موفق به یافتن پنج بازمانده و ب"
     }
   ],
   "_published_incidents": [
-    {
-      "a": [
-        "انگلس",
-        "بدن",
-        "برخرد",
-        "تجر",
-        "سحل",
-        "سزم",
-        "صحر",
-        "عمل",
-        "عمن",
-        "نشنس",
-        "نفتکش",
-        "پرتب"
-      ],
-      "cities": [],
-      "kind": "attack",
-      "places": [],
-      "regions": [],
-      "t": 1798767250.6993437,
-      "title": "اصابت پرتابه ناشناس به یک نفتکش در نزدیکی سواحل عمان ⚡️ سازمان عملیات تجاری دریایی انگلیس از برخورد یک پرتابه ناشناس به ",
-      "toll": 0
-    },
-    {
-      "a": [
-        "انهدم",
-        "بلستک",
-        "رهبر",
-        "مفقت",
-        "کره"
-      ],
-      "cities": [],
-      "kind": "attack",
-      "places": [],
-      "regions": [],
-      "t": 1798769027.3288336,
-      "title": "رهبر کره شمالی از موفقیت پدافند هوایی این کشور خبر داد ⚡️ رهبر کره شمالی از موفقیت یک سامانه پدافند هوایی بومی در انهدام",
-      "toll": 0
-    },
-    {
-      "a": [
-        "اخبر",
-        "انجم",
-        "تکذب",
-        "سنتکم",
-        "عمل",
-        "غررسم",
-        "فرمنده",
-        "هرگن"
-      ],
-      "cities": [],
-      "kind": "attack",
-      "places": [],
-      "regions": [],
-      "t": 1798770840.3628006,
-      "title": "تکذیب حمله نظامی آمریکا به جنوب ایران از سوی سنتکام ⚡️ فرماندهی مرکزی ارتش آمریکا (سنتکام) با رد اخبار غیررسمی انجام هرگ",
-      "toll": 0
-    },
     {
       "a": [
         "جبر",
@@ -6247,64 +6167,30 @@
       "t": 1798830290.3794813,
       "title": "انفجار کامیون در نیویورک دست کم سه زخمی بر جا گذاشت ⚡️ انفجار یک کامیون در محله ایست ویریج نیویورک دست کم سه زخمی بر جا ",
       "toll": 0
+    },
+    {
+      "a": [
+        "اهدف",
+        "سرخ",
+        "سعد",
+        "متعلق",
+        "یمن"
+      ],
+      "cities": [],
+      "kind": "attack",
+      "places": [
+        "دریای سرخ"
+      ],
+      "regions": [
+        "red_sea"
+      ],
+      "t": 1798835683.6453497,
+      "title": "حمله قایق های انفجاری یمن به اهداف سعودی در دریای سرخ ⚡️ قایق های انفجاری یمن به اهدافی متعلق به عربستان سعودی در دریای ",
+      "toll": 0
     }
   ],
   "_published_incidents_v2": true,
   "_published_stories": [
-    {
-      "k": [
-        "اتبس",
-        "ارزرم",
-        "امدد",
-        "بختند",
-        "بزرگر",
-        "بزمند",
-        "بمرست",
-        "ترتم",
-        "ترخ",
-        "ترست",
-        "ترک",
-        "تفلس",
-        "تمم",
-        "جد",
-        "جن",
-        "حدث",
-        "حضر",
-        "حمل",
-        "خدر",
-        "دربکر",
-        "درن",
-        "دره",
-        "دست",
-        "دشتند",
-        "دلل",
-        "رفتن",
-        "رنند",
-        "زخم",
-        "زده",
-        "سقط",
-        "شدند",
-        "شرق",
-        "شرکت",
-        "شمل",
-        "عزم",
-        "عمق",
-        "متر",
-        "مجرح",
-        "مرگبر",
-        "مسر",
-        "منتقل",
-        "منحرف",
-        "نر",
-        "نفر",
-        "کرکن",
-        "کشت",
-        "کنترل",
-        "گردشگر"
-      ],
-      "t": 1798704439.6615462,
-      "title": "سقوط مرگبار اتوبوس توریستی در ترکیه با ۲۳ کشته و ۲۵ زخمی ⚡️ یک اتوبوس حامل گردشگران در شمال شرقی ترکیه به درون دره ای به"
-    },
     {
       "k": [
         "ار",
@@ -8875,6 +8761,57 @@
       ],
       "t": 1798833957.806732,
       "title": "ترامپ امروز درباره ایران نشست امنیتی برگزار می کند ⚡️ دونالد ترامپ پس از رایزنی با آیزنکوت درباره ایران در روز گذشته، ام"
+    },
+    {
+      "k": [
+        "انفجر",
+        "اهدف",
+        "حمل",
+        "در",
+        "سرخ",
+        "سعد",
+        "عربست",
+        "قق",
+        "متعلق",
+        "یمن"
+      ],
+      "t": 1798835683.617817,
+      "title": "حمله قایق های انفجاری یمن به اهداف سعودی در دریای سرخ ⚡️ قایق های انفجاری یمن به اهدافی متعلق به عربستان سعودی در دریای "
+    },
+    {
+      "k": [
+        "احدث",
+        "ارتفع",
+        "امدد",
+        "اهل",
+        "بزمند",
+        "بهمن",
+        "تکنن",
+        "جسد",
+        "حفظت",
+        "درخست",
+        "دلت",
+        "رزش",
+        "سکن",
+        "محل",
+        "مرگبر",
+        "مشرف",
+        "مفق",
+        "مقم",
+        "منطق",
+        "منع",
+        "مکرر",
+        "ندد",
+        "نر",
+        "هشدر",
+        "هند",
+        "وقع",
+        "پنج",
+        "کشمر",
+        "یفتن"
+      ],
+      "t": 1798835709.6107652,
+      "title": "هشدار اهالی کشمیر پیش از ریزش مرگبار بهمن نادیده گرفته شد ⚡️ نیروهای امدادی در هند تاکنون موفق به یافتن پنج بازمانده و ب"
     }
   ],
   "_telegram_errors": [
@@ -9488,7 +9425,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1798833710
+    "at": 1798835501
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -9502,19 +9439,14 @@
     "last_failure": 1791935762,
     "last_status": 402
   },
-  "gemini:gemini-3.5-flash-lite": {
-    "disabled_until": 1798834137.0,
-    "last_failure": 1798833837,
-    "last_status": 503
-  },
   "gemini:gemini-3.6-flash": {
-    "disabled_until": 1798834407,
-    "last_failure": 1798833807,
+    "disabled_until": 1798836240,
+    "last_failure": 1798835640,
     "last_status": 429
   },
   "gemini:gemini-3.8-flash": {
-    "disabled_until": 1798834402,
-    "last_failure": 1798833802,
+    "disabled_until": 1798836236,
+    "last_failure": 1798835636,
     "last_status": 429
   },
   "github:openai/gpt-4.1-mini": {
