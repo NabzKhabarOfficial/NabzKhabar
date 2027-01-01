@@ -1,18 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1798752833
-    },
-    {
-      "e": "EDITOR BATCH groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1798752833
-    },
-    {
-      "e": "EDITOR BATCH: 6/6 via gemini/gemini-3.1-flash-lite",
-      "t": 1798752837
-    },
-    {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 5x, groq:openai/gpt-oss-20b held 4x",
       "t": 1798752846
     },
@@ -159,6 +147,18 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-20b held 5x",
       "t": 1798760031
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
+      "t": 1798761802
+    },
+    {
+      "e": "EDITOR BATCH: 2/2 via groq/openai/gpt-oss-120b",
+      "t": 1798761805
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 1x",
+      "t": 1798761817
     }
   ],
   "_ai_pace": {
@@ -168,23 +168,23 @@
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-31",
-      "n": 193
+      "n": 194
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-31",
-      "n": 72
+      "n": 73
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-12-31",
-      "n": 74
+      "n": 75
     },
     "groq:openai/gpt-oss-120b": {
-      "day": "2026-12-31",
-      "n": 90
+      "day": "2027-01-01",
+      "n": 4
     },
     "groq:openai/gpt-oss-20b": {
-      "day": "2026-12-31",
-      "n": 90
+      "day": "2027-01-01",
+      "n": 2
     },
     "openrouter:*": {
       "day": "2026-12-31",
@@ -192,107 +192,6 @@
     }
   },
   "_ai_usage": {
-    "2026-12-28": {
-      "gemini:gemini-3.1-flash-lite": {
-        "429": 0,
-        "calls": 160,
-        "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 157,
-        "other": 3
-      },
-      "gemini:gemini-3.5-flash-lite": {
-        "429": 0,
-        "calls": 300,
-        "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 261,
-        "other": 39
-      },
-      "gemini:gemini-3.6-flash": {
-        "429": 84,
-        "calls": 101,
-        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
-        "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 9,
-        "other": 8
-      },
-      "gemini:gemini-3.8-flash": {
-        "429": 79,
-        "calls": 99,
-        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
-        "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 1,
-        "other": 19
-      },
-      "groq:openai/gpt-oss-120b": {
-        "429": 5,
-        "calls": 90,
-        "last_429": "{\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m2z997apea7tvg54y2e1wwnw` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need ",
-        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 58,
-        "other": 27
-      },
-      "groq:openai/gpt-oss-20b": {
-        "429": 0,
-        "calls": 90,
-        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 56,
-        "other": 34
-      },
-      "mistral:ministral-8b-latest": {
-        "429": 20,
-        "calls": 25,
-        "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "ok": 5,
-        "other": 0
-      },
-      "mistral:open-mistral-nemo": {
-        "429": 104,
-        "calls": 280,
-        "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "ok": 176,
-        "other": 0
-      },
-      "openrouter:google/gemma-4-26b-a4b-it:free": {
-        "429": 5,
-        "calls": 5,
-        "last_429": "{\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.a",
-        "ok": 0,
-        "other": 0
-      },
-      "openrouter:google/gemma-4-31b-it:free": {
-        "429": 4,
-        "calls": 4,
-        "last_429": "{\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/wo",
-        "ok": 0,
-        "other": 0
-      },
-      "openrouter:liquid/lfm-3-1.7b:free": {
-        "429": 1,
-        "calls": 4,
-        "last_429": "{\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"liquid/lfm-3-1.7b:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/worksp",
-        "ok": 3,
-        "other": 0
-      },
-      "openrouter:nvidia/nemotron-3.5-super-vl:free": {
-        "429": 0,
-        "calls": 3,
-        "ok": 3,
-        "other": 0
-      },
-      "openrouter:openrouter/free": {
-        "429": 0,
-        "calls": 16,
-        "ok": 16,
-        "other": 0
-      },
-      "openrouter:particle-ai/particle-1:free": {
-        "429": 1,
-        "calls": 3,
-        "last_429": "{\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"particle-ai/particle-1:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/w",
-        "ok": 2,
-        "other": 0
-      }
-    },
     "2026-12-29": {
       "gemini:gemini-3.1-flash-lite": {
         "429": 0,
@@ -592,6 +491,42 @@
         "last_429": "{\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"particle-ai/particle-1:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/w",
         "ok": 0,
         "other": 0
+      }
+    },
+    "2027-01-01": {
+      "gemini:gemini-3.5-flash-lite": {
+        "429": 0,
+        "calls": 1,
+        "ok": 1,
+        "other": 0
+      },
+      "gemini:gemini-3.6-flash": {
+        "429": 1,
+        "calls": 1,
+        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
+        "ok": 0,
+        "other": 0
+      },
+      "gemini:gemini-3.8-flash": {
+        "429": 1,
+        "calls": 1,
+        "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
+        "ok": 0,
+        "other": 0
+      },
+      "groq:openai/gpt-oss-120b": {
+        "429": 0,
+        "calls": 4,
+        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"ma",
+        "ok": 3,
+        "other": 1
+      },
+      "groq:openai/gpt-oss-20b": {
+        "429": 0,
+        "calls": 2,
+        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
+        "ok": 1,
+        "other": 1
       }
     }
   },
@@ -1385,12 +1320,6 @@
       "topic": "حادثه",
       "until": 1798835664.0306218
     },
-    "v5|how are cubans reacting to the us attack on havana?": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=world: حمله نظامی به هاوانا و واکنش رهبران کوبا رویدادی بین‌المللی است.",
-      "topic": "حادثه",
-      "until": 1798760055.7070065
-    },
     "v5|how tehran’s secret plans, and a critical mistake, reshaped the iran war": {
       "ok": true,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=9 happened=True scope=world: Report on major military escalation and death of top leadership.",
@@ -1502,6 +1431,12 @@
       "topic": "سیاست",
       "until": 1798799673.5970607
     },
+    "v5|panama’s ricardo martinelli sentenced to prison in odebrecht scandal": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-20b score=8 happened=True scope=world: Sentencing of former Panamanian president in Odebrecht corruption case",
+      "topic": "قضایی",
+      "until": 1798848203.0657556
+    },
     "v5|russia and ukraine exchange more prisoners as new year ceasefire holds despite claims of violations": {
       "ok": true,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: Prisoner exchange and ceasefire in an active international war.",
@@ -1543,12 +1478,6 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=False scope=world: Retrospective analysis/summary of past events, not a new event.",
       "topic": "سیاست",
       "until": 1798797889.6362455
-    },
-    "v5|the tvs from ces 2027 that have been announced so far": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=1 happened=False scope=world: معرفی پیش از موعد تلویزیون‌ها در نمایشگاه آینده.",
-      "topic": "فناوری",
-      "until": 1798760055.7356606
     },
     "v5|tour bus crash in turkey kills at least 23": {
       "ok": true,
@@ -1802,12 +1731,6 @@
       "topic": "نظامی",
       "until": 1798790665.0033834
     },
-    "v5|ادعای اکسیوس: ترامپ در حال بررسی این موضوع است که آیا طی روزهای آینده عملیات نظامی گسترده علیه ایران را از سر بگیرد یا خیر": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=8 happened=True scope=world: بررسی احتمال عملیات نظامی ترامپ علیه ایران",
-      "topic": "نظامی",
-      "until": 1798760049.602698
-    },
     "v5|ادعای ترامپ درباره احتمال حمله پهپادی کوبا به منزلش در فلوریدا": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=False scope=world: Unverified claim by a former official regarding a personal threat.",
@@ -1832,12 +1755,6 @@
       "topic": "سیاست",
       "until": 1798830213.2111776
     },
-    "v5|ادعای رادیو ارتش رژیم: ارتش اسرائیل در حالت آماده باش قرار دارد تا برای احتمال تصمیم ترامپ به حمله علیه ایران آمادگی داشته باشد.": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=3 happened=False scope=world: آماده‌باش و گمانه‌زنی درباره احتمال حمله ترامپ؛ رویداد قطعی نیست.",
-      "topic": "نظامی",
-      "until": 1798760055.6917186
-    },
     "v5|ادعای سنتکام درباره توقیف ۴۷۵ میلیون دلار از دارایی های دیجیتال ایران": {
       "ok": true,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=7 happened=True scope=iran_national: Official statement regarding seizure of Iranian assets and financial sanctions.",
@@ -1861,6 +1778,12 @@
       "reason": "ai groq/openai/gpt-oss-120b score=1 happened=True scope=local: Local heritage clarification, no major impact",
       "topic": "جامعه",
       "until": 1798810458.2860847
+    },
+    "v5|اذعان سناتور آمریکایی به توانمندی های موشکی، پهپادی و هسته ای ایران": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=2 happened=True scope=iran_national: سنتور بیانیه؛ تصمیم یا اقدام رسمی نیست",
+      "topic": "نظامی",
+      "until": 1798848205.1481116
     },
     "v5|ارائه خدمات مراقبتی به بیش از ۱۴۲ هزار سالمند در مشهد از ابتدای سال جاری": {
       "ok": false,
@@ -1955,12 +1878,6 @@
       "topic": "سیاست",
       "until": 1798770821.8544693
     },
-    "v5|اسرائیل هیوم: تصمیم گیری درباره عملیات نظامی در ایران ممکن است تا ۱۳ دی انجام شود": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=4 happened=False scope=world: گمانه‌زنی و احتمال تصمیم‌گیری درباره عملیات نظامی در آینده.",
-      "topic": "نظامی",
-      "until": 1798760055.7213528
-    },
     "v5|اسلام آباد: در یک عملیات علیه عناصر گروه تروریستی تحریک طالبان پاکستان، ۲۲ تروریست کشته و ۵ تن از نیرو های امنیتی کشته شدند": {
       "ok": true,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=world: درگیری نظامی سنگین با ۲۷ کشته در پاکستان.",
@@ -2015,12 +1932,6 @@
       "topic": "ورزش",
       "until": 1798821287.0679476
     },
-    "v5|الجزیره از قول مقام آمریکایی: یکی از گزینه های مطرح شده برای ترامپ، انجام حملات محدود علیه ایران با هدف وادار کردن تهران به مذاکره است": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=8 happened=True scope=world: بررسی گزینه حملات محدود به ایران در جلسه دونالد ترامپ",
-      "topic": "نظامی",
-      "until": 1798760046.7014556
-    },
     "v5|الزیدی: دولت با مشارکت همه، مصمم به حفاظت از حاکمیت، امنیت مردم و اقتصاد کشور است": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite score=6 happened=True scope=world: استقبال نخست‌وزیر عراق از پایبندی گروه‌های مقاومت به انحصار سلاح",
@@ -2038,6 +1949,12 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=local: سخنرانی امام جمعه بوشهر درباره تاریخ استعمارستیزی",
       "topic": "جامعه",
       "until": 1798797846.017122
+    },
+    "v5|امدادرسانی هلال احمر به آسیب دیدگان مناطق آب گرفته مسجدسلیمان": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Local flood aid to 44 residents, limited national impact",
+      "topic": "جامعه",
+      "until": 1798848201.5826242
     },
     "v5|انتشار برای اولین بار: عملیات جست وجوی کارمند زن اداره برق پیروزی در جنگ ۴۰ روزه": {
       "ok": false,
@@ -2188,12 +2105,6 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=1 happened=False scope=local: General opinion piece on social awareness and cognitive warfare.",
       "topic": "جامعه",
       "until": 1798796078.838901
-    },
-    "v5|بصیرت، سپر علما در مقابل تزویر دشمنان است": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=1 happened=False scope=local: سخنان مقام محلی، فاقد رویداد مهم ملی یا بین‌المللی",
-      "topic": "سیاست",
-      "until": 1798760041.8178077
     },
     "v5|بمب نقل وانتقالاتی تراکتور؛ آقای گل پرسپولیس در یک قدمی تبریز/ واکنش سحرخیزان به جذب آزمون": {
       "ok": true,
@@ -2629,18 +2540,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=local: سخنان نماینده مجلس درباره حمایت مردمی خبری روتین و غیرسرنوشت‌ساز است.",
       "topic": "سیاست",
       "until": 1798835658.7351542
-    },
-    "v5|حماسه حضور مردم زنجان در سیصد و پنجمین اجتماع شبانه": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=local: گردهمایی محلی و استانی؛ فاقد ارزش خبری درجه یک ملی.",
-      "topic": "جامعه",
-      "until": 1798760035.333546
-    },
-    "v5|حماسه ۲۲ کیلومتری مردم ولایتمدار یزد": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=local: تشکیل زنجیره انسانی محلی و رویداد استانی کم‌اهمیت",
-      "topic": "جامعه",
-      "until": 1798760037.7793622
     },
     "v5|حمله جنگنده های سعودی به مسجدی در شمال استان لحج یمن": {
       "ok": true,
@@ -3178,6 +3077,12 @@
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: کلاهبرداری محلی، دستگیری دو نفر",
       "topic": "قضایی",
       "until": 1798779857.4494455
+    },
+    "v5|شنیده شدن صدای انفجار در بندرعباس/ هیچ اصابتی تأیید نشد": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=1 happened=True scope=local: صدای انفجار بدون خسارت؛ تأیید نشده",
+      "topic": "حادثه",
+      "until": 1798848205.158468
     },
     "v5|شنیده شدن صدای انفجار در نزدیکی برج مجدول ریاض": {
       "ok": true,
@@ -3947,6 +3852,12 @@
       "topic": "فناوری",
       "until": 1798783457.3724887
     },
+    "v5|واردات ۲۰۰۰ تن پیاز از افغانستان به کشور؛ کاهش قیمت ها از هفته آینده": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=False scope=local: Provincial onion import, minor price effect",
+      "topic": "اقتصاد",
+      "until": 1798848200.95471
+    },
     "v5|واشنگتن پست: دولت ترامپ درباره خسارت های جنگ با ایران دروغ گفت": {
       "ok": true,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=world: گزارش تحقیقی رسانه معتبر درباره دروغگویی دولت آمریکا در جنگ.",
@@ -4264,12 +4175,6 @@
       "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: کتاب تصویری دربارهٔ جنایت مدرسه، مراسم رونمایی",
       "topic": "جامعه",
       "until": 1798830201.1377356
-    },
-    "v5|کدام کشور اروپایی در ۲۰۲۷ بیشترین افزایش قیمت ها را تجربه می کند؟": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=2 happened=False scope=world: پیش‌بینی تورم و افزایش قیمت‌ها در سال‌های آینده.",
-      "topic": "اقتصاد",
-      "until": 1798760055.7521927
     },
     "v5|کشتارگاه ۱۸ ساله اسدآباد سال آینده به چرخه تولید بازمی گردد؟": {
       "ok": false,
@@ -5197,27 +5102,6 @@
   ],
   "_importance_rescue_log": [
     {
-      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: General economic comment, no concrete policy change",
-      "rescued": false,
-      "rule": "local-routine-low-value",
-      "t": 1798729462,
-      "title": "نایب رییس اتاق بازرگانی ایران: اقتصاد دریامحور نیازمند میدان دادن به بخش خصوصی است"
-    },
-    {
-      "ai": "ai gemini/gemini-3.5-flash-lite score=3 happened=True scope=iran_national: مراسم تقدیر رئیس‌جمهور از ورزشکاران رویداد درجه یک محسوب نمی‌شود.",
-      "rescued": false,
-      "rule": "local-routine-low-value",
-      "t": 1798729483,
-      "title": "گزارشی از حواشی مراسم تقدیر رئیس جمهور از قهرمانان ورزشی"
-    },
-    {
-      "ai": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=local: دیدار فعالان استانی با رئیس‌جمهور و درخواست‌های محلی برای توسعه گیلان",
-      "rescued": false,
-      "rule": "routine-statement",
-      "t": 1798729487,
-      "title": "فعالان اجتماعی و سیاسی در دیدار با رئیس جمهور؛ توسعه گیلان منجر به پیشرفت ایران می شود"
-    },
-    {
       "ai": "ai gemini/gemini-3.1-flash-lite score=3 happened=True scope=local: Routine visit by minister to a province regarding local trade issues.",
       "rescued": false,
       "rule": "no-concrete-event",
@@ -5755,6 +5639,27 @@
       "rule": "strict-source-below-importance(7<10)",
       "t": 1798760024,
       "title": "تجمع حماسی و تشکیل تونل پرچم توسط بوشهری های غیور در موج ۳۰۶"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=False scope=local: Provincial onion import, minor price effect",
+      "rescued": false,
+      "rule": "foreign-local-preselection",
+      "t": 1798761800,
+      "title": "واردات ۲۰۰۰ تن پیاز از افغانستان به کشور؛ کاهش قیمت ها از هفته آینده"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Local flood aid to 44 residents, limited national impact",
+      "rescued": false,
+      "rule": "routine-metaphorical-topic",
+      "t": 1798761801,
+      "title": "امدادرسانی هلال احمر به آسیب دیدگان مناطق آب گرفته مسجدسلیمان"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-20b score=8 happened=True scope=world: Sentencing of former Panamanian president in Odebrecht corruption case",
+      "rescued": true,
+      "rule": "foreign-local-preselection",
+      "t": 1798761803,
+      "title": "Panama’s Ricardo Martinelli Sentenced to Prison in Odebrecht Scandal"
     }
   ],
   "_join_button_cleanup_done": true,
@@ -10172,7 +10077,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1798759891
+    "at": 1798761710
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -10186,19 +10091,14 @@
     "last_failure": 1791935762,
     "last_status": 402
   },
-  "gemini:gemini-3.5-flash-lite": {
-    "disabled_until": 1798758541.0,
-    "last_failure": 1798758241,
-    "last_status": 503
-  },
   "gemini:gemini-3.6-flash": {
-    "disabled_until": 1798760605,
-    "last_failure": 1798760005,
+    "disabled_until": 1798762407,
+    "last_failure": 1798761807,
     "last_status": 429
   },
   "gemini:gemini-3.8-flash": {
-    "disabled_until": 1798760609,
-    "last_failure": 1798760009,
+    "disabled_until": 1798762412,
+    "last_failure": 1798761812,
     "last_status": 429
   },
   "github:openai/gpt-4.1-mini": {
@@ -10221,10 +10121,9 @@
   },
   "groq:openai/gpt-oss-20b": {
     "daily_quota_rest": true,
-    "disabled_until": 1798751046.8314853,
     "last_failure": 1798747446,
-    "last_quality_failure": 1798736900,
-    "last_status": 429
+    "last_quality_failure": 1798761807,
+    "last_status": 422
   },
   "groq:qwen/qwen3-32b": {
     "disabled_until": 1792151656.0,
