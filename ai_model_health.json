@@ -1,18 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
-      "t": 1798797829
-    },
-    {
-      "e": "EDITOR GATE gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=15)",
-      "t": 1798797844
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1798797847
-    },
-    {
       "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
       "t": 1798797848
     },
@@ -159,32 +147,44 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-20b held 4x",
       "t": 1798803267
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m2z997apea7tvg54y2e1wwnw` service tier `on_demand` on requests pe",
+      "t": 1798805289
+    },
+    {
+      "e": "EDITOR BATCH: 4/4 via groq/openai/gpt-oss-20b",
+      "t": 1798805292
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-20b held 2x",
+      "t": 1798805316
     }
   ],
   "_ai_pace": {
     "gemini:gemini-3.1-flash-lite": {
       "day": "2027-01-01",
-      "n": 20
+      "n": 21
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2027-01-01",
-      "n": 34
+      "n": 35
     },
     "gemini:gemini-3.6-flash": {
       "day": "2027-01-01",
-      "n": 13
+      "n": 14
     },
     "gemini:gemini-3.8-flash": {
       "day": "2027-01-01",
-      "n": 14
+      "n": 15
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2027-01-01",
-      "n": 45
+      "n": 50
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2027-01-01",
-      "n": 48
+      "n": 50
     },
     "openrouter:*": {
       "day": "2026-12-31",
@@ -496,52 +496,53 @@
     "2027-01-01": {
       "gemini:gemini-3.1-flash-lite": {
         "429": 0,
-        "calls": 56,
-        "ok": 56,
+        "calls": 57,
+        "ok": 57,
         "other": 0
       },
       "gemini:gemini-3.5-flash-lite": {
         "429": 0,
-        "calls": 95,
+        "calls": 96,
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 92,
+        "ok": 93,
         "other": 3
       },
       "gemini:gemini-3.6-flash": {
         "429": 30,
-        "calls": 37,
+        "calls": 38,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 4,
+        "ok": 5,
         "other": 3
       },
       "gemini:gemini-3.8-flash": {
         "429": 28,
-        "calls": 33,
+        "calls": 34,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
+        "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
         "ok": 5,
-        "other": 0
+        "other": 1
       },
       "groq:openai/gpt-oss-120b": {
-        "429": 2,
-        "calls": 45,
+        "429": 3,
+        "calls": 50,
         "last_429": "{\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m2z997apea7tvg54y2e1wwnw` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need ",
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 35,
+        "ok": 39,
         "other": 8
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 48,
+        "calls": 50,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 32,
+        "ok": 34,
         "other": 16
       },
       "mistral:open-mistral-nemo": {
         "429": 24,
-        "calls": 74,
+        "calls": 75,
         "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "ok": 50,
+        "ok": 51,
         "other": 0
       }
     }
@@ -1445,6 +1446,12 @@
       "topic": "نظامی",
       "until": 1798832062.7261553
     },
+    "v5|who did new year best? the world welcomes 2027": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=1 happened=False scope=world: General New Year celebrations.",
+      "topic": "جامعه",
+      "until": 1798891692.0614097
+    },
     "v5|«رژیم چنج» واقعی در ایران یا در ساختار سیاسی آمریکا؟": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-20b batch score=2 happened=False scope=local: Speculative question, no event.",
@@ -1552,12 +1559,6 @@
       "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: محلی، تأثیر محدود، بدون پیامدهای گسترده",
       "topic": "سیاست",
       "until": 1798841002.1535904
-    },
-    "v5|اجرای «بادروبه های باروت» حمیدرضا آذرنگ متوقف شد؛ پنج شب مانده به پایان دور نخست اجرا": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=1 happened=True scope=local: توقف اجرای تئاتر، رویداد فرهنگی داخلی با اهمیت پایین",
-      "topic": "جامعه",
-      "until": 1798805050.7536242
     },
     "v5|اجرای ۱۸ برنامه فرهنگی و ورزشی هفته مقاومت در کهگیلویه و بویراحمد": {
       "ok": false,
@@ -1826,6 +1827,12 @@
       "topic": "اقتصاد",
       "until": 1798817670.0673451
     },
+    "v5|امام جمعه اهل سنت جزیره شیف: امانت داری پایه اعتماد جامعه اسلامی است": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Local religious speech, no national significance",
+      "topic": "جامعه",
+      "until": 1798891689.2330894
+    },
     "v5|امام جمعه ایلام: آمریکا تعهد و قانون نمی شناسد، مذاکره با واشنگتن نتیجه ای ندارد": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=local: Statement by local religious leader",
@@ -1903,6 +1910,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite score=3 happened=True scope=local: Routine traffic accident with no mass casualties or strategic impact.",
       "topic": "حادثه",
       "until": 1798814079.3555443
+    },
+    "v5|انفجار دو ابرنفتکش متخلف در شرق تنگه هرمز و شمال جزیره غنم": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=8 happened=True scope=world: Oil tanker explosions in Hormuz, major incident.",
+      "topic": "حادثه",
+      "until": 1798891692.0370274
     },
     "v5|انفجار مواد آتش زا و هرج و مرج در هلند در شب تحویل سال نو میلادی": {
       "ok": true,
@@ -2183,6 +2196,12 @@
       "topic": "نظامی",
       "until": 1798826681.0425482
     },
+    "v5|تشکیل ۵ تیم فناور در مرکز نوآوری معدن همدان": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: محلی، اثر محدود، بدون پیامدهای گسترده",
+      "topic": "فناوری",
+      "until": 1798891688.8320758
+    },
     "v5|تصادف سه خودرو در محور گمیشان–بندرترکمن با سه مصدوم": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: تصادف سه خودرو، سه مصدوم، حادثه محلی",
@@ -2194,12 +2213,6 @@
       "reason": "ai gemini/gemini-3.1-flash-lite score=2 happened=True scope=local: تصادف جاده‌ای با تلفات محدود در سطح محلی اهمیت ملی ندارد.",
       "topic": "حادثه",
       "until": 1798835654.4134004
-    },
-    "v5|تعیین هشت محور برای گردشگری کشور": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: Tourism policy announcement, low national impact",
-      "topic": "اقتصاد",
-      "until": 1798805033.3133993
     },
     "v5|تغییر سازوکار فروش نفت به پالایشگاه ها؛ عرضه نفت در بورس انرژی ریالی می شود": {
       "ok": true,
@@ -2275,12 +2288,6 @@
       "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Local tunnel lighting failure after trailer fire, limited impact",
       "topic": "حادثه",
       "until": 1798812230.8015635
-    },
-    "v5|تکمیل ترمینال پروازهای خارجی شیراز با اعتبار سفر رئیس جمهور به فارس": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Local airport terminal project, limited national impact",
-      "topic": "اقتصاد",
-      "until": 1798805043.5728898
     },
     "v5|تیراندازی در فرودگاه بن گوریون؛ پروازها متوقف شدند": {
       "ok": true,
@@ -2413,6 +2420,12 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=local: سخنان نماینده مجلس درباره حمایت مردمی خبری روتین و غیرسرنوشت‌ساز است.",
       "topic": "سیاست",
       "until": 1798835658.7351542
+    },
+    "v5|حمایت تسهیلاتی از دهیاری های فارس در جهت ایجاد درآمد پایدار": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Local financing support for village solar projects",
+      "topic": "اقتصاد",
+      "until": 1798891688.4382596
     },
     "v5|حملات روز دوشنبه که بخشی از هدف آن ها وادار کردن هاوانا به ورود جدی به مذاکرات بود، ممکن است نتیجه ای معکوس داشته باشد / روبیو پیش از حمله در محافل خصوصی ابراز امیدواری کرده بود که": {
       "ok": false,
@@ -2587,12 +2600,6 @@
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=iran_national: رئیس جمهور درباره اختلاف سلیقه صحبت کرد",
       "topic": "سیاست",
       "until": 1798823261.897747
-    },
-    "v5|رئیس جمهور: توسعه تجارت در شمال کشور درآمد و اشتغال را افزایش می دهد": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-20b score=3 happened=True scope=iran_national: رئیس جمهور سیاست تجارت شمال را اعلام کرد",
-      "topic": "اقتصاد",
-      "until": 1798805044.2490716
     },
     "v5|رئیس جمهور: فردای روزی که جلسه ما را بمباران کردند، همه اختیارات را به استانداران واگذار کردم": {
       "ok": true,
@@ -2792,17 +2799,17 @@
       "topic": "سیاست",
       "until": 1798859000.070843
     },
+    "v5|سفر بدر عبدالعاطی به تهران؛ رایزنی درباره روابط دوجانبه و تحولات منطقه": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=False scope=iran_national: Planned foreign minister visit, no event yet",
+      "topic": "سیاست",
+      "until": 1798891687.9471862
+    },
     "v5|سفر رئیس جمهور به استان گیلان": {
       "ok": false,
       "reason": "ai gemini/gemini-3.8-flash score=2 happened=True scope=local: سفر استانی روتین رئیس‌جمهور و فاقد تصمیم کلان ملی",
       "topic": "سیاست",
       "until": 1798821263.969811
-    },
-    "v5|سفر کوشنر به اسرائیل در هفته آینده برای گفت و گو درباره غزه": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=3 happened=False scope=world: برنامه سفر آینده است و هنوز رویداد قطعی رخ نداده است.",
-      "topic": "سیاست",
-      "until": 1798805038.7382421
     },
     "v5|سفیر ایران با خانواده زندانی ایرانی در انگلیس دیدار کرد": {
       "ok": false,
@@ -2821,12 +2828,6 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=4 happened=True scope=iran_national: Routine diplomatic rhetoric regarding peace and diplomacy.",
       "topic": "سیاست",
       "until": 1798835664.0188532
-    },
-    "v5|سقوط مرگبار اتوبوس گردشگری در ترکیه؛ ۲۳ کشته و ۲۵ زخمی": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=world: واژگونی اتوبوس با ۲۳ کشته در ترکیه، حادثه بزرگ بین‌المللی",
-      "topic": "حادثه",
-      "until": 1798805050.734396
     },
     "v5|سناتور آمریکایی: ما قادر به نابودی پهپادها، موشک ها و برنامه هسته ای ایران نیستیم": {
       "ok": true,
@@ -3031,12 +3032,6 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=1 happened=True scope=world: Lifestyle/science trivia, not a first-tier news event.",
       "topic": "فناوری",
       "until": 1798806855.7806761
-    },
-    "v5|غریب آبادی: موانع رونق منطقه آزاد اینچه برون از مسیر دیپلماسی پیگیری می شود": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=3 happened=True scope=iran_national: اظهارات مقام دولتی درباره رونق منطقه آزاد، فاقد اهمیت درجه یک.",
-      "topic": "سیاست",
-      "until": 1798805042.9807894
     },
     "v5|فرمانده سپاه بوشهر: وحدت و ایستادگی مردم رمز عبور از توطئه های دشمن است": {
       "ok": false,
@@ -3338,6 +3333,12 @@
       "topic": "نظامی",
       "until": 1798810480.2778962
     },
+    "v5|مقاومت رسانه ها در برابر هوش مصنوعی کشور را با بحران و عقب ماندگی مواجه می کند": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=2 happened=False scope=local: Opinion on AI impact.",
+      "topic": "فناوری",
+      "until": 1798891692.0493753
+    },
     "v5|ممنونم ای انقلابی انگلیسی/ امام شهید را مسئول کشتار دی ماه معرفی کرده و پیش از شهادت، ترورش کرده بود": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-20b batch score=2 happened=False scope=local: Political statement, no event.",
@@ -3385,12 +3386,6 @@
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: Student letter to foreign minister, local significance",
       "topic": "جامعه",
       "until": 1798887830.9499054
-    },
-    "v5|میگل دیاز کانل: مردم قهرمان کوبا تسلیم نمی شوند و سازش نمی کنند": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=2 happened=True scope=world: پیام تبریک و سخنرانی شعارگونه رئیس‌جمهور کوبا بدون تصمیم استراتژیک",
-      "topic": "سیاست",
-      "until": 1798805050.7443929
     },
     "v5|نابودی روستای دورافتاده و ۶۵ کشته و صدها مفقودی بر اثر بهمن در هند": {
       "ok": true,
@@ -3601,12 +3596,6 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=6 happened=True scope=world: Report on international military involvement in Sudan conflict.",
       "topic": "نظامی",
       "until": 1798835671.7744389
-    },
-    "v5|واکنش آمریکا به خروج پدافند«اس۴۰۰» از ترکیه؛ آیا اف-۳۵ به ترکیه می رسد": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=8 happened=True scope=world: واکنش رسمی آمریکا به خروج اس-۴۰۰ و جنگنده اف-۳۵",
-      "topic": "سیاست",
-      "until": 1798805050.7629132
     },
     "v5|واکنش ترامپ به هشدار عراقچی درباره احتمال حمله به ایران: آنها بدرفتاری می کنند؛ حتی از اصطلاح خود من، یعنی «مسلح و آماده شلیک» (locked and loaded)، هم استفاده کردند / آنها اصطلاح م": {
       "ok": true,
@@ -3902,6 +3891,12 @@
       "topic": "جامعه",
       "until": 1798882425.3258102
     },
+    "v5|کارگروه احیای گردشگری جنوب کشور با محوریت خوزستان تشکیل می شود": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=iran_national: Formation of tourism revival committee in Khuzestan",
+      "topic": "اقتصاد",
+      "until": 1798891689.9324663
+    },
     "v5|کاهش دما و پایداری جو طی هفته جاری در تهران": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=False scope=local: Routine weather forecast for Tehran province.",
@@ -4100,6 +4095,12 @@
       "topic": "حادثه",
       "until": 1798819500.7516758
     },
+    "v5|۱۱ خوراکی ضروری برای زنان بالای ۵۰ سال": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=1 happened=False scope=local: Health advice for women.",
+      "topic": "سلامت",
+      "until": 1798891692.073285
+    },
     "v5|۱۱ دی ۱۲۴۱؛ آبراهام لینکلن فرمان لغو برده داری را امضا کرد": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=1 happened=True scope=world: رویداد تاریخی مربوط به گذشته است و خبر روز محسوب نمی‌شود.",
@@ -4217,6 +4218,10 @@
     "افزایش ۷ درصدی قیمت نفت برنت در نخستین روز سال ۲۰۲۷": {
       "reason": "content_duplicate",
       "until": 1798812309.9294658
+    },
+    "انفجار دو ابرنفتکش متخلف در شرق تنگه هرمز و شمال جزیره غنم": {
+      "reason": "content_duplicate",
+      "until": 1798826913.177331
     },
     "ترامپ قانون ضدکمونیستی جنگ سرد را علیه کوبا فعال کرد": {
       "at": 1798792574.0157971,
@@ -4814,41 +4819,6 @@
   ],
   "_importance_rescue_log": [
     {
-      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: City-wide power cuts cause mobile service disruptions, local issue",
-      "rescued": false,
-      "rule": "strict-source-below-importance(7<10)",
-      "t": 1798774424,
-      "title": "وقتی موبایل ها آنتن نمی دهد"
-    },
-    {
-      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: بهبود خدمات اضطراری، اثر محدود در سطح ملی",
-      "rescued": false,
-      "rule": "strict-source-below-importance(7<10)",
-      "t": 1798774425,
-      "title": "اعلام مکان تماس گیرندگان ۱۱۵ به ۵۰ دانشگاه علوم پزشکی/هوشواره لهجه و زبان را فارسی می کند"
-    },
-    {
-      "ai": "ai groq/openai/gpt-oss-20b score=8 happened=True scope=world: Hezbollah attacks US base in Kuwait, detentions follow.",
-      "rescued": true,
-      "rule": "routine-statement",
-      "t": 1798774425,
-      "title": "خبر نیمه تمام ماندن سفر العامری صحت نداشت؛ جلسات تا ساعات پایانی شب"
-    },
-    {
-      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: تصادف سه خودرو، سه مصدوم، حادثه محلی",
-      "rescued": false,
-      "rule": "below-event-threshold",
-      "t": 1798774426,
-      "title": "تصادف سه خودرو در محور گمیشان–بندرترکمن با سه مصدوم"
-    },
-    {
-      "ai": "ai gemini/gemini-3.1-flash-lite score=1 happened=True scope=local: Routine provincial administrative news regarding land distribution in small villages.",
-      "rescued": false,
-      "rule": "routine-metaphorical-topic",
-      "t": 1798774446,
-      "title": "واگذاری زمین رایگان به ۱۴ خانواده گلستانی در قالب طرح خانه امید"
-    },
-    {
       "ai": "ai groq/openai/gpt-oss-120b score=3 happened=True scope=iran_national: سازمان سرمایه‌گذاری داخلی تغییر ساختار داد",
       "rescued": false,
       "rule": "no-concrete-event",
@@ -5372,6 +5342,41 @@
       "rule": "strict-source-below-importance(7<10)",
       "t": 1798803262,
       "title": "خضری: فتنه دی ماه پروژه ای برای جدایی مردم از رهبری بود"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=False scope=iran_national: Planned foreign minister visit, no event yet",
+      "rescued": false,
+      "rule": "routine-statement",
+      "t": 1798805287,
+      "title": "سفر بدر عبدالعاطی به تهران؛ رایزنی درباره روابط دوجانبه و تحولات منطقه"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Local financing support for village solar projects",
+      "rescued": false,
+      "rule": "local-routine-low-value",
+      "t": 1798805288,
+      "title": "حمایت تسهیلاتی از دهیاری های فارس در جهت ایجاد درآمد پایدار"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: محلی، اثر محدود، بدون پیامدهای گسترده",
+      "rescued": false,
+      "rule": "strict-source-below-importance(9<10)",
+      "t": 1798805288,
+      "title": "تشکیل ۵ تیم فناور در مرکز نوآوری معدن همدان"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Local religious speech, no national significance",
+      "rescued": false,
+      "rule": "local-routine-low-value",
+      "t": 1798805289,
+      "title": "امام جمعه اهل سنت جزیره شیف: امانت داری پایه اعتماد جامعه اسلامی است"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=iran_national: Formation of tourism revival committee in Khuzestan",
+      "rescued": false,
+      "rule": "below-event-threshold",
+      "t": 1798805289,
+      "title": "کارگروه احیای گردشگری جنوب کشور با محوریت خوزستان تشکیل می شود"
     }
   ],
   "_join_button_cleanup_done": true,
@@ -9029,7 +9034,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1798803116
+    "at": 1798805137
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -9044,14 +9049,14 @@
     "last_status": 402
   },
   "gemini:gemini-3.6-flash": {
-    "disabled_until": 1798803528.0,
-    "last_failure": 1798803228,
-    "last_status": 503
+    "disabled_until": 1798805362,
+    "last_failure": 1798805302,
+    "last_status": 422
   },
   "gemini:gemini-3.8-flash": {
-    "disabled_until": 1798803547.0,
-    "last_failure": 1798803247,
-    "last_status": 599
+    "disabled_until": 1798805610.0,
+    "last_failure": 1798805310,
+    "last_status": 503
   },
   "github:openai/gpt-4.1-mini": {
     "disabled_until": 1791937176.0,
@@ -9067,8 +9072,8 @@
   },
   "groq:openai/gpt-oss-120b": {
     "daily_quota_rest": true,
-    "disabled_until": 1798805029.970294,
-    "last_failure": 1798801429,
+    "disabled_until": 1798808889.3412454,
+    "last_failure": 1798805289,
     "last_status": 429
   },
   "groq:openai/gpt-oss-20b": {
