@@ -1,14 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "AI PACE: groq:openai/gpt-oss-120b held 5x, groq:openai/gpt-oss-20b held 4x",
-      "t": 1798752846
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1798754602
-    },
-    {
       "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
       "t": 1798754602
     },
@@ -159,12 +151,20 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 1x",
       "t": 1798761817
+    },
+    {
+      "e": "EDITOR BATCH: 3/3 via groq/openai/gpt-oss-120b",
+      "t": 1798763634
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 1x",
+      "t": 1798763656
     }
   ],
   "_ai_pace": {
     "gemini:gemini-3.1-flash-lite": {
       "day": "2026-12-31",
-      "n": 113
+      "n": 114
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-31",
@@ -172,19 +172,19 @@
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-31",
-      "n": 73
+      "n": 74
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-12-31",
-      "n": 75
+      "n": 76
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2027-01-01",
-      "n": 4
+      "n": 6
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2027-01-01",
-      "n": 2
+      "n": 3
     },
     "openrouter:*": {
       "day": "2026-12-31",
@@ -494,6 +494,12 @@
       }
     },
     "2027-01-01": {
+      "gemini:gemini-3.1-flash-lite": {
+        "429": 0,
+        "calls": 1,
+        "ok": 1,
+        "other": 0
+      },
       "gemini:gemini-3.5-flash-lite": {
         "429": 0,
         "calls": 1,
@@ -501,8 +507,8 @@
         "other": 0
       },
       "gemini:gemini-3.6-flash": {
-        "429": 1,
-        "calls": 1,
+        "429": 2,
+        "calls": 2,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "ok": 0,
         "other": 0
@@ -516,17 +522,17 @@
       },
       "groq:openai/gpt-oss-120b": {
         "429": 0,
-        "calls": 4,
+        "calls": 6,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"ma",
-        "ok": 3,
+        "ok": 5,
         "other": 1
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 2,
+        "calls": 3,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
         "ok": 1,
-        "other": 1
+        "other": 2
       }
     }
   },
@@ -1332,12 +1338,6 @@
       "topic": "سیاست",
       "until": 1798772606.5979054
     },
-    "v5|iran war live: more tankers catch fire after hitting strait of hormuz mines": {
-      "ok": true,
-      "reason": "ai groq/openai/gpt-oss-20b batch score=8 happened=True scope=world: Tankers fire after mines",
-      "topic": "حادثه",
-      "until": 1798763589.0503519
-    },
     "v5|iran ‘ready for war,’ foreign minister says, as trump considers renewed strikes": {
       "ok": true,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=9 happened=True scope=world: Official statement by Foreign Minister regarding war readiness and military escalation.",
@@ -1394,12 +1394,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=3 happened=True scope=world: زمین‌لرزه ۶.۱ ریشتری در اندونزی بدون گزارش تلفات گسترده.",
       "topic": "حادثه",
       "until": 1798772621.4651783
-    },
-    "v5|match of the day: premier league highlights": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=1 happened=True scope=local: Foreign league highlights lack national significance",
-      "topic": "ورزش",
-      "until": 1798761819.217949
     },
     "v5|new year ceasefire between russia and ukraine appears to be holding": {
       "ok": true,
@@ -1467,12 +1461,6 @@
       "topic": "نظامی",
       "until": 1798772632.8239594
     },
-    "v5|superb humphries powers into quarter-finals": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Darts quarter‑final win, minor sports news, low national impact",
-      "topic": "ورزش",
-      "until": 1798761819.9415338
-    },
     "v5|ten events that defined 2026: war in iran, french student protests and the us midterms 'blunami'": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=False scope=world: Retrospective analysis/summary of past events, not a new event.",
@@ -1526,12 +1514,6 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=9 happened=True scope=world: وقوع حادثه امنیتی در تنگه هرمز با پیامدهای بین‌المللی.",
       "topic": "حادثه",
       "until": 1798817664.378453
-    },
-    "v5|آتش سوزی در شهرک صنعتی بابل هفت مصدوم بر جا گذاشت": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b batch score=2 happened=True scope=local: Local industrial fire injures seven, no major damage.",
-      "topic": "حادثه",
-      "until": 1798761822.1302948
     },
     "v5|آتش سوزی در نزدیکی برج المجدول ریاض در پی حمله انصارالله": {
       "ok": true,
@@ -1604,6 +1586,12 @@
       "reason": "ai groq/openai/gpt-oss-120b score=4 happened=True scope=world: US extends flight ban over Cuba after attack",
       "topic": "سیاست",
       "until": 1798783430.131326
+    },
+    "v5|آمریکا هر گونه حمله به ایران را تکذیب کرد": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=2 happened=True scope=world: US official denies any attack on Iran",
+      "topic": "سیاست",
+      "until": 1798850034.0695014
     },
     "v5|آناتولی: تردد کشتی ها در تنگه هرمز همچنان ۸۱ درصد کمتر از سطح پیش از جنگ است/ هند، رایج ترین مقصد بعدی کشتی های حامل محموله پس از خروج از خلیج فارس است و عمان، امارات و چین در رتبه": {
       "ok": true,
@@ -1931,12 +1919,6 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=True scope=local: Domestic sports event not meeting the criteria for top-tier national sports.",
       "topic": "ورزش",
       "until": 1798821287.0679476
-    },
-    "v5|الزیدی: دولت با مشارکت همه، مصمم به حفاظت از حاکمیت، امنیت مردم و اقتصاد کشور است": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=6 happened=True scope=world: استقبال نخست‌وزیر عراق از پایبندی گروه‌های مقاومت به انحصار سلاح",
-      "topic": "سیاست",
-      "until": 1798761818.4918954
     },
     "v5|الهام آزاد نماینده مجلس: حداقل حقوق ۱۸.۷ میلیونی، به حدود ۳۳ میلیون تومان می رسد": {
       "ok": false,
@@ -2504,12 +2486,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=8 happened=True scope=world: جهش بیش از ۵ درصدی قیمت نفت در بازارهای جهانی.",
       "topic": "اقتصاد",
       "until": 1798808663.6252162
-    },
-    "v5|جو کنت رئیس سابق مرکز مبارزه با تروریسم دولت ترامپ: مطرح کردن احتمال تشدید جنگ علیه ایران به خاطر اسرائیل نشان می دهد که ترامپ دیگر صلاحیت رهبری آمریکا را ندارد/ اگر ترامپ قادر نیس": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b batch score=1 happened=True scope=world: Joe Kent's opinion, not official, speculative about US‑Iran conflict.",
-      "topic": "سیاست",
-      "until": 1798761822.159286
     },
     "v5|جو کنت: جنگ باعث شد مردم ایران حول نظام متحد شوند": {
       "ok": false,
@@ -3240,12 +3216,6 @@
       "topic": "سیاست",
       "until": 1798812275.3814569
     },
-    "v5|عربستان بازارهای عمومی، خانه ها و یک جایگاه سوخت در تعز و عمران در یمن را هدف قرار داد": {
-      "ok": true,
-      "reason": "ai groq/openai/gpt-oss-20b batch score=8 happened=True scope=world: Saudi airstrikes in Yemen",
-      "topic": "نظامی",
-      "until": 1798763589.058908
-    },
     "v5|عربستان ۲۰۶ حمله هوایی در یمن انجام داده است": {
       "ok": true,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=8 happened=True scope=world: گزارش حملات سنگین هوایی در منطقه جنگی یمن.",
@@ -3299,6 +3269,12 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=local: حادثه جزئی ریزش آسفالت در روسیه بدون تلفات مهم جهانی.",
       "topic": "حادثه",
       "until": 1798772611.874662
+    },
+    "v5|فرودگاه بندرعباس هیچ گونه اصابتی نداشته است": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=1 happened=True scope=local: Governor says airport suffered no damage",
+      "topic": "حادثه",
+      "until": 1798850034.0796669
     },
     "v5|فعالان اجتماعی و سیاسی در دیدار با رئیس جمهور؛ توسعه گیلان منجر به پیشرفت ایران می شود": {
       "ok": false,
@@ -3696,12 +3672,6 @@
       "topic": "جامعه",
       "until": 1798810480.3302991
     },
-    "v5|نشست های امنیتی همزمان در تل آویو و واشنگتن؛ اسرائیل در آستانه احتمال حمله آمریکا به حالت آماده باش درآمد": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-20b batch score=3 happened=False scope=iran_national: Speculation, no official decision yet",
-      "topic": "سیاست|نظامی",
-      "until": 1798763589.0323203
-    },
     "v5|نشست وزیر اقتصاد با نمایندگان صنوف و بازاریان کشور برگزار شد": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=iran_national: نشست وزیر اقتصاد با صنوف رویداد درجه اول محسوب نمی‌شود",
@@ -3756,6 +3726,12 @@
       "topic": "ورزش",
       "until": 1798812230.2820644
     },
+    "v5|نیوزنیشن به نقل از منبعی در سنتکام، حمله به ایران را تکذیب کرد/ العربیه از قول مقام آمریکایی: هیچ حمله ای به ایران انجام نداده ایم/ استانداری هرمزگان: هیچ اصابتی در بندرعباس، سیریک": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=1 happened=True scope=world: Multiple sources deny any attack on Iran",
+      "topic": "سیاست",
+      "until": 1798850034.0892506
+    },
     "v5|نیویورک تایمز افشا کرد: اختلاف نظر در دولت آمریکا بر سر حمله مجدد به ایران": {
       "ok": true,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=8 happened=True scope=world: افشای اختلاف‌نظر در دولت آمریکا درباره حمله به ایران.",
@@ -3785,12 +3761,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=3 happened=True scope=world: بیانیه و مواضع معمول گروه سیاسی بدون تصمیم اجرایی مشخص",
       "topic": "سیاست",
       "until": 1798817646.4176445
-    },
-    "v5|هشدار نیروهای مسلح یمن درمورد تخلیه فوری یک برج تجاری در ریاض": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b batch score=1 happened=False scope=world: Yemeni forces warn evacuation, no attack occurred.",
-      "topic": "سیاست",
-      "until": 1798761822.145437
     },
     "v5|هشدار هواشناسی برای ۴ استان؛ خطر سیلاب، مه گرفتگی و بارش برف": {
       "ok": false,
@@ -3953,12 +3923,6 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=1 happened=False scope=iran_national: Speculative political commentary and analysis, not a concrete event.",
       "topic": "سیاست",
       "until": 1798821287.0540473
-    },
-    "v5|وقوع بهمن و کولاک در ارتفاعات کشور/ کوهنوردی در روزهای پنجشنبه و جمعه ممنوع": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-20b batch score=2 happened=False scope=iran_national: Weather warning, no event yet",
-      "topic": "آب و هوا",
-      "until": 1798763589.0416775
     },
     "v5|وقوع تیراندازی در فرودگاه بن گوریون": {
       "ok": true,
@@ -4313,12 +4277,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=local: خبر محلی و استانی مربوط به افتتاح بازارچه در میاندورود",
       "topic": "اقتصاد",
       "until": 1798826676.2509532
-    },
-    "v5|گردان های سیدالشهدا: به تبعیت از الحشد الشعبی متعهد هستیم": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=iran_national: اعلام تعهد به الحشد الشعبی",
-      "topic": "سیاست|نظامی",
-      "until": 1798763586.689252
     },
     "v5|گروسی حملات اوکراین به نیروگاه های هسته ای روسیه را محکوم کرد": {
       "ok": true,
@@ -10077,7 +10035,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1798761710
+    "at": 1798763510
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -10092,8 +10050,8 @@
     "last_status": 402
   },
   "gemini:gemini-3.6-flash": {
-    "disabled_until": 1798762407,
-    "last_failure": 1798761807,
+    "disabled_until": 1798764238,
+    "last_failure": 1798763638,
     "last_status": 429
   },
   "gemini:gemini-3.8-flash": {
@@ -10114,15 +10072,13 @@
     "last_status": 599
   },
   "groq:openai/gpt-oss-120b": {
-    "daily_quota_rest": true,
-    "disabled_until": 1798760806.943069,
-    "last_failure": 1798757206,
-    "last_status": 429
+    "last_quality_failure": 1798763637,
+    "last_status": 422
   },
   "groq:openai/gpt-oss-20b": {
     "daily_quota_rest": true,
     "last_failure": 1798747446,
-    "last_quality_failure": 1798761807,
+    "last_quality_failure": 1798763638,
     "last_status": 422
   },
   "groq:qwen/qwen3-32b": {
