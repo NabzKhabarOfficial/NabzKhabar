@@ -1,18 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1798829186
-    },
-    {
-      "e": "AI PACE: groq:openai/gpt-oss-120b held 11x, groq:openai/gpt-oss-20b held 10x",
-      "t": 1798829298
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1798830222
-    },
-    {
       "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
       "t": 1798830223
     },
@@ -159,24 +147,36 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 2x, groq:openai/gpt-oss-20b held 1x",
       "t": 1798835710
+    },
+    {
+      "e": "EDITOR GATE gemini/gemini-3.8-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
+      "t": 1798837399
+    },
+    {
+      "e": "EDITOR GATE gemini/gemini-3.6-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
+      "t": 1798837404
+    },
+    {
+      "e": "EDITOR BATCH: 2/2 via gemini/gemini-3.5-flash-lite",
+      "t": 1798837429
     }
   ],
   "_ai_pace": {
     "gemini:gemini-3.1-flash-lite": {
       "day": "2027-01-01",
-      "n": 82
+      "n": 84
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2027-01-01",
-      "n": 140
+      "n": 145
     },
     "gemini:gemini-3.6-flash": {
       "day": "2027-01-01",
-      "n": 59
+      "n": 60
     },
     "gemini:gemini-3.8-flash": {
       "day": "2027-01-01",
-      "n": 59
+      "n": 60
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2027-01-01",
@@ -496,29 +496,29 @@
     "2027-01-01": {
       "gemini:gemini-3.1-flash-lite": {
         "429": 0,
-        "calls": 118,
+        "calls": 120,
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 116,
+        "ok": 118,
         "other": 2
       },
       "gemini:gemini-3.5-flash-lite": {
         "429": 0,
-        "calls": 201,
+        "calls": 206,
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 191,
+        "ok": 196,
         "other": 10
       },
       "gemini:gemini-3.6-flash": {
-        "429": 51,
-        "calls": 66,
+        "429": 52,
+        "calls": 67,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
         "ok": 6,
         "other": 9
       },
       "gemini:gemini-3.8-flash": {
-        "429": 48,
-        "calls": 58,
+        "429": 49,
+        "calls": 59,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
         "ok": 5,
@@ -1506,6 +1506,12 @@
       "topic": "حادثه",
       "until": 1798877077.943766
     },
+    "v5|آتش سوزی گسترده در ساحل عاج در آتش بازی جشن سال نو": {
+      "ok": false,
+      "reason": "ai gemini/gemini-3.5-flash-lite batch score=3 happened=True scope=world: حادثه آتش‌سوزی خارجی بدون تلفات گسترده اعلام شده است.",
+      "topic": "حادثه",
+      "until": 1798923829.876583
+    },
     "v5|آتش و خشونت در نخستین ساعات سال ۲۰۲۷ در اروپا": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=6 happened=True scope=world: Significant casualties and civil unrest in Europe constitute world news.",
@@ -1679,12 +1685,6 @@
       "reason": "ai gemini/gemini-3.1-flash-lite score=3 happened=True scope=world: گزارش اطلاعاتی درباره کوبا فاقد تاثیر مستقیم و فوری بر ایران است.",
       "topic": "سیاست",
       "until": 1798916641.0502305
-    },
-    "v5|ادعای ترامپ: اسرائیل اطلاعات مربوط به پهپادهای کوبایی را در اختیار ما قرار داد؛ پهپادهایی که می توانستند اقامتگاه من را هدف قرار دهند": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=False scope=world: Unverified claim by a political figure regarding security threats.",
-      "topic": "سیاست",
-      "until": 1798835671.7987971
     },
     "v5|ادعای ترامپ: می توانم جنگ با ایران را صرفاً از طریق حملات هوایی و بدون اعزام نیروی زمینی به پایان برسانم؟ باید ببینیم چه اتفاقی می افتد؛ وقتی تصمیم بگیرم، این تصمیمی جدی و قطعی خوا": {
       "ok": true,
@@ -2076,6 +2076,12 @@
       "topic": "سیاست",
       "until": 1798914814.2864833
     },
+    "v5|برف و سرمای استخوان سوز حریف گرمای همدلی مردم همدان نشد": {
+      "ok": false,
+      "reason": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=local: گردهمایی محلی و استانی نمایشی و بدون اهمیت ملی یا بین‌المللی",
+      "topic": "جامعه",
+      "until": 1798923817.1749678
+    },
     "v5|برق اروپا به گران ترین قیمت از زمان بحران انرژی ۲۰۲۲ رسید": {
       "ok": true,
       "reason": "ai groq/openai/gpt-oss-20b batch score=8 happened=True scope=world: Europe electricity price hits record",
@@ -2196,6 +2202,12 @@
       "topic": "جامعه",
       "until": 1798875268.2932477
     },
+    "v5|تجاوز توپخانه ای رژیم صهیونیستی به جنوب لبنان": {
+      "ok": true,
+      "reason": "ai gemini/gemini-3.5-flash-lite score=7 happened=True scope=world: حمله توپخانه‌ای رژیم صهیونیستی به جنوب لبنان در جریان تنش‌های منطقه‌ای",
+      "topic": "نظامی",
+      "until": 1798923823.9219656
+    },
     "v5|تجمع حماسی و تشکیل تونل پرچم توسط بوشهری های غیور در موج ۳۰۶": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=local: تجمع محلی و رویداد کوچک استانی است",
@@ -2282,12 +2294,6 @@
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: تصادف سه خودرو، سه مصدوم، حادثه محلی",
       "topic": "حادثه",
       "until": 1798860826.5106483
-    },
-    "v5|تغییر سازوکار فروش نفت به پالایشگاه ها؛ عرضه نفت در بورس انرژی ریالی می شود": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.1-flash-lite batch score=7 happened=True scope=iran_national: Official decision on oil sales mechanism impacting national energy economy.",
-      "topic": "اقتصاد",
-      "until": 1798835671.7616735
     },
     "v5|تمدید وضعیت اضطراری «پترونت» هند برای عرضه گاز": {
       "ok": true,
@@ -2946,6 +2952,12 @@
       "topic": "نظامی",
       "until": 1798913009.8551528
     },
+    "v5|سرمایه گذاری بازنشستگان تأمین اجتماعی در صنعت طلا و برق": {
+      "ok": false,
+      "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=iran_national: خبر معمول اقتصادی و سرمایه گذاری سازمانی است",
+      "topic": "اقتصاد",
+      "until": 1798923808.5862834
+    },
     "v5|سرنگونی یک پهپاد در آسمان یمن": {
       "ok": true,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=world: درگیری نظامی و جنگ در منطقه یمن اخبار جهانی محسوب می‌شود",
@@ -3060,17 +3072,17 @@
       "topic": "جامعه",
       "until": 1798918438.692757
     },
+    "v5|شناسایی و جمع آوری ۹۸ انشعاب غیرمجاز در لرستان": {
+      "ok": false,
+      "reason": "ai gemini/gemini-3.1-flash-lite score=1 happened=True scope=local: Routine local administrative activity regarding electricity infrastructure in Lorestan province.",
+      "topic": "جامعه",
+      "until": 1798923812.936841
+    },
     "v5|شنیده شدن صدای انفجار در بندرعباس/ هیچ اصابتی تأیید نشد": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-120b batch score=1 happened=True scope=local: صدای انفجار بدون خسارت؛ تأیید نشده",
       "topic": "حادثه",
       "until": 1798848205.158468
-    },
-    "v5|شنیده شدن صدای دو انفجار در پایتخت یمن": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: Explosions in a regional capital city, classified as world news.",
-      "topic": "حادثه",
-      "until": 1798835671.7866416
     },
     "v5|شهادت ۱۵ فلسطینی بر اثر حمله نظامیان صهیونیست/حماس خواستار مداخله فوری میانجی ها شد": {
       "ok": true,
@@ -3365,6 +3377,12 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=local: اظهار نظر مقام سابق درباره سالگرد یک حادثه گذشته",
       "topic": "جامعه",
       "until": 1798839220.2621417
+    },
+    "v5|مسمومیت با گاز مونوکسیدکربن ۳ نفر را در شیرآباد راهی بیمارستان کرد": {
+      "ok": false,
+      "reason": "ai gemini/gemini-3.5-flash-lite batch score=1 happened=True scope=local: حادثه مسمومیت محلی و در یک روستا رخ داده است.",
+      "topic": "سلامت",
+      "until": 1798923829.8863752
     },
     "v5|مسمومیت ۷ نفر بر اثر گاز منواکسید کربن": {
       "happened": true,
@@ -3735,12 +3753,6 @@
       "topic": "نظامی",
       "until": 1798843620.8598397
     },
-    "v5|وال استریت ژورنال: نیرو های ویژه اوکراینی در سودان به نیرو های پشتیبانی سریع در کشتار هزاران غیر نظامی کمک کردند/ این اقدام با اعزام ۳۰۰ سرباز و در چارچوب تلاش های کی یف برای مقابل": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.1-flash-lite batch score=6 happened=True scope=world: Report on international military involvement in Sudan conflict.",
-      "topic": "نظامی",
-      "until": 1798835671.7744389
-    },
     "v5|واکنش ترامپ به هشدار عراقچی درباره احتمال حمله به ایران: آنها بدرفتاری می کنند؛ حتی از اصطلاح خود من، یعنی «مسلح و آماده شلیک» (locked and loaded)، هم استفاده کردند / آنها اصطلاح م": {
       "ok": true,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: اظهارات رئیس‌جمهور آمریکا درباره ایران و تنش‌های نظامی",
@@ -3932,6 +3944,12 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=local: مصاحبه و اظهارات معمولی پیشکسوت کشتی درباره اخلاق ورزشی",
       "topic": "ورزش",
       "until": 1798884249.6791506
+    },
+    "v5|پیگیری ویژه وزیر آموزش و پرورش و تیم همراه برای افزایش حقوق و مزایای فرهنگیان": {
+      "ok": false,
+      "reason": "ai gemini/gemini-3.1-flash-lite score=2 happened=False scope=iran_national: Routine administrative promise regarding future budget planning without concrete current decision.",
+      "topic": "جامعه",
+      "until": 1798923825.5025434
     },
     "v5|چرا تغییر حکومت در کوبا به سادگی ونزوئلا نیست؟": {
       "ok": false,
@@ -4876,41 +4894,6 @@
   ],
   "_importance_rescue_log": [
     {
-      "ai": "ai gemini/gemini-3.5-flash-lite score=7 happened=True scope=world: مقام ارشد اماراتی بر دیپلماسی و حل اختلافات با ایران تاکید کرد",
-      "rescued": true,
-      "rule": "no-concrete-event",
-      "t": 1798810430,
-      "title": "مقام اماراتی: گفت وگو با ایران، راهکار عبور از تنش های منطقه ای است"
-    },
-    {
-      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Ceremony awarding medals, no strategic impact",
-      "rescued": false,
-      "rule": "local-routine-low-value",
-      "t": 1798810430,
-      "title": "مراسم اهدای مدال و نشان به اولین تیپ جانفدای ایران"
-    },
-    {
-      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: تهران آماده‌سازی برای برف و باران",
-      "rescued": false,
-      "rule": "local-routine-low-value",
-      "t": 1798810431,
-      "title": "آماده باش ۲۴ هزار نیروی شهرداری و بیش از ۳۰۰ خودروی مکانیزه برف روب در تهران"
-    },
-    {
-      "ai": "ai gemini/gemini-3.5-flash-lite score=3 happened=True scope=iran_national: اخبار روال صنعت نفت و توسعه میادین ارزش خبری درجه یک ندارد",
-      "rescued": false,
-      "rule": "local-routine-low-value",
-      "t": 1798810437,
-      "title": "میدان رشادت وارد مرحله تازه توسعه می شود/تولید ۳۵ هزار بشکه نفت در روز"
-    },
-    {
-      "ai": "ai gemini/gemini-3.1-flash-lite score=1 happened=True scope=local: این خبر مربوط به حواشی یک بازیکن لیگ خارجی است.",
-      "rescued": false,
-      "rule": "foreign-local-preselection",
-      "t": 1798810438,
-      "title": "غیب شدن مهاجم لیگ برتری به ۱۳ روز رسید!"
-    },
-    {
       "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=iran_national: تهران قهرمان فوتسال سازمان دامپزشکی شد",
       "rescued": false,
       "rule": "strict-source-below-importance(8<10)",
@@ -5434,6 +5417,41 @@
       "rule": "below-event-threshold",
       "t": 1798835661,
       "title": "۳مصدوم حادثه رانندگی محور زاهدان – بم"
+    },
+    {
+      "ai": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=iran_national: خبر معمول اقتصادی و سرمایه گذاری سازمانی است",
+      "rescued": false,
+      "rule": "no-concrete-event",
+      "t": 1798837408,
+      "title": "سرمایه گذاری بازنشستگان تأمین اجتماعی در صنعت طلا و برق"
+    },
+    {
+      "ai": "ai gemini/gemini-3.1-flash-lite score=1 happened=True scope=local: Routine local administrative activity regarding electricity infrastructure in Lorestan provin",
+      "rescued": false,
+      "rule": "strict-source-below-importance(9<10)",
+      "t": 1798837412,
+      "title": "شناسایی و جمع آوری ۹۸ انشعاب غیرمجاز در لرستان"
+    },
+    {
+      "ai": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=local: گردهمایی محلی و استانی نمایشی و بدون اهمیت ملی یا بین‌المللی",
+      "rescued": false,
+      "rule": "below-event-threshold",
+      "t": 1798837417,
+      "title": "برف و سرمای استخوان سوز حریف گرمای همدلی مردم همدان نشد"
+    },
+    {
+      "ai": "ai gemini/gemini-3.5-flash-lite score=7 happened=True scope=world: حمله توپخانه‌ای رژیم صهیونیستی به جنوب لبنان در جریان تنش‌های منطقه‌ای",
+      "rescued": true,
+      "rule": "routine-metaphorical-topic",
+      "t": 1798837423,
+      "title": "تجاوز توپخانه ای رژیم صهیونیستی به جنوب لبنان"
+    },
+    {
+      "ai": "ai gemini/gemini-3.1-flash-lite score=2 happened=False scope=iran_national: Routine administrative promise regarding future budget planning without concrete cur",
+      "rescued": false,
+      "rule": "routine-metaphorical-topic",
+      "t": 1798837425,
+      "title": "پیگیری ویژه وزیر آموزش و پرورش و تیم همراه برای افزایش حقوق و مزایای فرهنگیان"
     }
   ],
   "_join_button_cleanup_done": true,
@@ -9425,7 +9443,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1798835501
+    "at": 1798837318
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -9440,13 +9458,13 @@
     "last_status": 402
   },
   "gemini:gemini-3.6-flash": {
-    "disabled_until": 1798836240,
-    "last_failure": 1798835640,
+    "disabled_until": 1798838004,
+    "last_failure": 1798837404,
     "last_status": 429
   },
   "gemini:gemini-3.8-flash": {
-    "disabled_until": 1798836236,
-    "last_failure": 1798835636,
+    "disabled_until": 1798837999,
+    "last_failure": 1798837399,
     "last_status": 429
   },
   "github:openai/gpt-4.1-mini": {
