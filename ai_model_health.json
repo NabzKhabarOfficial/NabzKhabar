@@ -2,22 +2,6 @@
   "_ai_extra_log": [
     {
       "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1798830223
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1798830223
-    },
-    {
-      "e": "EDITOR GATE gemini/gemini-3.8-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
-      "t": 1798830223
-    },
-    {
-      "e": "EDITOR GATE gemini/gemini-3.6-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
-      "t": 1798830227
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
       "t": 1798830232
     },
     {
@@ -159,32 +143,48 @@
     {
       "e": "EDITOR BATCH: 2/2 via gemini/gemini-3.5-flash-lite",
       "t": 1798837429
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1798839192
+    },
+    {
+      "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1798839193
+    },
+    {
+      "e": "EDITOR BATCH: 2/2 via groq/openai/gpt-oss-20b",
+      "t": 1798839194
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 5x, groq:openai/gpt-oss-20b held 1x",
+      "t": 1798839231
     }
   ],
   "_ai_pace": {
     "gemini:gemini-3.1-flash-lite": {
       "day": "2027-01-01",
-      "n": 84
+      "n": 86
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2027-01-01",
-      "n": 145
+      "n": 146
     },
     "gemini:gemini-3.6-flash": {
       "day": "2027-01-01",
-      "n": 60
+      "n": 62
     },
     "gemini:gemini-3.8-flash": {
       "day": "2027-01-01",
-      "n": 60
+      "n": 62
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2027-01-01",
-      "n": 81
+      "n": 85
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2027-01-01",
-      "n": 81
+      "n": 85
     },
     "openrouter:*": {
       "day": "2027-01-01",
@@ -496,29 +496,29 @@
     "2027-01-01": {
       "gemini:gemini-3.1-flash-lite": {
         "429": 0,
-        "calls": 120,
+        "calls": 122,
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 118,
+        "ok": 120,
         "other": 2
       },
       "gemini:gemini-3.5-flash-lite": {
         "429": 0,
-        "calls": 206,
+        "calls": 207,
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 196,
+        "ok": 197,
         "other": 10
       },
       "gemini:gemini-3.6-flash": {
-        "429": 52,
-        "calls": 67,
+        "429": 54,
+        "calls": 69,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
         "ok": 6,
         "other": 9
       },
       "gemini:gemini-3.8-flash": {
-        "429": 49,
-        "calls": 59,
+        "429": 50,
+        "calls": 60,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
         "ok": 5,
@@ -526,19 +526,19 @@
       },
       "groq:openai/gpt-oss-120b": {
         "429": 6,
-        "calls": 81,
+        "calls": 85,
         "last_429": "{\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m2z997apea7tvg54y2e1wwnw` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need ",
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 64,
+        "ok": 68,
         "other": 11
       },
       "groq:openai/gpt-oss-20b": {
         "429": 2,
-        "calls": 81,
+        "calls": 85,
         "last_429": "{\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m2z997apea7tvg54y2e1wwnw` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need m",
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 56,
-        "other": 23
+        "ok": 58,
+        "other": 25
       },
       "mistral:ministral-8b-latest": {
         "429": 2,
@@ -549,9 +549,9 @@
       },
       "mistral:open-mistral-nemo": {
         "429": 55,
-        "calls": 157,
+        "calls": 159,
         "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "ok": 102,
+        "ok": 104,
         "other": 0
       },
       "openrouter:google/gemma-4-26b-a4b-it:free": {
@@ -1232,6 +1232,13 @@
       "t": 1798835709.6353526,
       "title": "هشدار اهالی کشمیر پیش از ریزش مرگبار بهمن نادیده گرفته شد",
       "urgent": false
+    },
+    {
+      "label": "حادثه",
+      "level": 4,
+      "t": 1798839228.1592052,
+      "title": "افزایش شمار قربانیان ریزش بهمن در کشمیر هند به ۷۲ نفر",
+      "urgent": false
     }
   ],
   "_digest_last_date": "2027-01-01",
@@ -1331,12 +1338,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=8 happened=True scope=world: اظهارنظر رئیس‌جمهور آمریکا درباره تحولات ایران و گزینه‌های پیش‌رو",
       "topic": "نظامی",
       "until": 1798862627.6237657
-    },
-    "v5|iran ‘ready for war,’ foreign minister says, as trump considers renewed strikes": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.1-flash-lite batch score=9 happened=True scope=world: Official statement by Foreign Minister regarding war readiness and military escalation.",
-      "topic": "نظامی",
-      "until": 1798837462.9272144
     },
     "v5|iranian foreign minister says tehran ‘ready for war’ as us mulls next steps": {
       "ok": true,
@@ -1704,6 +1705,12 @@
       "topic": "سیاست",
       "until": 1798851834.5298972
     },
+    "v5|ادعای نیویورک پست: ترامپ تصمیم به ازسرگیری عملیات نظامی علیه ایران گرفته اما زمان احتمالی حملات هنوز مشخص نیست/ ادعای اکسیوس: ترامپ در تماس با امیر قطر، با لحنی تند درباره ایران صح": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=1 happened=False scope=world: Unverified claim about US military action",
+      "topic": "سیاست",
+      "until": 1798925594.56757
+    },
     "v5|ادعای هاآرتص: برخلاف دولت قبلی، دولت جدید اسرائیل اشتیاق چندانی به ایده ازسرگیری جنگ علیه ایران ندارد / رئیس شورای امنیت ملی اسرائیل پس از بازگشت به اسرائیل، کابینه را در جریان جزئ": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=False scope=world: Speculative analysis based on media claims, not an official decision.",
@@ -1817,6 +1824,12 @@
       "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: بهبود خدمات اضطراری، اثر محدود در سطح ملی",
       "topic": "سلامت",
       "until": 1798860825.3269043
+    },
+    "v5|افزایش آمار قربانیان حادثه ریزش بهمن در کشمیر هند به ۷۲ نفر": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-120b score=8 happened=True scope=world: Large avalanche kills dozens, international disaster",
+      "topic": "حادثه",
+      "until": 1798925591.4915254
     },
     "v5|افزایش شمار شهدای حملات روز جمعه رژیم صهیونیستی به غزه به ۱۸ نفر": {
       "ok": true,
@@ -2238,6 +2251,12 @@
       "topic": "آب و هوا",
       "until": 1798882408.8694277
     },
+    "v5|تداوم میدان داری مردم در شب های سرد خرم آباد": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Local protest, no national or international significance",
+      "topic": "سیاست",
+      "until": 1798925592.6513624
+    },
     "v5|ترامپ دوباره ایران را تهدید کرد": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=False scope=iran_national: Speculative street interview report based on non-official or repetitive rhetoric.",
@@ -2294,12 +2313,6 @@
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: تصادف سه خودرو، سه مصدوم، حادثه محلی",
       "topic": "حادثه",
       "until": 1798860826.5106483
-    },
-    "v5|تمدید وضعیت اضطراری «پترونت» هند برای عرضه گاز": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.1-flash-lite score=8 happened=True scope=world: اختلال در عرضه گاز به دلیل تنش‌های منطقه و تنگه هرمز",
-      "topic": "اقتصاد",
-      "until": 1798837454.2487345
     },
     "v5|تناقض های راهبردی واشنگتن درباره برنامه هسته ای ایران؛ روایتی مستند از ناآگاهی تیم ترامپ": {
       "ok": false,
@@ -2682,12 +2695,6 @@
       "topic": "اقتصاد",
       "until": 1798895069.1184924
     },
-    "v5|دیاز کانل: اختلافات کوبا و آمریکا را می توان با گفت وگو حل کرد": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=5 happened=True scope=world: اظهارنظر رئیس‌جمهور کوبا درباره مذاکره با آمریکا",
-      "topic": "سیاست",
-      "until": 1798837446.4028285
-    },
     "v5|دیدار معاون پزشکیان با ارامنه تهران/ قائم پناه: حاکمانی مسیحی باید پیام رسان صلح باشند نه جنگ طلبی و خونریزی": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=2 happened=True scope=iran_national: دیدار تشریفاتی و سخنرانی مقامات، بدون تصمیم راهبردی.",
@@ -2771,12 +2778,6 @@
       "reason": "ai gemini/gemini-3.6-flash batch score=0 happened=False scope=local: مطلب راهنما و سبک زندگی درباره همسایه‌داری.",
       "topic": "جامعه",
       "until": 1798878902.7124038
-    },
-    "v5|رایزنی امیر قطر و رئیس جمهور آمریکا درباره تحولات منطقه": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=8 happened=True scope=world: تماس تلفنی امیر قطر و رئیس جمهور آمریکا درباره تحولات منطقه",
-      "topic": "سیاست",
-      "until": 1798837451.0823321
     },
     "v5|رد ادعای ترامپ از سوی منابع نزدیک به «جامعه اطلاعاتی آمریکا» درباره ساخت موشک در کوبا": {
       "ok": true,
@@ -2976,12 +2977,6 @@
       "topic": "سیاست",
       "until": 1798891687.9471862
     },
-    "v5|سفیر ایران به پاپ:جهان باید ازمنطق زور عبور کند/ضرورت اتحاد رهبران دینی برای پایان جنگ ها": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=True scope=iran_national: Routine diplomatic message; lacks strategic policy change or concrete decision.",
-      "topic": "سیاست",
-      "until": 1798837462.8991933
-    },
     "v5|سقوط لندکروز به دره در محور تالش ـ خلخال؛ ۳ نفر مصدوم شدند": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=local: تصادف جاده‌ای محلی با مصدومیت محدود، فاقد اهمیت ملی یا بین‌المللی",
@@ -2993,6 +2988,18 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=local: حادثه محلی و سقوط به چاه در همدان اهمیت ملی ندارد.",
       "topic": "حادثه",
       "until": 1798920211.757744
+    },
+    "v5|سقوط و آتش سوزی تریلی حامل قیر در محور درگز ـ قوچان": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=2 happened=True scope=local: Truck accident with fire, local incident",
+      "topic": "حادثه",
+      "until": 1798925594.5593657
+    },
+    "v5|سقوط یک نفر در ارتفاعات زودلسر ماسوله": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: یک نفر سقوط کرد؛ حادثه محلی، بدون پیامدهای گسترده",
+      "topic": "حادثه",
+      "until": 1798925592.0267568
     },
     "v5|سناتور آمریکایی: ما قادر به نابودی پهپادها، موشک ها و برنامه هسته ای ایران نیستیم": {
       "ok": true,
@@ -3609,12 +3616,6 @@
       "topic": "حادثه",
       "until": 1798839221.2051103
     },
-    "v5|نهمین دوره جشنواره ملی گل نرگس": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=local: جشنواره محلی گل نرگس در روستایی در مازندران اهمیتی ملی ندارد.",
-      "topic": "جامعه",
-      "until": 1798837458.6317694
-    },
     "v5|نوری: کاهش احتمال تهاجم کامل نظامی علیه کوبا به معنای کنار گذاشتن سیاست فشار و تهدید نیست": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-20b batch score=2 happened=False scope=local: Opinion, no event.",
@@ -3909,17 +3910,17 @@
       "topic": "اقتصاد",
       "until": 1798875263.2665217
     },
+    "v5|پرونده مسابقات آزاد کشوری شطرنج در مرند بسته شد/تبریز بر سکوی نخست ایستاد": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: Local chess tournament concluded in Marand.",
+      "topic": "ورزش",
+      "until": 1798925593.0088904
+    },
     "v5|پروژه ۸۴۸ واحدی دهدشت در انتظار تعیین تکلیف": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=local: خبر محلی و مربوط به پروژه مسکن در دهدشت",
       "topic": "جامعه",
       "until": 1798862613.8085916
-    },
-    "v5|پیام نوله به منتظران بازنشستگی صربیناتور": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.1-flash-lite batch score=1 happened=True scope=iran_national: Lifestyle and career update regarding a foreign athlete; not first-tier.",
-      "topic": "ورزش",
-      "until": 1798837462.9134908
     },
     "v5|پیامدهای قطعی برق برای تولید و سرمایه گذاری صنعتی": {
       "ok": false,
@@ -3945,6 +3946,12 @@
       "topic": "ورزش",
       "until": 1798884249.6791506
     },
+    "v5|پیشگیری از فساد با شفافیت، اصلاح قوانین ممکن است": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Local council member's anti‑corruption remarks, no concrete decision",
+      "topic": "سیاست",
+      "until": 1798925590.8295279
+    },
     "v5|پیگیری ویژه وزیر آموزش و پرورش و تیم همراه برای افزایش حقوق و مزایای فرهنگیان": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite score=2 happened=False scope=iran_national: Routine administrative promise regarding future budget planning without concrete current decision.",
@@ -3962,12 +3969,6 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=False scope=world: گزارش تحلیلی درباره روند صنعت است و نه یک رویداد.",
       "topic": "فناوری",
       "until": 1798873485.5283656
-    },
-    "v5|چهارمین دوره اعطای نشان مشهدالرضا(ع)": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: محفل اعطای نشان در مشهد",
-      "topic": "جامعه",
-      "until": 1798837455.232833
     },
     "v5|چین هوش مصنوعی را قانونمند می کند": {
       "ok": false,
@@ -4343,15 +4344,6 @@
     }
   },
   "_event_judge_log": [
-    {
-      "head": "افت ارزش ۷۹ درصد از سهام شرکت های بورسی عربستان ⚡️ ارزش حدود ۷۹ درصد از سهام شرکت های بورسی عربستان در سال ۲۰۲",
-      "id": "3f175cda78",
-      "match": "",
-      "model": "mistral/open-mistral-nemo",
-      "t": 1798754649,
-      "verdict": "new",
-      "why": "سهم شرکت‌های بورسی عربستان، موضوع جدید"
-    },
     {
       "head": "افشای پنهان کاری دولت ترامپ درباره خسارت های جنگ با ایران ⚡️ دولت دونالد ترامپ با ارائه اطلاعات گمراه کننده، خ",
       "id": "cc2b2a7a15",
@@ -4890,44 +4882,18 @@
       "t": 1798835708,
       "verdict": "update",
       "why": "Updated casualty figures for the Kashmir avalanche incident."
+    },
+    {
+      "head": "افزایش شمار قربانیان ریزش بهمن در کشمیر هند به ۷۲ نفر ⚡️ شمار جان باختگان حادثه ریزش بهمن در دره گورز کشمیر هن",
+      "id": "6ca8ce98db",
+      "match": "دست کم ۶۰ کشته بر اثر سقوط بهمن در کشمیر",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "t": 1798839227,
+      "verdict": "update",
+      "why": "Updated casualty toll for the same avalanche incident in Kashmir."
     }
   ],
   "_importance_rescue_log": [
-    {
-      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=iran_national: تهران قهرمان فوتسال سازمان دامپزشکی شد",
-      "rescued": false,
-      "rule": "strict-source-below-importance(8<10)",
-      "t": 1798812183,
-      "title": "فروتن: تهران قهرمان فوتسال سازمان دامپزشکی کشور شد"
-    },
-    {
-      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=iran_national: خبر کسری بودجه سازمان بیمه سلامت",
-      "rescued": false,
-      "rule": "strict-source-below-importance(7<10)",
-      "t": 1798812183,
-      "title": "بیمه سلامت ۱۵۰ همت کسری بودجه دارد"
-    },
-    {
-      "ai": "ai gemini/gemini-3.5-flash-lite score=3 happened=False scope=iran_national: پژوهش درباره قطعی برق رویداد مشخصی محسوب نمی شود",
-      "rescued": false,
-      "rule": "below-event-threshold",
-      "t": 1798812204,
-      "title": "پیامدهای قطعی برق برای تولید و سرمایه گذاری صنعتی"
-    },
-    {
-      "ai": "ai gemini/gemini-3.5-flash-lite score=7 happened=True scope=iran_national: دستگیری ۳۳ عامل ناآرامی و تعرض به مراکز نظامی در ساوه",
-      "rescued": true,
-      "rule": "local-routine-low-value",
-      "t": 1798812209,
-      "title": "اداره کل اطلاعات مرکزی از دستگیری ۳۳ عامل تخریب در ساوه خبر داد"
-    },
-    {
-      "ai": "ai gemini/gemini-3.1-flash-lite score=2 happened=True scope=local: Local incident involving carbon monoxide poisoning in a single family.",
-      "rescued": false,
-      "rule": "routine-metaphorical-topic",
-      "t": 1798812212,
-      "title": "سه عضو خانواده الیگودرزی بر اثر مسمومیت با مونو اکسید کربن جان باختند"
-    },
     {
       "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=iran_national: بیان وزیر بهداشت، بدون رویداد ملموس",
       "rescued": false,
@@ -5452,54 +5418,47 @@
       "rule": "routine-metaphorical-topic",
       "t": 1798837425,
       "title": "پیگیری ویژه وزیر آموزش و پرورش و تیم همراه برای افزایش حقوق و مزایای فرهنگیان"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Local council member's anti‑corruption remarks, no concrete decision",
+      "rescued": false,
+      "rule": "foreign-local-preselection",
+      "t": 1798839190,
+      "title": "پیشگیری از فساد با شفافیت، اصلاح قوانین ممکن است"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=8 happened=True scope=world: Large avalanche kills dozens, international disaster",
+      "rescued": true,
+      "rule": "final-scope-preselection",
+      "t": 1798839191,
+      "title": "افزایش آمار قربانیان حادثه ریزش بهمن در کشمیر هند به ۷۲ نفر"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: یک نفر سقوط کرد؛ حادثه محلی، بدون پیامدهای گسترده",
+      "rescued": false,
+      "rule": "strict-source-below-importance(7<10)",
+      "t": 1798839192,
+      "title": "سقوط یک نفر در ارتفاعات زودلسر ماسوله"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Local protest, no national or international significance",
+      "rescued": false,
+      "rule": "local-routine-low-value",
+      "t": 1798839192,
+      "title": "تداوم میدان داری مردم در شب های سرد خرم آباد"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: Local chess tournament concluded in Marand.",
+      "rescued": false,
+      "rule": "below-event-threshold",
+      "t": 1798839193,
+      "title": "پرونده مسابقات آزاد کشوری شطرنج در مرند بسته شد/تبریز بر سکوی نخست ایستاد"
     }
   ],
   "_join_button_cleanup_done": true,
   "_mistral_nemo_purge_v1": 1792089848,
   "_mistral_nemo_purge_v2": 1792091005,
   "_published_heads": [
-    {
-      "h": [
-        "تغر",
-        "تفق",
-        "تم",
-        "خرج",
-        "دستب",
-        "دفع",
-        "رب",
-        "ضمن",
-        "مرک",
-        "مسل",
-        "معدل",
-        "هدت",
-        "هن",
-        "کب",
-        "گفتگ"
-      ],
-      "t": 1798792519.7461443,
-      "title": "حمله نظامی آمریکا به کوبا و تغییر در معادلات سیاسی تیم ترامپ ⚡️ دونالد ترامپ، رئیس جمهور آمریکا، ضمن دفاع از حمله نظامی "
-    },
-    {
-      "h": [
-        "اتش",
-        "استفد",
-        "افرد",
-        "برخ",
-        "بز",
-        "تحل",
-        "درگر",
-        "دلل",
-        "شهر",
-        "غرمجز",
-        "مختلف",
-        "مد",
-        "نشن",
-        "هلند",
-        "پلس"
-      ],
-      "t": 1798792572.9300833,
-      "title": "درگیری پلیس و آتش نشانان با افراد به دلیل استفاده از مواد آتش زا در شهرهای هلند در شب سال نو ⚡️ پلیس و آتش نشانان هلند د"
-    },
     {
       "h": [
         "اغز",
@@ -5977,6 +5936,29 @@
       ],
       "t": 1798835709.623241,
       "title": "هشدار اهالی کشمیر پیش از ریزش مرگبار بهمن نادیده گرفته شد ⚡️ نیروهای امدادی در هند تاکنون موفق به یافتن پنج بازمانده و ب"
+    },
+    {
+      "h": [
+        "افزش",
+        "بختگ",
+        "بهمن",
+        "جن",
+        "حدث",
+        "دره",
+        "رزش",
+        "شمر",
+        "قربن",
+        "مفقد",
+        "نفر",
+        "هستند",
+        "همچن",
+        "هند",
+        "کشمر",
+        "گرز",
+        "یفت"
+      ],
+      "t": 1798839228.1515048,
+      "title": "افزایش شمار قربانیان ریزش بهمن در کشمیر هند به ۷۲ نفر ⚡️ شمار جان باختگان حادثه ریزش بهمن در دره گورز کشمیر هند به ۷۲ نف"
     }
   ],
   "_published_incidents": [
@@ -6209,55 +6191,6 @@
   ],
   "_published_incidents_v2": true,
   "_published_stories": [
-    {
-      "k": [
-        "ار",
-        "ارد",
-        "ارض",
-        "استدگ",
-        "اسلم",
-        "اقتدر",
-        "امر",
-        "امنت",
-        "انتقد",
-        "اند",
-        "بربر",
-        "برم",
-        "بشر",
-        "ترخ",
-        "تعن",
-        "تمدن",
-        "تممت",
-        "تنمند",
-        "تکد",
-        "جمهر",
-        "جنگ",
-        "حفظ",
-        "حقق",
-        "خرج",
-        "خزد",
-        "خند",
-        "درپ",
-        "دفع",
-        "سدعبس",
-        "سلط",
-        "عرقچ",
-        "عملکرد",
-        "قدرت",
-        "مدع",
-        "مستقل",
-        "مسر",
-        "ملد",
-        "نهد",
-        "ورن",
-        "وزر",
-        "پم",
-        "کشر"
-      ],
-      "s": "عراقچی",
-      "t": 1798707925.7553399,
-      "title": "عراقچی: ایران از دل ویرانه های جنگ با اقتدار برمی خیزد ⚡️ سیدعباس عراقچی، وزیر امور خارجه جمهوری اسلامی ایران، در پیام س"
-    },
     {
       "k": [
         "اثر",
@@ -8830,6 +8763,29 @@
       ],
       "t": 1798835709.6107652,
       "title": "هشدار اهالی کشمیر پیش از ریزش مرگبار بهمن نادیده گرفته شد ⚡️ نیروهای امدادی در هند تاکنون موفق به یافتن پنج بازمانده و ب"
+    },
+    {
+      "k": [
+        "افزش",
+        "بختگ",
+        "بهمن",
+        "جن",
+        "حدث",
+        "دره",
+        "رزش",
+        "شمر",
+        "قربن",
+        "مفقد",
+        "نفر",
+        "هستند",
+        "همچن",
+        "هند",
+        "کشمر",
+        "گرز",
+        "یفت"
+      ],
+      "t": 1798839228.1435065,
+      "title": "افزایش شمار قربانیان ریزش بهمن در کشمیر هند به ۷۲ نفر ⚡️ شمار جان باختگان حادثه ریزش بهمن در دره گورز کشمیر هند به ۷۲ نف"
     }
   ],
   "_telegram_errors": [
@@ -9443,7 +9399,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1798837318
+    "at": 1798839075
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -9458,13 +9414,13 @@
     "last_status": 402
   },
   "gemini:gemini-3.6-flash": {
-    "disabled_until": 1798838004,
-    "last_failure": 1798837404,
+    "disabled_until": 1798839803,
+    "last_failure": 1798839203,
     "last_status": 429
   },
   "gemini:gemini-3.8-flash": {
-    "disabled_until": 1798837999,
-    "last_failure": 1798837399,
+    "disabled_until": 1798839799,
+    "last_failure": 1798839199,
     "last_status": 429
   },
   "github:openai/gpt-4.1-mini": {
@@ -9487,10 +9443,9 @@
   },
   "groq:openai/gpt-oss-20b": {
     "daily_quota_rest": true,
-    "disabled_until": 1798837445.2095628,
     "last_failure": 1798833802,
-    "last_quality_failure": 1798819448,
-    "last_status": 429
+    "last_quality_failure": 1798839199,
+    "last_status": 422
   },
   "groq:qwen/qwen3-32b": {
     "disabled_until": 1792151656.0,
