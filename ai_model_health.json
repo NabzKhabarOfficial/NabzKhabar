@@ -1,30 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR GATE gemini/gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=15)",
-      "t": 1798758222
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1798758223
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1798758228
-    },
-    {
-      "e": "EDITOR BATCH groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1798758232
-    },
-    {
-      "e": "EDITOR BATCH: 2/2 via gemini/gemini-3.5-flash-lite",
-      "t": 1798758237
-    },
-    {
-      "e": "AI PACE: groq:openai/gpt-oss-20b held 6x",
-      "t": 1798758253
-    },
-    {
       "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
       "t": 1798760005
     },
@@ -159,32 +135,56 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 7x, groq:openai/gpt-oss-20b held 5x",
       "t": 1798769074
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
+      "t": 1798770790
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
+      "t": 1798770791
+    },
+    {
+      "e": "EDITOR GATE gemini/gemini-3.6-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
+      "t": 1798770791
+    },
+    {
+      "e": "EDITOR GATE gemini/gemini-3.8-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
+      "t": 1798770795
+    },
+    {
+      "e": "EDITOR BATCH: 2/2 via groq/openai/gpt-oss-120b",
+      "t": 1798770801
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 2x, groq:openai/gpt-oss-20b held 1x",
+      "t": 1798770843
     }
   ],
   "_ai_pace": {
     "gemini:gemini-3.1-flash-lite": {
       "day": "2026-12-31",
-      "n": 121
+      "n": 122
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-31",
-      "n": 207
+      "n": 209
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-31",
-      "n": 84
+      "n": 85
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-12-31",
-      "n": 86
+      "n": 87
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2027-01-01",
-      "n": 12
+      "n": 14
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2027-01-01",
-      "n": 12
+      "n": 14
     },
     "openrouter:*": {
       "day": "2026-12-31",
@@ -496,49 +496,49 @@
     "2027-01-01": {
       "gemini:gemini-3.1-flash-lite": {
         "429": 0,
-        "calls": 8,
-        "ok": 8,
+        "calls": 9,
+        "ok": 9,
         "other": 0
       },
       "gemini:gemini-3.5-flash-lite": {
         "429": 0,
-        "calls": 14,
-        "ok": 14,
+        "calls": 16,
+        "ok": 16,
         "other": 0
       },
       "gemini:gemini-3.6-flash": {
-        "429": 12,
-        "calls": 12,
+        "429": 13,
+        "calls": 13,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "ok": 0,
         "other": 0
       },
       "gemini:gemini-3.8-flash": {
-        "429": 9,
-        "calls": 9,
+        "429": 10,
+        "calls": 10,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "ok": 0,
         "other": 0
       },
       "groq:openai/gpt-oss-120b": {
         "429": 0,
-        "calls": 12,
+        "calls": 14,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 9,
-        "other": 3
+        "ok": 10,
+        "other": 4
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 12,
+        "calls": 14,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
         "ok": 7,
-        "other": 5
+        "other": 7
       },
       "mistral:open-mistral-nemo": {
         "429": 4,
-        "calls": 13,
+        "calls": 15,
         "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "ok": 9,
+        "ok": 11,
         "other": 0
       }
     }
@@ -1264,6 +1264,13 @@
       "t": 1798769073.0885627,
       "title": "دست کم ۶۰ کشته بر اثر سقوط بهمن در کشمیر",
       "urgent": false
+    },
+    {
+      "label": "نظامی",
+      "level": 5,
+      "t": 1798770840.3730989,
+      "title": "تکذیب حمله نظامی آمریکا به جنوب ایران از سوی سنتکام",
+      "urgent": false
     }
   ],
   "_digest_last_date": "2026-12-31",
@@ -1375,15 +1382,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=7 happened=True scope=world: حمله تروریستی و کشتار جمعی در ابعاد بزرگ بین‌المللی",
       "topic": "حادثه",
       "until": 1798839232.6878877
-    },
-    "v5|israeli drone strikes syrian passenger bus in north lebanon": {
-      "happened": true,
-      "ok": true,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=8 happened=True scope=world: حمله پهپادی اسرائیل به اتوبوس در لبنان در چارچوب جنگ منطقه‌ای",
-      "scope": "world",
-      "score": 8,
-      "topic": "نظامی",
-      "until": 1798769031.1414518
     },
     "v5|live: about 60 feared dead as avalanche hits india-administered kashmir": {
       "ok": true,
@@ -2978,6 +2976,12 @@
       "topic": "سیاست",
       "until": 1798779871.736827
     },
+    "v5|سنتکام حمله به جنوب ایران را تکذیب کرد": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=8 happened=True scope=world: US Central Command officially denies alleged attack",
+      "topic": "نظامی",
+      "until": 1798857201.6085153
+    },
     "v5|سنتکام مدعی توقیف چند صد میلیون دلار از ارز دیجیتال ایران شد": {
       "ok": true,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=7 happened=True scope=world: Official US military claim regarding seizure of Iranian financial assets.",
@@ -3692,6 +3696,12 @@
       "topic": "اقتصاد",
       "until": 1798788880.4618053
     },
+    "v5|نقل وانتقالات زمستانی تراکتور با 4 خروجی قطعی/ توافق قطعی 2 ستاره با پرسپولیس": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b batch score=2 happened=True scope=local: Football transfer news, not top‑tier",
+      "topic": "ورزش",
+      "until": 1798857201.619111
+    },
     "v5|نمادهای فرهنگی خارجی در سبد انتخاب نسل جدید؛ هویت ایرانی کجای ماجراست؟": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=2 happened=False scope=iran_national: مقاله تحلیلی و اجتماعی درباره هویت و نسل جدید.",
@@ -4328,6 +4338,12 @@
       "topic": "ورزش",
       "until": 1798815883.8887637
     },
+    "v5|گفتگو میان قطر و عربستان درباره کاهش تنش ها و تضمین آزادی دریانوردی": {
+      "ok": false,
+      "reason": "ai gemini/gemini-3.5-flash-lite score=6 happened=True scope=world: گفتگوی مقامات ارشد قطر و عربستان درباره کاهش تنش و دریانوردی",
+      "topic": "سیاست",
+      "until": 1798857200.0807478
+    },
     "v5|گوترش خواستار توقف درگیری و عقب نشینی اسرائیل از مناطق شمال خط آبی شد": {
       "ok": true,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: درخواست رسمی دبیرکل سازمان ملل برای عقب‌نشینی اسرائیل از خط آبی",
@@ -4513,15 +4529,6 @@
     }
   },
   "_event_judge_log": [
-    {
-      "head": "سقوط هواپیمای نظامی در اکوادور با کشته و مجروح شدن چند نفر ⚡️ وزارت دفاع ملی اکوادور سقوط این هواپیمای نظامی ر",
-      "id": "3b19a52204",
-      "match": "",
-      "model": "mistral/open-mistral-nemo",
-      "t": 1798695289,
-      "verdict": "new",
-      "why": "هواپیمای نظامی سقوط کرده در اکوادور"
-    },
     {
       "head": "ترامپ قانون ممنوعیت فروش خودروهای چینی در آمریکا تا سال ۲۰۴۲ را امضا کرد ⚡️ ترامپ قانون امنیت خودروهای متصل را",
       "id": "81ebf13381",
@@ -5060,16 +5067,18 @@
       "t": 1798769054,
       "verdict": "unconfirmed-repeat",
       "why": "سقوط بهمن کشمیر، تلفات مشابه، منطقه یکسان"
+    },
+    {
+      "head": "تکذیب حمله نظامی آمریکا به جنوب ایران از سوی سنتکام ⚡️ فرماندهی مرکزی ارتش آمریکا (سنتکام) با رد اخبار غیررسمی",
+      "id": "af090c02fe",
+      "match": "",
+      "model": "mistral/open-mistral-nemo",
+      "t": 1798770839,
+      "verdict": "new",
+      "why": "تکذیب حمله نظامی آمریکا به ایران، موضوع جدید و غیرمستقیم"
     }
   ],
   "_importance_rescue_log": [
-    {
-      "ai": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=local: بازدید وزیر از طرح‌های صنعتی استانی اهمیت ملی ندارد",
-      "rescued": false,
-      "rule": "below-event-threshold",
-      "t": 1798733085,
-      "title": "بازدید وزیر اقتصاد از فولاد بوتیای کرمان"
-    },
     {
       "ai": "ai gemini/gemini-3.1-flash-lite score=1 happened=True scope=local: Local municipal decision regarding street lighting in Rasht.",
       "rescued": false,
@@ -5622,54 +5631,19 @@
       "rule": "foreign-local-preselection",
       "t": 1798769014,
       "title": "گردان های سیدالشهدا: عراق سال جدید را بدون حضور نظامی آمریکا آغاز می کند"
+    },
+    {
+      "ai": "ai gemini/gemini-3.5-flash-lite score=6 happened=True scope=world: گفتگوی مقامات ارشد قطر و عربستان درباره کاهش تنش و دریانوردی",
+      "rescued": false,
+      "rule": "strict-source-below-importance(8<10)",
+      "t": 1798770800,
+      "title": "گفتگو میان قطر و عربستان درباره کاهش تنش ها و تضمین آزادی دریانوردی"
     }
   ],
   "_join_button_cleanup_done": true,
   "_mistral_nemo_purge_v1": 1792089848,
   "_mistral_nemo_purge_v2": 1792091005,
   "_published_heads": [
-    {
-      "h": [
-        "استقبل",
-        "اقدم",
-        "انکر",
-        "بررس",
-        "ترک",
-        "سفر",
-        "سمن",
-        "مثبت",
-        "وشنگتن",
-        "وکنش",
-        "کنر",
-        "کهش",
-        "گذشتن"
-      ],
-      "t": 1798725882.7296126,
-      "title": "واکنش مثبت آمریکا به کنار گذاشتن سامانه اس-۴۰۰ از سوی ترکیه ⚡️ سفیر آمریکا در ترکیه از اقدام آنکارا در کنار گذاشتن سامان"
-    },
-    {
-      "h": [
-        "احتمل",
-        "خرمن",
-        "خهد",
-        "دردنک",
-        "سرسر",
-        "سرگر",
-        "فرمنطق",
-        "مج",
-        "مجدد",
-        "مجرج",
-        "منجر",
-        "نسبت",
-        "هرگن",
-        "هشدر",
-        "وشنگتن",
-        "پسخ",
-        "گسترد"
-      ],
-      "t": 1798725908.737168,
-      "title": "هشدار مقام ایرانی به آمریکا: حمله مجدد به جنگی فرامنطقه ای منجر می شود ⚡️ یک مقام امنیتی ایران با هشدار نسبت به احتمال ا"
-    },
     {
       "h": [
         "اثر",
@@ -6167,6 +6141,23 @@
       ],
       "t": 1798769073.0749297,
       "title": "دست کم ۶۰ کشته بر اثر سقوط بهمن در کشمیر ⚡️ سقوط مهیب بهمن در روستایی دورافتاده در منطقه گورز کشمیر دست کم ۶۰ کشته برجای"
+    },
+    {
+      "h": [
+        "اخبر",
+        "انجم",
+        "تکذب",
+        "جنب",
+        "سنتکم",
+        "عمل",
+        "غررسم",
+        "فرمنده",
+        "مرکز",
+        "هرگن",
+        "پگ"
+      ],
+      "t": 1798770840.3445122,
+      "title": "تکذیب حمله نظامی آمریکا به جنوب ایران از سوی سنتکام ⚡️ فرماندهی مرکزی ارتش آمریکا (سنتکام) با رد اخبار غیررسمی انجام هرگ"
     }
   ],
   "_published_incidents": [
@@ -6437,42 +6428,29 @@
       "t": 1798769027.3288336,
       "title": "رهبر کره شمالی از موفقیت پدافند هوایی این کشور خبر داد ⚡️ رهبر کره شمالی از موفقیت یک سامانه پدافند هوایی بومی در انهدام",
       "toll": 0
+    },
+    {
+      "a": [
+        "اخبر",
+        "انجم",
+        "تکذب",
+        "سنتکم",
+        "عمل",
+        "غررسم",
+        "فرمنده",
+        "هرگن"
+      ],
+      "cities": [],
+      "kind": "attack",
+      "places": [],
+      "regions": [],
+      "t": 1798770840.3628006,
+      "title": "تکذیب حمله نظامی آمریکا به جنوب ایران از سوی سنتکام ⚡️ فرماندهی مرکزی ارتش آمریکا (سنتکام) با رد اخبار غیررسمی انجام هرگ",
+      "toll": 0
     }
   ],
   "_published_incidents_v2": true,
   "_published_stories": [
-    {
-      "k": [
-        "ارژنتن",
-        "الم",
-        "الملل",
-        "بزرگ",
-        "تحقق",
-        "ثبت",
-        "رشتر",
-        "زلزل",
-        "زمن",
-        "سعت",
-        "شل",
-        "علم",
-        "عمق",
-        "لرز",
-        "لرزند",
-        "مرز",
-        "مرکز",
-        "مقس",
-        "منطق",
-        "وقت",
-        "چهرشنب",
-        "کلمتر",
-        "کنن"
-      ],
-      "n": [
-        "249.7"
-      ],
-      "t": 1798639687.009886,
-      "title": "زلزله ۵.۸۱ ریشتری در مرز آرژانتین و شیلی ⚡️ زمین لرزه ای به بزرگی ۵.۸۱ در مقیاس ریشتر منطقه مرزی میان آرژانتین و شیلی را"
-    },
     {
       "k": [
         "اطلع",
@@ -9055,6 +9033,45 @@
       ],
       "t": 1798769073.0614133,
       "title": "دست کم ۶۰ کشته بر اثر سقوط بهمن در کشمیر ⚡️ سقوط مهیب بهمن در روستایی دورافتاده در منطقه گورز کشمیر دست کم ۶۰ کشته برجای"
+    },
+    {
+      "k": [
+        "اخبر",
+        "ار",
+        "ارتش",
+        "استندر",
+        "اسرل",
+        "امرک",
+        "انجم",
+        "انفجر",
+        "بن",
+        "بندرعبس",
+        "تد",
+        "تکذب",
+        "جنب",
+        "حمل",
+        "سرک",
+        "سلمت",
+        "سنتکم",
+        "صدر",
+        "عمل",
+        "غررسم",
+        "فردگ",
+        "فرمنده",
+        "فعلت",
+        "قشم",
+        "مرکز",
+        "مقم",
+        "منطق",
+        "نظم",
+        "هرمزگ",
+        "هرگن",
+        "همزم",
+        "وقع",
+        "پگ"
+      ],
+      "t": 1798770840.3338253,
+      "title": "تکذیب حمله نظامی آمریکا به جنوب ایران از سوی سنتکام ⚡️ فرماندهی مرکزی ارتش آمریکا (سنتکام) با رد اخبار غیررسمی انجام هرگ"
     }
   ],
   "_telegram_errors": [
@@ -9668,7 +9685,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1798768902
+    "at": 1798770713
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -9683,13 +9700,13 @@
     "last_status": 402
   },
   "gemini:gemini-3.6-flash": {
-    "disabled_until": 1798769605,
-    "last_failure": 1798769005,
+    "disabled_until": 1798771391,
+    "last_failure": 1798770791,
     "last_status": 429
   },
   "gemini:gemini-3.8-flash": {
-    "disabled_until": 1798769610,
-    "last_failure": 1798769010,
+    "disabled_until": 1798771395,
+    "last_failure": 1798770795,
     "last_status": 429
   },
   "github:openai/gpt-4.1-mini": {
@@ -9706,6 +9723,10 @@
   },
   "groq:openai/gpt-oss-120b": {
     "last_quality_failure": 1798763637,
+    "last_status": 422
+  },
+  "groq:openai/gpt-oss-20b": {
+    "last_quality_failure": 1798770807,
     "last_status": 422
   },
   "groq:qwen/qwen3-32b": {
