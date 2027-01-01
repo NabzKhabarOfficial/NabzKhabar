@@ -2,22 +2,6 @@
   "_ai_extra_log": [
     {
       "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1798760005
-    },
-    {
-      "e": "EDITOR GATE gemini/gemini-3.6-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
-      "t": 1798760005
-    },
-    {
-      "e": "EDITOR GATE gemini/gemini-3.8-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
-      "t": 1798760009
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1798760016
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
       "t": 1798760020
     },
     {
@@ -159,32 +143,48 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 2x, groq:openai/gpt-oss-20b held 1x",
       "t": 1798770843
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1798772600
+    },
+    {
+      "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1798772601
+    },
+    {
+      "e": "EDITOR BATCH: 5/5 via groq/openai/gpt-oss-20b",
+      "t": 1798772602
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 6x, groq:openai/gpt-oss-20b held 4x",
+      "t": 1798772651
     }
   ],
   "_ai_pace": {
     "gemini:gemini-3.1-flash-lite": {
       "day": "2026-12-31",
-      "n": 122
+      "n": 124
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2026-12-31",
-      "n": 209
+      "n": 211
     },
     "gemini:gemini-3.6-flash": {
       "day": "2026-12-31",
-      "n": 85
+      "n": 88
     },
     "gemini:gemini-3.8-flash": {
       "day": "2026-12-31",
-      "n": 87
+      "n": 89
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2027-01-01",
-      "n": 14
+      "n": 16
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2027-01-01",
-      "n": 14
+      "n": 16
     },
     "openrouter:*": {
       "day": "2026-12-31",
@@ -496,61 +496,54 @@
     "2027-01-01": {
       "gemini:gemini-3.1-flash-lite": {
         "429": 0,
-        "calls": 9,
-        "ok": 9,
+        "calls": 11,
+        "ok": 11,
         "other": 0
       },
       "gemini:gemini-3.5-flash-lite": {
         "429": 0,
-        "calls": 16,
-        "ok": 16,
+        "calls": 18,
+        "ok": 18,
         "other": 0
       },
       "gemini:gemini-3.6-flash": {
-        "429": 13,
-        "calls": 13,
+        "429": 15,
+        "calls": 15,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "ok": 0,
         "other": 0
       },
       "gemini:gemini-3.8-flash": {
-        "429": 10,
-        "calls": 10,
+        "429": 12,
+        "calls": 12,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "ok": 0,
         "other": 0
       },
       "groq:openai/gpt-oss-120b": {
         "429": 0,
-        "calls": 14,
+        "calls": 16,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 10,
+        "ok": 12,
         "other": 4
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 14,
+        "calls": 16,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 7,
+        "ok": 9,
         "other": 7
       },
       "mistral:open-mistral-nemo": {
-        "429": 4,
-        "calls": 15,
+        "429": 5,
+        "calls": 18,
         "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "ok": 11,
+        "ok": 13,
         "other": 0
       }
     }
   },
   "_daily_items": [
-    {
-      "label": "موضع‌گیری",
-      "level": 4,
-      "t": 1798598044.8304577,
-      "title": "یمن خواستار تخلیه بنادر سعودی شد",
-      "urgent": false
-    },
     {
       "label": "موضع‌گیری",
       "level": 4,
@@ -1271,6 +1264,13 @@
       "t": 1798770840.3730989,
       "title": "تکذیب حمله نظامی آمریکا به جنوب ایران از سوی سنتکام",
       "urgent": false
+    },
+    {
+      "label": "نظامی",
+      "level": 5,
+      "t": 1798772626.7182956,
+      "title": "اذعان ترامپ به کشته شدن ۱۸ نظامی آمریکایی در جنگ با ایران",
+      "urgent": false
     }
   ],
   "_digest_last_date": "2026-12-31",
@@ -1479,6 +1479,12 @@
       "topic": "سیاست",
       "until": 1798797889.6362455
     },
+    "v5|tornado hits la as powerful storm upends california new year celebrations": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: تورنادو در لس‌آنجلس، بدون گزارش جان‌فروشی",
+      "topic": "آب و هوا",
+      "until": 1798859000.6202962
+    },
     "v5|tour bus crash in turkey kills at least 23": {
       "ok": true,
       "reason": "ai gemini/gemini-3.1-flash-lite score=7 happened=True scope=world: Major accident with more than 10 fatalities is world news.",
@@ -1490,6 +1496,12 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=8 happened=True scope=world: توقیف قانونی و امضای لایحه توسط رئیس‌جمهور آمریکا.",
       "topic": "قضایی",
       "until": 1798783457.3838444
+    },
+    "v5|trump triggers cold war-era anti-communist law to target ties to cuba": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=8 happened=True scope=world: US law applied to Cuba ties.",
+      "topic": "سیاست",
+      "until": 1798859002.448001
     },
     "v5|u.s. airlines ask trump not to impose tariffs on brazilian jets": {
       "ok": false,
@@ -1515,11 +1527,11 @@
       "topic": "جامعه",
       "until": 1798790636.4251497
     },
-    "v5|«روزی که موشک ها فرود آمدند»؛ روایت نیویورک تایمز از جنایت مدرسه میناب": {
-      "ok": true,
-      "reason": "ai groq/openai/gpt-oss-120b score=8 happened=True scope=iran_national: School attack kills children, national security impact",
-      "topic": "حادثه",
-      "until": 1798770818.902128
+    "v5|«رژیم چنج» واقعی در ایران یا در ساختار سیاسی آمریکا؟": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=2 happened=False scope=local: Speculative question, no event.",
+      "topic": "سیاست",
+      "until": 1798859002.4770334
     },
     "v5|آتش سوزی 2 نفتکش در تنگه هرمز/ نیروی دریایی ارتش: هیچ قدرتی نمی تواند امنیت دریانوردی را در منطقه نادیده بگیرد": {
       "ok": true,
@@ -1574,12 +1586,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=local: آمادگی شبکه ارتباطی کرمان برای سالگرد سلیمانی خبری استانی است",
       "topic": "جامعه",
       "until": 1798846416.431763
-    },
-    "v5|آمریکا از کنار گذاشتن سامانه اس-۴۰۰ توسط ترکیه استقبال کرد": {
-      "ok": true,
-      "reason": "ai groq/openai/gpt-oss-20b batch score=8 happened=True scope=world: US welcomes Turkey's S-400 removal.",
-      "topic": "سیاست",
-      "until": 1798770821.8816595
     },
     "v5|آمریکا با حمله به کوبا در پی احیای هیمنه پوشالی خویش است": {
       "ok": false,
@@ -1646,12 +1652,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=5 happened=False scope=world: تحلیل و گمانه‌زنی درباره بحران سیاسی و اعتراضات در اسرائیل.",
       "topic": "سیاست",
       "until": 1798815897.2694645
-    },
-    "v5|آیزنکوت به شکست در تحقق اهداف جنگ غزه اذعان کرد/تدوین دکترین امنیتی جدید رژیم اسرائیل": {
-      "ok": true,
-      "reason": "ai groq/openai/gpt-oss-20b batch score=8 happened=True scope=world: PM acknowledges Gaza war failure, new doctrine.",
-      "topic": "سیاست",
-      "until": 1798770821.8682566
     },
     "v5|ائتلاف تحت رهبری عربستان: انصارالله با یک موشک بالستیک، یک برج تجاری در پایتخت ریاض را هدف قرار داد/ گزارشی از خسارت یا تلفات جانی منتشر نشده": {
       "ok": true,
@@ -1859,12 +1859,6 @@
       "reason": "ai gemini/gemini-3.1-flash-lite score=2 happened=True scope=local: Celebrity social media post regarding a personal tribute is not news.",
       "topic": "جامعه",
       "until": 1798835641.8708498
-    },
-    "v5|استونی وجود هر گونه برنامه در ناتو برای حمله به روسیه را رد کرد": {
-      "ok": true,
-      "reason": "ai groq/openai/gpt-oss-20b batch score=8 happened=True scope=world: Official statement denies NATO attack plans.",
-      "topic": "سیاست",
-      "until": 1798770821.8544693
     },
     "v5|اسلام آباد: در یک عملیات علیه عناصر گروه تروریستی تحریک طالبان پاکستان، ۲۲ تروریست کشته و ۵ تن از نیرو های امنیتی کشته شدند": {
       "ok": true,
@@ -2406,6 +2400,12 @@
       "topic": "جامعه",
       "until": 1798833863.3212736
     },
+    "v5|ثبت بین المللی ۶ گونه جدید زعفران؛ شناسایی تنوع ژنتیکی از زاگرس تا البرز": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: Scientific discovery, limited immediate impact",
+      "topic": "اقتصاد",
+      "until": 1798858999.25939
+    },
     "v5|ثبت لحظه انفجار بمب هیدروژنی چین از فضا": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=False scope=world: Historical speculation about a 60-year-old archival image.",
@@ -2645,6 +2645,12 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=5 happened=True scope=world: اظهارنظر رئیس‌جمهور کوبا درباره مذاکره با آمریکا",
       "topic": "سیاست",
       "until": 1798837446.4028285
+    },
+    "v5|دیشب و بامداد امروز هیچ حمله ای به فرودگاه بندرعباس صورت نگرفته": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=2 happened=False scope=local: Denial of attack, no event.",
+      "topic": "سیاست",
+      "until": 1798859002.4573104
     },
     "v5|رئیس جمهور رشت را به مقصد تهران ترک کرد": {
       "ok": false,
@@ -2909,6 +2915,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=False scope=world: Speculative analysis about future oil prices, not a concrete event.",
       "topic": "اقتصاد",
       "until": 1798830213.2283356
+    },
+    "v5|سرپرست جدید نمایندگی آمریکا در سازمان ملل متحد: حامی سرسخت ترامپ با کارنامه جنجالی در آژانس حفاظت از محیط زیست": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=world: US UN envoy appointment, limited immediate international impact",
+      "topic": "سیاست",
+      "until": 1798859000.070843
     },
     "v5|سرگردانی صدها مسافر آمریکایی در فرودگاه هاوانا در پی لغو پروازها": {
       "ok": false,
@@ -3239,12 +3251,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=3 happened=True scope=world: انتقاد یک نماینده کنگره، اظهارنظر سیاسی بدون تصمیم قطعی.",
       "topic": "سیاست",
       "until": 1798788878.6174986
-    },
-    "v5|عوامل خطر سکته مغزی چیست؟": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=False scope=iran_national: General health stats, no concrete event",
-      "topic": "سلامت",
-      "until": 1798770819.8451004
     },
     "v5|عکس روز ناسا از آتش بازی با موشک ها!": {
       "ok": false,
@@ -3594,6 +3600,12 @@
       "topic": "نظامی",
       "until": 1798810480.2778962
     },
+    "v5|ممنونم ای انقلابی انگلیسی/ امام شهید را مسئول کشتار دی ماه معرفی کرده و پیش از شهادت، ترورش کرده بود": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=2 happened=False scope=local: Political statement, no event.",
+      "topic": "سیاست",
+      "until": 1798859002.4384243
+    },
     "v5|منابع قانونی توسعه صنایع دریایی پس از ۱۳ سال توقف دوباره فعال شد": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=True scope=iran_national: Routine administrative update on industrial funding mechanisms.",
@@ -3731,6 +3743,12 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=local: جشنواره محلی گل نرگس در روستایی در مازندران اهمیتی ملی ندارد.",
       "topic": "جامعه",
       "until": 1798837458.6317694
+    },
+    "v5|نوری: کاهش احتمال تهاجم کامل نظامی علیه کوبا به معنای کنار گذاشتن سیاست فشار و تهدید نیست": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=2 happened=False scope=local: Opinion, no event.",
+      "topic": "سیاست",
+      "until": 1798859002.4673417
     },
     "v5|نیم فصل کم گل لیگ برتر فوتبال ایران با رقابت داغ مدعیان/ پرسپولیس در صدر بردها؛ سپاهان بهترین در خط حمله": {
       "ok": false,
@@ -4492,22 +4510,14 @@
       "reason": "content_duplicate",
       "until": 1798787045.939031
     },
-    "us strikes on cuba: trump sets his sights on regime change": {
-      "at": 1798745725.1230788,
-      "reason": "final_guard:headline-body-gap",
-      "until": 1798767325.1230788
+    "trump triggers cold war-era anti-communist law to target ties to cuba": {
+      "at": 1798772651.6740818,
+      "reason": "final_guard:old-event",
+      "until": 1798794251.6740818
     },
     "اصابت پرتابه ناشناس به یک نفتکش نزدیک سواحل عمان": {
       "reason": "content_duplicate",
       "until": 1798788837.5157192
-    },
-    "ترامپ: در جنگ با ایران ۱۸ نظامی آمریکایی کشته شدند": {
-      "reason": "content_duplicate",
-      "until": 1798770882.1961522
-    },
-    "ترامپ: هنوز درباره ایران تصمیم نگرفته ام": {
-      "reason": "content_duplicate",
-      "until": 1798769199.7195418
     },
     "سازمان عملیات تجارت دریایی انگلیس: یک نفتکش در شمال صحار در آب های عمان با اصابت یک پرتابه منفجر شد": {
       "reason": "content_duplicate",
@@ -4518,10 +4528,6 @@
       "reason": "final_guard:dangling-lead",
       "until": 1798778851.709119
     },
-    "عربستان ۲۰۶ حمله هوایی در یمن انجام داده است": {
-      "reason": "content_duplicate",
-      "until": 1798767272.4450247
-    },
     "نیوزنیشن به نقل از منبعی در سنتکام، حمله آمریکا به ایران را تکذیب کرد/ العربیه از قول مقام آمریکایی: هیچ حمله ای به ایران انجام نداده ایم/ استانداری هرمزگان: هیچ اصابتی در بندرعباس": {
       "at": 1798767260.090219,
       "reason": "final_guard:media-source",
@@ -4529,15 +4535,6 @@
     }
   },
   "_event_judge_log": [
-    {
-      "head": "ترامپ قانون ممنوعیت فروش خودروهای چینی در آمریکا تا سال ۲۰۴۲ را امضا کرد ⚡️ ترامپ قانون امنیت خودروهای متصل را",
-      "id": "81ebf13381",
-      "match": "",
-      "model": "mistral/open-mistral-nemo",
-      "t": 1798695314,
-      "verdict": "new",
-      "why": "موضوع جدید: سیاست آمریکا و ممنوعیت خودروهای چینی"
-    },
     {
       "head": "امضای قانون ممنوعیت شرط بندی روی جنگ و مرگ توسط ترامپ ⚡️ دونالد ترامپ رئیس جمهور آمریکا قانون جدیدی را امضا کر",
       "id": "6f91a80a23",
@@ -5076,30 +5073,18 @@
       "t": 1798770839,
       "verdict": "new",
       "why": "تکذیب حمله نظامی آمریکا به ایران، موضوع جدید و غیرمستقیم"
+    },
+    {
+      "head": "اذعان ترامپ به کشته شدن ۱۸ نظامی آمریکایی در جنگ با ایران ⚡️ دونالد ترامپ، رئیس جمهور آمریکا، با اذعان به کشته",
+      "id": "72d600bfea",
+      "match": "",
+      "model": "mistral/open-mistral-nemo",
+      "t": 1798772625,
+      "verdict": "new",
+      "why": "جنگ با ایران و اعتراف ترامپ به کشته‌شدگان جدید"
     }
   ],
   "_importance_rescue_log": [
-    {
-      "ai": "ai gemini/gemini-3.1-flash-lite score=1 happened=True scope=local: Local municipal decision regarding street lighting in Rasht.",
-      "rescued": false,
-      "rule": "local-routine-low-value",
-      "t": 1798733095,
-      "title": "شوقی: کاهش ۵۰ درصدی روشنایی پارک ها و معابر رشت در دستور کار قرار گرفت"
-    },
-    {
-      "ai": "ai gemini/gemini-3.8-flash score=2 happened=False scope=iran_national: اظهارات آماری مشاور در بنیاد شهید فاقد ارزش خبری فوری",
-      "rescued": false,
-      "rule": "strict-source-below-importance(9<10)",
-      "t": 1798734859,
-      "title": "۳ هزار و ۷۰۰ کودک ایرانی در جریان حملات آمریکا یتیم شدند"
-    },
-    {
-      "ai": "ai gemini/gemini-3.8-flash score=2 happened=True scope=local: سفر استانی روتین رئیس‌جمهور و فاقد تصمیم کلان ملی",
-      "rescued": false,
-      "rule": "routine-statement",
-      "t": 1798734863,
-      "title": "سفر رئیس جمهور به استان گیلان"
-    },
     {
       "ai": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=local: مصدومیت بازیکن ورزشی رویداد مهمی در سطح ملی یا جهانی نیست.",
       "rescued": false,
@@ -5638,6 +5623,27 @@
       "rule": "strict-source-below-importance(8<10)",
       "t": 1798770800,
       "title": "گفتگو میان قطر و عربستان درباره کاهش تنش ها و تضمین آزادی دریانوردی"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: Scientific discovery, limited immediate impact",
+      "rescued": false,
+      "rule": "strict-source-below-importance(7<10)",
+      "t": 1798772599,
+      "title": "ثبت بین المللی ۶ گونه جدید زعفران؛ شناسایی تنوع ژنتیکی از زاگرس تا البرز"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=world: US UN envoy appointment, limited immediate international impact",
+      "rescued": false,
+      "rule": "strict-source-below-importance(7<10)",
+      "t": 1798772600,
+      "title": "سرپرست جدید نمایندگی آمریکا در سازمان ملل متحد: حامی سرسخت ترامپ با کارنامه جنجالی در آژانس حفاظت از محیط زیست"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: تورنادو در لس‌آنجلس، بدون گزارش جان‌فروشی",
+      "rescued": false,
+      "rule": "final-scope-preselection",
+      "t": 1798772600,
+      "title": "Tornado hits LA as powerful storm upends California New Year celebrations"
     }
   ],
   "_join_button_cleanup_done": true,
@@ -6451,46 +6457,6 @@
   ],
   "_published_incidents_v2": true,
   "_published_stories": [
-    {
-      "k": [
-        "اطلع",
-        "اظهر",
-        "اقدم",
-        "الم",
-        "الملل",
-        "امرک",
-        "انگلس",
-        "برلن",
-        "تن",
-        "جمهر",
-        "حقق",
-        "حمت",
-        "حمل",
-        "خبر",
-        "دلت",
-        "رس",
-        "سخنگ",
-        "سزگر",
-        "عدم",
-        "فرنس",
-        "لندن",
-        "مبن",
-        "مجد",
-        "مطرح",
-        "مغر",
-        "نخست",
-        "نشست",
-        "نظر",
-        "نظم",
-        "نقض",
-        "وزر",
-        "چرچب",
-        "کب"
-      ],
-      "s": "سخنگوی آلمان",
-      "t": 1798641374.9863214,
-      "title": "سخنگوی آلمان: حمله آمریکا به کوبا مغایر حقوق بین الملل است ⚡️ سخنگوی دولت آلمان در نشست خبری برلین اعلام کرد که بر اساس "
-    },
     {
       "k": [
         "احسس",
@@ -9072,6 +9038,33 @@
       ],
       "t": 1798770840.3338253,
       "title": "تکذیب حمله نظامی آمریکا به جنوب ایران از سوی سنتکام ⚡️ فرماندهی مرکزی ارتش آمریکا (سنتکام) با رد اخبار غیررسمی انجام هرگ"
+    },
+    {
+      "k": [
+        "ادع",
+        "اذع",
+        "ار",
+        "اظهر",
+        "امرک",
+        "ترمپ",
+        "تعدد",
+        "تلف",
+        "جمهر",
+        "جنگ",
+        "دنلد",
+        "رس",
+        "صده",
+        "مقس",
+        "نر",
+        "نظم",
+        "هزر",
+        "ونزل",
+        "پرز",
+        "کشت",
+        "کمتر"
+      ],
+      "t": 1798772626.70867,
+      "title": "اذعان ترامپ به کشته شدن ۱۸ نظامی آمریکایی در جنگ با ایران ⚡️ دونالد ترامپ، رئیس جمهور آمریکا، با اذعان به کشته شدن ۱۸ نی"
     }
   ],
   "_telegram_errors": [
@@ -9685,7 +9678,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1798770713
+    "at": 1798772520
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -9700,13 +9693,13 @@
     "last_status": 402
   },
   "gemini:gemini-3.6-flash": {
-    "disabled_until": 1798771391,
-    "last_failure": 1798770791,
+    "disabled_until": 1798773229,
+    "last_failure": 1798772629,
     "last_status": 429
   },
   "gemini:gemini-3.8-flash": {
-    "disabled_until": 1798771395,
-    "last_failure": 1798770795,
+    "disabled_until": 1798773218,
+    "last_failure": 1798772618,
     "last_status": 429
   },
   "github:openai/gpt-4.1-mini": {
