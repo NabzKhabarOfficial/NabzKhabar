@@ -1,30 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR BATCH gemini/gemini-3.6-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
-      "t": 1798889846
-    },
-    {
-      "e": "EDITOR BATCH gemini/gemini-3.5-flash-lite: no usable verdict",
-      "t": 1798889851
-    },
-    {
-      "e": "EDITOR BATCH: no verdict for 8 stories",
-      "t": 1798889851
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1798889851
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1798889851
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1798889854
-    },
-    {
       "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
       "t": 1798889854
     },
@@ -159,32 +135,56 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 3x, groq:openai/gpt-oss-20b held 3x",
       "t": 1798893550
+    },
+    {
+      "e": "EDITOR GATE gemini/gemini-3.8-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
+      "t": 1798895218
+    },
+    {
+      "e": "EDITOR GATE gemini/gemini-3.6-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
+      "t": 1798895222
+    },
+    {
+      "e": "EDITOR BATCH: 8/8 via gemini/gemini-3.5-flash-lite",
+      "t": 1798895254
+    },
+    {
+      "e": "EDITOR BATCH gemini/gemini-3.5-flash-lite: HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"statu",
+      "t": 1798895255
+    },
+    {
+      "e": "EDITOR BATCH: 5/5 via gemini/gemini-3.1-flash-lite",
+      "t": 1798895259
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 1x",
+      "t": 1798895313
     }
   ],
   "_ai_pace": {
     "gemini:gemini-3.1-flash-lite": {
       "day": "2027-01-02",
-      "n": 47
+      "n": 53
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2027-01-02",
-      "n": 77
+      "n": 83
     },
     "gemini:gemini-3.6-flash": {
       "day": "2027-01-02",
-      "n": 33
+      "n": 34
     },
     "gemini:gemini-3.8-flash": {
       "day": "2027-01-02",
-      "n": 33
+      "n": 34
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2027-01-02",
-      "n": 52
+      "n": 54
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2027-01-02",
-      "n": 52
+      "n": 53
     },
     "openrouter:*": {
       "day": "2027-01-02",
@@ -497,28 +497,28 @@
     "2027-01-02": {
       "gemini:gemini-3.1-flash-lite": {
         "429": 0,
-        "calls": 95,
-        "ok": 95,
+        "calls": 101,
+        "ok": 101,
         "other": 0
       },
       "gemini:gemini-3.5-flash-lite": {
         "429": 0,
-        "calls": 166,
+        "calls": 172,
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 160,
-        "other": 6
+        "ok": 165,
+        "other": 7
       },
       "gemini:gemini-3.6-flash": {
-        "429": 30,
-        "calls": 40,
+        "429": 31,
+        "calls": 41,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
         "ok": 3,
         "other": 7
       },
       "gemini:gemini-3.8-flash": {
-        "429": 33,
-        "calls": 47,
+        "429": 34,
+        "calls": 48,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
         "ok": 5,
@@ -526,18 +526,18 @@
       },
       "groq:openai/gpt-oss-120b": {
         "429": 2,
-        "calls": 52,
+        "calls": 54,
         "last_429": "{\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m2z997apea7tvg54y2e1wwnw` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need ",
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 33,
+        "ok": 35,
         "other": 17
       },
       "groq:openai/gpt-oss-20b": {
         "429": 1,
-        "calls": 52,
+        "calls": 53,
         "last_429": "{\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m2z997apea7tvg54y2e1wwnw` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need m",
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 25,
+        "ok": 26,
         "other": 26
       },
       "mistral:ministral-8b-latest": {
@@ -548,10 +548,10 @@
         "other": 0
       },
       "mistral:open-mistral-nemo": {
-        "429": 46,
-        "calls": 134,
+        "429": 49,
+        "calls": 141,
         "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "ok": 88,
+        "ok": 92,
         "other": 0
       },
       "openrouter:google/gemma-4-26b-a4b-it:free": {
@@ -597,20 +597,6 @@
     }
   },
   "_daily_items": [
-    {
-      "label": "اقتصاد",
-      "level": 4,
-      "t": 1798722296.6498678,
-      "title": "انعکاس هزینه های جنگ علیه ایران در گرانی جشن سال نو در آمریکا",
-      "urgent": false
-    },
-    {
-      "label": "سیاست",
-      "level": 5,
-      "t": 1798722307.4354897,
-      "title": "درخواست وزیر دفاع پیشین اسرائیل برای حمله فوری به ایران",
-      "urgent": false
-    },
     {
       "label": "موضع‌گیری",
       "level": 4,
@@ -1387,6 +1373,20 @@
       "t": 1798893496.156161,
       "title": "تکرار حمله به تاسیسات هسته ای نطنز",
       "urgent": false
+    },
+    {
+      "label": "نظامی",
+      "level": 5,
+      "t": 1798895269.625652,
+      "title": "شلیک ۱۰۰ موشک به اسرائیل در کمتر از ۲۴ ساعت",
+      "urgent": false
+    },
+    {
+      "label": "نظامی",
+      "level": 5,
+      "t": 1798895287.4905775,
+      "title": "حمله به مجتمع صنعتی ماموت در هشتگرد با دهها کشته و مجروح",
+      "urgent": false
     }
   ],
   "_digest_last_date": "2027-01-01",
@@ -1802,12 +1802,6 @@
       "topic": "نظامی",
       "until": 1798969044.7753775
     },
-    "v5|احیای ترورهای هدفمند در دولت جدید اسرائیل/نماینده مجلس: راهبردهای جدید ایران متناسب با ترورها تعیین می شود": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=False scope=iran_national: Routine political rhetoric and speculation by a member of parliament.",
-      "topic": "سیاست",
-      "until": 1798900456.4786081
-    },
     "v5|احیای شاهکار مهندسی زیرزمینی در زاهدان؛ افتتاح قنات «حاجی آباد روغنی» با مشارکت بنیاد هاسب": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite score=2 happened=True scope=local: افتتاح یک قنات محلی در زاهدان اهمیت ملی یا بین‌المللی ندارد.",
@@ -1838,12 +1832,6 @@
       "topic": "سیاست",
       "until": 1798907649.6744208
     },
-    "v5|ادعای ارتش اسرائیل درباره ترور دو عضو عملیاتی حماس": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.1-flash-lite batch score=7 happened=True scope=world: Official military report of targeted killings in an active war zone.",
-      "topic": "نظامی",
-      "until": 1798900452.3852854
-    },
     "v5|ادعای اکسیوس: بر اساس اطلاعات محرمانه کوبا در حال توسعه توانمندی های نظامی خود در حوزه پهپادها و تقویت روابط امنیتی با دشمنان آمریکا بوده تا برای احتمال اقدام نظامی واشنگتن آماده ش": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite score=3 happened=True scope=world: گزارش اطلاعاتی درباره کوبا فاقد تاثیر مستقیم و فوری بر ایران است.",
@@ -1862,23 +1850,11 @@
       "topic": "نظامی",
       "until": 1798932876.7041986
     },
-    "v5|ادعای ترامپ: می توانم جنگ با ایران را صرفاً از طریق حملات هوایی و بدون اعزام نیروی زمینی به پایان برسانم؟ باید ببینیم چه اتفاقی می افتد؛ وقتی تصمیم بگیرم، این تصمیمی جدی و قطعی خوا": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: Official statement by a head of state regarding war strategy.",
-      "topic": "سیاست",
-      "until": 1798900452.3710103
-    },
     "v5|ادعای نیویورک پست: ترامپ تصمیم به ازسرگیری عملیات نظامی علیه ایران گرفته اما زمان احتمالی حملات هنوز مشخص نیست/ ادعای اکسیوس: ترامپ در تماس با امیر قطر، با لحنی تند درباره ایران صح": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-20b batch score=1 happened=False scope=world: Unverified claim about US military action",
       "topic": "سیاست",
       "until": 1798925594.56757
-    },
-    "v5|ادعای هاآرتص: برخلاف دولت قبلی، دولت جدید اسرائیل اشتیاق چندانی به ایده ازسرگیری جنگ علیه ایران ندارد / رئیس شورای امنیت ملی اسرائیل پس از بازگشت به اسرائیل، کابینه را در جریان جزئ": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=False scope=world: Speculative analysis based on media claims, not an official decision.",
-      "topic": "سیاست",
-      "until": 1798900452.3025806
     },
     "v5|ادعای والتز: ایران به دنبال ترور ترامپ، روبیو، ونس و هگزت است": {
       "ok": true,
@@ -2114,12 +2090,6 @@
       "topic": "اقتصاد",
       "until": 1798979815.6494975
     },
-    "v5|افزایش شمار شهدای حملات روز جمعه رژیم صهیونیستی به غزه به ۱۸ نفر": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: Significant casualty count in an active regional war zone.",
-      "topic": "حادثه",
-      "until": 1798900456.5180566
-    },
     "v5|الحشد الشعبی عراق مراسم سالروز شهادت فرماندهان پیروزی را به تعویق انداخت": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=local: لغو مراسم سالگرد در عراق خبر درجه یک محسوب نمی‌شود.",
@@ -2137,6 +2107,12 @@
       "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: بیانیه سیاسی بدون تصمیم یا اقدام ملموس",
       "topic": "سیاست",
       "until": 1798968996.317827
+    },
+    "v5|امام جمعه تبریز: شهید جلیلی سیاست را جز در پرتو اخلاق، ایمان و تعهد معنا نمی کرد": {
+      "ok": false,
+      "reason": "ai gemini/gemini-3.1-flash-lite score=1 happened=True scope=local: Routine remarks by a local official regarding a past figure.",
+      "topic": "سیاست",
+      "until": 1798981644.2686605
     },
     "v5|اماکن ورزشی فارس تعطیل شد": {
       "ok": false,
@@ -2156,12 +2132,6 @@
       "topic": "آب و هوا",
       "until": 1798909395.8176496
     },
-    "v5|امدادرسانی نیروهای راهداری آذربایجان شرقی به ۷۵ خودروی گرفتار در برف و کولاک": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: محلی، فقط امداد خودروهای گرفتار در برف",
-      "topic": "آب و هوا",
-      "until": 1798900447.2413347
-    },
     "v5|امدادگر اهل سنت جمعیت هلال احمر سیستان و بلوچستان در حمله دشمن به شهادت رسید": {
       "ok": true,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=7 happened=True scope=iran_national: Death of a citizen in a military attack on Iranian soil.",
@@ -2173,12 +2143,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=iran_national: مجروح شدن امدادگر در جریان حملات نظامی.",
       "topic": "حادثه",
       "until": 1798963672.7398455
-    },
-    "v5|امکان حمله مجدد آمریکا به روایت سخنگوی سپاه/ سردار محبی: توان جنگ جدید ندارند/به دنبال واسطه برای مذاکره هستند": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=False scope=iran_national: Routine rhetoric and opinion from a military official.",
-      "topic": "سیاست",
-      "until": 1798900452.355637
     },
     "v5|انتقال تجهیزات نظامی تهاجمی برای احتمال دور دوم حملات به کوبا": {
       "ok": true,
@@ -2312,17 +2276,17 @@
       "topic": "اقتصاد",
       "until": 1798959978.7426882
     },
+    "v5|اکسپلوسیو مدیا، با ویدئوی لگویی تازه: این فقط شروع ماجراست!": {
+      "ok": false,
+      "reason": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=local: انتشار ویدئوی طنز و غیرمهم توسط یک گروه هنری",
+      "topic": "جامعه",
+      "until": 1798981636.4614942
+    },
     "v5|ایران پس از حمله آمریکا و اسرائیل به خاک کشور به کدام اهداف حمله کرد؟": {
       "ok": true,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=8 happened=True scope=world: انتشار فهرست اهداف استراتژیک مورد حمله موشکی سپاه",
       "topic": "نظامی",
       "until": 1798979830.1742618
-    },
-    "v5|ایرانداک میزبان هفتمین کنفرانس بین المللی «شهر هوشمند و هوش مصنوعی ایران»": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.1-flash-lite batch score=1 happened=False scope=iran_national: Announcement of a routine academic and scientific conference.",
-      "topic": "فناوری",
-      "until": 1798900456.5278254
     },
     "v5|ایرنا نوشت: صداهای مجدد ناشی از انفجار و شلیک پدافند شنیده شد/ همزمان صداهایی نیز در بندرعباس، تبریز و کرمانشاه شنیده شده": {
       "ok": true,
@@ -2401,6 +2365,12 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=8 happened=True scope=iran_national: تمدید بسته بودن آسمان کشور تصمیمی حکومتی با پیامدهای سراسری است.",
       "topic": "نظامی",
       "until": 1798936522.7071335
+    },
+    "v5|بسیج همه ظرفیت های وزارت ارتباطات برای حفظ پایداری ارتباطات و تداوم خدمت رسانی به مردم": {
+      "ok": false,
+      "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=False scope=iran_national: دستور وزیر برای حفظ ارتباطات، اقدام اداری روتین است",
+      "topic": "فناوری",
+      "until": 1798981632.4234273
     },
     "v5|بعثت ۳۰۷؛ مردم بام ایران خیابان را رها نخواهند کرد": {
       "ok": false,
@@ -3017,6 +2987,12 @@
       "topic": "نظامی",
       "until": 1798947234.2761502
     },
+    "v5|حمله آمریکا و اسرائیل به گذرگاه مرزی شلمچه": {
+      "ok": true,
+      "reason": "ai gemini/gemini-3.1-flash-lite batch score=9 happened=True scope=world: Military strike on a major international border crossing during regional conflict.",
+      "topic": "نظامی",
+      "until": 1798981659.5566263
+    },
     "v5|حمله به برخی از پایگاه های بسیج مردمی عراق": {
       "ok": true,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=world: حمله به پایگاه‌های نظامی در منطقه جنگی، رویداد مهم جهانی است.",
@@ -3028,6 +3004,18 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=9 happened=True scope=iran_national: Official report of an attack on a strategic nuclear facility.",
       "topic": "نظامی",
       "until": 1798978153.920383
+    },
+    "v5|حمله به سفارتخانه های آمریکا و انگلیس در قلب بغداد": {
+      "ok": true,
+      "reason": "ai gemini/gemini-3.5-flash-lite batch score=9 happened=True scope=world: حمله پهپادی به سفارت آمریکا در بغداد",
+      "topic": "نظامی",
+      "until": 1798981654.182852
+    },
+    "v5|حمله به مجتمع صنعتی ماموت / شهادت حدود ۵۰ نفر از کارگران و کارکنان": {
+      "ok": true,
+      "reason": "ai gemini/gemini-3.5-flash-lite batch score=9 happened=True scope=iran_national: حمله نظامی با تلفات انسانی انبوه در هشتگرد",
+      "topic": "حادثه",
+      "until": 1798981654.204854
     },
     "v5|حمله به محدوده ای خارج از شهر قم تأیید شد": {
       "ok": true,
@@ -3058,6 +3046,18 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: حمله نظامی به خاک یک کشور توسط بیانیه رسمی تایید شد.",
       "topic": "نظامی",
       "until": 1798940236.6610112
+    },
+    "v5|حمله به گمرک تجاری گذرگاه زمینی شلمچه میان استان های خوزستان و بصره": {
+      "ok": true,
+      "reason": "ai gemini/gemini-3.5-flash-lite batch score=8 happened=True scope=iran_national: حمله نظامی به گذرگاه مرزی مهم شلمچه",
+      "topic": "نظامی",
+      "until": 1798981654.22683
+    },
+    "v5|حمله به ۴ مجتمع پتروشیمی در آبادان و ماهشهر / آتش سوزی در تأسیسات پتروشیمی در حال مهار است": {
+      "ok": true,
+      "reason": "ai gemini/gemini-3.5-flash-lite batch score=9 happened=True scope=iran_national: حمله نظامی به تاسیسات پتروشیمی حیاتی در آبادان و ماهشهر",
+      "topic": "نظامی",
+      "until": 1798981654.1940267
     },
     "v5|حمله بیش از ۲۷ استان و مناطق مسکونی": {
       "ok": true,
@@ -3094,6 +3094,12 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=8 happened=True scope=iran_national: حمله نظامی به شیراز با تلفات انسانی بالا.",
       "topic": "حادثه",
       "until": 1798952789.0578687
+    },
+    "v5|حمله دشمن به درمانگاه چابهار": {
+      "ok": true,
+      "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=iran_national: Mass casualty attack on Iranian soil constitutes major national security news.",
+      "topic": "نظامی",
+      "until": 1798981659.5348427
     },
     "v5|حمله دشمن به پتروشیمی شازند هشت شهید و مجروح داشت": {
       "ok": true,
@@ -3161,12 +3167,6 @@
       "topic": "نظامی",
       "until": 1798947241.9751518
     },
-    "v5|حکمرانی داده مبنا در وزارت نفت وارد مرحله اجرا شد": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=False scope=iran_national: Routine administrative program and internal ministry project announcement.",
-      "topic": "فناوری",
-      "until": 1798900456.4886985
-    },
     "v5|خبرگزاری رسمی یمن: جنگنده های عربستان در بامداد امروز (جمعه) در سه نوبت یک ساختمان مسکونی در استان عمران را بمباران کردند / این حمله تاکنونی ۲۸ شهید و زخمی برجای گذاشته / در حمله ب": {
       "ok": true,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: Mass casualty attack in a regional war zone.",
@@ -3208,6 +3208,12 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=8 happened=True scope=iran_national: حمله نظامی به مراکز دانشگاهی در چندین شهر.",
       "topic": "نظامی",
       "until": 1798963672.7534766
+    },
+    "v5|دانشگاهیان دانشگاه شیراز خواستار پیگیری بین المللی حمله به مرکز تحقیقاتی این دانشگاه شدند": {
+      "ok": false,
+      "reason": "ai gemini/gemini-3.5-flash-lite batch score=2 happened=False scope=local: بیانیه و درخواست دانشگاهیان بدون تصمیم اجرایی",
+      "topic": "سیاست",
+      "until": 1798981654.2159846
     },
     "v5|دبیر دیپلماتیک گاردین: حمله به قبرس": {
       "ok": true,
@@ -3311,6 +3317,12 @@
       "topic": "قضایی",
       "until": 1798905843.7589245
     },
+    "v5|رسانه های رژیم صهیونیستی: از روز گذشته تاکنون حدود ۱۰۰ موشک به سمت اسرائیل شلیک شده/ این رقم ۲۰ درصد بیشتر از جنگ قبلی است، در حالی که هنوز حتی ۲۴ ساعت هم از آغاز حملات نگذشته": {
+      "ok": true,
+      "reason": "ai gemini/gemini-3.5-flash-lite batch score=9 happened=True scope=world: شلیک ۱۰۰ موشک به اسرائیل و تشدید جنگ منطقه‌ای",
+      "topic": "نظامی",
+      "until": 1798981654.1713436
+    },
     "v5|رسانه های غربی: حمله علیه سفارت آمریکا در کویت": {
       "ok": true,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=8 happened=True scope=world: حمله پهپادی به سفارت آمریکا در کویت در منطقه جنگی.",
@@ -3358,12 +3370,6 @@
       "reason": "ai groq/openai/gpt-oss-120b batch score=2 happened=True scope=local: UK energy price rise, not major Iran‑related event",
       "topic": "اقتصاد",
       "until": 1798905844.760358
-    },
-    "v5|روسیه ۵ هزار و ۷۲۶ بار آتش بس سال نو را نقض کرد / ثبت ۴ هزار و ۶۸۱ حمله پهپادی در یک شبانه روز": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: Major military escalation and violation of a ceasefire with casualties.",
-      "topic": "نظامی",
-      "until": 1798900452.3325977
     },
     "v5|روش های کاهش استرس در شرایط جنگی و بمباران": {
       "ok": false,
@@ -3460,6 +3466,12 @@
       "reason": "ai gemini/gemini-3.6-flash score=2 happened=False scope=iran_national: سخنان عمومی و کلی مسئول سپاه بدون رویداد یا تصمیم جدید",
       "topic": "نظامی",
       "until": 1798913009.8551528
+    },
+    "v5|سردار نجات: امنیت پایتخت مطلوب و عادی است/رزمندگان پاسخ محکم و دندان شکنی به دشمن می دهند": {
+      "ok": false,
+      "reason": "ai gemini/gemini-3.5-flash-lite score=3 happened=True scope=iran_national: اظهارات مقام نظامی درباره امنیت پایتخت و تهدید دشمن",
+      "topic": "نظامی",
+      "until": 1798981630.192854
     },
     "v5|سرمایه گذاری بازنشستگان تأمین اجتماعی در صنعت طلا و برق": {
       "ok": false,
@@ -3695,6 +3707,12 @@
       "topic": "حادثه",
       "until": 1798974375.1498835
     },
+    "v5|شهادت دو رزمنده دزفولی در حمله امروز به خرمشهر": {
+      "ok": true,
+      "reason": "ai gemini/gemini-3.1-flash-lite batch score=7 happened=True scope=iran_national: Casualties resulting from military attacks on Iranian territory are national security news.",
+      "topic": "نظامی",
+      "until": 1798981659.5674727
+    },
     "v5|شهادت و زخمی شدن نیروهای امنیتی و غیرنظامی عراقی در حملات": {
       "ok": false,
       "reason": "ai gemini/gemini-3.8-flash batch score=5 happened=True scope=world: حملات پراکنده در عراق با آمار نامشخص تلفات.",
@@ -3724,6 +3742,12 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=8 happened=True scope=world: بیانیه رهبر اکثریت سنا برای پایان جنگ با ایران",
       "topic": "سیاست",
       "until": 1798936543.4894922
+    },
+    "v5|شوک جنگ ضدایرانی آمریکا به بازارهای جهانی / نفت به سوی ۱۰۰ دلار خیز برداشت / بیت کوین عقب نشست": {
+      "ok": true,
+      "reason": "ai gemini/gemini-3.5-flash-lite batch score=8 happened=True scope=world: شوک بزرگ به بازارهای جهانی نفت و رمزارز",
+      "topic": "اقتصاد",
+      "until": 1798981654.2485688
     },
     "v5|صداوسیما: حمله به یک درمانگاه در بندر چابهار/ ۷ شهروند به شهادت رسیدند": {
       "ok": true,
@@ -3862,6 +3886,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: Major economic decision by a regional power.",
       "topic": "اقتصاد",
       "until": 1798914854.77676
+    },
+    "v5|عربستان: در پی اصابت ترکش های ناشی از رهگیری دو موشک ایرانی، ۱۲ نفر کشته و ۱۳ نفر زخمی شدند": {
+      "ok": true,
+      "reason": "ai gemini/gemini-3.5-flash-lite batch score=9 happened=True scope=world: تلفات انسانی بالا ناشی از اصابت موشک در ریاض",
+      "topic": "حادثه",
+      "until": 1798981654.237788
     },
     "v5|عضو ارشد کنگره آمریکا: دموکرات ها طرح پایان جنگ در ایران را پیش می برند": {
       "ok": true,
@@ -4037,11 +4067,11 @@
       "topic": "نظامی",
       "until": 1798947234.3140254
     },
-    "v5|قهرمانی سپاهان در لیگ برتر ووشو زنان؛ دانشگاه آزاد اسلامی دوم شد": {
+    "v5|ققنوس ایران نابود شدنی نیست": {
       "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: National women's wushu league result, low impact",
-      "topic": "ورزش",
-      "until": 1798900446.083973
+      "reason": "ai gemini/gemini-3.5-flash-lite score=1 happened=False scope=iran_national: شعار سیاسی، احساسی و فاقد ارزش خبری درجه یک است.",
+      "topic": "سیاست",
+      "until": 1798981640.091444
     },
     "v5|قهرمانی سپاهان در لیگ ووشو زنان/ حسرت دانشگاه آزاد": {
       "ok": false,
@@ -4274,12 +4304,6 @@
       "topic": "قضایی",
       "until": 1798970776.6850977
     },
-    "v5|معاون وزیر ورزش: مالیات از قهرمانان کسر نشد": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Routine tax clarification for athletes, no major impact",
-      "topic": "ورزش",
-      "until": 1798900446.565342
-    },
     "v5|مفقودی یک بالگرد در مناطق صعب العبور مهریز": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=5 happened=True scope=iran_national: گزارش مفقود شدن بالگرد در مناطق صعب العبور مهریز.",
@@ -4435,12 +4459,6 @@
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=iran_national: نیاز به ۱۰۰ تیم سیار خون‌گیری",
       "topic": "سلامت",
       "until": 1798940217.6165788
-    },
-    "v5|نیجریه سفیر خود در سازمان ملل را پس از محکومیت تجاوز نظامی آمریکا علیه کوبا فراخواند": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.1-flash-lite batch score=7 happened=True scope=world: Official government decision to recall a UN ambassador.",
-      "topic": "سیاست",
-      "until": 1798900452.312918
     },
     "v5|نیروهای پلیس راهور در آماده باش ۱۰۰ درصدی هستند/ترافیک نیمه سنگین در خروجی های تهران": {
       "ok": false,
@@ -4664,23 +4682,11 @@
       "topic": "سیاست",
       "until": 1798965388.1997845
     },
-    "v5|پاسخ رئیس کل بانک مرکزی به وزیر خزانه داری آمریکا": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.1-flash-lite batch score=7 happened=True scope=iran_national: Official response by Central Bank head regarding international economic sanctions/policy.",
-      "topic": "اقتصاد",
-      "until": 1798900456.4984992
-    },
     "v5|پاسدار زنجانی در پی حمله آمریکایی - صهیونیستی به شهادت رسید": {
       "ok": true,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=7 happened=True scope=iran_national: Death of a military official in a hostile attack.",
       "topic": "نظامی",
       "until": 1798965384.351545
-    },
-    "v5|پاکستان و هند فهرست تأسیسات و مراکز هسته ای خود را مبادله کردند": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.1-flash-lite batch score=5 happened=True scope=world: Routine annual diplomatic exchange between two nuclear-armed nations.",
-      "topic": "سیاست",
-      "until": 1798900456.5083628
     },
     "v5|پای یک پلتفرم مشاوره سرمایه گذاری به ورزش قهرمانی ایران باز شد": {
       "ok": false,
@@ -4712,11 +4718,23 @@
       "topic": "حادثه",
       "until": 1798967212.3506017
     },
+    "v5|پتروشیمی های شازند، آبادان و ماهشهر هدف حمله قرار گرفتند؛ سپاه: پاسخ در راه است": {
+      "ok": true,
+      "reason": "ai gemini/gemini-3.1-flash-lite batch score=9 happened=True scope=world: Major military escalation targeting critical energy infrastructure in a regional war.",
+      "topic": "نظامی",
+      "until": 1798981659.545795
+    },
     "v5|پرونده مسابقات آزاد کشوری شطرنج در مرند بسته شد/تبریز بر سکوی نخست ایستاد": {
       "ok": false,
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: Local chess tournament concluded in Marand.",
       "topic": "ورزش",
       "until": 1798925593.0088904
+    },
+    "v5|پشتوانه ۱۰۰ هزار تنی ذخایر مرغ در شرایط جنگی/ تولید از تقاضا پیشی گرفت": {
+      "ok": false,
+      "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=True scope=iran_national: Routine official report on supply levels; lacks immediate national crisis impact.",
+      "topic": "اقتصاد",
+      "until": 1798981659.5233247
     },
     "v5|پل میان گذر دریاچه ارومیه در پی حمله دشمن آمریکایی - صهیونیستی آسیب دید": {
       "ok": true,
@@ -4789,12 +4807,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=7 happened=True scope=iran_national: تعطیلی کتابخانه ملی در پی تجاوز نظامی آمریکا و اسرائیل",
       "topic": "حادثه",
       "until": 1798938224.4113603
-    },
-    "v5|کد اضطراری هواپیمای آمریکا در نزدیکی عمان؛ سرنوشت هواپیما نامعلوم است": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.1-flash-lite batch score=6 happened=True scope=world: Emergency signal from a military aircraft in a sensitive region.",
-      "topic": "حادثه",
-      "until": 1798900452.3227603
     },
     "v5|کدام دانشگاه های کشور هدف حمله قرار گرفت؟": {
       "ok": true,
@@ -4873,12 +4885,6 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=9 happened=True scope=world: حمله نظامی و درگیری در منطقه جنگی گزارش شده است.",
       "topic": "نظامی",
       "until": 1798940236.6504881
-    },
-    "v5|گزارش ها از تلاش های دیپلماتیک تازه برای شکستن بن بست مذاکرات ایران و آمریکا ؛ امارات می گوید دیپلماسی همچنان بهترین راه است": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=world: Official announcement of high-level regional diplomatic meetings regarding Iran.",
-      "topic": "سیاست",
-      "until": 1798900456.5374687
     },
     "v5|گزافه گویی ترامپ: اگر ایران زیرساخت های انرژی منطقه را هدف قرار دهد، زیرساخت های خودش نابود خواهند شد/ تسنیم: انفجار در پتروشیمی سنندج/ فارس: برخی منابع از ترورهای هدفمند در تهران": {
       "ok": true,
@@ -4969,12 +4975,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=local: رویداد فرهنگی محلی و شهرستانی است و ارزش خبری ملی یا بین‌المللی ندارد.",
       "topic": "جامعه",
       "until": 1798922057.647465
-    },
-    "v5|۳ کشته و ده ها زخمی در حوادثِ شب سال نو در اروپا": {
-      "ok": true,
-      "reason": "ai gemini/gemini-3.1-flash-lite batch score=5 happened=True scope=world: Minor casualties from New Year incidents; lacks major strategic impact.",
-      "topic": "حادثه",
-      "until": 1798900452.345713
     },
     "v5|۳مصدوم حادثه رانندگی محور زاهدان – بم": {
       "ok": false,
@@ -5068,6 +5068,10 @@
       "reason": "content_duplicate",
       "until": 1798900681.4827566
     },
+    "حمله به سفارتخانه های آمریکا و انگلیس در قلب بغداد": {
+      "reason": "content_duplicate",
+      "until": 1798916903.5294492
+    },
     "حمله به پالایشگاه آبادان صحت ندارد": {
       "reason": "content_duplicate",
       "until": 1798913482.7899966
@@ -5079,6 +5083,10 @@
     "حمله به پتروشیمی بندر امام و کارون در ماهشهر": {
       "reason": "content_duplicate",
       "until": 1798915059.2332687
+    },
+    "حمله به ۴ مجتمع پتروشیمی در آبادان و ماهشهر / آتش سوزی در تأسیسات پتروشیمی در حال مهار است": {
+      "reason": "content_duplicate",
+      "until": 1798916913.0587456
     },
     "حمله موشکی به معدن مس خاتون آباد و کارخانه تیتانیوم کهنوج در کرمان/نقاطی در اطراف دزفول هم هدف قرار گرفت": {
       "reason": "content_duplicate",
@@ -5131,24 +5139,6 @@
     }
   },
   "_event_judge_log": [
-    {
-      "head": "عربستان برنامه قرض ۶۷ میلیارد دلاری برای سال ۲۰۲۷ را تصویب کرد ⚡️ وزارت دارایی عربستان طرح استقراض ۶۷ میلیارد ",
-      "id": "926310d6b0",
-      "match": "",
-      "model": "mistral/open-mistral-nemo",
-      "t": 1798829231,
-      "verdict": "new",
-      "why": "قرض جدید عربستان برای سال ۲۰۲۷، موضوع جدید"
-    },
-    {
-      "head": "انتشار نخستین تصاویر از پهپادهای انفجاری کوبا ⚡️ رسانه های حاضر در کوبا با بازدید از مناطق هدف قرار گرفته در ح",
-      "id": "7785aa42c9",
-      "match": "حمله نظامی آمریکا به کوبا و تغییر در معادلات سیاسی تیم ترامپ",
-      "model": "gemini/gemini-3.1-flash-lite",
-      "t": 1798829262,
-      "verdict": "update",
-      "why": "Provides new visual details regarding the previously reported US-Cuba military conflict."
-    },
     {
       "head": "حملات اسرائیل در غزه ۱۸ کشته برجای گذاشت ⚡️ مقامات بهداشتی اعلام کردند در پی حملات اسرائیل به غزه ۱۸ نفر کشته ",
       "id": "b25d39c766",
@@ -5672,44 +5662,27 @@
       "t": 1798893494,
       "verdict": "new",
       "why": "نovo ataque nuclear diferente dos anteriores"
+    },
+    {
+      "head": "شلیک ۱۰۰ موشک به اسرائیل در کمتر از ۲۴ ساعت ⚡️ رسانه های اسرائیل اعلام کردند که از روز گذشته تاکنون حدود ۱۰۰ م",
+      "id": "cfb52f0cc9",
+      "match": "",
+      "model": "mistral/open-mistral-nemo",
+      "t": 1798895268,
+      "verdict": "new",
+      "why": "موشکی جدید به اسرائیل در ۲۴ ساعت اخیر"
+    },
+    {
+      "head": "حمله به مجتمع صنعتی ماموت در هشتگرد با دهها کشته و مجروح ⚡️ حمله به کارخانه پیلسان در مجتمع صنعتی ماموت واقع د",
+      "id": "dc555ca207",
+      "match": "",
+      "model": "mistral/open-mistral-nemo",
+      "t": 1798895286,
+      "verdict": "new",
+      "why": "مجتمع صنعتی ماموت در هشتگرد، استان البرز؛ جدید"
     }
   ],
   "_importance_rescue_log": [
-    {
-      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: رویه عادی بورس، خبر کم‌اهمیت اقتصادی",
-      "rescued": false,
-      "rule": "strict-source-below-importance(7<10)",
-      "t": 1798868169,
-      "title": "فعالیت بورس ها امروز برقرار است"
-    },
-    {
-      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: اعلام برگزاری کلاس‌های مجازی دانشگاه شریف",
-      "rescued": false,
-      "rule": "below-event-threshold",
-      "t": 1798868170,
-      "title": "کلاس های مجازی شریف به صورت مجازی برقرار است"
-    },
-    {
-      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=iran_national: بیان درباره مسابقات آینده",
-      "rescued": false,
-      "rule": "below-event-threshold",
-      "t": 1798868170,
-      "title": "فرزام: مسابقات کسب سهمیه روئینگ را از دست ندادیم/ کار ما برای المپیک سخت است"
-    },
-    {
-      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=local: مدارس همدان به صورت آنلاین فعالیت می‌کنند",
-      "rescued": false,
-      "rule": "routine-metaphorical-topic",
-      "t": 1798868171,
-      "title": "مدارس و مراکز آموزشی همدان غیرحضوری شد"
-    },
-    {
-      "ai": "ai gemini/gemini-3.1-flash-lite score=1 happened=True scope=local: خبر محلی و عادی درباره فعالیت میادین میوه و تره‌بار مشهد",
-      "rescued": false,
-      "rule": "no-concrete-event",
-      "t": 1798868180,
-      "title": "میادین میوه و تره بار مشهد امروز باز و فعال هستند"
-    },
     {
       "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=iran_national: Large snow clearing, routine operation, no major impact",
       "rescued": false,
@@ -6234,46 +6207,47 @@
       "rule": "strict-source-below-importance(7<10)",
       "t": 1798893424,
       "title": "مدارس یزد غیرحضوری شد"
+    },
+    {
+      "ai": "ai gemini/gemini-3.5-flash-lite score=3 happened=True scope=iran_national: اظهارات مقام نظامی درباره امنیت پایتخت و تهدید دشمن",
+      "rescued": false,
+      "rule": "below-event-threshold",
+      "t": 1798895230,
+      "title": "سردار نجات: امنیت پایتخت مطلوب و عادی است/رزمندگان پاسخ محکم و دندان شکنی به دشمن می دهند"
+    },
+    {
+      "ai": "ai gemini/gemini-3.5-flash-lite score=2 happened=False scope=iran_national: دستور وزیر برای حفظ ارتباطات، اقدام اداری روتین است",
+      "rescued": false,
+      "rule": "strict-source-below-importance(7<10)",
+      "t": 1798895232,
+      "title": "بسیج همه ظرفیت های وزارت ارتباطات برای حفظ پایداری ارتباطات و تداوم خدمت رسانی به مردم"
+    },
+    {
+      "ai": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=local: انتشار ویدئوی طنز و غیرمهم توسط یک گروه هنری",
+      "rescued": false,
+      "rule": "strict-source-below-importance(8<10)",
+      "t": 1798895236,
+      "title": "اکسپلوسیو مدیا، با ویدئوی لگویی تازه: این فقط شروع ماجراست!"
+    },
+    {
+      "ai": "ai gemini/gemini-3.5-flash-lite score=1 happened=False scope=iran_national: شعار سیاسی، احساسی و فاقد ارزش خبری درجه یک است.",
+      "rescued": false,
+      "rule": "no-concrete-event",
+      "t": 1798895240,
+      "title": "ققنوس ایران نابود شدنی نیست"
+    },
+    {
+      "ai": "ai gemini/gemini-3.1-flash-lite score=1 happened=True scope=local: Routine remarks by a local official regarding a past figure.",
+      "rescued": false,
+      "rule": "local-routine-low-value",
+      "t": 1798895244,
+      "title": "امام جمعه تبریز: شهید جلیلی سیاست را جز در پرتو اخلاق، ایمان و تعهد معنا نمی کرد"
     }
   ],
   "_join_button_cleanup_done": true,
   "_mistral_nemo_purge_v1": 1792089848,
   "_mistral_nemo_purge_v2": 1792091005,
   "_published_heads": [
-    {
-      "h": [
-        "ارض",
-        "اشغل",
-        "اژر",
-        "خطر",
-        "درمدن",
-        "درمدند",
-        "شمل",
-        "شند",
-        "صد",
-        "قدس",
-        "متعدد",
-        "مرکز",
-        "هشدر"
-      ],
-      "t": 1798851862.2766318,
-      "title": "به صدا درآمدن آژیر خطر و شنیده شدن صدای انفجار در تل آویو و قدس ⚡️ آژیرهای هشدار در مناطق مرکزی و شمالی اراضی اشغالی به "
-    },
-    {
-      "h": [
-        "بست",
-        "بغدد",
-        "تعطل",
-        "حرم",
-        "زمن",
-        "سفرت",
-        "شهر",
-        "فردگ",
-        "فرز"
-      ],
-      "t": 1798851901.3222384,
-      "title": "تعطیلی حریم هوایی بغداد در پی حمله به سفارت آمریکا ⚡️ حریم هوایی بر فراز فرودگاه بین المللی بغداد هم زمان با حمله به سفا"
-    },
     {
       "h": [
         "شلک",
@@ -6804,64 +6778,44 @@
       ],
       "t": 1798893496.1341836,
       "title": "تکرار حمله به تاسیسات هسته ای نطنز ⚡️ مجتمع غنی سازی شهید احمدی روشن (نطنز) در دومین روز سال جدید میلادی مورد حمله قرار "
+    },
+    {
+      "h": [
+        "تکنن",
+        "سعت",
+        "شلک",
+        "مشک",
+        "کمتر",
+        "گذشت"
+      ],
+      "t": 1798895269.6042867,
+      "title": "شلیک ۱۰۰ موشک به اسرائیل در کمتر از ۲۴ ساعت ⚡️ رسانه های اسرائیل اعلام کردند که از روز گذشته تاکنون حدود ۱۰۰ موشک به سمت"
+    },
+    {
+      "h": [
+        "است",
+        "البرز",
+        "دهه",
+        "شهدت",
+        "صنعت",
+        "مجتمع",
+        "مجرح",
+        "مجرحت",
+        "ممت",
+        "منجر",
+        "نزدک",
+        "نفر",
+        "هشتگرد",
+        "وقع",
+        "پلس",
+        "کرخن",
+        "کرکن"
+      ],
+      "t": 1798895287.468542,
+      "title": "حمله به مجتمع صنعتی ماموت در هشتگرد با دهها کشته و مجروح ⚡️ حمله به کارخانه پیلسان در مجتمع صنعتی ماموت واقع در هشتگرد ا"
     }
   ],
   "_published_incidents": [
-    {
-      "a": [
-        "اخر",
-        "انتشر",
-        "بزدد",
-        "تصر",
-        "حضر",
-        "منتشر",
-        "نخستن"
-      ],
-      "cities": [],
-      "kind": "attack",
-      "places": [],
-      "regions": [],
-      "t": 1798829269.7783377,
-      "title": "انتشار نخستین تصاویر از پهپادهای انفجاری کوبا ⚡️ رسانه های حاضر در کوبا با بازدید از مناطق هدف قرار گرفته در حمله اخیر آ",
-      "toll": 0
-    },
-    {
-      "a": [
-        "برج",
-        "بهدشت"
-      ],
-      "cities": [
-        "غزه"
-      ],
-      "kind": "attack",
-      "places": [
-        "غزه"
-      ],
-      "regions": [
-        "gaza"
-      ],
-      "t": 1798829297.8202329,
-      "title": "حملات اسرائیل در غزه ۱۸ کشته برجای گذاشت ⚡️ مقامات بهداشتی اعلام کردند در پی حملات اسرائیل به غزه ۱۸ نفر کشته شدند.",
-      "toll": 18
-    },
-    {
-      "a": [
-        "امدد",
-        "تحت",
-        "درم",
-        "نرک",
-        "هستند",
-        "ورج",
-        "کمن"
-      ],
-      "cities": [],
-      "kind": "attack",
-      "places": [],
-      "regions": [],
-      "t": 1798830290.3794813,
-      "title": "انفجار کامیون در نیویورک دست کم سه زخمی بر جا گذاشت ⚡️ انفجار یک کامیون در محله ایست ویریج نیویورک دست کم سه زخمی بر جا ",
-      "toll": 0
-    },
     {
       "a": [
         "اهدف",
@@ -7461,36 +7415,46 @@
       "t": 1798893496.1453333,
       "title": "تکرار حمله به تاسیسات هسته ای نطنز ⚡️ مجتمع غنی سازی شهید احمدی روشن (نطنز) در دومین روز سال جدید میلادی مورد حمله قرار ",
       "toll": 0
+    },
+    {
+      "a": [
+        "تکنن",
+        "شلک"
+      ],
+      "cities": [],
+      "kind": "attack",
+      "places": [],
+      "regions": [],
+      "t": 1798895269.6150343,
+      "title": "شلیک ۱۰۰ موشک به اسرائیل در کمتر از ۲۴ ساعت ⚡️ رسانه های اسرائیل اعلام کردند که از روز گذشته تاکنون حدود ۱۰۰ موشک به سمت",
+      "toll": 0
+    },
+    {
+      "a": [
+        "البرز",
+        "دهه",
+        "صنعت",
+        "مجتمع",
+        "مجرحت",
+        "ممت",
+        "منجر",
+        "هشتگرد",
+        "وقع",
+        "پلس",
+        "کرخن",
+        "کرکن"
+      ],
+      "cities": [],
+      "kind": "attack",
+      "places": [],
+      "regions": [],
+      "t": 1798895287.4796798,
+      "title": "حمله به مجتمع صنعتی ماموت در هشتگرد با دهها کشته و مجروح ⚡️ حمله به کارخانه پیلسان در مجتمع صنعتی ماموت واقع در هشتگرد ا",
+      "toll": 0
     }
   ],
   "_published_incidents_v2": true,
   "_published_stories": [
-    {
-      "k": [
-        "ارپ",
-        "انرژ",
-        "ببرد",
-        "بحر",
-        "بد",
-        "برق",
-        "بلترن",
-        "تلد",
-        "خرشد",
-        "درن",
-        "رسد",
-        "رکردشکن",
-        "زمن",
-        "سطح",
-        "قمت",
-        "منبع",
-        "منطق",
-        "نتنست",
-        "وبستگ",
-        "گز"
-      ],
-      "t": 1798765453.3537755,
-      "title": "قیمت برق در اروپا به بالاترین سطح از زمان بحران انرژی ۲۰۲۲ رسید ⚡️ قیمت برق در اروپا در پایان سال ۲۰۲۶ به بالاترین سطح ا"
-    },
     {
       "k": [
         "اصبت",
@@ -10018,6 +9982,59 @@
       ],
       "t": 1798893496.1229553,
       "title": "تکرار حمله به تاسیسات هسته ای نطنز ⚡️ مجتمع غنی سازی شهید احمدی روشن (نطنز) در دومین روز سال جدید میلادی مورد حمله قرار "
+    },
+    {
+      "k": [
+        "اسرل",
+        "تکنن",
+        "رسن",
+        "سعت",
+        "شلک",
+        "مشک",
+        "کمتر",
+        "گذشت"
+      ],
+      "t": 1798895269.582795,
+      "title": "شلیک ۱۰۰ موشک به اسرائیل در کمتر از ۲۴ ساعت ⚡️ رسانه های اسرائیل اعلام کردند که از روز گذشته تاکنون حدود ۱۰۰ موشک به سمت"
+    },
+    {
+      "k": [
+        "اخر",
+        "ار",
+        "است",
+        "البرز",
+        "بخش",
+        "تجر",
+        "تلد",
+        "جر",
+        "حمل",
+        "خدر",
+        "خسرت",
+        "دهه",
+        "شهدت",
+        "صنعت",
+        "قطب",
+        "مجتمع",
+        "مجرح",
+        "مجرحت",
+        "ممت",
+        "منجر",
+        "نزدک",
+        "نفر",
+        "هدف",
+        "هشتگرد",
+        "ورد",
+        "وقع",
+        "پلس",
+        "کرخن",
+        "کرکن",
+        "کشت"
+      ],
+      "n": [
+        "150"
+      ],
+      "t": 1798895287.4572372,
+      "title": "حمله به مجتمع صنعتی ماموت در هشتگرد با دهها کشته و مجروح ⚡️ حمله به کارخانه پیلسان در مجتمع صنعتی ماموت واقع در هشتگرد ا"
     }
   ],
   "_telegram_errors": [
@@ -10631,7 +10648,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1798893112
+    "at": 1798894915
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -10645,24 +10662,20 @@
     "last_failure": 1791935762,
     "last_status": 402
   },
-  "gemini:gemini-3.1-flash-lite": {
-    "last_quality_failure": 1798893508,
-    "last_status": 422
-  },
   "gemini:gemini-3.5-flash-lite": {
-    "disabled_until": 1798893783.0,
-    "last_failure": 1798893483,
+    "disabled_until": 1798895555.0,
+    "last_failure": 1798895255,
     "last_status": 503
   },
   "gemini:gemini-3.6-flash": {
-    "disabled_until": 1798894006,
-    "last_failure": 1798893406,
+    "disabled_until": 1798895822,
+    "last_failure": 1798895222,
     "last_status": 429
   },
   "gemini:gemini-3.8-flash": {
-    "disabled_until": 1798893706.0,
-    "last_failure": 1798893406,
-    "last_status": 599
+    "disabled_until": 1798895818,
+    "last_failure": 1798895218,
+    "last_status": 429
   },
   "github:openai/gpt-4.1-mini": {
     "disabled_until": 1791937176.0,
