@@ -1,6 +1,18 @@
 {
   "_ai_extra_log": [
     {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 11x, groq:openai/gpt-oss-20b held 11x",
+      "t": 1798891910
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
+      "t": 1798893391
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m2z997apea7tvg54y2e1wwnw` service tier `on_demand` on requests pe",
+      "t": 1798893391
+    },
+    {
       "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m2z997apea7tvg54y2e1wwnw` service tier `on_demand` on requests per",
       "t": 1798893391
     },
@@ -125,58 +137,46 @@
       "t": 1798897134
     },
     {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
-      "t": 1798898792
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
-      "t": 1798898793
-    },
-    {
       "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m2z997apea7tvg54y2e1wwnw` service tier `on_demand` on requests pe",
-      "t": 1798898807
+      "t": 1798899307
     },
     {
       "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m2z997apea7tvg54y2e1wwnw` service tier `on_demand` on requests per",
-      "t": 1798898807
+      "t": 1798899307
     },
     {
-      "e": "EDITOR GATE gemini/gemini-3.6-flash: HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"statu",
-      "t": 1798898810
+      "e": "EDITOR GATE gemini/gemini-3.8-flash: HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"statu",
+      "t": 1798899309
     },
     {
-      "e": "EDITOR GATE gemini/gemini-3.8-flash: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: ",
-      "t": 1798898812
+      "e": "EDITOR GATE gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=15)",
+      "t": 1798899335
     },
     {
       "e": "EDITOR BATCH: 8/8 via gemini/gemini-3.5-flash-lite",
-      "t": 1798898836
+      "t": 1798899358
     },
     {
-      "e": "EDITOR BATCH: 5/5 via gemini/gemini-3.5-flash-lite",
-      "t": 1798898839
-    },
-    {
-      "e": "AI PACE: groq:openai/gpt-oss-120b held 3x, groq:openai/gpt-oss-20b held 3x",
-      "t": 1798898950
+      "e": "EDITOR BATCH: 6/6 via gemini/gemini-3.5-flash-lite",
+      "t": 1798899367
     }
   ],
   "_ai_pace": {
     "gemini:gemini-3.1-flash-lite": {
       "day": "2027-01-02",
-      "n": 63
+      "n": 59
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2027-01-02",
-      "n": 101
+      "n": 102
     },
     "gemini:gemini-3.6-flash": {
       "day": "2027-01-02",
-      "n": 42
+      "n": 41
     },
     "gemini:gemini-3.8-flash": {
       "day": "2027-01-02",
-      "n": 43
+      "n": 40
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2027-01-02",
@@ -497,48 +497,48 @@
     "2027-01-02": {
       "gemini:gemini-3.1-flash-lite": {
         "429": 0,
-        "calls": 111,
-        "ok": 111,
+        "calls": 107,
+        "ok": 107,
         "other": 0
       },
       "gemini:gemini-3.5-flash-lite": {
         "429": 0,
-        "calls": 190,
+        "calls": 191,
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 181,
-        "other": 9
+        "ok": 183,
+        "other": 8
       },
       "gemini:gemini-3.6-flash": {
         "429": 34,
         "calls": 46,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 3,
-        "other": 9
+        "ok": 4,
+        "other": 8
       },
       "gemini:gemini-3.8-flash": {
-        "429": 38,
-        "calls": 54,
+        "429": 37,
+        "calls": 53,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
-        "ok": 7,
-        "other": 9
+        "ok": 6,
+        "other": 10
       },
       "groq:openai/gpt-oss-120b": {
-        "429": 3,
+        "429": 4,
         "calls": 57,
         "last_429": "{\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m2z997apea7tvg54y2e1wwnw` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need ",
-        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
+        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"ma",
         "ok": 35,
-        "other": 19
+        "other": 18
       },
       "groq:openai/gpt-oss-20b": {
-        "429": 2,
+        "429": 3,
         "calls": 57,
         "last_429": "{\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m2z997apea7tvg54y2e1wwnw` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need m",
-        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
+        "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"ma",
         "ok": 27,
-        "other": 28
+        "other": 27
       },
       "mistral:ministral-8b-latest": {
         "429": 4,
@@ -548,10 +548,10 @@
         "other": 0
       },
       "mistral:open-mistral-nemo": {
-        "429": 54,
-        "calls": 155,
+        "429": 52,
+        "calls": 150,
         "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "ok": 101,
+        "ok": 98,
         "other": 0
       },
       "openrouter:google/gemma-4-26b-a4b-it:free": {
@@ -1391,15 +1391,8 @@
     {
       "label": "نظامی",
       "level": 4,
-      "t": 1798898861.7618635,
-      "title": "افزایش تلفات حملات به عراق و کربلا",
-      "urgent": false
-    },
-    {
-      "label": "موضع‌گیری",
-      "level": 4,
-      "t": 1798898949.0368838,
-      "title": "حمله به تهران، البرز، اراک و ارومیه و واکنش پدافندی",
+      "t": 1798899393.9659414,
+      "title": "خسارات سنگین حملات به کربلا و عراق",
       "urgent": false
     }
   ],
@@ -2014,12 +2007,6 @@
       "topic": "جامعه",
       "until": 1798952789.0326242
     },
-    "v5|اعلام آمادگی بنیاد مسکن برای بازسازی خسارات ناشی از جنگ به منازل مسکونی": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=2 happened=False scope=iran_national: اعلام آمادگی و برنامه‌ریزی نهادها برای بازسازی، رویداد قطعی و مهمی محسوب نمی‌شود.",
-      "topic": "جامعه",
-      "until": 1798985239.3472958
-    },
     "v5|اعلام شماره تماس ویژه پیگیری مصدومان حملات هوایی در استان تهران": {
       "ok": true,
       "reason": "ai groq/openai/gpt-oss-20b score=7 happened=True scope=iran_national: Air attacks caused casualties in Tehran province.",
@@ -2043,6 +2030,12 @@
       "reason": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=local: تبلیغات بانکی و افزایش جوایز جشنواره، خبری غیرمهم است.",
       "topic": "اقتصاد",
       "until": 1798979815.6494975
+    },
+    "v5|افزایش قربانیان بارش سنگین برف و بهمن در کشمیرِ هند": {
+      "ok": true,
+      "reason": "ai gemini/gemini-3.6-flash score=7 happened=True scope=world: جان باختن ۸۴ نفر در کشمیر بر اثر بهمن؛ حادثه بین‌المللی پرتلفات",
+      "topic": "حادثه",
+      "until": 1798985720.4254177
     },
     "v5|الحشد الشعبی عراق مراسم سالروز شهادت فرماندهان پیروزی را به تعویق انداخت": {
       "ok": false,
@@ -2097,6 +2090,12 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=iran_national: مجروح شدن امدادگر در جریان حملات نظامی.",
       "topic": "حادثه",
       "until": 1798963672.7398455
+    },
+    "v5|ان بی سی: اینجا در تل آویو، صدای انفجار های مهیب و صدای کرکننده موشک هایی را که شلیک می شوند، می شنویم": {
+      "ok": true,
+      "reason": "ai gemini/gemini-3.5-flash-lite batch score=8 happened=True scope=world: گزارش انفجارها و موشک‌باران در تل‌آویو.",
+      "topic": "نظامی",
+      "until": 1798985758.68246
     },
     "v5|انتقال تجهیزات نظامی تهاجمی برای احتمال دور دوم حملات به کوبا": {
       "ok": true,
@@ -2224,6 +2223,12 @@
       "topic": "اقتصاد",
       "until": 1798959978.7426882
     },
+    "v5|اولین واکنش های بازار به شروع جنگ آمریکا و اسرائیل علیه ایران": {
+      "ok": true,
+      "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=iran_national: واکنش اولیه بازارهای مالی و بورس تهران به آغاز جنگ.",
+      "topic": "اقتصاد",
+      "until": 1798985758.725651
+    },
     "v5|اکسپلوسیو مدیا، با ویدئوی لگویی تازه: این فقط شروع ماجراست!": {
       "ok": false,
       "reason": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=local: انتشار ویدئوی طنز و غیرمهم توسط یک گروه هنری",
@@ -2344,11 +2349,11 @@
       "topic": "اقتصاد",
       "until": 1798916650.248055
     },
-    "v5|بیانیه دانشگاه شیراز پس از حمله هوایی دشمن: ققنوس وار از دل این روزهای دشوار برخواهیم خاست": {
+    "v5|بیانیه احزاب کشور در محکومیت حمله دشمن آمریکایی - صهیونی به ایران": {
       "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=2 happened=False scope=local: بیانیه و محکومیت دانشگاهی، طبق قوانین نباید امتیاز بالا بگیرد.",
-      "topic": "جامعه",
-      "until": 1798985236.4708898
+      "reason": "ai gemini/gemini-3.5-flash-lite batch score=2 happened=True scope=iran_national: بیانیه های معمول احزاب سیاسی و تشکل ها",
+      "topic": "سیاست",
+      "until": 1798985767.7498589
     },
     "v5|بیانیه سپاه انصارالمهدی (عج) استان زنجان در پی شهادت یکی از پاسداران": {
       "ok": false,
@@ -2668,12 +2673,6 @@
       "topic": "سیاست",
       "until": 1798911220.888223
     },
-    "v5|تکذیب انتساب گزینه های مدیریتی وزارت نفت توسط مقامات ارشد دولت": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=2 happened=True scope=iran_national: تکذیب شایعات انتصابات دولتی، کم اهمیت برای اخبار سطح یک.",
-      "topic": "سیاست",
-      "until": 1798905843.7326937
-    },
     "v5|تکذیب حمله به تاسیسات برقی و نیروگاهی فارس": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=False scope=local: Routine denial of an event that did not occur.",
@@ -2704,12 +2703,6 @@
       "topic": "آب و هوا",
       "until": 1798915583.5360625
     },
-    "v5|ثبت ۶۹۶ واقعه ولادت در بهار/ اعلام فراوانی نام های نوزادان در ۸ ماهه سال": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=local: آمار محلی تولد در یک شهرستان، اهمیت ملی ندارد.",
-      "topic": "جامعه",
-      "until": 1798985230.475799
-    },
     "v5|جاده دلگان به بزمان و خاش به ایرانشهر در جنوب سیستان و بلوچستان بر اثر سیل بسته شد": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=True scope=local: Local road closures due to weather are not national news.",
@@ -2736,9 +2729,9 @@
     },
     "v5|جزئیات حمله به تهران، البرز، اراک و ارومیه": {
       "ok": true,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=9 happened=True scope=iran_national: حملات به تهران و شهرهای ایران و تعطیلی سراسری، رویداد بزرگ ملی.",
+      "reason": "ai gemini/gemini-3.5-flash-lite batch score=8 happened=True scope=iran_national: حملات و انفجارها در چندین شهر بزرگ ایران و تعطیلی سراسری.",
       "topic": "نظامی",
-      "until": 1798985236.4197845
+      "until": 1798985758.700841
     },
     "v5|جزئیات حمله به سیستان و بلوچستان": {
       "ok": false,
@@ -2748,9 +2741,9 @@
     },
     "v5|جزئیات حمله به شهرهای جنوبی ایران": {
       "ok": true,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=8 happened=True scope=iran_national: اصابت موشک به پنج استان جنوبی ایران در جنگ جاری.",
+      "reason": "ai gemini/gemini-3.5-flash-lite batch score=8 happened=True scope=iran_national: گزارش اصابت موشک به پنج استان جنوبی کشور.",
       "topic": "نظامی",
-      "until": 1798985236.4584746
+      "until": 1798985758.7379577
     },
     "v5|جزئیات حمله به مشهد": {
       "ok": true,
@@ -2991,9 +2984,9 @@
     },
     "v5|حمله به ۲ آزادراه؛ تخریب ورودی و خروجی تونل آزادراه خرم آباد ـ بروجرد": {
       "ok": true,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=8 happened=True scope=iran_national: تخریب زیرساخت‌های حمل‌ونقل و آزادراه‌ها در جریان حملات به کشور.",
-      "topic": "نظامی",
-      "until": 1798985236.4460974
+      "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=iran_national: تخریب زیرساخت‌های حمل‌ونقل و آزادراه‌های کشور در حملات.",
+      "topic": "حادثه",
+      "until": 1798985758.7131593
     },
     "v5|حمله به ۴ مجتمع پتروشیمی در آبادان و ماهشهر / آتش سوزی در تأسیسات پتروشیمی در حال مهار است": {
       "ok": true,
@@ -3051,9 +3044,9 @@
     },
     "v5|حمله دشمن به ۲ واحد صنعتی و دامداری در قزوین": {
       "ok": true,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=iran_national: حمله نظامی با ۱۵ مجروح در داخل کشور رویداد امنیت ملی است.",
+      "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=iran_national: حمله نظامی به زیرساخت‌ها و مراکز صنعتی همراه با مجروحان",
       "topic": "نظامی",
-      "until": 1798985239.3348162
+      "until": 1798985767.7793653
     },
     "v5|حمله رئیس فهرست مشترک به آیزنکوت به دلیل جنگ علیه ایران": {
       "ok": false,
@@ -3141,9 +3134,9 @@
     },
     "v5|خسارات حمله به کربلا": {
       "ok": true,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=world: حمله با تلفات جانی بالا (۱۵ کشته) در یک کشور منطقه.",
+      "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=world: تلفات انسانی بالا و حملات در عراق.",
       "topic": "حادثه",
-      "until": 1798985236.3950589
+      "until": 1798985758.6105294
     },
     "v5|خودکشی ۲۶ نظامی اسرائیلی در سال ۲۰۲۶؛ بالاترین آمار از سال ۲۰۱۰": {
       "ok": true,
@@ -3285,9 +3278,9 @@
     },
     "v5|رایزنی تلفنی وزیران امور خارجه ایران و ازبکستان": {
       "ok": true,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=7 happened=True scope=world: رایزنی وزیر خارجه ایران با ازبکستان درباره تحولات منطقه و تبعات تجاوزات",
+      "reason": "ai gemini/gemini-3.5-flash-lite score=7 happened=True scope=world: رایزنی وزیر خارجه ایران و ازبکستان درباره تحولات و تبعات تجاوز نظامی اخیر",
       "topic": "سیاست",
-      "until": 1798985217.0655594
+      "until": 1798985736.1064177
     },
     "v5|رسانه های رژیم صهیونیستی: از روز گذشته تاکنون حدود ۱۰۰ موشک به سمت اسرائیل شلیک شده/ این رقم ۲۰ درصد بیشتر از جنگ قبلی است، در حالی که هنوز حتی ۲۴ ساعت هم از آغاز حملات نگذشته": {
       "ok": true,
@@ -3339,9 +3332,9 @@
     },
     "v5|روحانی: حمله امروز بی پایه بودن بهانه هسته ای متجاوزان را روشن کرد/ خسارات این جنگ شرورانه، کشور های منطقه و اقتصاد جهانی و مردم خودشان را دچار هزینه های جبران ناپذیر خواهد ساخت/ ه": {
       "ok": true,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=iran_national: مواضع مقام عالی سابق درباره تجاوز نظامی به کشور.",
+      "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=iran_national: واکنش مقام ارشد سابق به حمله نظامی به کشور",
       "topic": "سیاست",
-      "until": 1798985236.483233
+      "until": 1798985767.7114053
     },
     "v5|روز سیاه میلیون ها انگلیسی؛ سال نو با جهش ۲۶ درصدی قبوض انرژی آغاز شد": {
       "ok": false,
@@ -3693,9 +3686,9 @@
     },
     "v5|شهادت سردار ابن الرضا و همسرش در حمله آمریکا و اسرائیل": {
       "ok": true,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=9 happened=True scope=iran_national: شهادت جانشین وزیر دفاع در حمله نظامی رویداد بسیار مهم ملی است.",
+      "reason": "ai gemini/gemini-3.5-flash-lite batch score=8 happened=True scope=iran_national: شهادت مقام ارشد وزارت دفاع در حمله نظامی",
       "topic": "نظامی",
-      "until": 1798985239.3100276
+      "until": 1798985767.7370412
     },
     "v5|شهادت و زخمی شدن نیروهای امنیتی و غیرنظامی عراقی در حملات": {
       "ok": false,
@@ -3859,12 +3852,6 @@
       "topic": "نظامی",
       "until": 1798947234.3417318
     },
-    "v5|عراقچی خطاب به فیدان: آمریکا و اسرائیل با صلح و امنیت درون زای منطقه مخالفند": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.8-flash score=3 happened=True scope=iran_national: گفت‌وگوی تلفنی دیپلماتیک روتین و بیان مواضع تکراری بدون تصمیم یا رخداد تازه",
-      "topic": "سیاست",
-      "until": 1798985207.7242506
-    },
     "v5|عراقچی: نیروهای مسلح ما بلافاصله پس از حمله، پاسخ به دشمن را آغاز کردند و حملات را تا جایی که لازم باشد ادامه خواهند داد": {
       "ok": true,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=8 happened=True scope=iran_national: Official statement by Foreign Minister regarding ongoing military response.",
@@ -3903,9 +3890,9 @@
     },
     "v5|عقب نشینی مورینیو از کنایه به بارسلونا: «دست پنهان نه، اشتباهات تعیین کننده داور»": {
       "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=world: اخبار حاشیه ای فوتبال خارجی و اظهارات مربیان اهمیت درجه یک ندارد",
+      "reason": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=world: اخبار حاشیه ای فوتبال و اظهارات مربیان اهمیت درجه یک ندارد.",
       "topic": "ورزش",
-      "until": 1798985226.336064
+      "until": 1798985744.559288
     },
     "v5|علت کندی و ناپایداری شبکه اینترنت چیست؟": {
       "ok": false,
@@ -4125,9 +4112,9 @@
     },
     "v5|محل حمله آمریکایی اسرائیلی در تبریز": {
       "ok": true,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=iran_national: حمله نظامی به تبریز در شرایط جنگی رویداد امنیت ملی است.",
+      "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=iran_national: حمله نظامی به شهر تبریز در سطح ملی",
       "topic": "نظامی",
-      "until": 1798985239.3223643
+      "until": 1798985767.7663746
     },
     "v5|محمد مخبر: این جنگ دیگر منطقه ای نیست، فرامنطقه ای شده است": {
       "ok": true,
@@ -4218,6 +4205,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=9 happened=True scope=world: Military escalation and drone strike on a foreign base.",
       "topic": "نظامی",
       "until": 1798956344.9672596
+    },
+    "v5|مردم بابصیر خوزستان هیچ گاه میدان را خالی نمی کنند": {
+      "ok": false,
+      "reason": "ai gemini/gemini-3.5-flash-lite score=1 happened=False scope=local: سخنرانی امام جمعه و اظهارات کلی بدون رویداد مشخص",
+      "topic": "جامعه",
+      "until": 1798985750.2262414
     },
     "v5|مردم سراسر گیلان به میدان آمدند": {
       "ok": false,
@@ -4380,9 +4373,9 @@
     },
     "v5|ناتالی توچی در واکنش به حمله به ایران: ترامپ به جنگ معتاد شده است": {
       "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=3 happened=False scope=world: نظر تحلیلگر و پژوهشگر درباره جنگ، فاقد ارزش خبری درجه یک.",
+      "reason": "ai gemini/gemini-3.5-flash-lite batch score=3 happened=False scope=world: نظر تحلیلگر و اظهارات غیررسمی درباره جنگ.",
       "topic": "سیاست",
-      "until": 1798985236.3820944
+      "until": 1798985758.5978014
     },
     "v5|نام شهدای حمله بامداد امروز به هرمزگان در حافظه ایران ماندگار خواهد ماند": {
       "ok": false,
@@ -4644,9 +4637,9 @@
     },
     "v5|وزارت دفاع عربستان آتش سوزی در سفارت آمریکا را تایید کرد": {
       "ok": true,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=8 happened=True scope=world: حمله پهپادی و آتش‌سوزی در سفارت آمریکا در ریاض، جنگ منطقه‌ای.",
+      "reason": "ai gemini/gemini-3.5-flash-lite batch score=8 happened=True scope=world: حمله پهپادی و آتش‌سوزی در سفارت آمریکا در ریاض.",
       "topic": "نظامی",
-      "until": 1798985236.4074545
+      "until": 1798985758.6229324
     },
     "v5|وزیر خارجه رژیم اسرائیل به آمریکا سفر می کند": {
       "ok": false,
@@ -4782,9 +4775,9 @@
     },
     "v5|پیش روی طوفان اریک در اروپا؛ هشدار برف و یخبندان برای سراسر بریتانیا": {
       "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=3 happened=True scope=world: هشدار هواشناسی برای طوفان در بریتانیا، رویداد مهم جهانی محسوب نمی‌شود",
+      "reason": "ai gemini/gemini-3.5-flash-lite score=3 happened=True scope=world: هشدار هواشناسی و طوفان در بریتان඼، بدون خسارات سهمگین و جهانی.",
       "topic": "آب و هوا",
-      "until": 1798985221.5302875
+      "until": 1798985742.7556124
     },
     "v5|پیشگیری از فساد با شفافیت، اصلاح قوانین ممکن است": {
       "ok": false,
@@ -4962,9 +4955,9 @@
     },
     "v5|۱۶ کشته و ۳۲ زخمی در حملات به عربستان، کویت و امارات": {
       "ok": true,
-      "reason": "ai gemini/gemini-3.5-flash-lite batch score=8 happened=True scope=world: حملات موشکی به کشورهای منطقه با تلفات بالا خبر جهانی مهم است.",
+      "reason": "ai gemini/gemini-3.5-flash-lite batch score=8 happened=True scope=world: تلفات گسترده در حملات موشکی به کشورهای منطقه",
       "topic": "نظامی",
-      "until": 1798985239.2973156
+      "until": 1798985767.7241428
     },
     "v5|۲ شهید در حمله صهیونیستی آمریکایی امروز به یزد": {
       "ok": true,
@@ -5073,10 +5066,6 @@
       "reason": "content_duplicate",
       "until": 1798900681.4827566
     },
-    "جزئیات حمله به تهران، البرز، اراک و ارومیه": {
-      "reason": "content_duplicate",
-      "until": 1798920524.00303
-    },
     "حمله به سفارتخانه های آمریکا و انگلیس در قلب بغداد": {
       "reason": "content_duplicate",
       "until": 1798916903.5294492
@@ -5108,10 +5097,6 @@
     "حمله موشکی دشمن به نقاطی در اطراف شهر دزفول": {
       "reason": "content_duplicate",
       "until": 1798889810.8121102
-    },
-    "در پی حمله امروز به مرکز غنی سازی نطنز تاکنون هیچ گونه افزایشی در سطح تابش پرتوهای یون ساز در اطراف این سایت مشاهده نشده": {
-      "reason": "content_duplicate",
-      "until": 1798920482.1549025
     },
     "رژیم صهیونیستی: شلیک موشک از سوی ایران؛ آژیرهای هشدار در حدود ۲۰۰ منطقه در اسرائیل به صدا درآمدند": {
       "reason": "content_duplicate",
@@ -5157,9 +5142,31 @@
     "واکنش آژانس بین المللی انرژی اتمی به تجاوز مجدد آمریکا و اسرائیل به تاسیسات هسته ای ایران: اطلاعات بدهید": {
       "reason": "content_duplicate",
       "until": 1798897028.3196888
+    },
+    "وزارت دفاع عربستان آتش سوزی در سفارت آمریکا را تایید کرد": {
+      "reason": "content_duplicate",
+      "until": 1798921019.65676
     }
   },
   "_event_judge_log": [
+    {
+      "head": "رئیس شورای حاکمیتی سودان: از اتیوپی به ما حمله شده است ⚡️ رئیس شورای حاکمیتی سودان اعلام کرد که اسناد موثقی در",
+      "id": "56ffd60148",
+      "match": "",
+      "model": "mistral/open-mistral-nemo",
+      "t": 1798832057,
+      "verdict": "new",
+      "why": "جنگ سودان-اتیوپی جدید و مستقل"
+    },
+    {
+      "head": "ثبت بالاترین آمار خودکشی نظامیان اسرائیلی از سال ۲۰۱۰ تاکنون ⚡️ ارتش اسرائیل در سال ۲۰۲۶ با ثبت ۲۶ مورد خودکشی",
+      "id": "c8b7374e5a",
+      "match": "",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "t": 1798832096,
+      "verdict": "new",
+      "why": "This is a new report about Israeli military suicides."
+    },
     {
       "head": "محکومیت حملات اسرائیل به غزه در نخستین روز سال نو میلادی ⚡️ اسماعیل بقائی سخنگوی وزارت خارجه جمهوری اسلامی ایر",
       "id": "d57e9962fb",
@@ -5676,33 +5683,13 @@
       "why": "Chabahar attack is not among the previously published items."
     },
     {
-      "head": "افزایش تلفات حملات به عراق و کربلا ⚡️ در پی حملات روز شنبه به شهر کربلا و مناطق مختلف عراق، شمار قربانیان در ک",
-      "id": "0e4be2d046",
+      "head": "خسارات سنگین حملات به کربلا و عراق ⚡️ در پی حملات روز شنبه به شهر کربلا در عراق، ۱۵ نفر جان باختند و بخش هایی ",
+      "id": "3c0c8caa43",
       "match": "",
       "model": "mistral/open-mistral-nemo",
-      "t": 1798898850,
+      "t": 1798899382,
       "verdict": "new",
-      "why": "حمله جدید به کربلا و عراق، غیرمستقیم مرتبط با موارد قبلی"
-    },
-    {
-      "confirm": "gemini/gemini-3.1-flash-lite:repeat",
-      "head": "حمله به تهران، البرز، اراک و ارومیه و واکنش پدافندی ⚡️ انفجارها و فعالیت پدافندی در ساعات ابتدایی بامداد در ته",
-      "id": "35d65b9227",
-      "match": "حمله هوایی به بیش از ۲۷ استان کشور از بامداد امروز",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "t": 1798898906,
-      "verdict": "repeat",
-      "why": "The new post overlaps with the ongoing nationwide attacks listed."
-    },
-    {
-      "confirm": "mistral/open-mistral-nemo:new",
-      "head": "حمله به تهران، البرز، اراک و ارومیه و واکنش پدافندی ⚡️ انفجارها و فعالیت پدافندی در ساعات ابتدایی بامداد در ته",
-      "id": "35d65b9227",
-      "match": "حمله هوایی به بیش از ۲۷ استان کشور از بامداد امروز",
-      "model": "gemini/gemini-3.5-flash-lite",
-      "t": 1798898948,
-      "verdict": "unconfirmed-repeat",
-      "why": "حمله به تهران، البرز، اراک و ارومیه پوشش سراسری حمله است."
+      "why": "attack on Karbala distinct from prior Iraq events"
     }
   ],
   "_importance_rescue_log": [
@@ -6232,39 +6219,39 @@
       "title": "فعالیت مدارس چهارمحال و بختیاری فردا ۱۳ دی به صورت غیرحضوری است"
     },
     {
-      "ai": "ai gemini/gemini-3.8-flash score=3 happened=True scope=iran_national: گفت‌وگوی تلفنی دیپلماتیک روتین و بیان مواضع تکراری بدون تصمیم یا رخداد تازه",
-      "rescued": false,
-      "rule": "no-concrete-event",
-      "t": 1798898807,
-      "title": "عراقچی خطاب به فیدان: آمریکا و اسرائیل با صلح و امنیت درون زای منطقه مخالفند"
+      "ai": "ai gemini/gemini-3.6-flash score=7 happened=True scope=world: جان باختن ۸۴ نفر در کشمیر بر اثر بهمن؛ حادثه بین‌المللی پرتلفات",
+      "rescued": true,
+      "rule": "foreign-local-preselection",
+      "t": 1798899320,
+      "title": "افزایش قربانیان بارش سنگین برف و بهمن در کشمیرِ هند"
     },
     {
-      "ai": "ai gemini/gemini-3.5-flash-lite score=7 happened=True scope=world: رایزنی وزیر خارجه ایران با ازبکستان درباره تحولات منطقه و تبعات تجاوزات",
+      "ai": "ai gemini/gemini-3.5-flash-lite score=7 happened=True scope=world: رایزنی وزیر خارجه ایران و ازبکستان درباره تحولات و تبعات تجاوز نظامی اخیر",
       "rescued": true,
       "rule": "strict-source-below-importance(8<10)",
-      "t": 1798898817,
+      "t": 1798899336,
       "title": "رایزنی تلفنی وزیران امور خارجه ایران و ازبکستان"
     },
     {
-      "ai": "ai gemini/gemini-3.5-flash-lite score=3 happened=True scope=world: هشدار هواشناسی برای طوفان در بریتانیا، رویداد مهم جهانی محسوب نمی‌شود",
+      "ai": "ai gemini/gemini-3.5-flash-lite score=3 happened=True scope=world: هشدار هواشناسی و طوفان در بریتان඼، بدون خسارات سهمگین و جهانی.",
       "rescued": false,
       "rule": "strict-source-below-importance(9<10)",
-      "t": 1798898821,
+      "t": 1798899342,
       "title": "پیش روی طوفان اریک در اروپا؛ هشدار برف و یخبندان برای سراسر بریتانیا"
     },
     {
-      "ai": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=world: اخبار حاشیه ای فوتبال خارجی و اظهارات مربیان اهمیت درجه یک ندارد",
+      "ai": "ai gemini/gemini-3.5-flash-lite score=2 happened=True scope=world: اخبار حاشیه ای فوتبال و اظهارات مربیان اهمیت درجه یک ندارد.",
       "rescued": false,
       "rule": "below-event-threshold",
-      "t": 1798898826,
+      "t": 1798899344,
       "title": "عقب نشینی مورینیو از کنایه به بارسلونا: «دست پنهان نه، اشتباهات تعیین کننده داور»"
     },
     {
-      "ai": "ai gemini/gemini-3.5-flash-lite score=1 happened=True scope=local: آمار محلی تولد در یک شهرستان، اهمیت ملی ندارد.",
+      "ai": "ai gemini/gemini-3.5-flash-lite score=1 happened=False scope=local: سخنرانی امام جمعه و اظهارات کلی بدون رویداد مشخص",
       "rescued": false,
-      "rule": "strict-source-below-importance(7<10)",
-      "t": 1798898830,
-      "title": "ثبت ۶۹۶ واقعه ولادت در بهار/ اعلام فراوانی نام های نوزادان در ۸ ماهه سال"
+      "rule": "local-routine-low-value",
+      "t": 1798899350,
+      "title": "مردم بابصیر خوزستان هیچ گاه میدان را خالی نمی کنند"
     }
   ],
   "_join_button_cleanup_done": true,
@@ -6832,39 +6819,25 @@
     },
     {
       "h": [
-        "افزش",
+        "اسب",
+        "بختند",
         "بخش",
         "تخرب",
-        "تلف",
+        "جن",
+        "خسر",
+        "دد",
         "دن",
-        "رسد",
         "سختم",
+        "سنگن",
         "شع",
-        "شمر",
         "شنب",
         "شهر",
-        "قربن",
-        "مختلف",
         "مرکز",
+        "نفر",
         "کربل"
       ],
-      "t": 1798898861.6267335,
-      "title": "افزایش تلفات حملات به عراق و کربلا ⚡️ در پی حملات روز شنبه به شهر کربلا و مناطق مختلف عراق، شمار قربانیان در کربلا به ۱۵"
-    },
-    {
-      "h": [
-        "ابتد",
-        "ارم",
-        "ارک",
-        "البرز",
-        "بمدد",
-        "سع",
-        "فعلت",
-        "وکنش",
-        "پدفند"
-      ],
-      "t": 1798898949.0245645,
-      "title": "حمله به تهران، البرز، اراک و ارومیه و واکنش پدافندی ⚡️ انفجارها و فعالیت پدافندی در ساعات ابتدایی بامداد در تهران، البرز"
+      "t": 1798899393.928294,
+      "title": "خسارات سنگین حملات به کربلا و عراق ⚡️ در پی حملات روز شنبه به شهر کربلا در عراق، ۱۵ نفر جان باختند و بخش هایی از ساختمان"
     }
   ],
   "_published_incidents": [
@@ -7529,10 +7502,13 @@
     },
     {
       "a": [
+        "اسب",
+        "بختند",
         "تخرب",
+        "خسر",
         "سختم",
+        "سنگن",
         "شنب",
-        "مختلف",
         "کربل"
       ],
       "cities": [
@@ -7545,8 +7521,8 @@
       "regions": [
         "iraq_center"
       ],
-      "t": 1798898861.639503,
-      "title": "افزایش تلفات حملات به عراق و کربلا ⚡️ در پی حملات روز شنبه به شهر کربلا و مناطق مختلف عراق، شمار قربانیان در کربلا به ۱۵",
+      "t": 1798899393.9406266,
+      "title": "خسارات سنگین حملات به کربلا و عراق ⚡️ در پی حملات روز شنبه به شهر کربلا در عراق، ۱۵ نفر جان باختند و بخش هایی از ساختمان",
       "toll": 15
     }
   ],
@@ -10095,29 +10071,29 @@
     {
       "k": [
         "اربردر",
+        "اسب",
         "اسرل",
-        "افزش",
         "الحشد",
         "الشعب",
         "امدد",
         "امرک",
+        "بختند",
         "بخش",
         "تخرب",
-        "تلف",
+        "جن",
         "حمل",
+        "خسر",
+        "دد",
         "دست",
         "دن",
         "دنست",
-        "رسد",
+        "زخم",
         "سختم",
-        "سرسر",
+        "سنگن",
         "شع",
-        "شمر",
         "شنب",
         "شهر",
         "عرق",
-        "قربن",
-        "مجرح",
         "مجمع",
         "محل",
         "مختلف",
@@ -10126,6 +10102,7 @@
         "مقم",
         "منطق",
         "نر",
+        "نفر",
         "هستند",
         "کربل",
         "کشت",
@@ -10135,26 +10112,8 @@
       "n": [
         "120"
       ],
-      "t": 1798898861.614033,
-      "title": "افزایش تلفات حملات به عراق و کربلا ⚡️ در پی حملات روز شنبه به شهر کربلا و مناطق مختلف عراق، شمار قربانیان در کربلا به ۱۵"
-    },
-    {
-      "k": [
-        "ابتد",
-        "ارم",
-        "ارک",
-        "البرز",
-        "انفجر",
-        "بمدد",
-        "تهر",
-        "حمل",
-        "سع",
-        "فعلت",
-        "وکنش",
-        "پدفند"
-      ],
-      "t": 1798898949.0119004,
-      "title": "حمله به تهران، البرز، اراک و ارومیه و واکنش پدافندی ⚡️ انفجارها و فعالیت پدافندی در ساعات ابتدایی بامداد در تهران، البرز"
+      "t": 1798899393.912582,
+      "title": "خسارات سنگین حملات به کربلا و عراق ⚡️ در پی حملات روز شنبه به شهر کربلا در عراق، ۱۵ نفر جان باختند و بخش هایی از ساختمان"
     }
   ],
   "_telegram_errors": [
@@ -10768,7 +10727,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1798898500
+    "at": 1798899003
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -10782,20 +10741,15 @@
     "last_failure": 1791935762,
     "last_status": 402
   },
-  "gemini:gemini-3.5-flash-lite": {
-    "disabled_until": 1798899170.0,
-    "last_failure": 1798898870,
-    "last_status": 503
-  },
   "gemini:gemini-3.6-flash": {
-    "disabled_until": 1798899110.0,
-    "last_failure": 1798898810,
-    "last_status": 503
+    "disabled_until": 1798899635.0,
+    "last_failure": 1798899335,
+    "last_status": 599
   },
   "gemini:gemini-3.8-flash": {
-    "disabled_until": 1798899412,
-    "last_failure": 1798898812,
-    "last_status": 429
+    "disabled_until": 1798899609.0,
+    "last_failure": 1798899309,
+    "last_status": 503
   },
   "github:openai/gpt-4.1-mini": {
     "disabled_until": 1791937176.0,
@@ -10811,14 +10765,14 @@
   },
   "groq:openai/gpt-oss-120b": {
     "daily_quota_rest": true,
-    "disabled_until": 1798902407.827573,
-    "last_failure": 1798898807,
+    "disabled_until": 1798903006.0200222,
+    "last_failure": 1798899307,
     "last_status": 429
   },
   "groq:openai/gpt-oss-20b": {
     "daily_quota_rest": true,
-    "disabled_until": 1798902407.9135826,
-    "last_failure": 1798898807,
+    "disabled_until": 1798903006.0818622,
+    "last_failure": 1798899307,
     "last_status": 429
   },
   "groq:qwen/qwen3-32b": {
