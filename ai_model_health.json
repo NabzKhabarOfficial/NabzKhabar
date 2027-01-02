@@ -1,22 +1,6 @@
 {
   "_ai_extra_log": [
     {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1798850126
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1798850126
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1798850131
-    },
-    {
-      "e": "EDITOR GATE groq/openai/gpt-oss-20b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
-      "t": 1798850131
-    },
-    {
       "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
       "t": 1798850139
     },
@@ -159,32 +143,48 @@
     {
       "e": "AI PACE: groq:openai/gpt-oss-120b held 10x, groq:openai/gpt-oss-20b held 8x",
       "t": 1798853887
+    },
+    {
+      "e": "EDITOR GATE groq/openai/gpt-oss-120b: HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
+      "t": 1798855612
+    },
+    {
+      "e": "EDITOR BATCH groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"NabzKhabar local pace limit: this model has used its share of the quota so far today; it gets more later\"}}",
+      "t": 1798855614
+    },
+    {
+      "e": "EDITOR BATCH: 4/6 via groq/openai/gpt-oss-20b",
+      "t": 1798855616
+    },
+    {
+      "e": "AI PACE: groq:openai/gpt-oss-120b held 6x, groq:openai/gpt-oss-20b held 5x",
+      "t": 1798855659
     }
   ],
   "_ai_pace": {
     "gemini:gemini-3.1-flash-lite": {
       "day": "2027-01-01",
-      "n": 114
+      "n": 116
     },
     "gemini:gemini-3.5-flash-lite": {
       "day": "2027-01-01",
-      "n": 196
+      "n": 199
     },
     "gemini:gemini-3.6-flash": {
       "day": "2027-01-01",
-      "n": 80
+      "n": 82
     },
     "gemini:gemini-3.8-flash": {
       "day": "2027-01-01",
-      "n": 80
+      "n": 82
     },
     "groq:openai/gpt-oss-120b": {
       "day": "2027-01-02",
-      "n": 10
+      "n": 12
     },
     "groq:openai/gpt-oss-20b": {
       "day": "2027-01-02",
-      "n": 10
+      "n": 12
     },
     "openrouter:*": {
       "day": "2027-01-01",
@@ -497,27 +497,27 @@
     "2027-01-02": {
       "gemini:gemini-3.1-flash-lite": {
         "429": 0,
-        "calls": 15,
-        "ok": 15,
+        "calls": 17,
+        "ok": 17,
         "other": 0
       },
       "gemini:gemini-3.5-flash-lite": {
         "429": 0,
-        "calls": 33,
-        "ok": 33,
+        "calls": 36,
+        "ok": 36,
         "other": 0
       },
       "gemini:gemini-3.6-flash": {
-        "429": 6,
-        "calls": 9,
+        "429": 8,
+        "calls": 11,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
         "ok": 1,
         "other": 2
       },
       "gemini:gemini-3.8-flash": {
-        "429": 9,
-        "calls": 10,
+        "429": 11,
+        "calls": 12,
         "last_429": "{ \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
         "last_error": "HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } ",
         "ok": 0,
@@ -525,35 +525,28 @@
       },
       "groq:openai/gpt-oss-120b": {
         "429": 0,
-        "calls": 10,
+        "calls": 12,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 6,
-        "other": 4
+        "ok": 7,
+        "other": 5
       },
       "groq:openai/gpt-oss-20b": {
         "429": 0,
-        "calls": 10,
+        "calls": 12,
         "last_error": "HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}",
-        "ok": 4,
+        "ok": 6,
         "other": 6
       },
       "mistral:open-mistral-nemo": {
-        "429": 5,
-        "calls": 19,
+        "429": 6,
+        "calls": 22,
         "last_429": "{\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
-        "ok": 14,
+        "ok": 16,
         "other": 0
       }
     }
   },
   "_daily_items": [
-    {
-      "label": "خبر",
-      "level": 4,
-      "t": 1798682259.8794396,
-      "title": "کشتی های بیشتری در تنگه هرمز در آتش می افتند",
-      "urgent": false
-    },
     {
       "label": "نظامی",
       "level": 5,
@@ -1260,6 +1253,13 @@
       "t": 1798853886.7367036,
       "title": "حمله به چهار منطقه در عراق",
       "urgent": false
+    },
+    {
+      "label": "موضع‌گیری",
+      "level": 4,
+      "t": 1798855658.5989296,
+      "title": "آیزنکوت به اسرائیلی ها: برای روزهای دشوار جنگ با ایران آماده باشید",
+      "urgent": false
     }
   ],
   "_digest_last_date": "2027-01-01",
@@ -1269,12 +1269,6 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=world: سالگرد فاجعه مرگبار با قربانیان زیاد و پیامدهای بین‌المللی",
       "topic": "حادثه",
       "until": 1798904060.2982051
-    },
-    "v5|at least 60 dead after avalanche buries kashmir village": {
-      "ok": true,
-      "reason": "ai groq/openai/gpt-oss-20b batch score=7 happened=True scope=world: Avalanche kills 60 in Kashmir",
-      "topic": "آب و هوا",
-      "until": 1798855416.686968
     },
     "v5|basketball coach faces lengthy ban after 'impending violence' threat": {
       "ok": false,
@@ -1323,6 +1317,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=7 happened=True scope=world: Official agreement on a ceasefire in an active conflict zone.",
       "topic": "سیاست",
       "until": 1798927427.2399178
+    },
+    "v5|eisenkot to israelis: prepare for ‘challenging days’ of war with iran": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=8 happened=True scope=world: PM warns of prolonged war with Iran.",
+      "topic": "سیاست",
+      "until": 1798942016.2470453
     },
     "v5|family rush to rescue coffin as floods sweep away funeral vehicle in peru": {
       "happened": true,
@@ -1858,12 +1858,6 @@
       "topic": "جامعه",
       "until": 1798893251.14815
     },
-    "v5|استقبال چینی ها از سال جدید میلادی با نمایش پهپادی در آسمان": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-20b batch score=2 happened=True scope=world: Chinese New Year drone display",
-      "topic": "جامعه",
-      "until": 1798855416.6744235
-    },
     "v5|اشتغال اتباع خارجی در نانوایی ها، میوه فروشی ها و سوپرمارکت های فارس ممنوع است": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=3 happened=True scope=local: Provincial administrative decision regarding employment regulations.",
@@ -1875,6 +1869,12 @@
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=9 happened=True scope=world: Direct military strike on Israel is a major regional war event.",
       "topic": "نظامی",
       "until": 1798938241.9480963
+    },
+    "v5|اطلاعیه زمان بندی برگزاری کلاس های غیرحضوری در شاد": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: آگهی داخلی کلاس‌های غیرحضوری، خبر مهم نیست",
+      "topic": "جامعه",
+      "until": 1798942013.7593148
     },
     "v5|اطلاعیه سازمان اداری و استخدامی درباره فعالیت ادارات": {
       "ok": false,
@@ -2295,6 +2295,12 @@
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=4 happened=True scope=iran_national: شایعات و خبر نقل و انتقالات ورزشی",
       "topic": "ورزش",
       "until": 1798886056.5157712
+    },
+    "v5|بهاباد استان یزد با زلزله هایی به بزرگای۴.۴ و ۳.۲ لرزید/ثبت زلزله ۳.۹ در قائمیه": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=2 happened=True scope=local: Earthquake 4.4 in Yazd.",
+      "topic": "آب و هوا",
+      "until": 1798942016.2376246
     },
     "v5|بهمن های مرگبار در کشمیر هند ۶۶ قربانی گرفت": {
       "ok": true,
@@ -2797,6 +2803,12 @@
       "topic": "نظامی",
       "until": 1798932876.6945653
     },
+    "v5|حمله هوایی دشمن متجاوز به یک منطقه مسکونی در تبریز/ قطع مسیر تبریز - ارومیه": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=8 happened=True scope=world: Air attack on Tabriz residential area, casualties.",
+      "topic": "نظامی",
+      "until": 1798942016.2272692
+    },
     "v5|حکمرانی داده مبنا در وزارت نفت وارد مرحله اجرا شد": {
       "ok": false,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=2 happened=False scope=iran_national: Routine administrative program and internal ministry project announcement.",
@@ -3219,6 +3231,12 @@
       "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=world: US UN envoy appointment, limited immediate international impact",
       "topic": "سیاست",
       "until": 1798859000.070843
+    },
+    "v5|سفارت ایران در ونزوئلا: نیروهای مسلح درسی به مراتب پشیمان کننده تر به متجاوزان خواهند داد": {
+      "ok": false,
+      "reason": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=iran_national: Statement, no concrete event",
+      "topic": "سیاست",
+      "until": 1798942013.0827174
     },
     "v5|سفر بدر عبدالعاطی به تهران؛ رایزنی درباره روابط دوجانبه و تحولات منطقه": {
       "ok": false,
@@ -3693,12 +3711,6 @@
       "reason": "ai gemini/gemini-3.1-flash-lite score=2 happened=False scope=local: Routine local demand for implementation of judicial travel resolutions.",
       "topic": "قضایی",
       "until": 1798895051.4686892
-    },
-    "v5|مسئول کیفیت اینترنت چه کسی است؟": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=False scope=iran_national: Discussion, no concrete event or decision",
-      "topic": "فناوری",
-      "until": 1798855403.886666
     },
     "v5|مستندسازی جنایات جنگی با مشارکت ۱۹ هزار کارشناس انجام شده است": {
       "ok": false,
@@ -4237,6 +4249,12 @@
       "topic": "جامعه",
       "until": 1798862613.8085916
     },
+    "v5|پل میان گذر دریاچه ارومیه در پی حمله دشمن آمریکایی - صهیونیستی آسیب دید": {
+      "ok": true,
+      "reason": "ai groq/openai/gpt-oss-20b batch score=8 happened=True scope=world: Bridge damaged by US-Israeli attack.",
+      "topic": "نظامی",
+      "until": 1798942016.2563107
+    },
     "v5|پل میان گذر دریاچه ارومیه در پی حمله رژیم صهیونی - آمریکایی آسیب دید": {
       "ok": true,
       "reason": "ai gemini/gemini-3.1-flash-lite batch score=9 happened=True scope=iran_national: Attack on critical national infrastructure during regional military escalation.",
@@ -4321,12 +4339,6 @@
       "topic": "آب و هوا",
       "until": 1798887868.5174851
     },
-    "v5|کاهش ۳۸ درصدی خطر سقوط سالمندان با تغییرات ساده در خانه + راهکارها": {
-      "ok": false,
-      "reason": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Routine health advice, low impact",
-      "topic": "سلامت",
-      "until": 1798855404.9461622
-    },
     "v5|کتابخانه ملی تعطیل شد": {
       "ok": true,
       "reason": "ai gemini/gemini-3.5-flash-lite score=7 happened=True scope=iran_national: تعطیلی کتابخانه ملی در پی تجاوز نظامی آمریکا و اسرائیل",
@@ -4387,12 +4399,6 @@
       "topic": "نظامی",
       "until": 1798868045.8978708
     },
-    "v5|کیم جونگ اون از موفقیت پدافند هوایی کره شمالی در رهگیری موشک های بالستیک خبر داد": {
-      "ok": true,
-      "reason": "ai groq/openai/gpt-oss-20b batch score=7 happened=True scope=world: North Korea claims successful missile interception",
-      "topic": "نظامی",
-      "until": 1798855416.6614761
-    },
     "v5|کیم جونگ اون: به پیشرفت مهمی در رهگیری موشک های بالستیک دست یافته ایم": {
       "ok": true,
       "reason": "ai gemini/gemini-3.5-flash-lite batch score=7 happened=True scope=world: اعلام موفقیت آزمایش نظامی رهبر کره شمالی",
@@ -4416,12 +4422,6 @@
       "reason": "ai groq/openai/gpt-oss-20b score=2 happened=True scope=iran_national: Club league result, local sports news",
       "topic": "ورزش",
       "until": 1798866186.0941298
-    },
-    "v5|گردان های سیدالشهدا: عراق سال جدید را بدون حضور نظامی آمریکا آغاز می کند": {
-      "ok": false,
-      "reason": "ai gemini/gemini-3.5-flash-lite score=5 happened=True scope=world: اظهارات مقام عراقی درباره پایان حضور نظامی آمریکا",
-      "topic": "نظامی",
-      "until": 1798855414.660249
     },
     "v5|گرفتار شدن کامیونت در سیلاب زهوکی میناب": {
       "ok": false,
@@ -4624,121 +4624,45 @@
       "reason": "content_duplicate",
       "until": 1798862640.9561749
     },
-    "israeli strikes kill 18 people in gaza, health officials say": {
-      "reason": "content_duplicate",
-      "until": 1798850884.675411
-    },
-    "kashmiri man mourns 28 family members killed in avalanche": {
-      "at": 1798819521.9220166,
-      "reason": "final_guard:headline-body-gap",
-      "until": 1798841121.9220166
-    },
-    "russia bookends ceasefires with attacks so ukraine gets no respite": {
-      "reason": "content_duplicate",
-      "until": 1798832090.9486876
-    },
     "russia, ukraine accuse each other of violations as fragile new year ceasefire ends": {
       "reason": "content_duplicate",
       "until": 1798864460.7637916
-    },
-    "trump reignites trade war by raising tariffs on canadian cars and auto parts": {
-      "reason": "content_duplicate",
-      "until": 1798844626.9082723
-    },
-    "ادعاهای جدید رافائل گروسی علیه برنامه هسته ای ایران": {
-      "at": 1798821315.854372,
-      "reason": "final_guard:dangling-lead",
-      "until": 1798842915.854372
-    },
-    "ادعای ارتش اسرائیل درباره ترور دو عضو عملیاتی حماس": {
-      "reason": "content_duplicate",
-      "until": 1798839325.125679
-    },
-    "ادعای ترامپ: می توانم جنگ با ایران را صرفاً از طریق حملات هوایی و بدون اعزام نیروی زمینی به پایان برسانم؟ باید ببینیم چه اتفاقی می افتد؛ وقتی تصمیم بگیرم، این تصمیمی جدی و قطعی خوا": {
-      "reason": "content_duplicate",
-      "until": 1798835784.4658093
-    },
-    "افزایش شمار شهدای حملات روز جمعه رژیم صهیونیستی به غزه به ۱۸ نفر": {
-      "reason": "content_duplicate",
-      "until": 1798837635.0571256
     },
     "انتقال تجهیزات نظامی تهاجمی برای احتمال دور دوم حملات به کوبا": {
       "reason": "content_duplicate",
       "until": 1798864427.6573877
     },
-    "انفجار دو ابرنفتکش متخلف در شرق تنگه هرمز و شمال جزیره غنم": {
-      "reason": "content_duplicate",
-      "until": 1798826913.177331
-    },
-    "بهمن های مرگبار در کشمیر هند ۶۶ قربانی گرفت": {
-      "reason": "content_duplicate",
-      "until": 1798839311.0087426
-    },
-    "تشدید جنگ تجاری واشنگتن و پکن / شوک آمریکایی به صنعت خودروی چین": {
-      "reason": "content_duplicate",
-      "until": 1798830277.5146878
-    },
     "جزئیات حمله به مشهد": {
       "reason": "content_duplicate",
       "until": 1798871777.9479032
-    },
-    "حادثه برای یک نفتکش در سواحل عمان": {
-      "reason": "content_duplicate",
-      "until": 1798851860.023729
     },
     "حمله به محدوده ای خارج از شهر قم تأیید شد": {
       "reason": "content_duplicate",
       "until": 1798870758.136096
     },
-    "درگیری ارتش پاکستان با شبه نظامیان ۶۸ کشته برجا گذاشت": {
-      "reason": "content_duplicate",
-      "until": 1798830301.214898
+    "حمله هوایی دشمن متجاوز به یک منطقه مسکونی در تبریز/ قطع مسیر تبریز - ارومیه": {
+      "at": 1798855659.641256,
+      "reason": "final_guard:loaded-wording",
+      "until": 1798877259.641256
     },
     "شبکه خبر: نیروهای مسلح ایران موشک ها را به سمت اهداف شلیک کردند": {
       "reason": "content_duplicate",
       "until": 1798868147.4834616
     },
-    "شهادت ۱۵ فلسطینی بر اثر حمله نظامیان صهیونیست/حماس خواستار مداخله فوری میانجی ها شد": {
-      "reason": "content_duplicate",
-      "until": 1798828458.0446944
-    },
     "صدای ۳ انفجار در مشهد / ادعای نیویورک پست: ترامپ تصمیم به ازسرگیری عملیات نظامی علیه ایران گرفته اما زمان احتمالی حملات هنوز مشخص نیست/ ادعای اکسیوس: ترامپ در تماس با امیر قطر، با": {
       "reason": "content_duplicate",
       "until": 1798864437.18608
     },
-    "صنعا: جنایت های مستمر عربستان علیه ملت یمن بی پاسخ نخواهند ماند": {
+    "نقاطی در اصفهان مورد حمله دشمن قرار گرفت/اطلاعات تکمیلی اعلام می شود": {
       "reason": "content_duplicate",
-      "until": 1798842901.6462479
-    },
-    "ممنوعیت مادام العمر خرید سیگار برای نسل جدید در بریتانیا": {
-      "at": 1798821315.854372,
-      "reason": "final_guard:old-event",
-      "until": 1798842915.854372
-    },
-    "هیچ ابتکاری درباره مذاکره ایران و آمریکا در نشست تهران مطرح نمی شود": {
-      "reason": "content_duplicate",
-      "until": 1798832162.6904683
+      "until": 1798877231.0664034
     },
     "کوبا: پهپادهای تولید شده در مجتمع نظامی بمباران شده برای اهداف دفاعی ساخته می شدند": {
       "reason": "content_duplicate",
       "until": 1798857274.0170243
-    },
-    "۳ کشته و ده ها زخمی در حوادثِ شب سال نو در اروپا": {
-      "reason": "content_duplicate",
-      "until": 1798835723.2623246
     }
   },
   "_event_judge_log": [
-    {
-      "confirm": "groq/openai/gpt-oss-120b:repeat",
-      "head": "ترامپ: اقدام فوری علیه ایران در دستور کار نیست ⚡️ دونالد ترامپ با متهم کردن تهران به «رفتار نادرست»، تأکید کرد",
-      "id": "f9d0159e3e",
-      "match": "ادعای ترامپ: تصمیمی درباره حمله جدید به ایران نگرفتم",
-      "model": "mistral/open-mistral-nemo",
-      "t": 1798776244,
-      "verdict": "repeat",
-      "why": "same Trump statement about no immediate action"
-    },
     {
       "confirm": "gemini/gemini-3.1-flash-lite:repeat",
       "head": "ترامپ: هیچ اتفاق قریب الوقوعی درباره ایران در دستور کار نیست ⚡️ دونالد ترامپ، رئیس جمهور آمریکا، اعلام کرد هیچ",
@@ -5274,23 +5198,18 @@
       "t": 1798853886,
       "verdict": "new",
       "why": "هجوم جدید در عراق، متفاوت از حوادث قبلی"
+    },
+    {
+      "head": "آیزنکوت به اسرائیلی ها: برای روزهای دشوار جنگ با ایران آماده باشید ⚡️ گادی آیزنکوت، عضو کابینه جنگ اسرائیل، از",
+      "id": "4980c690d7",
+      "match": "",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "t": 1798855656,
+      "verdict": "new",
+      "why": "It is a new statement by Eizenkot about war with Iran."
     }
   ],
   "_importance_rescue_log": [
-    {
-      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=iran_national: بیان سیاسی، بدون رویداد ملموس",
-      "rescued": false,
-      "rule": "no-concrete-event",
-      "t": 1798826600,
-      "title": "عراق وطن ثانی ملت ایران است/ برای هر میز مسئولیت یک کربلا شهید دادیم /خونخواهی هیچ گاه ازمیز جمهوری اسلامی خارج نشد"
-    },
-    {
-      "ai": "ai gemini/gemini-3.6-flash score=2 happened=False scope=iran_national: سخنان عمومی و کلی مسئول سپاه بدون رویداد یا تصمیم جدید",
-      "rescued": false,
-      "rule": "below-event-threshold",
-      "t": 1798826609,
-      "title": "سردار معروفی: جبهه مقاومت با راهبردی دقیق در برابر دشمنان ایستاده است"
-    },
     {
       "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: Minor university video dispute, no significant national relevance",
       "rescued": false,
@@ -5836,6 +5755,20 @@
       "rule": "below-event-threshold",
       "t": 1798853833,
       "title": "ارتش اشغالگر نیروها در مرزهای با لبنان را تقویت کرد"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-20b score=2 happened=False scope=iran_national: Statement, no concrete event",
+      "rescued": false,
+      "rule": "routine-metaphorical-topic",
+      "t": 1798855613,
+      "title": "سفارت ایران در ونزوئلا: نیروهای مسلح درسی به مراتب پشیمان کننده تر به متجاوزان خواهند داد"
+    },
+    {
+      "ai": "ai groq/openai/gpt-oss-120b score=2 happened=True scope=local: آگهی داخلی کلاس‌های غیرحضوری، خبر مهم نیست",
+      "rescued": false,
+      "rule": "strict-source-below-importance(9<10)",
+      "t": 1798855613,
+      "title": "اطلاعیه زمان بندی برگزاری کلاس های غیرحضوری در شاد"
     }
   ],
   "_join_button_cleanup_done": true,
@@ -6395,6 +6328,24 @@
       ],
       "t": 1798853886.7153614,
       "title": "حمله به چهار منطقه در عراق ⚡️ دفتر فرماندهی کل نیروهای مسلح عراق طی بیانیه ای از وقوع حمله به چهار منطقه در داخل خاک این"
+    },
+    {
+      "h": [
+        "ازنکت",
+        "امد",
+        "برنگز",
+        "بشد",
+        "خست",
+        "دشر",
+        "رز",
+        "شهرند",
+        "عض",
+        "چلش",
+        "کبن",
+        "گد"
+      ],
+      "t": 1798855658.5905607,
+      "title": "آیزنکوت به اسرائیلی ها: برای روزهای دشوار جنگ با ایران آماده باشید ⚡️ گادی آیزنکوت، عضو کابینه جنگ اسرائیل، از شهروندان "
     }
   ],
   "_published_incidents": [
@@ -6833,82 +6784,6 @@
   ],
   "_published_incidents_v2": true,
   "_published_stories": [
-    {
-      "k": [
-        "استقبل",
-        "اغز",
-        "اقدم",
-        "ال",
-        "امدر",
-        "امرک",
-        "انکر",
-        "بررس",
-        "تحرم",
-        "ترک",
-        "رس",
-        "رند",
-        "سفر",
-        "سمن",
-        "لغ",
-        "متحد",
-        "مثبت",
-        "محددت",
-        "وشنگتن",
-        "وکنش",
-        "کنر",
-        "کهش",
-        "گذشتن"
-      ],
-      "t": 1798725882.7198267,
-      "title": "واکنش مثبت آمریکا به کنار گذاشتن سامانه اس-۴۰۰ از سوی ترکیه ⚡️ سفیر آمریکا در ترکیه از اقدام آنکارا در کنار گذاشتن سامان"
-    },
-    {
-      "k": [
-        "احتمل",
-        "ار",
-        "ارن",
-        "امد",
-        "امر",
-        "امرک",
-        "امنت",
-        "بررس",
-        "تقبل",
-        "تنمند",
-        "تکد",
-        "جنگ",
-        "حمل",
-        "خرج",
-        "خرمن",
-        "خهد",
-        "دردنک",
-        "دشمن",
-        "سرسر",
-        "سرگر",
-        "عبس",
-        "عرقچ",
-        "غفلگر",
-        "فرمنطق",
-        "مج",
-        "مجدد",
-        "مجرج",
-        "مقم",
-        "منجر",
-        "نسبت",
-        "نظم",
-        "هرگن",
-        "هستند",
-        "هشدر",
-        "همن",
-        "وزر",
-        "وشنگتن",
-        "پسخ",
-        "کشرش",
-        "گزن",
-        "گسترد"
-      ],
-      "t": 1798725908.7277484,
-      "title": "هشدار مقام ایرانی به آمریکا: حمله مجدد به جنگی فرامنطقه ای منجر می شود ⚡️ یک مقام امنیتی ایران با هشدار نسبت به احتمال ا"
-    },
     {
       "k": [
         "اتصل",
@@ -9318,6 +9193,40 @@
       ],
       "t": 1798853886.7045588,
       "title": "حمله به چهار منطقه در عراق ⚡️ دفتر فرماندهی کل نیروهای مسلح عراق طی بیانیه ای از وقوع حمله به چهار منطقه در داخل خاک این"
+    },
+    {
+      "k": [
+        "احتمل",
+        "اخر",
+        "ار",
+        "ازنکت",
+        "اسرل",
+        "امد",
+        "برنگز",
+        "بشد",
+        "بلندمدت",
+        "تدم",
+        "جنگ",
+        "حمل",
+        "خست",
+        "خسر",
+        "دشر",
+        "رز",
+        "شهرند",
+        "عض",
+        "نخست",
+        "هدف",
+        "ورد",
+        "وزر",
+        "چشمگر",
+        "چلش",
+        "کبن",
+        "کرزر",
+        "کشر",
+        "گد"
+      ],
+      "t": 1798855658.5818484,
+      "title": "آیزنکوت به اسرائیلی ها: برای روزهای دشوار جنگ با ایران آماده باشید ⚡️ گادی آیزنکوت، عضو کابینه جنگ اسرائیل، از شهروندان "
     }
   ],
   "_telegram_errors": [
@@ -9931,7 +9840,7 @@
       "12h-incident-dedup",
       "editor-security-rules"
     ],
-    "at": 1798853489
+    "at": 1798855287
   },
   "cerebras:gpt-oss-120b": {
     "disabled_until": 1791957362.1997006,
@@ -9946,13 +9855,13 @@
     "last_status": 402
   },
   "gemini:gemini-3.6-flash": {
-    "disabled_until": 1798854422,
-    "last_failure": 1798853822,
+    "disabled_until": 1798856224,
+    "last_failure": 1798855624,
     "last_status": 429
   },
   "gemini:gemini-3.8-flash": {
-    "disabled_until": 1798854418,
-    "last_failure": 1798853818,
+    "disabled_until": 1798856220,
+    "last_failure": 1798855620,
     "last_status": 429
   },
   "github:openai/gpt-4.1-mini": {
